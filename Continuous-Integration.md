@@ -29,6 +29,9 @@ Set docker to [use overlay fs](https:_sthbrx.github.io/blog/2015/10/30/docker-ju
 
 ``` bash
 echo 'DOCKER_OPTS="--storage-driver=overlay"' >> /etc/default/docker
+mkdir -p /scratch/var/lib/docker/
+echo "/var/lib/docker /scratch/var/lib/docker none bind 0 0" >> /etc/fstab
+mount -a
 service docker restart
 ```
 
@@ -36,7 +39,8 @@ service docker restart
 Create the home dir for the host jenkins user.
 ``` bash
 mkdir -p /scratch/var/lib/jenkins/
-ln -sf /scratch/var/lib/jenkins /var/lib/jenkins
+echo "/var/lib/jenkins /scratch/var/lib/jenkins none bind 0 0" >> /etc/fstab
+mount -a
 ```
 
 The jenkins user inside the docker container has a home dir at /var/jenkins_home so we will mount this directory from the host (/scratch/var/lib/jenkins/) rather than using a docker image container, for easy access to shared data.
