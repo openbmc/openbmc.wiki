@@ -166,7 +166,7 @@ Now set the following:
 
 ##### GitHub hook build job
 At Jenkins login screen click _New Item_ to create our job:
-{{:technical:jenkins-openbmc:02-jenkins-job-creation.png|}}
+[[/images/02-jenkins-job-creation.png]]
 
 Now, set the following:
 [[/images/03-jenkins-job-details.png]]
