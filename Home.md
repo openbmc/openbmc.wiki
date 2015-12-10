@@ -2,6 +2,9 @@ Welcome to the openbmc wiki!
 
 [HOWTO - Build using SDK](Howto---Build-using-the-SDK)
 
+[[Continuous-Integration]]
+
+
 Building an image
 ========
 obmc-phosphor-image is the image recipe we use. There are two build targets the team use, one for QEMU and the other for the OpenPower development machine, the Palmetto.
