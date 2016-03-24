@@ -30,6 +30,17 @@ $ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-ibm/meta-palmetto/conf 
 $ bitbake obmc-phosphor-image
 ```
 
+OpenPower Barreleye
+------------------
+The Palmetto target is `barreleye`.
+
+If you are starting from scratch without a `build/conf` directory you can just:
+```
+$ cd openbmc
+$ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-rackspace/meta-barreleye/conf . oe-init-build-env
+$ bitbake obmc-phosphor-image
+```
+
 Rebuilds & Reconfiguration
 ========
 You can reconfigure your build by removing the build/conf dir:
