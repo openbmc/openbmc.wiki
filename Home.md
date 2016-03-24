@@ -32,7 +32,7 @@ $ bitbake obmc-phosphor-image
 
 OpenPower Barreleye
 ------------------
-The Palmetto target is `barreleye`.
+The Barreleye target is `barreleye`.
 
 If you are starting from scratch without a `build/conf` directory you can just:
 ```
