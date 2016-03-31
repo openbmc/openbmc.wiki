@@ -72,7 +72,7 @@ Switch to the jenkins user, create ssh keys (to log in from jenkins host) and te
 ``` bash
 su - jenkins
 ssh-keygen
-ssh-copyid localhost
+ssh-copy-id localhost
 exit
 ```
 
