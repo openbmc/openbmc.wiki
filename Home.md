@@ -41,7 +41,10 @@ $ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-rackspace/meta-barreley
 $ bitbake obmc-phosphor-image
 ```
 
-Once you are done with the build process, images can be found in following path /openbmc/build/tmp/deploy/images
+Once you are done with the build process, images can be found in following path: 
+```
+/openbmc/build/tmp/deploy/images
+```
 
 Rebuilds & Reconfiguration
 ========
