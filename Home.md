@@ -7,7 +7,7 @@ Welcome to the openbmc wiki!
 
 Building an image
 ========
-obmc-phosphor-image is the image recipe we use. There are two build targets the team use, one for QEMU and the other for the OpenPower development machine, the Palmetto.
+obmc-phosphor-image is the image recipe we use. There are two build targets the team use, one for QEMU and the other for the OpenPower development machine, the Palmetto / Barreleye.
 
 QEMU ARM
 --------
@@ -40,6 +40,8 @@ $ cd openbmc
 $ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-rackspace/meta-barreleye/conf . oe-init-build-env
 $ bitbake obmc-phosphor-image
 ```
+
+Once you are done with the build process, images can be found in following path /openbmc/build/tmp/deploy/images
 
 Rebuilds & Reconfiguration
 ========
