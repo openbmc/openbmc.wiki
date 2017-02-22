@@ -212,5 +212,5 @@ This method is for machines with a public facing IP address.
 1. Fire up a machine with a modern Linux distribution. Ubuntu 16.04 is the most tested option
 1. Install java, docker and git
 1. Add a `jenkins` user with the home directory `/var/lib/jenkins-slave`
-1. Add https://ozlabs.org/~joel/openpower.xyz-jenkins-pubkey.txt to jenkin's `~/.ssh/authorized_keys`
-1. Contact joel@jms.id.au (shenki on #openbmc) and ask for the slave to be added to openpower.xyz
+1. Add https://ozlabs.org/~joel/openpower.xyz-jenkins-pubkey.txt to jenkins' `~/.ssh/authorized_keys`
+1. Contact joel@jms.id.au (shenki on #openbmc) and ask for the slave to be added to openpower.xyz, providing the machine name and IP address or DNS name
