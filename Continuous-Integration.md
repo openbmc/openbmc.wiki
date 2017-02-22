@@ -202,3 +202,15 @@ Remove post build steps:
 [[/images/15-jenkins-pr-job-remove.png]]
 
 Save the job.
+
+### Adding external slaves
+
+We have some external slaves hooked up to openpower.xyz. They should have a fast internet connection for downloading and uploading packages, at least 30GB of disk space, and more than 4 CPU cores to be useful.
+
+This method is for machines with a public facing IP address.
+
+1. Fire up a machine with a modern Linux distribution. Ubuntu 16.04 is the most tested option
+1. Install java, docker and git
+1. Add a `jenkins` user with the home directory `/var/lib/jenkins-slave`
+1. Add https://ozlabs.org/~joel/openpower.xyz-jenkins-pubkey.txt to jenkin's `~/.ssh/authorized_keys`
+1. Contact joel@jms.id.au (shenki on #openbmc) and ask for the slave to be added to openpower.xyz
