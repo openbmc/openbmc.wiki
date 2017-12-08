@@ -1,4 +1,4 @@
-Welcome to the openbmc wiki!
+Welcome to the OpenBMC wiki!
 
 [HOWTO - Build using SDK](Howto---Build-using-the-SDK)
 
@@ -41,7 +41,7 @@ $ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-rackspace/meta-barreley
 $ bitbake obmc-phosphor-image
 ```
 
-Once you are done with the build process, images can be found in following path: 
+Once you are done with the build process, images can be found in the following path: 
 ```
 /openbmc/build/tmp/deploy/images
 ```
