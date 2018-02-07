@@ -1,6 +1,6 @@
 Welcome to the OpenBMC wiki!
 
-[HOWTO - Build using SDK](Howto---Build-using-the-SDK)
+[HOWTO - Build using SDK](How-to-Build-using-the-SDK)
 
 [[Continuous-Integration]]
 
