@@ -12,4 +12,4 @@ Monday, 10:00pm EDT
 
 password: 85891389
 
-[Calendar ICAL .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
+[Calendar iCal .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
