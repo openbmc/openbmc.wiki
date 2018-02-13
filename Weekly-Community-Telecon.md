@@ -1,5 +1,6 @@
 ## Agenda:
 ### 2/12/18
+Redfish workgroup
 
 ## Info:
 https://www.teleconference.att.com/servlet/glbAccess?process=1&accessCode=85891389&accessNumber=2158616239
