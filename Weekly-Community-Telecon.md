@@ -1,9 +1,13 @@
 ## Agenda:
 ### 2/12/18
-Redfish workgroup
+* Redfish workgroup
+* ReST API Schema document
 
 ## Info:
 https://www.teleconference.att.com/servlet/glbAccess?process=1&accessCode=85891389&accessNumber=2158616239
+
 Monday, 10:00pm EDT
+
 888-426-6840
+
 password: 85891389
