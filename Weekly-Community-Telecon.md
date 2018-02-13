@@ -11,3 +11,5 @@ Monday, 10:00pm EDT
 888-426-6840
 
 password: 85891389
+
+[Calendar .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
