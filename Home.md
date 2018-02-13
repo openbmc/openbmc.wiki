@@ -4,6 +4,7 @@ Welcome to the OpenBMC wiki!
 
 [[Continuous-Integration]]
 
+[[Weekly Community Telecon]]
 
 Building an image
 ========
