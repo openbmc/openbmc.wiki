@@ -6,8 +6,8 @@ A lot of fixes for the above issues have been the obvious one's so far:
 - Optimize time using kernel spin locks, especially in the FSI driver
   - The continuous collection of OCC data over FSI is intense
 - Minimize DBUS traffic where possible
--- Cache mapper-provided names
--- Grab as much info as possible in single DBUS calls (i.e. mapper subtree)
+  - Cache mapper-provided names
+  - Grab as much info as possible in single DBUS calls (i.e. mapper subtree)
 
 There are lot of tools to profile systemd based Linux distributions.  Here's some pointers to some that have been used so far.
 
