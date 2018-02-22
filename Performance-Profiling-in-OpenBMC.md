@@ -28,6 +28,11 @@ This tool shows similar data to systemd-analyze except it's based on the actual 
 
 It supports being started via kernel command line but I didn't have any luck with that in OpenBMC.  The tool can also just be run standalone (which did work).
 
+The tool has a lot of parameters, but a good working example for OpenBMC is:
+> systemd-bootchart -n 1200 -f 3 -C 
+
+This will take 3 sample per second, with a total sample size of 1200.  You need to be careful on samples per second, the default is very large and ends up locking up the CPU on the AST2500 (making the data collected very irrelevant).
+
 ### perf Linux Profiler
 
 There are some scripts to help set this up in the openbmc-tools [repo](https://github.com/openbmc/openbmc-tools/tree/master/amboar/obmc-scripts/witherspoon-debug).
