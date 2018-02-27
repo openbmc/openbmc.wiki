@@ -3,6 +3,7 @@
 * Clang and pep8 format validation - CI supports it, a few repo's have enabled it, lets see some more!
 
 * Mapper port to c++
+** Ed still needs to do associations, but performance so far looks great.  Ed to upload what he has.
 
 * Security - What's important for us?
   * Signed images
@@ -11,9 +12,26 @@
   * SELinux - Where we at with that upload?
     * SELinux policy settings
   * User id and passwords (PAM, LDAP)
+    * Make sure external interfaces have appropriate roles, privileges, and permissions
+    * Lock someone out after certain invalid amount of logins 
+  * Secure coding guidelines
+    * Buffer overruns and such
+  * Locking down filesystem
+    * only /var and /etc (hopefully remove etc as writeable)
+  * Firewall
+    * Packet firewall - i.e. only let 10.x network in
+    * Firmware firewall - switch IPMI over to read-only for inband path
+    * whitelist IPMI commands
+  * Running Security Test Tools
+    * Different groups on call run a variety of tools, will publish results as allowed
   * Misc
     * Kernel and other open source package updates for security
     * Removal of debug and insecure interfaces prior to shipping
+    * Python itself is a security concern so need to work on getting all python apps out
+    * Also, bash not really the most secure either, work on getting rid of that too
+  * Two use cases
+    * OpenBMC hacker that just wants to download and start working, need to be sure we still allow this
+    * Second is shipping a system that guarantees the customer it only runs what it's supposed to  
 
 ### 2/19/18
 * 
