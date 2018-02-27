@@ -21,12 +21,16 @@
 * ReST API Schema document
 
 ## Info:
-https://www.teleconference.att.com/servlet/glbAccess?process=1&accessCode=85891389&accessNumber=2158616239
 
 Monday, 10:00pm EDT
 
-888-426-6840
+video: https://ibm.webex.com/join/bradleyb
 
-password: 85891389
+phone: 844-531-0958
+
+global call-in: https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1
+
+password: 920 632 715
+
 
 [Calendar iCal .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
