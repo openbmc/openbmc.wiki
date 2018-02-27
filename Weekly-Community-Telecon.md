@@ -22,6 +22,7 @@
     * Packet firewall - i.e. only let 10.x network in
     * Firmware firewall - switch IPMI over to read-only for inband path
     * whitelist IPMI commands
+    * DBUS - read-only properties
   * Running Security Test Tools
     * Different groups on call run a variety of tools, will publish results as allowed
   * Misc
