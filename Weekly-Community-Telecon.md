@@ -2,6 +2,8 @@
 ### 2/26/18
 * Clang and pep8 format validation - CI supports it, a few repo's have enabled it, lets see some more!
 
+* Mapper port to c++
+
 * Security - What's important for us?
   * Signed images
   * FIT images
