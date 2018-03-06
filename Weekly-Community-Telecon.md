@@ -1,3 +1,13 @@
+## Access Information:
+Mondays, 10:00pm EDT
+
+video: https://ibm.webex.com/join/bradleyb
+
+US toll free: 844-531-0958
+
+Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1
+
+password: 920 632 715
 ## Agenda:
 ### 2/26/18
 * Clang and pep8 format validation - CI supports it, a few repo's have enabled it, lets see some more!
