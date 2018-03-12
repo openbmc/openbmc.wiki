@@ -9,6 +9,9 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 
 password: 920 632 715
 ## Agenda:
+### 3/12/18
+* OpenBMC Telemetry support. Details have been sent to community. Need to discuss D-Bus model based approach and an industry-standard approach.
+
 ### 2/26/18
 * Clang and pep8 format validation - CI supports it, a few repo's have enabled it, lets see some more!
 
