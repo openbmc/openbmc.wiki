@@ -9,6 +9,10 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 
 password: 920 632 715
 ## Agenda:
+
+### 3/26/18
+* Gunnar - https://gerrit.openbmc-project.xyz/#/c/9523/1 breaks us on Witherspoon. Would like to discuss how we can both make it work.
+
 ### 3/19/18
 * No meeting this week.
 
