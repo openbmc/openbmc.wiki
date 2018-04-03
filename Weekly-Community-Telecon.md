@@ -10,6 +10,41 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 password: 920 632 715
 ## Agenda:
 
+### 4/2/18
+Call for topics:
+Brad
+* meeting time
+* maintainers and CLA
+* rocko branch
+
+Sai
+* looking for workgroup update
+
+Jayanth
+* looking for user management update
+
+meeting time
+Proposal to submit a survey with time slots, and metric driven re-evaluation of time selection.
+Brad and Kurt to submit the survey.
+
+maintainers
+
+Maintainers should be reviewing the CLA before merging contributions.  Brad enabling access to CLAs for maintainers.
+Adriana asked about per-repo MAINTAINER files.  Consensus seemed to indicate this was OK.  A template in the docs repository was proposed.
+
+rocko branch
+
+Long discussion about the pros/cons of tracking poky head.
+Brad to send out a proposal to the list to start discussion.
+
+workgroup update
+
+Michael to add enablement (recipes, virtual) to the Redfish working group agenda.
+
+user management update
+
+No one available to provide an update on user management.
+
 ### 3/26/18
 * 
 
