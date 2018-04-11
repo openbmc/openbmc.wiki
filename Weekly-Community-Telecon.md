@@ -10,6 +10,10 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 password: 920 632 715
 ## Agenda:
 
+### 4/16/18
+Nginx - How do we do authentication in a multi-web-server env? (Andrew, Ed)
+- https://github.com/openbmc/openbmc/issues/273 (ldap, pam, ...)
+
 ### 4/9/18
 Per-company meta layers
 
