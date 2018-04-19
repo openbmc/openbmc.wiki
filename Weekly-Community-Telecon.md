@@ -106,17 +106,5 @@ No one available to provide an update on user management.
 * Redfish workgroup
 * ReST API Schema document
 
-## Info:
-
-Monday, 10:00pm EDT
-
-video: https://ibm.webex.com/join/bradleyb
-
-phone: 844-531-0958
-
-global call-in: https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1
-
-password: 920 632 715
-
-
+## iCal:
 [Calendar iCal .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
