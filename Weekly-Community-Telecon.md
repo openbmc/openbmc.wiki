@@ -1,5 +1,6 @@
 ## Access Information:
-Mondays, 10:00pm EDT
+**NOTE: NEW TIME**
+Mondays, 10:00am Central Time (1500 UTC)
 
 video: https://ibm.webex.com/join/bradleyb
 
@@ -9,6 +10,8 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 
 password: 920 632 715
 ## Agenda:
+
+### 4/23/18 NOTE: New meeting time
 
 ### 4/16/18
 Nginx - How do we do authentication in a multi-web-server env? (Andrew, Ed)
