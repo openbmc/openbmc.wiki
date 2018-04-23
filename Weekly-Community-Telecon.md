@@ -12,6 +12,7 @@ password: 920 632 715
 ## Agenda:
 
 ### 4/23/18 NOTE: New meeting time
+Peer BMC - Need to discuss D-Bus model living in each BMC (when using a D-Bus based RPC) : https://lists.ozlabs.org/pipermail/openbmc/2018-April/011387.html
 
 ### 4/16/18
 Nginx - How do we do authentication in a multi-web-server env? (Andrew, Ed)
