@@ -14,12 +14,12 @@ password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number
 ### 5/7/18
 Old Business
 
-joseph reynolds - security concepts document
-sharad, nancy - new user guide
-nancy - security documents
-brad - documentation process
-nancy - fix it week.  want to devote a few days to OpenBMC
-tom - sensor model, scaling factor
+- joseph: security concepts document
+- sharad, nancy: new user guide
+- nancy: security documents
+- brad: documentation process
+- nancy: fix it week.  want to devote a few days to OpenBMC
+- tom: sensor model, scaling factor
 
 New Business
 - Around the room
