@@ -10,6 +10,15 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 
 password: 920 632 715
 ## Agenda:
+### 4/30/18 NOTE: New meeting time
+Old Business
+- peer BMC discussion
+- user management
+- roadmap
+
+New Business
+- Around the room
+
 
 ### 4/23/18 NOTE: New meeting time
 Peer BMC - Need to discuss D-Bus model living in each BMC (when using a D-Bus based RPC) : https://lists.ozlabs.org/pipermail/openbmc/2018-April/011387.html
