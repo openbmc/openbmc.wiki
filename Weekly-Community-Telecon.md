@@ -19,6 +19,53 @@ Old Business
 New Business
 - Around the room
 
+Minutes:
+```
+Old business:
+deepak:  remote dbus:
+still researching feedback, questions
+tried systemd api - works
+brad: will take off list
+sachit - looked redis
+
+user management
+richard: from community point is design ok
+brad: has anyone looked?  (crickets….)
+richard: gave an overview
+richard: is delete method ok?
+brad: gave overview of why we did it this way
+richard: ok, sounds good
+ratan: had some questions about the design
+richard: answered ratans questions
+brad: asked Ratan to go look in Gerrit
+
+roadmap:
+brad: how do we share?  Do people care?
+andrew: yes, people care
+nancy: a spreadsheet?
+sharad: start small, sharing with what others are working on
+brad: why doesn’t GitHub work?
+sharad: verbal should work better
+sachit: formalize sprints in Github?
+sharad: good idea, but not ready
+nancy: teams, devoted to upstream
+maury: interested in project planning.  start small.  knowing the next three months.
+sachit: use what we use now?
+sharad: tsc will know what is going on.
+sachit: if we all go to one model - and then switch?  switching habits is hard.
+nancy: propose it and see how it goes?
+maury: kurt will propose a plan
+
+new business:
+joseph reynolds - new to the call, works for Maury.  security concepts document?
+sharad, nancy - new user guide would be nice
+nancy - security documentation
+brad - what are we talking about with document
+sachit - how are we going to do it?
+sharad - yes, process also important, but how do we do it?
+nancy - fix it week.  want to devote a few days to OpenBMC
+tom - sensor model, scaling factor
+```
 
 ### 4/23/18 NOTE: New meeting time
 Peer BMC - Need to discuss D-Bus model living in each BMC (when using a D-Bus based RPC) : https://lists.ozlabs.org/pipermail/openbmc/2018-April/011387.html
