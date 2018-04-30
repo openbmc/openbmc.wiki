@@ -14,6 +14,72 @@ password: 920 632 715
 ### 4/23/18 NOTE: New meeting time
 Peer BMC - Need to discuss D-Bus model living in each BMC (when using a D-Bus based RPC) : https://lists.ozlabs.org/pipermail/openbmc/2018-April/011387.html
 
+Minutes:
+
+```
+overview:brad
+welcome
+community driven agenda
+add topics to the wiki
+around the room
+will try harder to add agenda topics
+
+agenda
+around the room
+
+topics
+remote dbus (deepak)
+sachit - interested
+sivas - who is working on what
+user management
+
+deepak:
+  recap - high level problem - multi bmc system
+       possible system designs - multiple hosts, single hosts
+       may need to cooperate (to power on for example)
+       external clients interact with point of contact BMC
+     solve the problem in different layers
+       discovery, trust, rpc, clustering
+
+   want to talk about rpc - propose dbus
+   how to remote dbus?
+   tcp sockets? - described in spec, support in libdbus
+   ssl tunnel - systemd supports this.
+
+sachit:
+   what about auth?
+this is the trust layer
+
+for tunneling - independent of the transport
+
+deepak:
+    mirror dbus model to each bmc
+    calls can be routed
+    applications make same dbus calls as before
+
+ratan:
+   how does this scale?
+
+deepak:
+    same number of dbus objects are needed in either case
+bus cost is 8x for an 8 sled
+    
+active - active cluster
+   multi sled - single chassis
+   
+ratan
+what alternatives exist?
+
+sachit
+ redis - oss memory replicator?
+
+deepak
+how to do for objects dynamically created?
+error logs?
+proxy dbus object managers
+brad - too many error log objects anyway
+```
+
 ### 4/16/18
 Nginx - How do we do authentication in a multi-web-server env? (Andrew, Ed)
 - https://github.com/openbmc/openbmc/issues/273 (ldap, pam, ...)
