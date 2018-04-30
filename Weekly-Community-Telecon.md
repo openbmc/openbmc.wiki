@@ -13,6 +13,7 @@ password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number
 ## Agenda:
 ### 5/7/18
 Old Business
+
 joseph reynolds - security concepts document
 sharad, nancy - new user guide
 nancy - security documents
