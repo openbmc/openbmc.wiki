@@ -8,8 +8,21 @@ US toll free: 844-531-0958
 
 Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1
 
-password: 920 632 715
+password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number.
+
 ## Agenda:
+### 5/7/18
+Old Business
+joseph reynolds - security concepts document
+sharad, nancy - new user guide
+nancy - security documents
+brad - documentation process
+nancy - fix it week.  want to devote a few days to OpenBMC
+tom - sensor model, scaling factor
+
+New Business
+- Around the room
+
 ### 4/30/18 NOTE: New meeting time
 Old Business
 - peer BMC discussion
