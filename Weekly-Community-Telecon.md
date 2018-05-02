@@ -23,6 +23,7 @@ Old Business
 
 New Business
 - Around the room
+- Move (or support both) gerrit.openbmc.org for our gerrit? (AndrewG)
 
 ### 4/30/18 NOTE: New meeting time
 Old Business
