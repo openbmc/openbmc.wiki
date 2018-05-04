@@ -37,5 +37,14 @@ This will take 3 sample per second, with a total sample size of 1200.  You need 
 
 There are some scripts to help set this up in the openbmc-tools [repo](https://github.com/openbmc/openbmc-tools/tree/master/amboar/obmc-scripts/witherspoon-debug).
 
-This can (and has been) very valuable for finding bottlenecks in the kernel, especially drivers custom written for OpenBMC.
+This can be (and has been) very valuable for finding bottlenecks in the kernel, especially drivers custom written for OpenBMC.
 
+Useful perf operations are:
+
+* perf record -a -g sleep 10 && perf report --call-graph
+* perf sched record && perf sched latency
+* perf timechart record && perf timechart
+
+### pyflame
+
+pyflame is a [tool from Uber](https://github.com/uber/pyflame) that generates [flamegraphs](http://www.brendangregg.com/flamegraphs.html) of Python processes. Patches [porting it to ARM](https://github.com/uber/pyflame/pull/149) and [dealing with prelinked binaries](https://github.com/uber/pyflame/pull/148) have been sent upstream, as has a series to [integrate pyflame into meta-openembedded](https://patchwork.openembedded.org/series/11984/). In the mean time @amboar has a tree [integrating the whole lot into the debug tools tarball](https://github.com/amboar/openbmc/tree/pyflame).
