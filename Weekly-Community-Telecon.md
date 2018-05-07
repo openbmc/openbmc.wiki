@@ -26,6 +26,51 @@ New Business
 - Around the room
 - Move (or support both) gerrit.openbmc.org for our gerrit? (AndrewG)
 
+Minutes:
+```
+joseph
+   - got started
+   - objectives into requirements
+   - protection profile modules (read only fs, admin access, etc)
+brad - what do you need
+joseph - find out what we have
+joseph - more involement
+sachit - do you want more general documents?
+brad - is this project based or product based?
+joseph - the method of documentation handles this?
+brad - different profiles for for different bmc use cases
+ratan - how do you handle per repo security requirements
+brad - can I take this off the agenda?
+brad - please avoid wasted effort - check with James.
+
+new user guide - drop from agenda
+security documents - nancy - drop from agenda
+
+documentation
+sachit - consistent form, where it is, lifecycle - lets come up with some guidelines
+brad - anyone can add documentation - go nuts pushing process proposals to docs
+kurt - go ahead and write a guide - we'll figure out organization later
+sachit - careful with random documents all over the place
+brad - will try to add some guidelines for review
+
+nancy - fix it week - will send out a post
+kurt - prospose topics on the IRC channel
+nancy - proposed testing, docs internally
+
+tom - generating sdr from dbus
+tom - explained how sdr, scaling factors work on openpower
+tom - explained a proposal from James Feist
+tom - how do you get the blueprint
+ed - get the inventory
+
+kurt - project roadmap - next week
+
+andrew - what to do with gerrit instance?
+  run it on both?
+brad - do whatever you want
+nancy, ed - yeah, go for it
+```
+
 ### 4/30/18 NOTE: New meeting time
 Old Business
 - peer BMC discussion
