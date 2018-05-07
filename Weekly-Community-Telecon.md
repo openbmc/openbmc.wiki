@@ -20,6 +20,7 @@ Old Business
 - brad: documentation process
 - nancy: fix it week.  want to devote a few days to OpenBMC
 - tom: sensor model, scaling factor
+- kurt: [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 New Business
 - Around the room
