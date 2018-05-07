@@ -11,6 +11,18 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number.
 
 ## Agenda:
+### 5/14/18
+Old Business
+
+- brad: documentation process
+- nancy: fix it week.  want to devote a few days to OpenBMC
+- tom: sensor model, scaling factor
+- kurt: [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+- andrew: gerrit migration - domain
+
+New Business
+- Around the room
+
 ### 5/7/18
 Old Business
 
