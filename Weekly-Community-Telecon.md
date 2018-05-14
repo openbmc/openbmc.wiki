@@ -21,6 +21,7 @@ Old Business
 - andrew: gerrit migration - domain
 
 New Business
+- Redfish workgroup update
 - Around the room
 
 ### 5/7/18
