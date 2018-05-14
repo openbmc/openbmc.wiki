@@ -22,6 +22,7 @@ Old Business
 
 New Business
 - Redfish workgroup update
+- oshri: nuvoton fan pwm hwmon driver design
 - Around the room
 
 ### 5/7/18
