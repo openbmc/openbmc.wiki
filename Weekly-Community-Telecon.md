@@ -25,6 +25,65 @@ New Business
 - oshri: nuvoton fan pwm hwmon driver design
 - Around the room
 
+Minutes:
+```
+brad - nothing to report on documentation process
+
+brad - anything to report on fix it week?
+nancy - no
+
+tom/james - sensor scaling
+brad - tom and james aren't here, will leave on agenda for next week.
+
+kurt - roadmap
+brad - kurt isn't here, will leave on agenda for next week
+
+andrew - made decision on domain, both domains go to same IP.  
+andrew - get rid of xyz later.
+andrew - will send a mail to list.  
+andrew - remove from agenda
+
+brad - what is going on with Redfish?
+brad - I will follow up with Ed.
+sachit - the workgroup is working through performance and size concerns
+sachit - and cached vs non-cached
+vernon - where are the bottlenecks?
+andrew - consensus on implementation?
+sachit - no, but some consensus on goals
+brad - did not know redfish working group was still happening
+brad - does anyone view this as an issue?
+sachit - to ask the redfish team for more minutes
+
+brad - asked oshri's question about hwmon
+sachit - volunteered to have a look at the request to see if someone could have a look
+brad - I will forward the email with the questions
+
+sachit - cache/not cache - not ready…a couple weeks
+
+sachit - memorial day?
+brad - no meeting memorial day
+
+james - security, additions
+joseph - too detailed - this might not have been the correct assessment
+james - presentation to community at some point.
+maury - week after memorial day?
+brad - James that OK?
+james - yes
+brad - 30 minutes?
+james - yes
+
+maury - kurts note about what is going on?
+james - figuring out how to respond
+sachit - will have a look
+
+nancy - venture mentioned new UT framework?
+brad - not aware of a new UT framework
+brad - will move forward with patricks work
+maury - will ask ARJ about other UT framework
+
+james - hackathon update, looking for September, in Hillsborough
+```
+
 ### 5/7/18
 Old Business
 
