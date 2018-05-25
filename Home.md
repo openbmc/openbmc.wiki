@@ -8,26 +8,37 @@ Welcome to the OpenBMC wiki!
 
 Building an image
 ========
-obmc-phosphor-image is the image recipe we use. There are two build targets the team use, one for QEMU and the other for the OpenPower development machine, the Palmetto / Barreleye.
+OpenBMC is based on [Yocto](https://yoctoproject.org) project. The image recipe we use is called `obmc-phosphor-image`, so building is done as usual in Yocto by running `bitbake obmc-phosphor-image`.
 
-QEMU ARM
---------
-The qemu target is ‘qemuarm’. This is the default:
+There is a convenient `setup` script that allows for easy environment configuration for any of the supported targets. You can source `setup` without arguments to get the full list. There is one special target called `qemuarm` that builds OpenBMC for QEMU. Other listed targets are for real hardware.
+
+If you use multiple targets, you will need to clear the configuration directory each time you switch to another target before running `setup`:
 
 ```
-cd openbmc
-$ . openbmc-env
+rm -rf build/conf
+```
+
+You may skip this step if you've been always using just a single target or are building from scratch.
+
+Examples follow:
+
+### QEMU ARM
+
+The qemu target is ‘qemuarm’:
+
+```
+$ cd openbmc
+$ . setup qemuarm
 $ bitbake obmc-phosphor-image
 ```
 
-OpenPower Palmetto
-------------------
-The Palmetto target is `palmetto`.
+### OpenPower Palmetto
 
-If you are starting from scratch without a `build/conf` directory you can just:
+The Palmetto target is `palmetto`:
+
 ```
 $ cd openbmc
-$ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-ibm/meta-palmetto/conf . openbmc-env
+$ . setup palmetto
 $ bitbake obmc-phosphor-image
 ```
 
@@ -35,10 +46,9 @@ OpenPower Zaius
 ------------------
 The Zaius target is `zaius`.
 
-If you are starting from scratch without a `build/conf` directory you can just:
 ```
 $ cd openbmc
-$ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-ingrasys/meta-zaius/conf . openbmc-env
+$ . setup zaius
 $ bitbake obmc-phosphor-image
 ```
 
@@ -46,11 +56,3 @@ Once you are done with the build process, images can be found in the following p
 ```
 /openbmc/build/tmp/deploy/images
 ```
-
-Rebuilds & Reconfiguration
-========
-You can reconfigure your build by removing the build/conf dir:
-```
-rm -rf build/conf
-```
-and running `openbmc-env` again (possibly with `TEMPLATE_CONF` set).
