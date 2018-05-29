@@ -27,6 +27,64 @@ Old Business
 New Business
 - Around the room
 
+Minutes
+```
+brad - docs update - no update
+nancy - a couple responses, not sure how many are interested.  going to put out a shared document for sign up
+brad - a few ibmers might come
+tom - had a discussion on the commit.
+ed - optional dbus interface?
+tom - should be ok.
+tom - a long conversation ensued on how IBM uses IPMI/MRW
+brad - take topic off the agenda?
+tom - yeah
+
+kurt - background: got task of what we are working on
+kurt - sorry, was busy with some downstream things
+kurt - created a spreadsheet - showing a bigger problem
+kurt - looked at what is going on in Github
+kurt - confused by what is going on in Github
+kurt - question for community - what are we working on and how do we track that?
+kurt - need project releases, move to a different tool than Github (jira, trello, etc)
+kurt - created a free trello account, will setup a kanban page for a proposed release.
+kurt - need list of people to add permissions for creating content
+kurt - how do we start marching to a release schedule?
+ed - how to avoid the yet another tool problem?  will IBM keep using GitHub?
+ed - James is putting data together in a spreadsheet, should be done in less than a week
+nancy - not a fan of github
+kurt - starting with something that is free
+kurt - short term - lets get what we are expecting to do in a spreadsheet
+kurt - have a meeting with TSC on this.
+brad - lets do every 6 months
+kurt - will propose 6 months
+
+oshri - will we write code without upstream?
+brad - probably not?
+
+brad - new framework - link seams
+brad - leave on the agenda
+
+joseph - no update with security framework documentation
+joseph - james working on protection profile
+
+sachit - brought it up, will post to the list.
+
+joseph - question in review.
+joseph - security assurance requirements
+joseph - requires collaboration: devs + requirements + test and use
+joseph - how much do we expect in terms of writing down security designs?
+nancy - who is the dev team?
+joseph - the team writing the code
+joseph - we could probably make level 4
+ed - how would we do that as a project?  as a whole?
+joseph - secure defaults
+ed - this could use a working group
+brad - start the security workgroup please
+
+ed - can we chat about sdbusplus + asio?
+```
+
+
 ### 5/14/18
 Old Business
 
