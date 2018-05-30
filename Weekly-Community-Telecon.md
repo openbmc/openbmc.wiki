@@ -8,7 +8,8 @@ US toll free: 844-531-0958
 
 Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1
 
-password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number.
+password: 925 498 328
+Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
 ### 6/5/18
