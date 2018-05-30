@@ -11,6 +11,22 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 password: visit https://ibm.webex.com/join/bradleyb to obtain the meeting number.
 
 ## Agenda:
+### 6/5/18
+Old Business
+- brad: documentation process
+- nancy: fix it week.  want to devote a few days to OpenBMC
+- kurt: [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+- james/joseph: security presentation/update
+- oshri: nuvoton fan pwm hwmon driver design
+- maury: new UT framework question?
+- james: hackathon
+
+New Business
+- Around the room
+
+### 5/28/18
+No meeting due to US Memorial day holiday.
+
 ### 5/21/18
 Old Business
 
