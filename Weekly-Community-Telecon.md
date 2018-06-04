@@ -13,7 +13,7 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
-### 6/5/18
+### 6/4/18
 Old Business
 - brad: documentation process
 - nancy: fix it week.  want to devote a few days to OpenBMC
