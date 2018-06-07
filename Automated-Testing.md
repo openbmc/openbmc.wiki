@@ -9,8 +9,8 @@
   * You should be able to exercise all code-paths through your public interfaces
     * If you can't, you've written dead code
   * Test cases for private interfaces have a higher chance of simply being discarded when your code is refactored
-  * Consider whether your private interfaces could be a public interface of a lower layer of abstraction
-    * Write composable code (see [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection))
 * Do consider in the design phase how you will test your code - don't jump from concept to implementation
 * Do write a test first if you are fixing a bug - don't leave regression testing to people, people are unreliable!
+* Do consider whether your private interfaces could be a public interface of a lower layer of abstraction - don't fall back on fragile techniques (e.g. `friend` classes) unless absolutely necessary
+  * Write composable code (see [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection))
  
