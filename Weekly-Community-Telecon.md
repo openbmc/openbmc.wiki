@@ -26,6 +26,64 @@ Old Business
 New Business
 - Around the room
 
+Minutes
+```
+brad - docs process - drop from agenda - anyone can pick this up
+joseph - security docs would dovetail into user operations guide
+kurt - customer information comes from the product deployer
+kurt - suggest a security workgroup, might kick off in a couple weeks
+
+brad - fix it week?  Anyone planning on going?
+
+kurt - busy with downstream things
+kurt - intent is to start release planning workgroup
+brad - did you get james roadmap
+kurt - yes
+gunnar - will we have one sooner for yocto 2.5?
+brad - no
+kurt - targetting november
+
+brad - drop hwmon from agenda, been submitted to upstream
+brad - drop ut framework - link seams
+
+james - hackathon update, space limited < 100, sign up early
+james - will put together a package on hotels
+
+james - working on mapping CC model
+brad - are we doing CC?
+james - don’t care about CC
+nancy - not useful for google
+sachit - not familiar with CC
+joseph - chose CC, familiar with it
+james - want more clear, concise actionable
+joseph - can you give an example where there is too much meat?
+nancy - what does Intel do internally?
+james - security architecture spec
+brad - how does this work out?
+james - what hardware features can be used maliciously?
+vernon - debug features, etc.
+brad - what is the problem statement?
+joseph - CC covers everything, but not deep
+joseph - protection profile, talks about product, users, threats, objectives
+joseph - how the team has coded the requirements into the product
+joseph - gave an overview of CC
+brad - move to security workgroup?
+nancy - will schedule a follow up meeting
+
+gunnar - yocto 2.5?
+brad - I am working this
+
+richard - user management
+brad - has anyone looked
+ratan - I started looking
+ratan - can we include ben in user management?
+tom - how much development has happened?
+richard - user management works pretty good
+ratan - how can we contribute in user management?
+ratan - can you open an issue?
+richard - sure
+```
+
 ### 5/28/18
 No meeting due to US Memorial day holiday.
 
