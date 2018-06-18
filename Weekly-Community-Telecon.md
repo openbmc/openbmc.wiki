@@ -13,6 +13,15 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 6/18/18
+Old Business
+- nancy: fix it week.  want to devote a few days to OpenBMC
+- kurt: [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+- james: hackathon
+
+New Business
+- Around the room
+
 ### 6/11/18
 Old Business
 - nancy: fix it week.  want to devote a few days to OpenBMC
@@ -21,6 +30,49 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+brad - fix it week looking good, have been some sign-ups
+nancy - last chance to put anything down
+
+kurt - little progress on release planning, focused on downstream work, hopefully starting next week
+maury - have you received input?
+kurt - no updates on spreadsheet
+maury - general plea to update the spreadsheet with plans
+kurt - was going to have a call or email thread that want to plan
+brad - what happens if no-one does this?
+kurt - work will still continue, but to reap the benefits of OSS you need to organize
+
+james - request from Nuvoton to push out
+maury - how far out?
+james - october 8th timeframe
+james - will look into 8th internally
+kurt - maybe a survey?
+
+brad - call for topics
+tom - user management topics
+gunnar - recipe clean up.  how normal are we?
+ed - yocto 2.5 progress?
+
+tom - how much development has occurred?
+richard - have done ipmi user management, pam module
+tom - what about pam_unix?
+richard - gave brief pam overview
+ratan - had some pam questions
+richard - two pam ipmi modules
+ratan - how to set password over rest?
+richard - rest server calls pam
+ratan - plan for bringing ldap
+richard - yes, this is the first step
+richard - will try to upstream pam module
+brad - create a repo to hold pam module
+ratan - why do we need a new delete interface?
+brad - move errors to base xyz Object interface
+richard - we can move to xyz
+
+brad - gave an overview of how ‘conventional’ our bitbake metadata is(not very)
+```
 
 ### 6/4/18
 Old Business
