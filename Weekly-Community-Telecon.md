@@ -25,7 +25,7 @@ New Business
 ### 6/11/18
 Old Business
 - nancy: fix it week.  want to devote a few days to OpenBMC
-- kurt: [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+- kurt: Release Planning WG kickoff - [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 - james: hackathon
 
 New Business
