@@ -13,6 +13,18 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 7/2/18
+No meeting this week due to US 4th of July holiday.
+
+### 6/25/18
+Old Business
+- sivas: where is the test plan located?  What are the project planning tools going to be?
+- kurt: Release Planning WG kickoff - [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+- james: hackathon
+
+New Business
+- Around the room
+
 ### 6/18/18
 Old Business
 - nancy: fix it week.  want to devote a few days to OpenBMC
@@ -21,6 +33,89 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+nancy - hackathon
+brad - what went well
+nancy - needed more organization
+nancy - interest in another one
+brad - yes
+kurt - more chatter in IRC
+nancy - agreed
+brad - will do webex next time
+nancy - was a whole week of fix-it
+nancy - one day per quarter would be nice
+kurt - very good success with multi day events - more interaction
+brad - will drop from agenda
+
+brad - kurt, how is roadmap
+kurt - still having trouble
+kurt - workgroup will kick off this week
+brad - leave on agenda
+
+brad - hackathon?
+nancy - when is the registration coming out?
+brad - where is the survey?
+
+brad - open call for topics
+
+nancy - would like to talk about gerrit plugin
+ed - yocto 2.5 update
+maury - update from redfish workgroup
+
+nancy - looking into configurations for owners plugin.  can we try it?
+brad - do we want a test repo?
+andrew - test repo or test instance?
+adriana - tools type repo?
+brad - make a test repo
+kurt - does openstack use the owners plugin?
+brad - nancy can you find a project that uses the owners plugin?
+brad - what happens after we make a test repo?
+nancy - need access to the gerrit instance
+kurt - looking at owners plugin, path based
+brad - thats a good thing
+kurt - acls for gerrit - assigned by tsc?
+andrew - need a test instance
+kurt - access list should be small
+brad - replicate gerrit instance for development?
+brad - lets table for a week
+brad - two issues at this point - acls process for services (gerrit), and development gerrit instance?
+
+brad - should have yocto 2.5 up for review this week
+
+ed - work has been slow
+ed - reduced down to two different implementation, bmcweb and go-redfish
+ed - Michael won’t be able to work on go-redfish as much as he would like
+ed - openbmc callbacks were removed from go-redfish master
+brad - what was the motivation for taking it out?
+ed - had to refactor, could not refactor the openbmc support
+ed - met with Hari, sounds like IBM is hoping to making a decision on redfish stacks
+ed - bmcweb, a bunch of reviews going on
+ed - computersystem schema
+maury - still trying to do an evaluation ourselves
+maury - it will probably be a bit longer than two weeks for IBM to make a call
+ed - if measuring performance use some of the newer patches
+maury - how far along in terms of implementing services?
+ed - wip - ocp basic server profile?
+ed - upstream - account/thermal/chassis
+ed - will post targeted redfish schema review roadmap to the docs repo
+brad - can we take out legacy rest api?
+ed - just flip compiler flags
+brad - are you going to rewrite the boost licensed code in bmcweb?
+ed - yes
+
+sivas - discussion from moving from GitHub to Trello
+sivas - test plan, where to put it?
+brad - will add these to the agenda next week for a checkpoint
+
+joseph - security updates are on-going
+joseph - have some topics for next security workgroup meeting
+nancy - will set up another
+
+maury - 2 weeks from now is the week of the forth?
+brad - no meeting the week of the forth
+```
 
 ### 6/11/18
 Old Business
