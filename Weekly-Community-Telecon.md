@@ -23,6 +23,7 @@ Old Business
 - james: hackathon
 
 New Business
+- 2.3 tag coming?
 - Around the room
 
 ### 6/18/18
