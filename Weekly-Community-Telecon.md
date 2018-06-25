@@ -21,6 +21,7 @@ Old Business
 - sivas: where is the test plan located?  What are the project planning tools going to be?
 - kurt: Release Planning WG kickoff - [roadmap spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 - james: hackathon
+- brad: Yocto 2.5 update
 
 New Business
 - 2.3 tag coming?
