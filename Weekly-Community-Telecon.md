@@ -13,6 +13,14 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 7/9/18
+Old Business
+- brad: Yocto 2.5 update
+- sivas: where is the test plan located?  What are the project planning tools going to be?
+
+New Business
+- Around the room
+
 ### 7/2/18
 No meeting this week due to US 4th of July holiday.
 
@@ -26,6 +34,88 @@ Old Business
 New Business
 - 2.3 tag coming?
 - Around the room
+
+Minutes
+```
+brad - sivas topic - tool choice - will be discussed in release planning group
+kurt - agreed
+kurt - test plans, results, etc - this covered by the test workgroup
+brad - to put out a call for test workgroup formation
+brad - leave this topic on agenda to see if a workgroup gets formed
+
+kurt - a few replies to planning workgroup
+kurt - please reply on preference on time or agenda items
+kurt - will cover initial release process, and date
+kurt - talk about design freeze, milestones, tools, etc
+brad - can I remove from this meeting agenda?
+kurt - can be brought up in community call as needed
+brad - ok, will remove from agenda
+
+james - did the poll
+james - date will be october 9th to 11th
+nancy - how many replies to the poll
+james - 27 replies
+brad - can I remove from the agenda
+james - go ahead
+james - watch out for registration
+nancy - when might that be?
+james - hoping for this week
+kurt - could a rough agenda be proposed?  might help with travel planning
+james - an agenda was starting to form on the list
+james - will capture and send-out
+
+brad - yocto 2.5 - really close
+brad - will leave on the agenda
+
+brad - call for topics
+matt - inband code update
+
+andrew - 2.3 tag.  just fyi, we are hoping to do a  2.3 tag
+andrew - will freeze on wed/thursday
+gunnar - will just quit merging bumps?
+andrew - will be nice to quit repo commits too, maybe not required
+brad - what is the ask?  test on thursday, raise and fix any issues
+brad - when to tag?  end of the day friday?
+andrew - sounds good.  stop merging wednesday evening
+andrew - this is tentative
+brad - this is a short term process
+brad - there will be more time to test in the next iteration of the process
+
+matt - we need to start looking at inband code update
+matt - there was discussion on the list last november
+matt - if you plan to put something up, would be good to know
+matt - design thinking is oriented around virtual media
+matt - will start the conversation on the email list
+matt - possibly google has a host implementation?
+nancy - it requires some oem commands
+matt - what about the part that runs on the host?
+nancy - planning on upstreaming that too - just a small c++ utility
+matt - they were in the openbmc main repo?
+brad - we don’t do that
+brad - where are we stuck?
+matt - review 9497.  would like to see this move forward
+james - do we have a group extension?
+brad - check with Tom on what we have registered
+james - will check to see how to get a group extension
+vernon - recommend that anything is common use the common the number
+brad - what should this repo be called?
+vernon - openbmc-ipmi-fw-update?
+james - works for me
+james - have you looked at this?
+vernon - no, will take a look
+matt - sounds good.  the other piece? oem router? review 8210
+vernon - I don’t understand the purpose of this.  the router that is there allows you to do this.  don’t need another router to sub-route.
+brad - where is the code?
+vernon - can I just toss code somewhere?
+brad - I think gerrit is fine?
+nancy - matt, can you reach out to patrick venture about oem routing?
+matt - sure
+brad - take off agenda?
+matt - sure, will bring up again if necessary
+
+ed - talk about sdbusplus asio patch?
+brad - should be good
+```
 
 ### 6/18/18
 Old Business
