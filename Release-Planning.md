@@ -1,5 +1,6 @@
 ## Access Information:
-**Kickoff Meeting**
+**Kickoff Meeting THIS WEEK June 28th**
+
 Thursdays, 3:00pm Central Time (2000 UTC)
 
 Contact krtaylor for call info
