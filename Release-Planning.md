@@ -5,6 +5,8 @@ Thursdays, 3:00pm Central Time (2000 UTC)
 Contact krtaylor for call info
 
 ## Agenda:
+### Topic backlog
+
 ### 6/28/18
 1) Release planning representatives (primary contact)
 2) Agreement on the release week in November (Nov 12-16)
