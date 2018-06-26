@@ -7,10 +7,11 @@ Contact krtaylor for call info
 
 ## Agenda:
 ### Topic backlog
+* Release planning tool - spreadsheet? github epics? trello?
 
 ### 6/28/18
-1) Release planning representatives (primary contact)
-2) Agreement on the release week in November (Nov 12-16)
-3) Agreement on release numbering (OpenBMC 3.0)
-4) Milestones, how many and when (design, code 1, code freeze)
-5) Top 3 "Must deliver" items from each company
+* Release planning representatives (primary contact)
+* Agreement on the release week in November (Nov 12-16)
+* Agreement on release numbering (OpenBMC 3.0)
+* Milestones, how many and when (design, code 1, code freeze)
+* Top 5 "Must deliver" items from each company
