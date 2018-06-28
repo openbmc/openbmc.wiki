@@ -20,4 +20,5 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Agreement on release version numbering (OpenBMC 3.0)
 * Milestones, how many and when (WG formation, design, code 1, code2, code freeze, release)
 * Top 5 "Must deliver" work items from each company
+  * https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit#gid=0
 * Next meeting (skip next week due to US holiday?)
