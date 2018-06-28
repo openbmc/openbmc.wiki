@@ -3,18 +3,21 @@
 
 Thursdays, 3:00pm Central Time (2000 UTC)
 
-Contact krtaylor for call info
+Contact krtaylor for call info - to get us started, these meetings will be kept small for efficiency, please limit  to one or two representatives from each company.
 
 ## Agenda:
 ### Topic backlog
+* Work item priorities review
 * Release planning tool (spreadsheet? github epics? trello?)
-* Open design process
-* Regular status updates
-* Release process (stable branch)
+* Open design process (commitment for release cycle, WG formation and leader)
+* Regular status updates (bi-weekly in the community calls?)
+* Release process (master and stable branch)
 
 ### 6/28/18
+* Brief intros (Name, Company, Role)
 * Release planning representatives (primary contact)
-* Agreement on the release week in November (Nov 12-16)
-* Agreement on release numbering (OpenBMC 3.0)
+* Agreement on the release date, target week in November (Nov 12-16)
+* Agreement on release version numbering (OpenBMC 3.0)
 * Milestones, how many and when (WG formation, design, code 1, code2, code freeze, release)
-* Top 5 "Must deliver" items from each company
+* Top 5 "Must deliver" work items from each company
+* Next meeting (skip next week due to US holiday?)
