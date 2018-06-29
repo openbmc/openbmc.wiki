@@ -7,7 +7,8 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 
 ## Agenda:
 ### Topic backlog
-* Work item priorities review
+* Work item table completion and priorities review
+* Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics? trello?)
 * Open design process (commitment for release cycle, WG formation and leader)
 * Regular status updates (bi-weekly in the community calls?)
