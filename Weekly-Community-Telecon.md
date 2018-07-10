@@ -13,6 +13,13 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 7/16/18
+Old Business
+- sivas: where is the test plan located?  What are the project planning tools going to be?
+
+New Business
+- Around the room
+
 ### 7/9/18
 Old Business
 - brad: Yocto 2.5 update
@@ -20,6 +27,44 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+old business
+
+brad - yocto 2.5 in, will pick up updates frequently
+joseph - openssh was updated, we are using dropbear
+kurt - last version of dropbear was ???
+
+brad - lets revisit test workgroup next week, sivas not here today
+joseph - slightly interested in testing workgroup
+brad - watch the list
+
+new business
+
+brad - around the room
+
+ed - gerrit/github integration?
+kurt - release planning workgroup update?
+andrew/gunnar - 2.3 tag?
+joseph - security workgroup update?
+
+ed - a couple repos, the github/gerrit sync doesn’t work anymore
+brad, andrew to have a look at what is going on, will update on IRC
+
+kurt - had a kickoff meeting, was good, was well attended
+kurt - don’t have a lot of company reps on this call….
+kurt - need everyone to go fill out the spreadsheet
+kurt - please ping your rep to fill out the spreadsheet
+
+andrew - got kernel update, yocto 2.5, test team testing
+
+joseph - security workgroup update
+joseph - documenting hw, fw (os), bmc team lifecycle, what a downstream team would do
+
+ed - has anyone tried to boot bmcweb?
+deepak - dhruv tried but got distracted
+```
 
 ### 7/2/18
 No meeting this week due to US 4th of July holiday.
