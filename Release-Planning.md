@@ -1,5 +1,4 @@
 ## Access Information:
-**Kickoff Meeting THIS WEEK June 28th**
 
 Thursdays, 3:00pm Central Time (2000 UTC)
 
@@ -7,11 +6,16 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 
 ## Agenda:
 ### Topic backlog
-* Work item table completion, priorities review, and leads assignment
+* Work item spreadsheet completion, priorities review, and leads assignment
 * Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics? trello?)
 * Open design process (commitment for release cycle, WG formation and leader)
 * Regular status updates (bi-weekly in the community calls?)
+* Release process (master and stable branch)
+
+### 7/12/18
+* Work items spreadsheet status
+* Milestones (Design, Code1, Code2, Feature freeze, Release)
 * Release process (master and stable branch)
 
 ### 6/28/18
