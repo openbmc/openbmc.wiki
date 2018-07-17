@@ -13,6 +13,19 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Regular status updates (bi-weekly in the community calls?)
 * Release process (master and stable branch)
 
+
+### 7/19/18
+* Work items spreadsheet update
+* Milestones:
+  * Design: Mid August
+  * Code1: Mid September
+  * Code2: End of October
+  * Feature freeze: December 3, 2018
+  * Release: January 21-25, 2019
+* Release process (master and stable branch)
+  * Freeze and branch immediately so that development can continue
+  * Freeze/test and then branch at release date to allow for all developers to test and document
+
 ### 7/12/18
 * Work items spreadsheet status
 * Milestones (Design, Code1, Code2, Feature freeze, Release)
