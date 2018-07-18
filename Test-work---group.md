@@ -29,7 +29,7 @@ Or others can volunteer to test?
 
 
 
-** Test pain areas:**
+**Test pain areas:**
 
 For eg. Jenkin support with power based web chrome / geicko driver
 
