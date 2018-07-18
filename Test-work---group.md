@@ -10,10 +10,16 @@ All are invited to join the workgroup. Interested folks can join the group.
 
 Discussion points: 
 
+***
+
+**Feature test owner:**
+
 * Organization which drops a new feature should take the responsibility of testing?
 Or others can volunteer to test?
 
-Test plan repository:
+***
+
+**Test plan repository:**
 ***
 
 * Where we should have test plan repository?
@@ -22,4 +28,9 @@ Test plan repository:
 
 
 
+***
+* Test pain areas
+   For eg. Jenkin support with power based web chrome / geicko driver
+* Pain areas observe in openbmc feature
+   Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
 ***
