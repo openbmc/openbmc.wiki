@@ -20,7 +20,7 @@ Or others can volunteer to test?
 ***
 
 **Test plan repository:**
-***
+
 
 * Where we should have test plan repository?
 * robot way of generating test plan document is enough?
@@ -28,7 +28,6 @@ Or others can volunteer to test?
 
 
 
-***
 
 ** Test pain areas:**
 
@@ -36,4 +35,5 @@ For eg. Jenkin support with power based web chrome / geicko driver
 
 **Pain areas observe in openbmc feature**
    Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
-***
+
+
