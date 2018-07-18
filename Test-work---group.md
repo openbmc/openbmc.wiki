@@ -34,6 +34,7 @@ Or others can volunteer to test?
 For eg. Jenkin support with power based web chrome / geicko driver
 
 **Pain areas observe in openbmc feature**
-   Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
+
+Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
 
 
