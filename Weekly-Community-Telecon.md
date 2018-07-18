@@ -13,12 +13,73 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 7/23/18
+Old Business
+- sivas: where is the test plan located?  What are the project planning tools going to be?
+
+New Business
+- Around the room
+- maury: get a feel for best practices around communication?  riot/irc/etc?
+- brad - how to merge code faster
+
 ### 7/16/18
 Old Business
 - sivas: where is the test plan located?  What are the project planning tools going to be?
 
 New Business
 - Around the room
+
+Minutes
+```
+brad - what is going on with this testing work-item?
+sivas - put it under release management?
+kurt - initial discussion we could have there, should split off later
+sivas - will set up a test workgroup
+brad - can I take off the agenda
+
+sharad - leave on the agenda one more week?
+sivas/brad - sure thing.  checkpoint next week
+
+tom - discuss password management
+joseph - private way for security reporting?
+sharad - overall feature plan?
+maury - get a feel for best practices around communication?  riot/irc/etc?
+brad - how to merge code faster
+
+tom - what will the interfaces look like for changing the password?
+richard - gave an overview of sssd
+ratan - had some questions about how sssd works
+ratan - how to configure things?
+richard - haven’t defined that yet
+ratan - ipmi with ldap?
+ed - there is a flow and a way to do it
+brad - leave this on the agenda for next week
+brad - please work on having these conversations on the list or irc
+
+joseph - security reporting
+brad - replied on list
+joseph - who gets to be on the list?  what are the expectations?
+sharad - tsc, or one person delegate?
+brad - sounds good?
+brad - joseph please take to the security working group and get it ratified there
+joseph - creation of list, who is on it
+sachit - we need some kind of notification mechanism
+brad - will leave on agenda to checkpoint security working group ratification
+
+brad - kurt, can you describe the planning workgroup?
+kurt - got a group of people together that wanted to talk about release content, dates, etc
+sharad - aware of the workgroup, and James attends
+sharad - question is more general - how do we collaborate more generally?
+kurt - it all boils down to communication
+sharad - Intel shared a plan with what we plan to work on in next couple of quarters
+maury - kurt - have we gotten feedback in that workgroup?
+maury - how will the plan be communicated?
+kurt - workgroup will have to decide - right now its a spreadsheet
+joseph - what about GitHub?
+
+maury - leave communication on the agenda for next week
+maury - please come back next week having thought about what you think works for them
+```
 
 ### 7/9/18
 Old Business
