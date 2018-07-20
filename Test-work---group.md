@@ -37,6 +37,7 @@ Objective: Easy to generate test case, less debug effort, Coding should be simpl
 * Robot framework
 * Python for complicated libraries which is not available in robot framework / tools for testing. 
 * Shell script
+* Contribution guidelines - [https://github.com/openbmc/openbmc-test-automation/blob/master/CONTRIBUTING.md](https://github.com/openbmc/openbmc-test-automation/blob/master/CONTRIBUTING.md)
 
 **Test pain areas:**
 
