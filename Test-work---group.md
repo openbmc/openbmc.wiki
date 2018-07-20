@@ -1,8 +1,8 @@
 # Objective:
 
 Objective of this work group is to get to know all the functions what is coming in a given
-release and test those function thoroughly including stress test / loop test. And have shared test
-results / test cases / test planning. 
+release (Need to align with release planning) and test those function thoroughly including 
+stress test / loop test. And have shared test results / test cases / test planning.  
 
 To be finalized:
 
@@ -28,7 +28,6 @@ Or others can volunteer to test?
 
 
 
-
 **Test pain areas:**
 
 For eg. Jenkin support with power based web chrome / geicko driver
@@ -36,5 +35,10 @@ For eg. Jenkin support with power based web chrome / geicko driver
 **Pain areas observe in openbmc feature**
 
 Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
+
+**Meeting Timing: TBD **
+
+Frequency: Bi-weekly / Monthly 
+Meeting time: TBD
 
 
