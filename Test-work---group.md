@@ -53,4 +53,6 @@ Intermittent BMC hang - (Good news) Which is not observed during our loop test o
 Frequency: Bi-weekly / Monthly 
 Meeting time: TBD
 
+**Repository Branch out**
 
+* Shall we align with our base/parent openbmc repository
