@@ -8,7 +8,7 @@ To be finalized:
 
 All are invited to join the work group. Interested folks can join the group.
 
-Discussion points as follows: 
+Discussion points are as follows: 
 
 ***
 
