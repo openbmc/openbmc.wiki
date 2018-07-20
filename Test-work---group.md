@@ -14,8 +14,9 @@ Discussion points:
 
 **Feature test owner:**
 
-* Organization which drops a new feature should take the responsibility of testing?
-Or others can volunteer to test?
+* Option 1: Anyone can test any - Definitely this brings freedom and improve the quality 
+* Option 2: Organization which drops a new feature should take the responsibility of testing?
+
 
 ***
 
@@ -25,6 +26,8 @@ Or others can volunteer to test?
 * Where we should have test plan repository?
 * robot way of generating test plan document is enough?
 * Test result: Where we should keep test result without exposing organization internal details
+< Some organization may not like exposing their IP / other internal details to go out in public >
+< We have a tool to suppress IP from the robot output and creates PDF>
 
 
 
