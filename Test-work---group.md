@@ -25,6 +25,9 @@ Discussion points are as follows:
 
 * Where we should have test plan repository?
 * robot way of generating test plan document is enough?
+      * This is applicable only for automated test 
+* How to deal with test cases which is not automated?
+      * Shall we create only test case and keep it in the repository with expected result
 * Test result: Where we should keep test result without exposing organization internal details
 < Some organization may not like exposing their IP / other internal details to go out in public >
 < We have a tool to suppress IP from the robot output and creates PDF>
