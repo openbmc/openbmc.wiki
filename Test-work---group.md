@@ -36,7 +36,7 @@ For eg. Jenkin support with power based web chrome / geicko driver
 
 Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
 
-**Meeting Timing: TBD **
+**Meeting Timing: TBD**
 
 Frequency: Bi-weekly / Monthly 
 Meeting time: TBD
