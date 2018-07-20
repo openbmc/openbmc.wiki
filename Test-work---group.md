@@ -33,6 +33,7 @@ Discussion points are as follows:
 
 **Preferred language/platform to automate test cases**
 
+Objective: Easy to generate test case, less debug effort, Coding should be simple and understandable
 * Robot framework
 * Python for complicated libraries which is not available in robot framework / tools for testing. 
 * Shell script
