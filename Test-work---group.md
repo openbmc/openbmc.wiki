@@ -22,7 +22,6 @@ Discussion points are as follows:
 
 **Test plan repository:**
 
-
 * Where we should have test plan repository?
 * robot way of generating test plan document is enough?
       * This is applicable only for automated test 
@@ -32,7 +31,11 @@ Discussion points are as follows:
 < Some organization may not like exposing their IP / other internal details to go out in public >
 < We have a tool to suppress IP from the robot output and creates PDF>
 
+**Preferred language/platform to automate test cases**
 
+* Robot framework
+* Python for complicated libraries which is not available in robot framework / tools for testing. 
+* Shell script
 
 **Test pain areas:**
 
@@ -40,7 +43,8 @@ For eg. Jenkin support with power based web chrome / geicko driver
 
 **Pain areas observe in openbmc feature**
 
-Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes. 
+Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes.
+
 
 **Meeting Timing: TBD**
 
