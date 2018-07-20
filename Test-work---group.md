@@ -6,9 +6,9 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 To be finalized:
 
-All are invited to join the workgroup. Interested folks can join the group.
+All are invited to join the work group. Interested folks can join the group.
 
-Discussion points: 
+Discussion points as follows: 
 
 ***
 
