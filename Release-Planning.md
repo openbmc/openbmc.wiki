@@ -6,13 +6,21 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 
 ## Agenda:
 ### Topic backlog
-* Work item spreadsheet completion, priorities review, and leads assignment
+* Work item spreadsheet completion, priorities review, and WG leads assignment
 * Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics? trello?)
 * Open design process (commitment for release cycle, WG formation and leader)
 * Regular status updates (bi-weekly in the community calls?)
-* Release process (master and stable branch)
+* Release process (master and stable branch - deferred)
 
+### 7/26/18
+* Milestones:
+  * Design: End of August
+  * Code1: End of September
+  * Code2: Mid November
+  * Feature freeze: January 7, 2019
+  * Release: February 4-7, 2019
+* Work items spreadsheet discussion - duplicate topics? WG leads?
 
 ### 7/19/18
 * Work items spreadsheet update
