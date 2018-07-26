@@ -21,6 +21,7 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
   * Feature freeze: January 7, 2019
   * Release: February 4-7, 2019
 * Work items spreadsheet discussion - duplicate topics? WG leads?
+* Need to move the meeting time - Monday? Wednesday? Same time?
 
 ### 7/19/18
 * Work items spreadsheet update
