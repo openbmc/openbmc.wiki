@@ -13,6 +13,15 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 8/6/18
+Old Business
+
+New Business
+- Around the room
+
+### 7/30/18
+**No Meeting this week**
+
 ### 7/23/18
 Old Business
 - sivas: where is the test plan located?  What are the project planning tools going to be?
@@ -21,6 +30,79 @@ New Business
 - Around the room
 - maury: get a feel for best practices around communication?  riot/irc/etc?
 - brad - how to merge code faster
+
+Minutes
+```
+Old Business
+
+sivas: where is the test plan located? What are the project planning tools going to be?
+brad: sivas sent out some notes\
+maury: do you have a list of participants?
+brad: google polls work here too
+brad: will leave on the agenda until the first wg meeting occurs
+
+maury: not an expert - what do companies use, recommend
+andrew: mess - riot/irc wasn’t working - conversation was missed
+brad: riot network isn’t quite enterprise ready
+kurt: multiline sends a link
+kurt: the common denominator is an IRC client, can talk about a proxy
+andrew: could see everything
+andrew: we use slack at IBM, we like it
+kurt: I was on the hook to do some research to setup a proxy service
+kurt: chanserv - we could log
+brad: where does it go?
+kurt: creates a set of html pages
+brad: freenode doesn’t host this then?
+brad: does anyone want to do something different?
+maury: interested in what non-ibmers do?
+richard: using riot, thought it was nice, internally we use slack
+brad: weird to use slack on an open source project
+maury: what was the issue with riot vs irc?
+maury: lets make sure we are being efficient
+kurt: there are web interfaces for irc
+kurt: maybe do a survey of irc clients?
+
+brad: lets make a list of pain points
+nancy: too many knobs to turn
+andrew, nancy: history is important
+andrew, nancy: lots of channels, too many threads
+kurt: multiple conversations at once are a good thing actually
+matt: notifications?
+kurt: yes most clients can do this
+joseph: learning curve - documentation could be useful here
+brad: is your presentation public yet?
+kurt: yes very soon.
+maury: add to your list of clients - what platforms are supported
+kurt: sure thing
+
+
+
+
+
+New Business
+Around the room
+
+
+brad: call for topics
+
+brad: out of office
+nancy: don’t care - ok skip
+sachit: light of topics vote to skip a week
+brad: skip this week and result the 6th
+
+joseph: formation of security response team
+brad: list created, please hash out who goes on the list in the security workgrouup
+joseph: create a webpage to submit problems
+
+
+maury: get a feel for best practices around communication? riot/irc/etc?
+
+
+brad - how to merge code faster
+james: richard are you being blocked by anything?
+richard: review response is slow
+sachit: dedicated hour is good
+```
 
 ### 7/16/18
 Old Business
