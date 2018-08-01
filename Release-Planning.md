@@ -13,6 +13,18 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Regular status updates (bi-weekly in the community calls?)
 * Release process (master and stable branch - deferred)
 
+### 8/23/18
+* No meeting
+
+### 8/16/18
+* Last meeting on Thursday
+
+### 8/9/18
+
+### 8/2/18
+* Work items spreadsheet discussion - duplicate topics, scrub starting again with SSIF (30)
+* Need to move the meeting time - Monday or Wednesday? Same time?
+
 ### 7/26/18
 * Milestones:
   * Design: End of August
