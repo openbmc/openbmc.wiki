@@ -9,7 +9,7 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Work item spreadsheet completion, priorities review, and WG leads assignment
 * Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics? trello?)
-* Open design process (commitment for release cycle, WG formation and leader)
+* Open design process (content for release cycle, WG formation and leader)
 * Regular status updates (bi-weekly in the community calls?)
 * Release process (master and stable branch - deferred)
 
@@ -23,6 +23,10 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 
 ### 8/2/18
 * Work items spreadsheet discussion - duplicate topics, scrub starting again with SSIF (30)
+* Release Content
+  * What items are we planning on completing?
+  * What are the requirements for these items?
+  * Where do we need workgroups forming for design?
 * Need to move the meeting time - Monday or Wednesday? Same time?
 
 ### 7/26/18
