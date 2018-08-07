@@ -6,12 +6,12 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 
 ## Agenda:
 ### Topic backlog
-* Work item spreadsheet completion, priorities review, and WG leads assignment
+* Work item spreadsheet priorities review, and WG leads assignment
 * Should we follow Yocto code names? (2.6 = Thud)
-* Release planning tool (spreadsheet? github epics? trello?)
-* Open design process (content for release cycle, WG formation and leader)
-* Regular status updates (bi-weekly in the community calls?)
-* Release process (master and stable branch - deferred)
+* Release planning tool (spreadsheet? github epics/stories/issues? trello?)
+* Document release process, content for release cycle, WG formation, milestones
+* Regular WG status community call updates
+* Master and stable branching - deferred until closer to release
 
 ### 8/23/18
 * No meeting
