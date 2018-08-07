@@ -20,6 +20,11 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Last meeting on Thursday
 
 ### 8/9/18
+* Release Content (Design Milestone - Aug 31)
+  * Items we are completing (companies)?
+  * Requirements for these items (template)?
+  * Workgroups needed for design?
+* Need to move the meeting time - Same time, Monday or Wednesday?
 
 ### 8/2/18
 * Work items spreadsheet discussion - duplicate topics, scrub starting again with SSIF (30)
