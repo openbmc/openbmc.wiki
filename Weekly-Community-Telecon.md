@@ -13,11 +13,72 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
-### 8/6/18
+### 8/13/18
 Old Business
 
 New Business
 - Around the room
+
+### 8/6/18
+Old Business
+sivas: Did the test workgroup convene?
+kurt: IRC rollup / good community member presentation update
+nancy: OpenBMC fix-it
+
+
+New Business
+- Around the room
+
+Minutes
+```
+old business
+brad: will leave test workgroup formation on the agenda until formed
+brad: anything more on irc
+maury: was going to put something together
+kurt: was looking at irc clients
+kurt: will roll irc client info up
+andrew: what is going on with irc
+kurt: getting spam everywhere
+brad: will turn off and see what happens
+brad: what do you have in mind kurt for IRC rollup?
+kurt: trying to finish modifications to the ‘good community presentation’
+kurt: will start with an email
+
+new business
+deepak - hosting webui from nginx
+nancy - google is doing another fix it week, hoping to work with Kurt
+james - removing scale from sensor interface
+joseph - security working group
+
+
+
+brad: deepak take it away
+deepak: have a patch on gerrit
+deepak: simpler to host content with nginx
+deepak: to do this need try_files, gzip_static
+deepak: a workaround exists
+deepak: anyone know of a better way of doing this?
+deepak: where is the right place for this?
+ed: if your browser doesn’t support gzip, you get an empty file
+deepak: check client headers, another gzip module exists?
+brad: can we untangle redfish from the webui
+
+joseph: quick update on security working group
+joseph: meetings are open to all now, created a wiki
+joseph: call-in number has changed, no using a google hangout number
+brad: you have some old documents
+joseph: looking to get security response team review
+brad: gunnar please make sure expectations are apparent
+
+james: most daemons convert to double
+brad: I think phosphor-fan-control uses integers
+james: two dbus calls are required to get the threshold scale
+sachit: loss of precision?
+james: no
+brad: what is the urgency?
+james: no rush, just want to work on the upgrade path
+```
+
 
 ### 7/30/18
 **No Meeting this week**
