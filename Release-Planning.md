@@ -24,7 +24,9 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
   * Items we are completing (companies)?
   * Requirements for these items (template)?
   * Workgroups needed for design?
-* Need to move the meeting time - Same time, Monday or Wednesday?
+* Need to move the meeting time, pick one:
+  * Monday at 3:00PM Central (2000 UTC)
+  * Wednesday at 3:00PM Central (2000 UTC)
 
 ### 8/2/18
 * Work items spreadsheet discussion - duplicate topics, scrub starting again with SSIF (30)
