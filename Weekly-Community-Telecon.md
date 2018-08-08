@@ -15,16 +15,16 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 8/13/18
 Old Business
-
-New Business
-- Around the room
-
-### 8/6/18
-Old Business
 sivas: Did the test workgroup convene?
 kurt: IRC rollup / good community member presentation update
 nancy: OpenBMC fix-it
 
+New Business
+- Around the room
+- andrew/maury/sivas: how to screen bugs?  what is the ask for maintainers when bugs are opened in project repos?
+
+### 8/6/18
+Old Business
 
 New Business
 - Around the room
