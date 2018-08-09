@@ -7,6 +7,7 @@ stress test / loop test. And have shared test results / test cases / test planni
 To be finalized:
 
 All are invited to join the work group. Interested folks can join the group.
+ https://ibm.webex.com/meet/sivas.srr 
 
 Discussion points are as follows: 
 
