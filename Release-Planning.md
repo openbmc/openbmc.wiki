@@ -22,7 +22,8 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 ### 8/9/18
 * Release Content (Design Milestone - Aug 31)
   * Items we are completing (companies)?
-  * Requirements for these items (template)?
+    * https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit#gid=0
+  * Requirements for these items (design template)?
   * Workgroups needed for design?
 * Need to move the meeting time, pick one:
   * Monday at 3:00PM Central (2000 UTC)
