@@ -1,13 +1,20 @@
+# Access information
+All interested folks are invited to join the work group.  Meetings are held every other Thursday:
+ - Thursday 2018-08-23 at 10:30am CDT
+
+The telephone access is:
+ - passcode - **2491 4562#**
+ - US toll free - 1 866 792 7679
+ - India toll free - 1 800 102 2222 (8118)
+
+The online meeting access is:
+ - https://stmeetings.na.collabserv.com/stmeetings/room/join/access?id=2889-6963
+
 # Objective:
 
 Objective of this work group is to get to know all the functions what is coming in a given
 release (Need to align with release planning) and test those function thoroughly including 
 stress test / loop test. And have shared test results / test cases / test planning.  
-
-To be finalized:
-
-All are invited to join the work group. Interested folks can join the group.
- https://ibm.webex.com/meet/sivas.srr 
 
 Discussion points are as follows: 
 
@@ -49,11 +56,15 @@ For eg. Jenkin support with power based web chrome / geicko driver
 Intermittent BMC hang - (Good news) Which is not observed during our loop test of recent kernel changes.
 
 
-**Meeting Timing: TBD**
-
-Frequency: Bi-weekly / Monthly 
-Meeting time: TBD
-
 **Repository Branch out**
 
 * Shall we align with our base/parent openbmc repository
+
+# Reference
+
+- Test Work group Wiki: https://github.com/openbmc/openbmc/wiki/Test-work-group
+- Test Repository: https://github.com/openbmc/openbmc-test-automation
+- Robot test framework: http://robotframework.org/
+- README: https://github.com/openbmc/openbmc-test-automation/blob/master/README.md
+- Contributing Guidelines: https://github.com/openbmc/openbmc-test-automation/blob/master/CONTRIBUTING.md
+- Channel IRC: #openbmc
