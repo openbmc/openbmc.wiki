@@ -3,12 +3,12 @@ All interested folks are invited to join the work group.  Meetings are held ever
  - Thursday 2018-08-23 at 10:30am CDT
 
 The telephone access is:
- - passcode - **2491 4562#**
- - US toll free - 1 866 792 7679
- - India toll free - 1 800 102 2222 (8118)
+United States Toll Free 1-844-531-0958 (Toll - +1-669-234-1178)
+India Toll - 0(STD Code)-64800002 For eg. (Bengaluru - 080-64800002)
+Meeting number: 928 662 307
 
 The online meeting access is:
- - https://stmeetings.na.collabserv.com/stmeetings/room/join/access?id=2889-6963
+ - https://ibm.webex.com/meet/sivas.srr
 
 # Objective:
 
