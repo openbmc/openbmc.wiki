@@ -5,7 +5,8 @@ All interested folks are invited to join the work group.  Meetings are held ever
 The telephone access is:
 United States Toll Free 1-844-531-0958 (Toll - +1-669-234-1178)
 India Toll - 0(STD Code)-64800002 For eg. (Bengaluru - 080-64800002)
-Meeting number: 928 662 307
+
+Meeting number (Passcode): 928 662 307
 
 The online meeting access is:
  - https://ibm.webex.com/meet/sivas.srr
