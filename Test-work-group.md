@@ -22,7 +22,8 @@ Agenda:
 ```Self Introduction:
 
 Meeting Schedule Day / Time discussion:
-It is decided to have this meeting every other Thursday at 10AM CST. ( Right shifting 1.5 hours).  
+It is decided to have this meeting every other Thursday at 10AM CST. 
+( Right shifting 1.5 hours).  
 This help other members to join (especially west coast team). 
 
 
@@ -42,13 +43,13 @@ Various expections of this work group:
 
 IRC Discussion Group:
 
-Decided to continue to use openbmc mailing list for some weeks. Then if needed we can go for 
-a separate IRC discussion group. 
+Decided to continue to use openbmc mailing list for some weeks. Then if needed we can
+go for a separate IRC discussion group. 
 
 Test group involvement during design phase:
 
-Some of the internal group where design discussion happens, test team participate, may be need 
-to do active participation during global openbmc community design call. 
+Some of the internal group where design discussion happens, test team participate, may 
+be need to do active participation during global openbmc community design call. 
 
 ```
 
