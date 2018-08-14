@@ -42,9 +42,9 @@ Intel will be involving in testing
 
 Various expections of this work group: 
 
-•	Security testing
-•	Bring out best practices from all other organisations and have it
-•	CI  Infrastructure – What is the proper setup (internal / external ) jenkin
+* •	Security testing
+* •	Bring out best practices from all other organisations and have it
+* •	CI  Infrastructure – What is the proper setup (internal / external ) jenkin
 
 IRC Discussion Group:
 
