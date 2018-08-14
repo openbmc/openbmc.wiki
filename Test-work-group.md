@@ -19,13 +19,18 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 Agenda:
 
-```Self Introduction:
+```
+MoM of 7 Aug 2018 instance of Meeting.
+Attendees: 
+ IBM: Andrew, Joseph Reynolds, George, Intel:  Anup Pandya 
+
+Self Introduction:
+
 
 Meeting Schedule Day / Time discussion:
 It is decided to have this meeting every other Thursday at 10AM CST. 
 ( Right shifting 1.5 hours).  
 This help other members to join (especially west coast team). 
-
 
 Eductation on how to run test using openbmc-test-automation:
 
