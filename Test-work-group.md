@@ -22,7 +22,8 @@ Agenda:
 ```Self Introduction:
 
 Meeting Schedule Day / Time discussion:
-It is decided to have this meeting every other Thursday at 10AM CST. ( Right shifting 1.5 hours).  This help other members to join (especially west coast team). 
+It is decided to have this meeting every other Thursday at 10AM CST. ( Right shifting 1.5 hours).  
+This help other members to join (especially west coast team). 
 
 
 Eductation on how to run test using openbmc-test-automation:
@@ -30,7 +31,8 @@ Eductation on how to run test using openbmc-test-automation:
 Checked on any education need to run / use openbmc-test-automation repository:
 
 Anup had mentioned they are aware of repository openbmc-test-automation
-And they would like to be part of  test code review associate with Robotframework.  Intel will be involving in testing 
+And they would like to be part of  test code review associate with Robotframework.  
+Intel will be involving in testing 
 
 Various expections of this work group: 
 
@@ -40,11 +42,13 @@ Various expections of this work group:
 
 IRC Discussion Group:
 
-Decided to continue to use openbmc mailing list for some weeks. Then if needed we can go for a separate IRC discussion group. 
+Decided to continue to use openbmc mailing list for some weeks. Then if needed we can go for 
+a separate IRC discussion group. 
 
 Test group involvement during design phase:
 
-Some of the internal group where design discussion happens, test team participate, may be need to do active participation during global openbmc community design call. 
+Some of the internal group where design discussion happens, test team participate, may be need 
+to do active participation during global openbmc community design call. 
 
 ```
 
