@@ -17,6 +17,46 @@ Objective of this work group is to get to know all the functions what is coming 
 release (Need to align with release planning) and test those function thoroughly including 
 stress test / loop test. And have shared test results / test cases / test planning.  
 
+Agenda:
+
+```Self Introduction:
+
+Meeting Schedule Day / Time discussion:
+It is decided to have this meeting every other Thursday at 10AM CST. ( Right shifting 1.5 hours).  This help other members to join (especially west coast team). 
+
+
+Eductation on how to run test using openbmc-test-automation:
+
+Checked on any education need to run / use openbmc-test-automation repository:
+
+Anup had mentioned they are aware of repository openbmc-test-automation
+And they would like to be part of  test code review associate with Robotframework.  Intel will be involving in testing 
+
+Various expections of this work group: 
+
+•	Security testing
+•	Bring out best practices from all other organisations and have it
+•	CI  Infrastructure – What is the proper setup (internal / external ) jenkin
+
+IRC Discussion Group:
+
+Decided to continue to use openbmc mailing list for some weeks. Then if needed we can go for a separate IRC discussion group. 
+
+Test group involvement during design phase:
+
+Some of the internal group where design discussion happens, test team participate, may be need to do active participation during global openbmc community design call. 
+
+```
+
+Next call discussion (23 Aug 2018):  - Around the room on new topic to be discussed
+•	Education needed to run test 
+•	Area interested to test and pickup. 
+•	Dynamic CI : 
+
+
+
+
+
 Discussion points are as follows: 
 
 ***
