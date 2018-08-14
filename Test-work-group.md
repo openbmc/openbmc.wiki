@@ -59,9 +59,9 @@ be need to do active participation during global openbmc community design call.
 ```
 
 Next call discussion (23 Aug 2018):  - Around the room on new topic to be discussed
-•	Education needed to run test 
-•	Area interested to test and pickup. 
-•	Dynamic CI : 
+* •	Education needed to run test 
+* •	Area interested to test and pickup. 
+* •	Dynamic CI : 
 
 
 
