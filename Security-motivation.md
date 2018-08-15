@@ -1,8 +1,9 @@
 # Security motivation
 
-This is to help OpenBMC developers focus on security topics.  The attacks are out there, and we must prevent them.
+This is to help motivate OpenBMC developers to focus on security topics.  The attacks are out there, and we must prevent them.
 
 - Security researchers are targeting BMCs:
+   + http://fish2.com/ipmi/
    + http://i.blackhat.com/us-18/Wed-August-8/us-18-Waisman-Soler-The-Unbearable-Lightness-of-BMC.pdf
    + http://i.blackhat.com/us-18/Wed-August-8/us-18-Waisman-Soler-The-Unbearable-Lightness-of-BMC-wp.pdf
 - A [**supply chain attack**](https://en.wikipedia.org/wiki/Supply_chain_attack) motivates the need for firmware digital signatures.
