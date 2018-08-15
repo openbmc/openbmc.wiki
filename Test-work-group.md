@@ -62,6 +62,7 @@ Next call discussion (23 Aug 2018):  - Around the room on new topic to be discus
 * •	Education needed to run test 
 * •	Area interested to test and pickup. 
 * •	Dynamic CI : 
+* •     https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ - A base for this workgroups documentation?
 
 
 
