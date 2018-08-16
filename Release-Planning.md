@@ -20,7 +20,12 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * No meeting
 
 ### 8/16/18
-* Last meeting on Thursday
+* Last meeting on Thursday, next meeting is August 27th at 3:00pm Central Time (2000 UTC)
+* Release Content (Design Milestone - Aug 31)
+  * Requirements for these items
+  * Design template - still needs work, review 
+    * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/11906/
+  * Workgroups needed for design?
 
 ### 8/9/18
 * Release Content (Design Milestone - Aug 31)
