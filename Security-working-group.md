@@ -1,9 +1,10 @@
-The security working group helps move OpenBMC toward security ideals.
+The security working group helps move toward security ideals.
 Recent topics are:
-* Creating a security response team to privately address vulnerabilities (in progress)
-* Design focus: User management (for BMC user roles and authorization)
-* Documenting security-relevant BMC interfaces (attack surfaces) and team practices
-* Design focus: Digital certificate management (for TLS)
+* Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
+* Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).
+* Creating a security response team to privately address vulnerabilities (in progress).
+* Design focus: User management (for BMC user roles and authorization).
+* Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
 
 ## Access information
 Meetings are held Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
@@ -13,14 +14,12 @@ This event has a video call:
 * +1 530-500-4187 PIN: 121198#
 * View more phone numbers: https://tel.meet/fcr-ogje-etj?pin=1705218207071&hs=7
 
-(The access was changed on 2018-08-01 to discontinue using the Community Telecon Number.)
-
-## Agenda and notes from previous meetings
+## Agenda items and notes from previous meetings
 The agenda and meeting notes are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
 
-To add an agenda item: add your agenda item to the document, or attend a meeting and introduce your topic there.
+Meetings are informal.  If you have a topic, add it to the agenda, or simply attend a meeting and introduce your topic there.
 
-## Initiatives
+## Ideas for Initiatives
 The group is interested in the following initiatives.
 
 ### Security testing
