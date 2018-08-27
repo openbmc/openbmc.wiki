@@ -13,6 +13,66 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 8/27/18
+
+Old Business
+- nancy: OpenBMC fix-it
+- andrew: space contstraints update
+- brad: openbmc/openbmc restructuring update
+
+New Business
+- Around the room
+
+### 8/20/18
+Old Business
+- sivas: Did the test workgroup convene?
+- kurt: IRC rollup / good community member presentation update
+- nancy: OpenBMC fix-it
+
+New Business
+- Around the room
+- andrew/maury/sivas: how to screen bugs?  what is the ask for maintainers when bugs are opened in project repos?
+
+Minutes
+```
+sivas: did the test workgroup convene?
+andrew: sivas rescheduled, and moved out this week
+brad: can I remove from agenda?
+andrew: yeah
+joseph: there is a wiki with meeting information
+
+kurt: irc rollup / community member presentation update?
+
+nancy: OpenBMC fix-it?
+brad: leave on agenda?
+nancy: sure, it doesn’t hurt
+
+andrew: how to screen bugs?
+brad: was this discussed
+andrew: yeah, not much input
+brad: action plan for this agenda item?
+andrew: will start screening
+joseph: better set of documentation is needed to figure out where to put bugs
+brad: agree and disagree
+
+brad: around the room
+andrew: space constraints
+
+andrew: lots of new function, reaching limits
+andrew: are others having this issue?
+joseph: can you give some background?
+adriana: gave some background
+andrew: do we -Os?
+ed: I think we do -O3
+ed: LTO is where we get real improvements
+brad: how about an analysis
+ed: don’t think we have a problem - don’t pull in nginx, don’t use phosphor-hwmon
+andrew: will open an issue for enabling LTO, enable builds without python
+richard: is there a temp solution?
+brad: will add to the agenda for next week to check-in
+andrew: time permitting I will look at yocto features wrt size
+```
+
 ### 8/13/18
 
 Old Business
