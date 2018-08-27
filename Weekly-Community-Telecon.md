@@ -13,6 +13,19 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 9/10/18
+
+Old Business
+- nancy: OpenBMC fix-it
+- brad: openbmc/openbmc restructuring update
+
+New Business
+- Around the room
+
+### 9/3/18
+
+No Meeting this week due to US Labor Day holiday.
+
 ### 8/27/18
 
 Old Business
@@ -22,6 +35,49 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+nancy: OpenBMC fix-it
+andrew: space contstraints update
+brad: openbmc/openbmc restructuring update
+
+brad: openbmc fix it - come back if Nancy joins
+brad: space constraints update?
+andrew: working on Eds suggestion of LTO
+andrew: also working on removing python pieces ( removing py/pyc? )
+brad: can I remove from the agenda?
+andrew: yep
+brad: gave a restructuring update
+anoo: should we resubmit old ones?
+brad: sit tight on old ones.  I will follow up with further instructions.
+
+new business:
+richard: pam recipe
+brad: why is pam in initramfs in the first place?
+richard: allows recovery login
+brad: do we need recovery login?
+brad: the crux of the issue here is fixed 4MB kernel partitions.  We need to engage our kernel maintainer.
+brad: I will send a note to try and engage Joel on this.
+
+nagaraju: review update for new interface for ldap config review
+nagaraju: just wanted to remind richard of review comments
+richard: I made some comments.
+tom: use getgrpnam to figure out which group ldap user is a part of, and have a role associated with that group
+richard: really just looking for some more documentation
+
+brad: private emails
+brad: please don’t do it.  please copy the list. same goes for irc
+
+richard: pushed lots of changes related to user management
+brad: tom and ratan to look as soon as possible
+
+nancy: nothing to report on openbmc fix it week - week of sept 17th
+nancy: waiting to get with Kurt
+
+anoo: next week is holiday in the US do we have a call?
+brad: no call next week due to the US holiday
+```
 
 ### 8/20/18
 Old Business
