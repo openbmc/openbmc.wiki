@@ -13,8 +13,20 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
 
+### 9/10/18
+* Design status
+
+### 9/3/18
+* No Meeting
+
 ### 8/27/18
 * First meeting on Monday
+* Meeting next week canceled due to US holiday
+* Designs
+  * Template, review/approval
+    * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/11906/
+  Do we have all designs that we need in the works?
+* Spreadsheet clarification - questions
 
 ### 8/23/18
 * No meeting
