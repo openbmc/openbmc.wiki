@@ -32,13 +32,14 @@ Topic Discussed:
 Self Introduction of new joinees:
 
 Test Plan generation and place holder:
-
-Decided to generate test plan generation using the robot framework in both html / CSV format and placed it in a common place like google folder -   AI Sivas
+Decided to generate test plan generation using the robot framework in both html / CSV format and 
+placed it in a common place like google folder -   AI Sivas
 
 Security Vulnerability Scan:
 
 Discussion on code scan capability during our CI  - Reynolds
-Currently test team don’t do code scan , But need to explore whether this can be done part of CI and also identify one tool which does both code scan and security vulnerability scan. (Easy for automation). 
+Currently test team don’t do code scan , But need to explore whether this can be done part of CI and
+ also identify one tool which does both code scan and security vulnerability scan. (Easy for automation). 
 
 Discussion on what are all tools we are using for security vulnerability scan:
 
@@ -61,6 +62,11 @@ Andrew suggested to use the below link for test design documentations
 https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ 
 
 Need to work towards baseline and start following it. 
+
+IBM test jenkin setup walk thru:
+This topic to be discussed / demo to the audience in the next instance of the meeting. 
+Will request George to provide the same. 
+
 ```
 
 
