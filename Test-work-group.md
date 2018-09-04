@@ -26,12 +26,12 @@ Attendees:
 IBM: Andrew, Joseph Reynolds, Michael Walsh, Sivas 
 Google: Patrick Venture,  Nancy
 
-
 Topic Discussed:
 
 Self Introduction of new joinees:
 
 Test Plan generation and place holder:
+
 Decided to generate test plan generation using the robot framework in both html / CSV format and 
 placed it in a common place like google folder -   AI Sivas
 
@@ -39,31 +39,32 @@ Security Vulnerability Scan:
 
 Discussion on code scan capability during our CI  - Reynolds
 Currently test team don’t do code scan , But need to explore whether this can be done part of CI and
- also identify one tool which does both code scan and security vulnerability scan. (Easy for automation). 
+also identify one tool which does both code scan and security vulnerability scan. (Easy for automation). 
 
 Discussion on what are all tools we are using for security vulnerability scan:
-
 Nessus, OpenVAS, Qualys
 
 Dynamic CI:
 
-Discussed  on dynamic CI and question raised on how to identify area based on the track details, Andrew highlighted there is a script available already and it is used internally. 
+Discussed  on dynamic CI and question raised on how to identify area based on the track details, 
+Andrew highlighted there is a script available already and it is used internally. 
 
 And also suggested this is too earlier to do dynamic CI. 
 
 Test Code automation from other organization:
 
-Patrick Venture highlighted that he will explore and see what other test cases can be uploaded from Google. -AI 
+Patrick Venture highlighted that he will explore and see what other test cases can be uploaded
+from Google. -AI 
 
 
 OpenBMC Testing (for Google) Design:
 
 Andrew suggested to use the below link for test design documentations
 https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ 
-
 Need to work towards baseline and start following it. 
 
 IBM test jenkin setup walk thru:
+
 This topic to be discussed / demo to the audience in the next instance of the meeting. 
 Will request George to provide the same. 
 
