@@ -1,6 +1,6 @@
 ## Access Information:
 
-Thursdays, 3:00pm Central Time (2000 UTC)
+Mondays, 3:00pm Central Time (2000 UTC)
 
 Contact krtaylor for call info - to get us started, these meetings will be kept small for efficiency, please limit  to one or two representatives from each company.
 
