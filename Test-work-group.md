@@ -113,6 +113,7 @@ be need to do active participation during global openbmc community design call.
 Next call discussion (6 Sep 2018):  - Around the room on new topic to be discussed
 
 * Previous instance action item discussion
+* IBM test jenkin setup walk thru:
 * Area interested to test and pickup. - This will be based on sufficient number of audience and representations
 * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ - A base for this workgroups documentation?
 
