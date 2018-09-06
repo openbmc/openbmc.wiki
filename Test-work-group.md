@@ -110,10 +110,10 @@ be need to do active participation during global openbmc community design call.
 
 ```
 
-Next call discussion (23 Aug 2018):  - Around the room on new topic to be discussed
-* Education needed to run test 
-* Area interested to test and pickup. 
-* Dynamic CI : 
+Next call discussion (6 Sep 2018):  - Around the room on new topic to be discussed
+
+* Previous instance action item discussion
+* Area interested to test and pickup. - This will be based on sufficient number of audience and representations
 * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ - A base for this workgroups documentation?
 
 
@@ -134,7 +134,7 @@ Discussion points are as follows:
 
 **Test plan repository:**
 
-* Where we should have test plan repository?
+* Where we should have test plan repository?  - https://drive.google.com/open?id=1Fl2faFZfbPR456sJ_3liSPEmTwcyFJcn
 * robot way of generating test plan document is enough?
       * This is applicable only for automated test 
 * How to deal with test cases which is not automated?
