@@ -14,10 +14,17 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Master and stable branching - deferred until closer to release
 
 ### 9/10/18
-* Design status
+* Review release content and backlog tabs on spreadsheet
+* Design status - where are we on designs we want? "*"s own communicating need for designs to their teams?
+  * Design template concerns? 
+  * Links to existing designs good enough for this release?
+* Developers/company - CLA based? Gerrit groups?
+* Proposal for:
+  * Bi-weekly meetings
+  * Open meetings
 
 ### 9/3/18
-* No Meeting
+* No Meeting - due to US Holiday
 
 ### 8/27/18
 * First meeting on Monday
