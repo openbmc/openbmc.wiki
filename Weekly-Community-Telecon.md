@@ -17,6 +17,8 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 
 Old Business
 - nancy: OpenBMC fix-it
+  * Sept 24-25 (Mon-Tues)
+  * Call for topics - see email (Docs, Test, Bugs, Diet)?
 - brad: openbmc/openbmc restructuring update
 
 New Business
