@@ -1,8 +1,11 @@
 ## Access Information:
 
-Mondays, 3:00pm Central Time (2000 UTC)
+Biweekly, Mondays, 3:00pm Central Time (2000 UTC)
 
-Contact krtaylor for call info - to get us started, these meetings will be kept small for efficiency, please limit  to one or two representatives from each company.
+https://ibm.webex.com/meet/krtaylor
+
+#### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
+#### [Release content spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
 ### Topic backlog
@@ -12,6 +15,13 @@ Contact krtaylor for call info - to get us started, these meetings will be kept 
 * Document release process, content for release cycle, WG formation, milestones
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
+
+### 9/24/18
+* Review release content and backlog tabs on spreadsheet
+* Design status
+
+### 9/17/18
+* No meeting
 
 ### 9/10/18
 * Review release content and backlog tabs on spreadsheet
