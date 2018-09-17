@@ -20,6 +20,7 @@ stress test / loop test. And have shared test results / test cases / test planni
 Agenda:
 
 
+OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
 
 Next call discussion (27 Sep 2018 ):  - Around the room on new topic to be discussed
 
@@ -45,8 +46,8 @@ Discussion Topic:
 
 3. Test cases automation:
    There are scope to automate test cases like GUI / Bad path scenarios.  
-   Also request identied test cases in XL sheet rather than HTML format - 
-   [https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit#gid=2027945388](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit#gid=2027945388)
+   Also request identied test cases in XL sheet as well - 
+   [OpenBMC Test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
    Explained the objective of the group / call is to use the existing automation and see how can the users can contribute
    back to the community. 
 
