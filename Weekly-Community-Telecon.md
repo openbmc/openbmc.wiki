@@ -13,6 +13,18 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 9/17/18
+
+Old Business
+- nancy: OpenBMC fix-it
+  * Sept 24-25 (Mon-Tues)
+  * Call for topics - see email (Docs, Test, Bugs, Diet)?
+- brad: ipmi sel
+- vernon: sdevent & boost asio
+
+New Business
+- Around the room
+
 ### 9/10/18
 
 Old Business
@@ -23,6 +35,37 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+brad: fix it update?
+kurt: talked with Nancy - kurt will be helping get it setup.
+kurt: fix it v-sprint
+kurt: details will be coming in an email
+kurt: two full days to ensure global participation
+kurt: Google fix it week will be the week before
+kurt: OpenBMC part will be 24-25.
+kurt: Will send out call for topics in the coming days
+brad: how do people like the new workflow?
+andrew: its a pain, but understand the need
+andrew: probably better to have it not immediately opened against openbmc/openbmc CI
+adriana: merging into openbmc/openbmc cron job maybe 30min to reduce CI load
+andrew: try a squash
+brad: is this urgent?  Can we keep discussing on it?
+andrew: yeah that is probably fine
+
+brad: open call for topics
+brad: ipmi add sel?
+vernon: curious about direction sdevent vs boost asio
+
+brad: described the proposed view
+brad: bmc applications?
+ed: yes
+brad: will we do the same for redfish?
+ed: its just a wrapper around syslog
+brad: can we add an a PEL call?
+vernon: is there a pel for every error log?
+```
 
 ### 9/3/18
 
