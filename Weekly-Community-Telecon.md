@@ -16,7 +16,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ### 9/17/18
 
 Old Business
-- nancy: OpenBMC fix-it
+- nancy/kurt: OpenBMC fix-it IRC vSprint
   * Sept 24-25 (Mon-Tues)
   * Call for topics - see email (Docs, Test, Bugs, Diet)?
 - brad: ipmi sel
@@ -24,6 +24,7 @@ Old Business
 
 New Business
 - Discuss the [Documentation Dash](https://github.com/openbmc/openbmc/wiki/Documentation-dash) idea.
+- Release planning work group meetings are now open and bi-weekly, see email for specifics
 - Around the room
 
 ### 9/10/18
