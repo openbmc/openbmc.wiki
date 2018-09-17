@@ -19,13 +19,62 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 Agenda:
 
-Next call discussion (6 Sep 2018):  - Around the room on new topic to be discussed
 
-* Previous instance action item discussion
-* IBM test jenkin setup walk thru:
+
+Next call discussion (27 Sep 2018 ):  - Around the room on new topic to be discussed
+
+* FFDC improvement for all generic HW
+* Test Results Sharing without internal info. in a common place - Dropbox / other place - Discussion
+* Nuvoton Topic: How to test openbmc when BMC is not connected to the network
+* How can we improve the infrastructure for CI ? 
 * Area interested to test and pickup. - This will be based on sufficient number of audience and representations
 * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/8018/ - A base for this workgroups documentation?
 
+```
+Attendees: Benjamin, Kun (Nuvoton),  Joseph Reynolds, Michael Walsh, George Keishing, Andrew Geissler,  
+Rahul Maheswari , Sivas – IBM,  Anup Pandya - Intel 
+
+Discussion Topic:
+1. Jenkin setup – Openpower.xyz 
+   Get the code from Openpower.xyz – CI runs then start internal jenkin, Once CI runs successfully then flash it on
+   real HW with internal jenkin setup.
+
+2. Question on Whether QEMU is getting used in Nuvoton environment
+   Andrew explained that QEMU which runs in a container environment for all our CI jobs (AST2500), CI contains
+   base services intialization, REST, Basic queries / sniff test
+
+3. Test cases automation:
+   There are scope to automate test cases like GUI / Bad path scenarios.  
+   Also request identied test cases in XL sheet rather than HTML format - 
+   [https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit#gid=2027945388](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit#gid=2027945388)
+   Explained the objective of the group / call is to use the existing automation and see how can the users can contribute
+   back to the community. 
+
+4. CI – How can we improve the infrastructure for CI - ? - This will be again discussed in next instance
+
+5. Question on Test Cases / Test plan tagged with OpenBMC release number? - Answer: Release tagging
+
+6. Question: Is test cases based on HW?  
+### a.	Openbmc distribution takes care of that. – There is no specific things to CHIP/HW
+### b.	User can select / skip test based on the skip list
+
+7. Are we need to build / different CI for each HW models?
+### a.	Openpower xyz creates image for specific system (5) 
+### b.	https://openpower.xyz/view/OpenBMC/job/openbmc-build
+### c.	CI – QEMU https://openpower.xyz/view/OpenBMC/job/openbmc-test-qemu-ci/
+
+8.  Questions on Openpower.xyz system and can we leverage GUI automation using that.
+    Andrew explained that it is x86 server, Yes, we can. 
+
+9. Question on how we can share results on what we get executed internally?
+### a. HW CI results into drop box and put into gerrit link
+### b. Similarly we may need to run all test cases and remove internal information and shared it in one
+common place where community agreed upon. Tool in automation repository which removes the internal data like IP
+is available, we can leverage them.
+
+10. Nuvoton - BMC don’t have network connected –  Next instance discussion topic on how we need to test 
+openbmc when BMC is not connected to the network
+```
 
 ```
 MoM of 28 Aug 2018 instance of meeting
