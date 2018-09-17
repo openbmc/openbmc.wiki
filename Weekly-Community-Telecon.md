@@ -23,6 +23,7 @@ Old Business
 - vernon: sdevent & boost asio
 
 New Business
+- Discuss the [Documentation Dash](https://github.com/openbmc/openbmc/wiki/Documentation-dash) idea.
 - Around the room
 
 ### 9/10/18
