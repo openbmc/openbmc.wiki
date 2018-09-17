@@ -13,6 +13,19 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 9/24/18
+
+Old Business
+- nancy/kurt: OpenBMC fix-it IRC vSprint
+  * Sept 24-25 (Mon-Tues)
+  * Call for topics - see email (Docs, Test, Bugs, Diet)?
+- brad/jason/deepak/ben: ipmi sel
+- vernon/brad: sdevent & boost asio
+- deepak/ed/vernon: Update DBus API proposal
+
+New Business
+- Around the room
+
 ### 9/17/18
 
 Old Business
@@ -26,6 +39,61 @@ New Business
 - Discuss the [Documentation Dash](https://github.com/openbmc/openbmc/wiki/Documentation-dash) idea.
 - Release planning work group meetings are now open and bi-weekly, see email for specifics
 - Around the room
+
+Minutes
+```
+brad: fix up update?
+nancy: kurt sent out spreadsheet - 24-25
+kurt: good involvement - good topics flowing in, please put ideas out in the spreadsheet
+kurt: getting irc meeting setup
+
+brad: ipmi sel update
+brad: conversation on irc last monday - intel happy with plan?
+
+brad: does anyone know what vernon wanted to talk about on boost / sdevent question?
+vernon: have two io frameworks
+vernon: best depends on the application
+vernon: most Intel apps used boost-asio
+vernon: there are three mechanisms for timers
+brad: are you happy in short-term?
+vernon: should we push in one direction or the other?
+
+vernon: the plan settled along the lines of a ipmi-sel daemon watching for events
+deepak: phosphor-logging client library to react to specific metas for ipmi
+
+brad: open call for topics
+
+joseph: documentation dash
+kurt: release planning
+deepak: new dbus interface proposal (multiple dbus properties)
+
+kurt: fyi the release planning working group meetings are bi-weekly.
+kurt: start next monday.  No call today.
+kurt: the planning meetings are now open to the public.
+
+joseph: documentation.  how do we get better?
+joseph: tried to write it and ran into two problems
+joseph: added a new wiki called documentation dash
+joseph: problem 1 - development owners don’t have interest or time to write the documentation
+joseph: problem 2 - others try to write it later, and they don’t have the required information 
+joseph: documentation dash
+brad: target for the first one?
+joseph: external interfaces come first
+joseph: try and use ideas from this for the fix-it or hackathon
+kurt: yes - this is great for fix-it and hackathon
+brad: does anyone think this is a bad idea
+brad: is anyone concerned about resource for anything?
+sharad: support the idea
+sharad: not sure how easy or hard it will be
+nancy: it can’t hurt!
+joseph: the ask is really a couple hours from the lead developer
+
+brad: vernon, any chance you can speak to Eds concerns with the Update API proposal from Deepak?
+vernon: good idea on the surface, have not spoken with Ed
+brad: lets keep discussion going on the list, will checkpoint next week
+
+brad: that a wrap, see you next week
+```
 
 ### 9/10/18
 
