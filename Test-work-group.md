@@ -19,6 +19,7 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 Agenda:
 
+OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
 OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
 
