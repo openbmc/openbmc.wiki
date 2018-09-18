@@ -26,8 +26,9 @@ For developers:
 ## Examples
 
 See:
- - https://en.wikipedia.org/wiki/Software_documentation
- - http://git.yoctoproject.org/cgit/cgit.cgi/meta-raspberrypi/about/
+ - Basics: https://en.wikipedia.org/wiki/Software_documentation
+ - Interfaces: https://gerrit.openbmc-project.xyz/#/c/openbmc/phosphor-dbus-interfaces/+/12861/1/xyz/openbmc_project/Object/Properties/Update.interface.yaml
+ - Meta-layers: http://git.yoctoproject.org/cgit/cgit.cgi/meta-raspberrypi/about/
 
 As a tester I need:
  - a basic design, so I can begin to understand the interfaces.
