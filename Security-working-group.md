@@ -25,7 +25,7 @@ The group is interested in the following initiatives.
 ### Security testing
 - Work with the [OpenBMC test working group](https://github.com/openbmc/openbmc/wiki/Test-work-group).
 - Develop security requirements to test against
-- Scan source code for security vulnerabilities
+- Scan source code for security vulnerabilities: https://www.sonarqube.org
 - Network penetration testing
 - Host-based penetration testing?
 - Fuzzing
