@@ -7,7 +7,7 @@ Recent topics are:
 * Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
 
 ## Access information
-Meetings are held Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
+Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
 
 This event has a video call:
 * Join: https://meet.google.com/fcr-ogje-etj
