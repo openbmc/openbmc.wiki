@@ -13,6 +13,16 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 10/01/18
+
+Old Business
+- 
+
+New Business
+- NEW: GUI Design work group 1st and 3rd Wednesdays 10:00am CT (1500 UTC). Review and give feedback on panel designs, components and workflows. Can also provide feedback to community emails and IRC.
+- Around the room
+
+
 ### 9/24/18
 
 Old Business
