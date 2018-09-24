@@ -1,6 +1,6 @@
 ## Access Information:
 
-Biweekly, Mondays, 3:00pm Central Time (2000 UTC)
+Biweekly, Mondays, 3:00pm CDT (2000 UTC)
 
 https://ibm.webex.com/meet/krtaylor
 
