@@ -1,6 +1,6 @@
 ## Access Information:
 
-Biweekly, Mondays, 3:00pm CDT (2000 UTC)
+Biweekly, Mondays, 3:00pm Central Time (currently 2000 UTC)
 
 https://ibm.webex.com/meet/krtaylor
 
@@ -18,7 +18,8 @@ https://ibm.webex.com/meet/krtaylor
 
 ### 9/24/18
 * Review release content and backlog tabs on spreadsheet
-* Design status
+* Design and content status
+* Fix-it sprint items for design? LDAP?
 
 ### 9/17/18
 * No meeting
