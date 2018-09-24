@@ -1,6 +1,5 @@
 ## Access Information:
-**NOTE: NEW TIME**
-1st and 3rd Wednesday of the month, 10:00am Central Time (1500 UTC)
+**1st and 3rd Wednesday of the month, 10:00am Central Time (1500 UTC)**
 
 video: https://ibm.webex.com/join/--- ADD NAME HERE ---
 
