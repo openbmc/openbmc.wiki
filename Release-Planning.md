@@ -16,6 +16,9 @@ https://ibm.webex.com/meet/krtaylor
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
 
+### 10/1/18
+* No meeting
+
 ### 9/24/18
 * Review release content and backlog tabs on spreadsheet
 * Design and content status
