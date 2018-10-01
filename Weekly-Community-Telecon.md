@@ -13,14 +13,96 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 10/08/18
+Old Business
+- brad/jason/deepak/ben: ipmi sel
+- deepak/ed/vernon: Update DBus API proposal
+
+New Business
+- Around the room
+
 ### 10/01/18
 
 Old Business
-- 
+- nancy/kurt: OpenBMC fix-it IRC vSprint
+  * Sept 24-25 (Mon-Tues)
+  * Call for topics - see email (Docs, Test, Bugs, Diet)?
+- brad/jason/deepak/ben: ipmi sel
+- deepak/ed/vernon: Update DBus API proposal
 
 New Business
 - NEW: GUI Design work group 1st and 3rd Wednesdays 10:00am CT (1500 UTC). Review and give feedback on panel designs, components and workflows. Can also provide feedback to community emails and IRC.
 - Around the room
+
+Minutes
+```
+brad: sorry about agenda/minutes from last week
+nancy: didn’t get as much participation as would have liked
+nancy: some good work
+nancy: split over two days made it hard
+kurt: agree, maybe to a retrospective
+kurt: fewer topics?
+kurt: went well, could do better
+brad: pair programming?
+nancy: how would that work?
+nancy: advance notice is key
+kurt: this is the nice thing about an irc meeting
+adriana: less topics or team formation
+kurt: might need to be some education on using IRC
+kurt: did not have a chance to get meet bot setup
+kurt: how often?  quarterly?
+nancy: sounds good
+brad: taking off agenda
+
+brad: ipmi sel daemon update?
+ed: not much on ipmi sel daemon
+ed: he’s working on it
+ed: hit a segfault in journald
+brad: will leave on the agenda for a bit
+
+brad: update method update?
+brad: resolve at hackathon?
+deepak: yeah, sounds good
+deepak: want it for rsyslog
+ed/deepak/brad: a discussion around the update api ensued
+
+susan: web ui workshop
+susan: introduced herself and the design team
+susan: talked about what the design team is working no
+susan: mentioned the gui workgroup, every other week
+ed: are the changes the ones coming through gunnar/rebecca
+susan: yes and iffy
+ed: are you going to be on the reviews?
+ed: how can we get more engagement
+susan: didn’t realize there wasn’t much engagement
+derick: fed lead on the design team
+derick: will make sure to do some testing
+joseph: try to spoonfeed your audience
+ed: like devtool modify + cherry-pick
+susan: designs will not be code - they will be mock-ups
+susan: any and all feedback is desirable
+
+brad: we’ve struggled in cross-company collaborative design work
+kurt: design template process is there.  you can use that to get review comments in gerrit
+ed: envision is not free
+susan: you can review for free
+kurt: propose everything comes back to gerrit at some point
+kurt: too many places to do reviews is bad
+kurt: the community doesn’t use Github or epics for planning work
+kurt: right now we use a spreadsheet
+kurt: its not great but its a start
+ed: could we say that when we open an envision proposal, we open a gerrit review
+susan: derick and susan can try and come up with a process and propose next week
+
+brad: hackathon?
+ed: its going to be awesome!
+joseph: how would video access work?
+nancy: James was going to look into video
+sherad: james working it - he will be back thursday or friday
+
+ed: will we have a call next week?
+brad: yes
+```
 
 
 ### 9/24/18
@@ -35,6 +117,50 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+kurt: kicked off fix-it last night
+kurt: two full global days
+kurt: if you leave, please stay in the channel
+kurt: will have logging, working on meet-bot
+kurt: overcommunicate, update frequently where you are
+nancy: google team will be online in a few hours
+brad: removing from agenda
+
+brad: anything going on with ipmi sel work?
+jason: like it better having the sel daemon monitor for events
+jason: might add a bit of complexity into the sel damon
+jason: can deal with it
+jason: other path still exists
+brad: other path is dbus api?
+jason: yes
+brad: ok to leave on agenda for a couple weeks?
+jason: yes
+jason: keep an eye on gerrit reviews for ipmi command changes
+jason: current sel entries will go away
+tom: where does the sel daemon go?
+jason: haven’t found a home
+
+vernon: changes have been committed, ok for now
+vernon: moved further into async stuff
+vernon: boost use header only - pull in boost::coroutines and boost::context
+vernon: can I bring these in?
+brad: can I remove from the agenda?
+vernon: sure, remove it
+
+deepak: update api proposal
+brad: should we talk now?
+ed: what problem does it solves?
+ed: you can’t do individual properties?
+deepak: the other example is rsyslog server configuration
+deepak: ip address and port
+deepak: the application can react after both properties have been set
+ed: just a way to avoid race conditions?
+deepak: still need to support individual properties being set
+ed: don’t want a non-standard interface
+ed: what about an apply method?
+```
 
 ### 9/17/18
 
