@@ -14,7 +14,10 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
-### --- ADD DATE HERE ---
+### 10/08/18
+Old Business
+- TBD
+- TBD
 
 New Business
---- ADD FEATURE TOPIC LIST AND LINKS TO DESIGN HERE ---
+- TBD
