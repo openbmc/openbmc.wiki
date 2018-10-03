@@ -22,5 +22,6 @@ Mockups of graphical interface panels could include low-fidelity wireframes, hig
 - how/where do we track revisions
 
 **Designs to review**
+https://ibm.invisionapp.com/share/YSNTBXAJGUC
 - Redesigned Date and Time Settings -- field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
 - BMC Network Settings -- improved field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
