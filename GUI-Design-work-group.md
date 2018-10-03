@@ -14,10 +14,12 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
-### 10/08/18
-Old Business
-- TBD
-- TBD
+### 10/17/18
+Pre-code design review process 
+- how/where do we share visual GUI mockups
+- how/where do we provide feedback
+- how/where do we track revisions
 
-New Business
-- TBD
+Designs to review
+- Redesigned Date and Time Settings -- field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
+- BMC Network Settings -- improved field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
