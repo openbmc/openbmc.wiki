@@ -1,5 +1,5 @@
 ## Access Information:
-**1st and 3rd Wednesday of the month, 10:00am Central Time (1500 UTC)**
+**1st and 3rd Wednesday of the month, 10:00am Central Time (1500 UTC currently)**
 
 video: https://ibm.webex.com/join/susantj
 
