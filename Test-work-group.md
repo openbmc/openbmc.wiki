@@ -17,12 +17,28 @@ Objective of this work group is to get to know all the functions what is coming 
 release (Need to align with release planning) and test those function thoroughly including 
 stress test / loop test. And have shared test results / test cases / test planning.  
 
-Agenda: (4 Oct 2018)
-•	FFDC improvement for all generic HW
-•	How to test on Multiple environments  - Discussion topic
-•	Common repository (Github / other repository) to share all company test results
-•	Document on test scenario – Joseph Reynold
-•	Nuvoton Topic: How to test openbmc when BMC is not connected to the network
+Agenda: Next Instance
+Next Instance Agenda:
+
+•	**1) Proposed Key Dates Discussion**
+         
+Target test complete by 15 Jan 2019 before the release date 4 Feb 2019
+         
+HW Emulator Availability - 31 Dec 2018
+	 
+Test cases to be reviewed by owner and provide feedback - 15 Dec 2018          
+         https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
+         
+Test results to be published by **31 Jan 2019**
+	
+
+•	2) Common repository (Github / other repository) to share all company test results (Google Drive Conformance)
+
+• 	3) FFDC improvement for all generic HW
+
+•	4) Document on test scenario – Update from bigger forum
+
+•	5) Nuvoton Topic: How to test openbmc when BMC is not connected to the network
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
