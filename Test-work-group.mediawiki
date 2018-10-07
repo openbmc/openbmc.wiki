@@ -29,6 +29,55 @@ OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmI
 OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
 Updated Version: https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
 
+```MoM of OpenBMC Test work group:
+
+
+Attendees: Patrick Venture, Benjamin, Joseph Reynolds, Rahul, Sivas
+
+How to test on Multiple environments - Discussion topic
+	⁃	Recollected from previous instance on what Patrick had highlighted about Google working on Hardware emulator . 
+Basically it is a generic HW and if we pass certain hardware config (say example Power Chip / Intel) then 
+the same hardware can be treated as that hardware. 
+	⁃	Patrick updated that Google mostly may not expose that HW emulator to outside via jenkins
+	⁃	Summary: Explicitly HW emulator wouldn’t be available to access but we can pass HW configuration as input and get the test result as output.
+	⁃	Eg. Nuvoton Board can pretend to be Zaius  / Romolus system
+	⁃	Test runs on a hardware which emulates another target hardware.
+	⁃	Tentative Target Date for Availability: 
+	⁃	Few Months from Oct . ( Can we say around Dec 2018 time frames ?)
+	•	Common repository (Github / other repository) to share all company test results
+	⁃	Discussed on Github repository to keep test results from all organisation
+	⁃	May not be right use case to have test result repository in GitHub 
+	⁃	Decided to have organisation in a common repository where everyone can access
+	⁃	Mostly we can go for Google Drive and provide link for access
+	⁃	
+Document on test scenario
+	⁃	Current - Test cases provided in GitHub stories/issues and communicate / request development to review
+	⁃	Proposed One: 
+	⁃	1) Use case scenarios to be defined first for any given function / feature
+	⁃	2) Requirements
+	⁃	3) Design - Basically design to be based on use case scenarios
+	⁃	My be during this there are chances to get updated requirement
+	⁃	4) Test Cases
+	⁃	This topic need to be discussed in bigger forum (OpenBMC) and need development team buy-in
+	⁃	As tester, We need to participate during the design phase and provide input / correct wherever needed. 
+	⁃	Propose to have a single document to have use case scenarios, Requirement, TCs
+	⁃	Propose to have a wiki for each feature/function , Once the design is complete then move it from their or create a design document base line ( Need to reconfirm in the next instance of the meeting)
+	⁃	Sivas / Joseph Reynolds  to push it in bigger forum with the help of Brad  - (AI)
+
+Nuvoton Topic: How to test openbmc when BMC is not connected to the network
+	⁃ 	IPMI Inband command
+	⁃	Serial Console 
+	⁃	Dbus interface to test
+	⁃	IPMI codeupdate  update: Patrick will resume to work on this and keep us posted. 
+	⁃	Things which cannot be tested are BMC network configuration, GUI, 
+	⁃	Need to explore with development :  Launch BMC GUI from host? 
+
+FFDC improvement for all generic HW 
+	⁃ 	Partially discussed - Rahul provided his points and will be taken next instance 
+```
+
+
+
 Agenda for 4 Oct 2018
 
 * FFDC improvement for all generic HW
