@@ -13,6 +13,16 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 10/15/18
+Old Business
+- brad/jason/deepak/ben: ipmi sel
+- deepak/ed/vernon: Update DBus API proposal
+
+New Business
+- sivas: test workgroup forum question
+- susan: design team workshop reminder
+- Around the room
+
 ### 10/08/18
 Old Business
 - brad/jason/deepak/ben: ipmi sel
@@ -20,6 +30,11 @@ Old Business
 
 New Business
 - Around the room
+
+Minutes
+```
+No discussion but two topics raised for next week.
+```
 
 ### 10/01/18
 
