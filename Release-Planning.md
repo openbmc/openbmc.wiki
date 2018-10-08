@@ -1,6 +1,6 @@
 ## Access Information:
 
-Biweekly, Mondays, 3:00pm Central Time (currently 2000 UTC)
+We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2000 UTC)
 
 https://ibm.webex.com/meet/krtaylor
 
@@ -9,12 +9,18 @@ https://ibm.webex.com/meet/krtaylor
 
 ## Agenda:
 ### Topic backlog
-* Work item spreadsheet priorities review, and WG leads assignment
 * Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics/stories/issues? trello?)
 * Document release process, content for release cycle, WG formation, milestones
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
+
+### 10/8/18
+* _Might be short due to travel to the Hackathon_
+* Review release content and backlog tabs on spreadsheet
+* Design and content status
+* Milestone - code status
+* Yocto code names? Stay on release # but not code name?
 
 ### 10/1/18
 * No meeting
