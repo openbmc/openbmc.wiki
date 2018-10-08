@@ -17,6 +17,8 @@ https://ibm.webex.com/meet/krtaylor
 
 ### 10/8/18
 * _Might be short due to travel to the Hackathon_
+* Release process documentation, please review:
+  * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/13840/
 * Review release content and backlog tabs on spreadsheet
 * Design and content status
 * Milestone - code status
