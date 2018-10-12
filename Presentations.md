@@ -3,3 +3,5 @@
 [A Practical Guide to Automated Testing](files/2018-05-26_automated-testing.pdf) ([with notes](files/2018-05-26_automated-testing_notes.pdf))
 
 [OpenBMC Community Best Practices Series](https://www.youtube.com/channel/UCR_NnpGvxWvwEESYDbyD46A) ([slides](http://www.kurttaylor.com/blog/2018/10/openbmc-community-best-practices-series/))
+
+OpenBMC Hackathon 2018-Oct [agenda](https://lists.ozlabs.org/pipermail/openbmc/2018-September/013477.html) and [presentations](https://drive.google.com/drive/folders/1aF0cy9_jwJrFvytv2jp1pI3Rf-uXHACI).
