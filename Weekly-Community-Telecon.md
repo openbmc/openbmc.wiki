@@ -21,6 +21,7 @@ Old Business
 New Business
 - sivas: test workgroup forum question
 - susan: design team workshop reminder
+- Gunnar: Discuss TSC. What has the TSC been up to? 
 - Around the room
 
 ### 10/08/18
