@@ -13,6 +13,14 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 10/22/18
+Old Business
+?
+
+New Business
+- Ed Sensor values as float vs scaled int
+https://lists.ozlabs.org/pipermail/openbmc/2018-August/012741.html
+
 ### 10/15/18
 Old Business
 - brad/jason/deepak/ben: ipmi sel
