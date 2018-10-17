@@ -23,6 +23,10 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - comments can be put into Gerrit OR directly in the tool used to view the images
 - the images or prototypes need to remain accessible to the community for several years
 
+Minutes
+```
+
+```
 
 ### 10/24/18
 **How to design GUI across different UX design/FED teams** 
@@ -40,6 +44,11 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
        viewer to  view and comment
 - IBM is currently looking for customers to test designs and gather feedback
      - does Intel do user research?
+
+Minutes
+```
+
+```
 
 
 ### 10/17/18
