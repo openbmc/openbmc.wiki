@@ -1,6 +1,6 @@
 ## Access Information:
 **NOTE: NEW TIME**
-Mondays, 10:00am Central Time (1500 UTC)
+Mondays, 10:00am Central Time (1500 UTC currently)
 
 video: https://ibm.webex.com/join/bradleyb
 
