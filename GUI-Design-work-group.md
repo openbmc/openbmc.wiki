@@ -53,16 +53,17 @@ and others. There will be no code available to review.
 
 Minutes
 ```
-Consider creating a new "design-docs" subdirectory
-Be sure to include use case / description of the feature
-Include links to the images or prototype (for example, IBM can use InVision)
-Comments can be put into Gerrit directly OR in the tool used to view the 
-images (for example, InVision)
-The images or prototypes need to remain accessible to the community for several years
+- Consider creating a new "design-docs" subdirectory
+- Be sure to include use case / description of the feature
+- Include links to the images or prototype (for example, IBM can use InVision)
+- Comments can be put into Gerrit directly OR in the tool used to view the 
+  images (for example, InVision)
+- The images or prototypes need to remain accessible to the community for 
+  several years
 
-Intel has a GUI design team that is starting to work on User Management, the IBM design 
-team was not aware of this. Susan will host a meeting next week (10/24) to intro the 
-design team members and define how the two teams will work together, including deciding 
-on which team works on which features, sharing style library, interaction and behavior 
-patterns, user research practices, design tools.
+Intel has a GUI design team that is starting to work on User Management, the 
+IBM design team was not aware of this. Susan will host a meeting next week (10/24) 
+to intro the design team members and define how the two teams will work together, 
+including deciding on which team works on which features, sharing style library, 
+interaction and behavior patterns, user research practices, design tools.
 ```
