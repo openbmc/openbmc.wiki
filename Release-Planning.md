@@ -15,6 +15,12 @@ https://ibm.webex.com/meet/krtaylor
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
 
+### 10/22/18
+* Release process documentation, please review:
+  * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/13840/
+* Review release content and backlog tabs on spreadsheet
+* Feature/function management tools
+
 ### 10/8/18
 * _Might be short due to travel to the Hackathon_
 * Release process documentation, please review:
