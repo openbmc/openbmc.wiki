@@ -26,7 +26,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 10/24/18
 **How to design GUI across different UX design/FED teams** 
-- intro members from each team
+- intro members from each design team
 - list features each team plans to work on through 1Q2019 
      - how do we coordinate this list going forward?
      - how do we coordinate the information architecture of the full feature set?
