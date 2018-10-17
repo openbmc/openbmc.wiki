@@ -14,6 +14,16 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
+
+### 10/31/18
+**Pre-code design review process under consideration** 
+- create a new "design-docs" subdirectory under https://github.com/openbmc/phosphor-webui 
+- include use case / description of the feature
+- include link to the images (for example, InVision)
+- comments can be put into Gerrit OR directly in the tool used to view the images
+- the images or prototypes need to remain accessible to the community for several years
+
+
 ### 10/24/18
 **How to design GUI across different UX design/FED teams** 
 - intro members from each team
@@ -28,13 +38,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - IBM uses Sketch to draw and InVision to share, prototype, and provide comments; both are licensed apps, but InVision does not need a license by the viewer to  view and comment
 - IBM is currently looking for customers to test designs and gather feedback
      - does Intel do user research?
-
-**Pre-code design review process under consideration** 
-- create a new "design-docs" subdirectory under https://github.com/openbmc/phosphor-webui 
-- include use case / description of the feature
-- include link to the images (for example, InVision)
-- comments can be put into Gerrit OR directly in the tool used to view the images
-- the images or prototypes need to remain accessible to the community for several years
 
 
 ### 10/17/18
