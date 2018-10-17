@@ -52,7 +52,8 @@ Minutes
 
 
 ### 10/17/18
-**Pre-code design review process** 
+**Pre-code design review process**
+
 Mockups of graphical interface panels could include low-fidelity wireframes, 
 high-fidelity panels, interactive prototypes, panel flows, journey maps, 
 and others. There will be no code available to review.
@@ -60,7 +61,7 @@ and others. There will be no code available to review.
 - how/where do we provide feedback
 - how/where do we track revisions
 
-**Minutes**
+Minutes
 ```
 - Consider creating a new "design-docs" subdirectory
 - Be sure to include use case / description of the feature
