@@ -14,14 +14,32 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
+### 10/24/18
+**How to design GUI across different UX design/FED teams** 
+- intro members from each team
+- list features each team plans to work on through 1Q2019 
+     - how do we coordinate this list going forward?
+     - how do we coordinate the information architecture of the full feature set?
+- share GUI style library 
+     - share changes that the IBM team has planned for current build (heuristic changes)
+     - how do we coordinate additions/changes going forward?
+     - code will be shared during code reviews, so no need to share that up front?
+- list tools used to share wireframes, mockups and prototypes
+     - IBM uses Sketch to draw and InVision to share, prototype, and provide comments; both are licensed apps, but InVision does not need a license by the viewer to  view and comment
+- IBM is currently looking for customers to test designs and gather feedback
+     - does Intel do user research?
+
+**Pre-code design review process under consideration** 
+- create a new "design-docs" subdirectory under https://github.com/openbmc/phosphor-webui 
+- include use case / description of the feature
+- include link to the images (for example, InVision)
+- comments can be put into Gerrit OR directly in the tool used to view the images
+- the images or prototypes need to remain accessible to the community for several years
+
+
 ### 10/17/18
 **Pre-code design review process** 
 Mockups of graphical interface panels could include low-fidelity wireframes, high-fidelity panels, interactive prototypes, panel flows, journey maps, and others. There will be no code available to review.
 - how/where do we share visual GUI mockups
 - how/where do we provide feedback
 - how/where do we track revisions
-
-**Designs to review**
-https://ibm.invisionapp.com/share/YSNTBXAJGUC
-- Redesigned Date and Time Settings -- field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
-- BMC Network Settings -- improved field validation and warning messages, test server connectivity, add/remove IPV4 addresses and DNS servers
