@@ -15,7 +15,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
-### 10/31/18
+### 11/07/18
 **Pre-code design review process under consideration** 
 - create a new "design-docs" subdirectory under https://github.com/openbmc/phosphor-webui 
 - include use case / description of the feature
