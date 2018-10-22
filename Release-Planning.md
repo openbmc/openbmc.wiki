@@ -14,6 +14,8 @@ https://ibm.webex.com/meet/krtaylor
 * Document release process, content for release cycle, WG formation, milestones
 * Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
+* brad: Yocto has branched for 2.6.
+* brad: Request for a tag on mail list.
 
 ### 10/22/18
 * Release process documentation, please review:
