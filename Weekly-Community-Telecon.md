@@ -15,10 +15,14 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 10/22/18
 Old Business
-?
+- brad: new repos
+- brad: tsc report
+- deepak/ed: Update DBus API proposal
+- sivas: test workgroup forum question
+- susan: design team workshop
 
 New Business
-- Ed Sensor values as float vs scaled int
+- Ed: Sensor values as float vs scaled int
 https://lists.ozlabs.org/pipermail/openbmc/2018-August/012741.html
 
 ### 10/15/18
