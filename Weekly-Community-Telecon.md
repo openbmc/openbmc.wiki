@@ -32,6 +32,52 @@ New Business
 - Gunnar: Discuss TSC. What has the TSC been up to? 
 - Around the room
 
+Minutes
+```
+brad - ipmi sel - I have to make repository
+
+joseph: test workgroup, proposal was incremental improvement for how openbmc collaborates when we make designs
+joseph: that happens today on the email list, docs repo review, or in code review, or even in testing
+joseph: a lot of information is being lost
+joseph: proposal - part one - identify what problem is trying to be solved
+kurt: we have a design template, feel free to use that
+brad: why should I?
+kurt: I don’t have to explain it 50 times
+brad: I could just not answer?
+kurt: cross participation will lead to a better design
+joseph: It shouldn’t take much time.  Not asking for tons of information.
+gunnar: couple paragraphs?  couple sentences?
+kurt: going forward, most content will _have_ to have design docs.
+kurt: but for now, a couple sentences will work
+susan: identify the problem which came up with a design.
+susan: thought there was a problem statement when we open an epic?
+brad: no, we don’t have a shared planning tool (beyond “the spreadsheet”)
+andrew: matt spinler put out a design document for review on Gerrit
+joseph: proposal - part two - two much detail.  set of requirements allows you to focus.
+ed: is all this stuff in a review somewhere?
+joseph: there is the design doc template
+james: what is the diff between the readme and the design doc?
+kurt: once we come up with a feature, the design doc gets filled out early.
+kurt: design template was a stake in the ground - feel free to modify
+kurt: lets give it a try, and fix what doesn’t work as we go
+brad: ask the question - where is the design?
+gunnar: the docs reviews are slow.  go look when you are added to reviews for those
+sherad: reviews by nature cause focus on things that don’t matter
+ 
+susan: design workgroup meeting - fyi
+susan: first topic - process for reviewing and documenting designs
+susan: second topic: heuristic changes to the gui (pretty minor - blue color overlap)
+
+gunnar: what is the tsc up to?
+kurt: boards are more closed - tsc is more open
+kurt: this project tsc is more like a board?
+kurt: maybe need a once a month meeting?
+
+gunnar: how is membership determined?  how are people added?  how are people removed?
+andrew: we need to figure out the openbmc branding.  a lot of people are saying they have openbmc system
+kurt: there is an openbmc logo.  and a built-on openbmc logo.
+```
+
 ### 10/08/18
 Old Business
 - brad/jason/deepak/ben: ipmi sel
