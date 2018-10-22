@@ -13,6 +13,18 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+## Agenda:
+### 10/22/18
+Old Business
+- brad: tsc report
+- susan: design team workgroup update
+- brad/gunnar/ed: gui - redfish login
+- kurt/emily: code of conduct
+- jason: ipmi-sel proposal
+
+New Business
+
+
 ### 10/22/18
 Old Business
 - brad: new repos
@@ -25,6 +37,90 @@ New Business
 - Ed: Sensor values as float vs scaled int
 https://lists.ozlabs.org/pipermail/openbmc/2018-August/012741.html
 - Gunnar/Andrew/Brad: IBM moving over to bmcweb. Merging moving over to RedFish APIs in the GUI.  https://gerrit.openbmc-project.xyz/#/c/openbmc/phosphor-webui/+/13989/
+
+Minutes
+```
+brad: made some new repos.
+brad: any other repos pending
+brad: will carry tsc questions to the tsc meeting tomorrow
+brad: update api proposal?
+deepak: did discuss at hackathon
+deepak: came up with an alternative - autogenerate a create method?
+brad: urgent?
+deepak: can work on this in the background
+deepak: are there other examples of dbus projects?
+brad: umm…freedesktop
+brad: can I remove from the agenda?
+deepak: sure, will bring it back if necessary
+
+sivas: what should be the forum requirements, design, test cases for function?
+kurt: was the question test-plan documentation?
+sivas: design document with requirements and use-cases
+kurt: the design template
+kurt: the test plan can be referenced
+sivas: where will the documents be?
+kurt: the docs repo for now.
+kurt: there could be and should be docs in the individual repo
+kurt: set the topic to design
+jason: subfolders in docs repo?
+kurt: whatever works - we can change it?
+brad: can I remove from the agenda
+sivas: sure
+kurt: please! write a few sentences around what you are working on
+
+brad: how did the workgroup go?
+susan: got into two rabbit holes
+susan: rabbit hole 1:
+susan: Intel is doing gui design work, has a FED team
+susan: Need to figure out how to connect IBM and Intel teams
+susan: rabbit hole 2:
+susan: how to review gui mock-ups with the community
+susan: design is used broadly - visual team is different than the backend team
+susan: what is design?
+susan: process is cumbersome - design doc in git and push that document out to gerrit
+susan: what is the expected purpose of the design doc
+gunnar: the workgroup meeting this coming wednesday?
+susan: this week is about the two design teams working together
+susan: the following week is about process
+brad: will leave this on the agenda to check in
+ed: are there meeting minutes?
+susan: they are in the wiki
+
+ed: wanted to chat about moving over to doubles
+brad: go for it!
+
+brad: gunnar, what are we talking about?
+gunnar: moving IBM systems to bmcweb
+gunnar: moving the gui over to redfish
+gunnar: andrew said a few weeks ago had tried out nginx removal and it didn’t work?
+
+ed: moving webui over to redfish is orthogonal
+ed: is there a proposal for a sane path through the minefield?
+gunnar: can we hold off moving to redfish auth until we find a sane path?
+gunnar: what is the next step exactly?
+ed: we have to find out what is broken
+brad: leave on the agenda?
+gunnar: yes
+
+brad: open call for topics
+jason: ipmi-sel
+kurt: code of conduct
+
+jason: there were concerns in the last discussion in losing out on dbus errors and dbus log objects
+jason: pushed a change to phosphor-logging, new template specialization
+jason: please have a look
+brad: does everything up for review provide the complete picture
+
+kurt: Emily pushed a patch for community code of conduct
+kurt: it is a valid request
+kurt: urge everyone to go have a look, get involved
+emily: read the mailing list discussion and the LF CoC
+
+brad: next week?
+emily: yes please
+ed: is there a summary?
+emily: I did a summary on the mailing list
+```
 
 ### 10/15/18
 Old Business
