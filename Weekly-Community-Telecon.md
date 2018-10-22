@@ -22,7 +22,7 @@ Old Business
 - jason: ipmi-sel proposal
 
 New Business
-
+- Gunnar: Tagging master?
 
 ### 10/22/18
 Old Business
