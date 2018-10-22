@@ -24,6 +24,7 @@ Old Business
 New Business
 - Ed: Sensor values as float vs scaled int
 https://lists.ozlabs.org/pipermail/openbmc/2018-August/012741.html
+- Gunnar/Andrew/Brad: IBM moving over to bmcweb. Merging moving over to RedFish APIs in the GUI.  https://gerrit.openbmc-project.xyz/#/c/openbmc/phosphor-webui/+/13989/
 
 ### 10/15/18
 Old Business
