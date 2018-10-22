@@ -13,7 +13,6 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
-## Agenda:
 ### 10/22/18
 Old Business
 - brad: tsc report
