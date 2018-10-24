@@ -23,6 +23,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - comments can be put into Gerrit OR directly in the tool used to view the images
 - the images or prototypes need to remain accessible to the community for several years
 - IBM Susan/Derick to create an example for the community to look at
+- API vs Redfish (Apuli)
 
 Minutes
 ```
@@ -48,7 +49,29 @@ Minutes
 
 Minutes
 ```
+- Atendees: Intel (Ed and Apuli) and IBM (Susan, Iffy, Alissa, Jandra, Gunnar and Derick)
 
+- IBM team is using Sketch to draw mockups and InVision to share and review
+     - InVision license is needed to upload/share images, no license is needed to view 
+       and provide comments
+     - Intel team will look into getting InVision licenses (Intel Ed)
+     - Need to research how to share projects between companies (IBM Susan)
+- Process of sharing 
+     - How do we stop people from creating design issues that go against the established 
+       Style Library if they did not know about or consider it? (Susan and Ed)
+     - AMI and other companies around the world cannot join this meeting -- how do they 
+       contribute to these discussions -- email is better than IRC to reach teams? 
+       (IBM Susan and Intel Ed)
+     - How do we  a license agreement for sharing images (IBM Iffy)
+- GUI Features for 1Q2019
+     - Intel team: User Management, System Logs, CPU, DIM, Session Management
+     - IBM team: SNMP server management, LDAP server management, Certificate generation, 
+       SSL certificate uploads, Virtual Media and Firmware, IP KVM, Remote Logging server 
+       management, GUI Style Guide/Library
+- Shared our current Style Guide
+     - Discussed placing these images in a design document in Git and in InVision for 
+       now so everyone has access (THIS IS STILL A WORK IN PROGRESS) (IBM Alissa)
+     - Eventually will need a web library
 ```
 
 
