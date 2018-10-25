@@ -16,6 +16,7 @@ https://ibm.webex.com/meet/krtaylor
 * Master and stable branching - deferred until closer to release
 * brad: Yocto has branched for 2.6.
 * brad: Request for a tag on mail list.
+* Joseph: Interest in identifying incompatible changes made throughout the release and summarizing them per release?
 
 ### 10/22/18
 * Release process documentation, please review:
