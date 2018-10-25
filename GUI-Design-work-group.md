@@ -49,32 +49,34 @@ Minutes
 
 Minutes
 ```
-- Atendees: Intel (Ed and Apuli) and IBM (Susan, Iffy, Alissa, Jandra, Gunnar and Derick)
+- Attendees: Intel (Ed and Apuli) and IBM (Susan, Iffy, Alissa, Jandra, Gunnar 
+  and Derick)
 
 - IBM team is using Sketch to draw mockups and InVision to share and review
-     - InVision license is needed to upload/share images, no license is needed to view 
-       and provide comments
+     - InVision license is needed to upload/share images, no license is needed 
+      to view and provide comments
      - Intel team will look into getting InVision licenses (Intel Ed)
      - Need to research how to share projects between companies (IBM Susan)
 
 - Process of sharing 
-     - How do we stop people from creating design issues that go against the established 
-       Style Library if they did not know about or consider it? (Susan and Ed)
-     - AMI and other companies around the world cannot join this meeting -- how do they 
-       contribute to these discussions -- email is better than IRC to reach teams? 
-       (IBM Susan and Intel Ed)
+     - How do we stop people from creating design issues that go against the 
+       established Style Library if they did not know about or consider it? 
+       (Susan and Ed)
+     - AMI and other companies around the world cannot join this meeting -- 
+       how do they contribute to these discussions -- email is better than 
+       IRC to reach teams? (IBM Susan and Intel Ed)
      - How do we  a license agreement for sharing images (IBM Iffy)
 
 - GUI Features for 1Q2019
      - Intel team: User Management, System Logs, CPU, DIM, Session Management
-     - IBM team: SNMP server management, LDAP server management, Certificate generation, 
-       SSL certificate uploads, Virtual Media and Firmware, IP KVM, Remote Logging server 
-       management, GUI Style Guide/Library
+     - IBM team: SNMP server management, LDAP server management, Certificate  
+       generation, SSL certificate uploads, Virtual Media and Firmware, IP KVM, 
+       Remote Logging server management, GUI Style Guide/Library
      - https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit#gid=0
 
 - Shared our current Style Guide
-     - Discussed placing these images in a design document in Git and in InVision for 
-       now so everyone has access (THIS IS STILL A WORK IN PROGRESS) (IBM Alissa)
+     - Discussed placing these images in a design document in Git and in InVision 
+       for now so everyone has access (WORK IN PROGRESS) (IBM Alissa)
      - Eventually will need a web library
 ```
 
