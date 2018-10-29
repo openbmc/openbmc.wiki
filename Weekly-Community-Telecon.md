@@ -24,6 +24,61 @@ Old Business
 New Business
 - Gunnar: Tagging master?
 
+Minutes
+```
+Community Call
+
+10/29
+
+brad: needs to propose a tsc process to the tsc
+brad: was anyone at the design team workgroup?
+gunnar: met last wednesday - special one off meeting
+gunnar: talking about how to do reviews
+gunnar: taking about how to work together
+gunnar: interest from ibm/intel on creating new pages, moving to redfish, etc
+brad: will leave on the agenda to make sure we get a good process
+
+gunnar: matt made some progress moving to mapper/bmcweb
+matt: want to run robot test suite on it
+ed: ObjectManager might be getting filtered out
+brad: lets checkpoint next week, leave out Redfish for now
+
+brad: how is the code of conduct going?
+emily: thanks for volunteers
+emily: the review - contributor covenant vs linux foundation
+emily: should we use LF version with our escalation path?
+kurt: agreed
+kurt: will take as a todo to try to find better public landing page for the project
+kurt: so we can make this more prominent
+gunnar: copying TLF and then tweak it some?
+emily: really just going to change the escalation path
+kurt: make that available in docs directory?
+emily: agreed
+
+brad: did anyone review your work?
+jason: emily looked at ilmi change, adriana looked at phosphor-logging change
+brad: deepak do you have any concerns?
+deepak: nope
+jason: only other thing is concerns about remaining dbus error logging objects?
+jason: how to access those?
+brad: can the power esel oem command just add a new call to the new addsel api?
+deepak: that should work
+brad: deepak, can you make sure Tom has a look at what Jason is doing, understands it, and make sure we don’t break
+deepak: sure thing
+
+ed: doesn’t care when the tag occurs
+jason: wait for renames to finish
+anoo: do people care about the freeze before the tag?
+brad: is anyone planning on doing any testing for this tag?
+gunnar: are we going to do any?
+brad: yes
+brad: will send a plan to the list
+
+brad: call for topics
+ed: moving to dbus broker
+brad: found a bug, will fix
+```
+
 ### 10/22/18
 Old Business
 - brad: new repos
