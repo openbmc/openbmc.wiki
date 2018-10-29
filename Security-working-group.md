@@ -2,9 +2,12 @@ The security working group helps move toward security ideals.
 Recent topics are:
 * Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
 * Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).
-* Creating a security response team to privately address vulnerabilities (in progress).
+* Creating a security response team to privately address vulnerabilities (done).
 * Design focus: User management (for BMC user roles and authorization).
 * Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
+
+Looking for [how to privately report a security vulnerability](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md)
+or [OpenBMC Security Advisories](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory)?
 
 ## Access information
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
