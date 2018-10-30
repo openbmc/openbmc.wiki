@@ -17,6 +17,7 @@ https://ibm.webex.com/meet/krtaylor
 * brad: Yocto has branched for 2.6.
 * brad: Request for a tag on mail list.
 * Joseph: Interest in identifying incompatible changes made throughout the release and summarizing them per release?
+* Joseph: Interest in security review of network interfaces (per Security Working Group).
 
 ### 10/22/18
 * Release process documentation, please review:
