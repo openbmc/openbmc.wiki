@@ -1,3 +1,11 @@
+**External links:**
+  [**Attend the meeting**](https://meet.google.com/fcr-ogje-etj)
+| [**Meeting Minutes**](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI)
+| [**Report an issue**](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md)
+| [**Security advisories**](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory)
+
+
+## Purpose
 The security working group helps move toward security ideals.
 Recent topics are:
 * Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
@@ -5,9 +13,6 @@ Recent topics are:
 * Creating a security response team to privately address vulnerabilities (done).
 * Design focus: User management (for BMC user roles and authorization).
 * Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
-
-Looking for [how to privately report a security vulnerability](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md)
-or [OpenBMC Security Advisories](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory)?
 
 ## Access information
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
@@ -33,9 +38,7 @@ The group is interested in the following initiatives.
 - Host-based penetration testing?
 - Fuzzing
 
-### Development work items to review
-Criteria: Interesting to security.
-
+### Current development work with security impact
 Reviews under https://gerrit.openbmc-project.xyz/:
 - 11511 - security response process/team
 - 11665 - security response team guidelines
