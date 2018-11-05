@@ -27,7 +27,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Use Gerrit or InVision to document feedback/comments
 
 
-**Process for documenting style guide / design consistency elements, including colors, components, behaviors, terminology, voice, etc.  ** 
+**Process for documenting style guide / design consistency elements, including colors, components, behaviors, terminology, voice, etc.** 
 - Proposal AA = Use wiki in openbmc/phosphor-webui
 - Proposal BB = Use GitHub pages
   
