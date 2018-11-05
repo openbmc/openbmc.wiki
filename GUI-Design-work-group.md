@@ -25,9 +25,9 @@ Proposal B
 - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
 - Use Gerrit or InVision to document feedback/comments
 Proposal C
-- Use openbmc/openbmc/wiki for the purpose of curating work currently happening
+- Use wiki in openbmc/openbmc for the purpose of curating work currently happening
 - link to  existing repos, gerrit reviews, openbmc emails, etc.
-- Quickly grasp what is happening, to understand where contribution is needed.
+- (can quickly grasp what is happening, to understand where contribution is needed)
 
 
 **Process for communicating style guide / design consistency elementsk** 
