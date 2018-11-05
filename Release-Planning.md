@@ -19,6 +19,7 @@ https://ibm.webex.com/meet/krtaylor
 * Joseph: Interest in identifying incompatible changes made throughout the release and summarizing them per release?
 * Joseph: Interest in security review of network interfaces (per Security Working Group)
 * Design documentation spreadsheet update
+* AndrewG: LTS release plan - how do we enable downstream to follow upstream?
 
 ### 10/22/18
 * Release process documentation, please review:
