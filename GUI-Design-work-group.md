@@ -17,6 +17,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 11/07/18
 **Process for communicating pre-code GUI mockup and design and gathering feedback** 
+
 Proposal A
 - Use GitHub issues in openbmc/phosphor-webui to document draft designs ready for review
 - Use InVision to review visual mockups
@@ -32,7 +33,8 @@ Proposal C
 - (can quickly grasp what is happening, to understand where contribution is needed)
 
 
-**Process for communicating style guide / design consistency elementsk** 
+**Process for communicating style guide / design consistency elements** 
+
 Proposal AA
 - Use openbmc/openbmc/wiki or (openbmc/phosphor-webui) to document style guide elements, including colors, components, behaviors, terminology, acronyms, etc.  
 
