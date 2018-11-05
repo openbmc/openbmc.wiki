@@ -1,6 +1,6 @@
 ## Access Information:
 
-We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2000 UTC)
+We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
 https://ibm.webex.com/meet/krtaylor
 
@@ -9,15 +9,16 @@ https://ibm.webex.com/meet/krtaylor
 
 ## Agenda:
 ### Topic backlog
-* Should we follow Yocto code names? (2.6 = Thud)
 * Release planning tool (spreadsheet? github epics/stories/issues? trello?)
-* Document release process, content for release cycle, WG formation, milestones
-* Regular WG status community call updates
 * Master and stable branching - deferred until closer to release
-* brad: Yocto has branched for 2.6.
-* brad: Request for a tag on mail list.
+
+### 11/5/18
+* Release process documentation, please review:
+  * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/13840/
+* Release tag before freeze
 * Joseph: Interest in identifying incompatible changes made throughout the release and summarizing them per release?
-* Joseph: Interest in security review of network interfaces (per Security Working Group).
+* Joseph: Interest in security review of network interfaces (per Security Working Group)
+* Design documentation spreadsheet update
 
 ### 10/22/18
 * Release process documentation, please review:
