@@ -16,17 +16,39 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ## Agenda:
 
 ### 11/07/18
-**Pre-code design review process under consideration** 
-- create a new "design-docs" subdirectory under https://github.com/openbmc/phosphor-webui 
-- include use case / description of the feature
-- include link to the images (for example, InVision)
-- comments can be put into Gerrit OR directly in the tool used to view the images
-- the images or prototypes need to remain accessible to the community for several years
-- IBM Susan/Derick to create an example for the community to look at
-- API vs Redfish (Apuli)
+**Process for communicating pre-code GUI mockup and design and gathering feedback** 
+Proposal A
+- Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs
+- Use Gerrit or InVision to document feedback/comments
+
+Proposal B
+Use openbmc/openbmc/wiki for the purpose of curating work currently happening
+- link to  existing repos, gerrit reviews, openbmc emails, etc.
+- Quickly grasp what is happening, to understand where contribution is needed.
+
+Proposal B
+- Use GitHub issues in openbmc/phosphor-webui to document draft designs and gather feedback/comments
+- include use case and description of feature components, and link to the images (for example, InVision)
+- comments can be put into Gerrit OR directly in the InVision tool 
+- The main topic for this workgroup is "Process for Communicating GUI Mockup and Design Feedback".
+
+ but still linking to InVision to see visual mockups. If others have ideas, please put a line item in the agenda. openbmc/openbmc/wiki/GUI-Design-work-group
+
+**Process for communicating style guide / design consistency elementsk** 
+Proposal AA
+- Use openbmc/openbmc/wiki or (openbmc/phosphor-webui) to document style guide elements, including colors, components, behaviors, terminology, acronyms, etc.  
+Proposal BB
+- USe GitHub pages
+- include use case/description of the feature and link to the images (for example, InVision)
+
 
 Minutes
 ```
+Proposal A
+
+Proposal B
+
+Proposal C
 
 ```
 
