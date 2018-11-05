@@ -1,5 +1,12 @@
 Welcome to the OpenBMC wiki!
 
+# Getting Started
+
+Come join us!
+We hang out in IRC on #openbmc on Freenode. Jump in channel and say hello!
+
+Also, feel free to use #openbmc-meeting for side discussions, but check that a working group in not already using it for a weekly meeting for a specific time.
+
 [HOWTO - Build using SDK](How-to-Build-using-the-SDK)
 
 [[Continuous-Integration]]
