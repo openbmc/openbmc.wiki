@@ -25,10 +25,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - Proposal B
      - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
      - Use Gerrit or InVision to document feedback/comments
-- Proposal C
-     - Use wiki in openbmc/openbmc for the purpose of curating work currently happening
-     - link to  existing repos, gerrit reviews, openbmc emails, etc.
-     - (can quickly grasp what is happening, to understand where contribution is needed)
 
 
 **Process for documenting style guide / design consistency elements, including colors, components, behaviors, terminology, voice, etc.  ** 
@@ -38,11 +34,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 Minutes
 ```
-Proposal A
-
-Proposal B
-
-Proposal C
 
 ```
 
