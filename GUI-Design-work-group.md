@@ -18,30 +18,23 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 11/07/18
 **Process for communicating pre-code GUI mockup and design and gathering feedback** 
 
-Proposal A
-- Use GitHub issues in openbmc/phosphor-webui to document draft designs ready for review
-- Use InVision to review visual mockups
-- Use GitHub issue to gather feedback/comments
-
-Proposal B
-- Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
-- Use Gerrit or InVision to document feedback/comments
-
-Proposal C
-- Use wiki in openbmc/openbmc for the purpose of curating work currently happening
-- link to  existing repos, gerrit reviews, openbmc emails, etc.
-- (can quickly grasp what is happening, to understand where contribution is needed)
+- Proposal A
+     - Use GitHub issues in openbmc/phosphor-webui to document draft designs ready for review
+     - Use InVision to review visual mockups
+     - Use GitHub issue to gather feedback/comments
+- Proposal B
+     - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
+     - Use Gerrit or InVision to document feedback/comments
+- Proposal C
+     - Use wiki in openbmc/openbmc for the purpose of curating work currently happening
+     - link to  existing repos, gerrit reviews, openbmc emails, etc.
+     - (can quickly grasp what is happening, to understand where contribution is needed)
 
 
-**Process for communicating style guide / design consistency elements** 
-
-Proposal AA
-- Use openbmc/openbmc/wiki or (openbmc/phosphor-webui) to document style guide elements, including colors, components, behaviors, terminology, acronyms, etc.  
-
-Proposal BB
-- Use GitHub pages
-- include use case/description of the feature and link to the images (for example, InVision)
-
+**Process for documenting style guide / design consistency elements, including colors, components, behaviors, terminology, voice, etc.  ** 
+- Proposal AA = Use wiki in openbmc/phosphor-webui
+- Proposal BB = Use GitHub pages
+  
 
 Minutes
 ```
