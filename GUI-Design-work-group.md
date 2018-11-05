@@ -21,9 +21,11 @@ Proposal A
 - Use GitHub issues in openbmc/phosphor-webui to document draft designs ready for review
 - Use InVision to review visual mockups
 - Use GitHub issue to gather feedback/comments
+
 Proposal B
 - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
 - Use Gerrit or InVision to document feedback/comments
+
 Proposal C
 - Use wiki in openbmc/openbmc for the purpose of curating work currently happening
 - link to  existing repos, gerrit reviews, openbmc emails, etc.
