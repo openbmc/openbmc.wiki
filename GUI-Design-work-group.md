@@ -18,21 +18,17 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 11/07/18
 **Process for communicating pre-code GUI mockup and design and gathering feedback** 
 Proposal A
-- Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs
-- Use Gerrit or InVision to document feedback/comments
-
+- Use GitHub issues in openbmc/phosphor-webui to document draft designs ready for review
+- Use InVision to review visual mockups
+- Use GitHub issue to gather feedback/comments
 Proposal B
-Use openbmc/openbmc/wiki for the purpose of curating work currently happening
+- Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
+- Use Gerrit or InVision to document feedback/comments
+Proposal C
+- Use openbmc/openbmc/wiki for the purpose of curating work currently happening
 - link to  existing repos, gerrit reviews, openbmc emails, etc.
 - Quickly grasp what is happening, to understand where contribution is needed.
 
-Proposal B
-- Use GitHub issues in openbmc/phosphor-webui to document draft designs and gather feedback/comments
-- include use case and description of feature components, and link to the images (for example, InVision)
-- comments can be put into Gerrit OR directly in the InVision tool 
-- The main topic for this workgroup is "Process for Communicating GUI Mockup and Design Feedback".
-
- but still linking to InVision to see visual mockups. If others have ideas, please put a line item in the agenda. openbmc/openbmc/wiki/GUI-Design-work-group
 
 **Process for communicating style guide / design consistency elementsk** 
 Proposal AA
