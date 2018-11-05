@@ -35,8 +35,9 @@ Proposal C
 **Process for communicating style guide / design consistency elementsk** 
 Proposal AA
 - Use openbmc/openbmc/wiki or (openbmc/phosphor-webui) to document style guide elements, including colors, components, behaviors, terminology, acronyms, etc.  
+
 Proposal BB
-- USe GitHub pages
+- Use GitHub pages
 - include use case/description of the feature and link to the images (for example, InVision)
 
 
