@@ -24,7 +24,7 @@ To build the tool, you can simply add it to your package (as done in this [link]
 
 ### systemd-bootchart
 
-This tool shows similar data to systemd-analyze except it's based on the actual applications being run in the services and it shows CPU utilization. It does require you recompile your kernel with some profiling flags enabled as seen in this [commit](https://gerrit.openbmc-project.xyz/#/c/9029/).
+This tool shows similar data to systemd-analyze except it's based on the actual applications being run in the services and it shows CPU utilization. It does require you recompile your kernel with some profiling flags enabled as seen in this [commit](https://gerrit.openbmc-project.xyz/#/c/openbmc/openbmc/+/15428/).
 
 It supports being started via kernel command line but I didn't have any luck with that in OpenBMC.  The tool can also just be run standalone (which did work).
 
