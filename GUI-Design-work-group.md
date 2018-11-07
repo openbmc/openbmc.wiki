@@ -43,7 +43,19 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 Minutes
 ```
-
+**GUI Panel Design Review**
+- Attendees agreed on Solution A for sharing GUI panel designs and gathering feedback; and each contributor should be able to use their own tools for sharing visual mockups (it doesn't have to be InVision)
+- The tag "design_discovery" will be used to denote pre-code GUI panel designs in process (not for bugs or design change requests during code review)
+- There isn't a need to denote which contributing company designed the panel
+**Open Style Guide (upstream)**
+- 
+- Susan (IBM) will post current static style guide in docs and GitHub issue so all contributors can access it
+- In the future, the style guide will be created as a Github
+**Other things to consider**
+- Internationalization / Language Translation
+- Responsive design (not latency or performance)
+- Accessibility (keyboard, TTY)
+**Status of transition to Redfish APIr**
 ```
 
 ### 10/24/18
