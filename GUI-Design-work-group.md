@@ -20,17 +20,17 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 - Proposal A
      - Use GitHub issues in openbmc/phosphor-webui to document draft GUI panel designs
-     - Use InVision to view visual mockups / prototypes
+     - Include link to view visual mockups / prototypes
      - Use GitHub issues to gather and track feedback/comments
      - Use GitHub issues to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
 - Proposal B
      - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
-     - Use InVision to view visual mockups / prototypes
+     - Include link to view visual mockups / prototypes
      - Use Gerrit to gather and track feedback/comments
      - Use Docs repository to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
 - Proposal C
      - Use wiki in openbmc/phosphor-webui to document draft GUI panel designs
-     - Use InVision to view visual mockups / prototypes
+     - Include link to view visual mockups / prototypes
      - Use wiki to gather and track feedback/comments
      - Use wiki to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
 
