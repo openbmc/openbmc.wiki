@@ -16,7 +16,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ## Agenda:
 
 ### 11/07/18
-**Process for gathering community feedback on GUI panel designs ** 
+**Process for gathering community feedback on GUI panel designs** 
 
 - Proposal A
      - Use GitHub issues in openbmc/phosphor-webui to document draft GUI panel designs
@@ -50,7 +50,7 @@ Minutes
 **Open Style Guide (upstream)**
 - 
 - Susan (IBM) will post current static style guide in docs and GitHub issue so all contributors can access it
-- In the future, the style guide will be created as a Github
+- In the future, the style guide will be created as Github pages in a new repo called openbmc/style_guide; and issues can be opened using ZenHub for changes
 **Other things to consider**
 - Internationalization / Language Translation
 - Responsive design (not latency or performance)
