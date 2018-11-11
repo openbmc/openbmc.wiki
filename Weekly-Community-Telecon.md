@@ -13,6 +13,16 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 11/12/18
+Old Business
+- brad: tsc report
+- susan: design team workgroup update
+- brad/gunnar/ed: gui - redfish login
+- kurt/emily: code of conduct
+- jason: ipmi-sel proposal
+
+New Business
+
 ### 11/5/18
 Old Business
 - brad: tsc report
@@ -22,6 +32,103 @@ Old Business
 - jason: ipmi-sel proposal
 
 New Business
+
+Minutes
+```
+brad: tsc report
+brad: no time in last two weeks - nothing new to report
+brad: new outlook would be two weeks from tomorrow
+gunnar: can yo1u send out minutes tomorrow?
+brad: I will ask
+
+susan: design team workgroup update
+gunnar: meeting wednesday
+joseph: gunnar pointed at me to a webui issue which pointed at envision
+joseph: this seems workable.
+gunnar: I think this is Susan’s proposal.
+gunnar: Will be discussing this wednesday.
+
+brad/gunnar/ed: gui - redfish login
+gunnar: we’ve held off on merging redfish into the gut
+gunnar: Ed agreed to hold off until we move to bmcweb and mapper
+gunnar: Ed that ok?
+brad: don’t see Ed on the call - we’ll ask next week
+gunnar: Matt are we getting closer on bmcweb/mapper
+matt: still some things in enumerate method that are funny
+matt: tried to run robot regression
+matt: Ed did say he’s looking at some things.
+
+kurt/emily: code of conduct
+kurt: some updates - email sent
+kurt: just waiting for review at this point
+
+jason: ipmi-sel proposal
+brad: was there any activity on your pull requests?
+jason: not much movement other than phosphor-logging
+brad: will ping deepak and tom on the reviews
+brad: jason could you set the topic?
+jason: three are set to ipmi sel
+brad: will bring back up next week
+
+brad: call for topics
+gunnar: what is the status of tagging
+brad: meeting time
+jason: sel automatic monitoring automatic setting default
+joseph: two wikis that might be useful
+joseph: review for how bmcweb is configured
+
+brad: tag schedule looks ok?
+
+richard: late for India
+kurt: we could try an irc meeting
+brad: would you advocate for not having a dial-in?
+brad: will bring it back up.
+kurt: checkpoint topics should just be discussed in irc
+kurt: workgroup reporting makes sense on the phone
+kurt: alternating call time
+gunnar: vote with a dial-in
+brad: why?
+gunnar: better participation with a dial-in meeting
+gunnar: some problems are easier to communicate with talking rather than typing
+nancy: agreed
+joseph: could try adding an irc meeting - not as if we have to do one or the other
+brad: more going on that how easy it is
+kurt: meetings are quicker and more efficient
+nancy: I find it confusing who is talking to who
+kurt: that is an etiquette problem
+gunnar: this is a lightly attended community call
+gunnar: worry that we would have five people talking in irc
+kurt: that is the problem
+nancy: harder to convey certain nuances in writing
+gunnar: agreed
+kurt: it boils down to what people get used to
+jason: I’ve seen a virtual call for topics, sometimes they get discussed and resolved before the meeting even begins
+kurt: if anyone wants to try it - use #openbmc-meeting
+james: is that in docs?
+kurt: I will fix that
+
+jason: the sel-daemon has an interface for manually logging sel events
+jason: automatically monitor for events (threshold sensor events)
+jason: proposed to move to meta-phosphor and enable by default
+jason: which default for automatic monitoring?
+
+vernon: like the idea of minimal default config
+vernon: good docs explaining what you can turn on
+ben: can we have minimal and full?
+brad: I like this idea
+
+joseph: I pitched my two new wikis on IRC
+joseph: collect terminology, disambiguate acronyms
+joseph: trying to find a way to tie designs together
+susan: I noted this idea on the agenda for wednesday.
+brad: this is design with a lower-case d I think
+gunnar: I think a wiki makes sense for things that don’t need review
+gunnar: for things like acronyms, etc, don’t these need a code review?
+joseph: ok so a review then.
+susan: design team working on a style guide
+kurt: each workgroup can have its own glossary
+kurt: don’t want everyone defining their own version of what someone means
+```
 
 ### 10/29/18
 Old Business
@@ -1614,4 +1721,4 @@ No one available to provide an update on user management.
 * ReST API Schema document
 
 ## iCal:
-[Calendar iCal .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics) 
+[Calendar iCal .ics file](https://github.com/openbmc/docs/blob/master/meetings/meetings.ics)
