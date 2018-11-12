@@ -25,6 +25,103 @@ New Business
 - Infrastructure [workgroup](https://lists.ozlabs.org/pipermail/openbmc/2018-October/013867.html) - Andrew
 - Meeting next week - Brad
 
+Minutes
+```
+brad: skipping to the front with meeting next week topic
+brad: any feedback?
+andrew: probably good to cancel
+brad: going to cancel next week
+
+brad: tsc report
+brad: was able to get started on a process proposal
+brad: target presenting to TSC 11/20 (if there is a meeting)
+brad: also posted minutes, agenda from the last meeting
+brad: will leave on the agenda until the process has been presented on this call
+
+brad: susan, design team update?
+brad: susan is on mute
+joseph: good discussion
+joseph: good process to review the designs
+joseph: adding something to release planning spreadsheet, to find issues the design team is working on
+brad: anyone not from IBM that can agree it was a good process?
+gunnar: richard was there
+richard: need confirmation from Ed on envision
+richard: we should allow others without envision to submit patches
+richard: but discussions are going in a good direction
+joseph: posted a link to Kurts release planning in the webex chat, line 14 is gui stuff
+brad: can I take off the agenda?
+gunnar: yeah
+joseph: yeah, we can revisit if need be
+brad: ok, will remove from agenda
+
+brad/gunnar/ed: redfish login
+brad: can we continue to defer this for a bit?
+ed: some of the webui patches moving to redfish are going to back up.
+ed: making it a configuration option, supporting both for some amount of time could work
+brad: can we do that gunnar?
+gunnar: it is some work, and is it worth it?
+gunnar: how far out are we?
+matt: not this year
+brad: what is the work exactly?
+ed: there is a config file?  not much work?
+gunnar: a little bit of work to put it in the layer
+brad: remove from agenda?
+ed: yeah, sounds good
+
+kurt/emily: code of conduct
+kurt: making progress, getting reviews.
+kurt: everyone should go review.
+brad: will leave on agenda until merged
+
+jason: ipmi-sel
+brad: has your pull request been merged?
+jason: it has gotten some +1s…so could be ready?
+tom: now we have mapping within error log entries to ipmi
+tom: how to get back to feature parity?
+brad: tom & deepak need to have at least one real-time conversation with Jason this week.
+brad: tom & deepak to understand Jason’s design, identify our concerns with it, and work with Jason to identify something that works for everyone.
+brad: will check back next week
+
+brad: call for topics
+susan: question about style guide
+gunnar: 30 second update on the tag
+
+andrew: infrastructure workgroup
+andrew: ad-hoc thus far
+andrew: more companies would be good - just ibm and facebook thus far
+andrew: initial goal is to document what we have
+andrew: should I do a poll?
+brad: I did.  What happens is the time doesn’t end up working for a lot of people.
+andrew: this is your chance to make a change in the infrastructure
+
+susan: considering making style guide open
+susan: considering a new repo
+susan: wanted to get more feedback
+ed: what is the impetus behind the change?
+ed: we have a process.
+susan: the style guide for the gui is a flat mock-up
+susan: you can’t interact with it, can’t copy code snippets
+susan: any change would have to go to the IBM design team
+ed: why would we not just check it in with the existing documentation?
+ed: why are we creating another documentation repo?
+susan: if we had a style guide repo it would be easy to find?
+gunnar: agreed, my preference is it would go in the docs repo or webui repo.
+susan: can we still do git pages like that?
+gunnar: yep
+brad: what are git pages?
+ed: is it like makedocs?
+gunnar: yep
+gunnar: what is the format of the style guide?  scratch pages?
+susan: right now they are sketch pages.
+susan: delay to next week?  could show examples?
+ed: could we get something written up on the mailing list?  link to ideas, tool we are going to use?
+susan: sure, can do.
+ed: swapping things out - please explain why?
+ed: two things going on?  make a style guide.  move docs to git pages.
+joseph: gunnar - is this just a bunch of static webpages?  or is it more complicated
+gunnar: derrick talked about this in the design workgroup.  scratch format not supported by github
+```
+
 ### 11/5/18
 Old Business
 - brad: tsc report
