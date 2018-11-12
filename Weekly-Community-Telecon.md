@@ -22,6 +22,7 @@ Old Business
 - jason: ipmi-sel proposal
 
 New Business
+- Infrastructure workgroup - Andrew
 
 ### 11/5/18
 Old Business
