@@ -15,6 +15,21 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
+### 12/06/18
+**OLD BUSINESS** 
+- Style Guide
+
+**NEW BUSINESS**
+- Provide feedback on UI panels
+     - Date and Time _(draft 1)_
+     - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_
+     - SNMP Configuration _(draft 1)_
+     - Network _(draft 2)_
+
+### 11/22/18
+**ON BREAK FOR US HOLIDAY)** 
+
+
 ### 11/07/18
 **Process for gathering community feedback on GUI panel designs** 
 
