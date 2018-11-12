@@ -13,6 +13,9 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 11/19/18
+No meeting this week due to Thanksgiving holiday.
+
 ### 11/12/18
 Old Business
 - brad: tsc report
