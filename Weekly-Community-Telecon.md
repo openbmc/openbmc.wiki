@@ -23,6 +23,7 @@ Old Business
 
 New Business
 - Infrastructure [workgroup](https://lists.ozlabs.org/pipermail/openbmc/2018-October/013867.html) - Andrew
+- Meeting next week - Brad
 
 ### 11/5/18
 Old Business
