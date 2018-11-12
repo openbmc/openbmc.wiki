@@ -22,7 +22,7 @@ Old Business
 - jason: ipmi-sel proposal
 
 New Business
-- Infrastructure workgroup - Andrew
+- Infrastructure [workgroup](https://lists.ozlabs.org/pipermail/openbmc/2018-October/013867.html) - Andrew
 
 ### 11/5/18
 Old Business
