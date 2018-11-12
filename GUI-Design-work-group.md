@@ -17,7 +17,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 12/06/18
 **OLD BUSINESS** 
-- Style Guide
+- Style Guide = The benefit is creating a site is the ease of finding and consuming the information. Here is an example of what we would like to do, https://bradfrost.github.io/style-guide-guide/.
 
 **NEW BUSINESS**
 - Provide feedback on UI panels
