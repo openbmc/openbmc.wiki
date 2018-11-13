@@ -25,10 +25,14 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 **NEW BUSINESS**
 - Provide feedback on UI panels
-     - Date and Time _(draft 1)_
-     - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_
+     - Date and Time _(draft 1)_ 
+       https://ibm.invisionapp.com/share/2JNYGJ15CQU#/318920543_Manual_Default_Same
      - SNMP Configuration _(draft 1)_
+       https://ibm.invisionapp.com/share/2JNYGJ15CQU#/318920559_SNMP_Default
+     - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
+       https://ibm.invisionapp.com/share/2JNYGJ15CQU#/318920637_LDAP_Disabled
      - Network _(draft 2)_
+       https://ibm.invisionapp.com/share/2JNYGJ15CQU#/318920546_Network_Assign_New_Static_IP
 
 ### 11/22/18
 **ON BREAK FOR US HOLIDAY)** 
