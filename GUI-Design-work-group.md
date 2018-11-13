@@ -18,7 +18,9 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/06/18
 **OLD BUSINESS** 
 - Style Guide 
-     - The benefit is creating a site is the ease of finding and consuming the information. Here is an example of what we would like to do, https://bradfrost.github.io/style-guide-guide/.
+     - The benefit is creating a site is the ease of finding and consuming the 
+       information. Here is an example of what we would like to do, 
+       https://bradfrost.github.io/style-guide-guide/.
      - Current published version https://ibm.invisionapp.com/share/EBNYECMH3Y2
 
 **NEW BUSINESS**
@@ -39,20 +41,25 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Use GitHub issues in openbmc/phosphor-webui to document draft GUI panel designs
      - Include link to view visual mockups / prototypes
      - Use GitHub issues to gather and track feedback/comments
-     - Use GitHub issues to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
+     - Use GitHub issues to document final design and screen captures after code is 
+       complete, to be kept for 2 or more years for reference
 - Proposal B
-     - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs ready for review
+     - Use "design-docs" subdirectory in openbmc/phosphor-webui to document designs 
+       ready for review
      - Include link to view visual mockups / prototypes
      - Use Gerrit to gather and track feedback/comments
-     - Use Docs repository to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
+     - Use Docs repository to document final design and screen captures after code is 
+       complete, to be kept for 2 or more years for reference
 - Proposal C
      - Use wiki in openbmc/phosphor-webui to document draft GUI panel designs
      - Include link to view visual mockups / prototypes
      - Use wiki to gather and track feedback/comments
-     - Use wiki to document final design and screen captures after code is complete, to be kept for 2 or more years for reference
+     - Use wiki to document final design and screen captures after code is complete, to 
+       be kept for 2 or more years for reference
 
 
-**Process for documenting style guide / design consistency elements, including colors, components, behaviors, terminology, voice, etc.** 
+**Process for documenting style guide / design consistency elements, including colors, 
+components, behaviors, terminology, voice, etc.** 
 - Currently provided in InVision
 - Proposal AA = Use wiki in openbmc/phosphor-webui
 - Proposal BB = Use GitHub pages
@@ -61,12 +68,17 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 Minutes
 ```
 - GUI Panel Design Revie
-     - Attendees agreed on Solution A for sharing GUI panel designs and gathering feedback; and each contributor should be able to use their own tools for sharing visual mockups (it doesn't have to be InVision)
-     - The tag "design_discovery" will be used to denote pre-code GUI panel designs in process (not for bugs or design change requests during code review)
+     - Attendees agreed on Solution A for sharing GUI panel designs and gathering 
+       feedback; and each contributor should be able to use their own tools for sharing 
+       visual mockups (it doesn't have to be InVision)
+     - The tag "design_discovery" will be used to denote pre-code GUI panel designs in 
+       process (not for bugs or design change requests during code review)
      - There isn't a need to denote which contributing company designed the panel
 - Open Style Guide (upstream)
-     - Susan (IBM) will post current static style guide in docs and GitHub issue so all contributors can access it
-     - In the future, the style guide will be created as Github pages in a new repo called openbmc/style_guide; and issues can be opened using ZenHub for changes
+     - Susan (IBM) will post current static style guide in docs and GitHub issue so all 
+       contributors can access it
+     - In the future, the style guide will be created as Github pages in a new repo called 
+       openbmc/style_guide; and issues can be opened using ZenHub for changes
 - Other things to consider
      - Internationalization / Language Translation
      - Responsive design (not latency or performance)
