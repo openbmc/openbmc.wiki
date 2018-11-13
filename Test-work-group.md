@@ -46,6 +46,54 @@ OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.go
 Updated Version: https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
 
 ```
+MoM of 1 Nov 2018 of Openbmc test work group call:
+
+Attendees:
+
+Joseph Reynolds, Andrew Geissler, Michael Walsh,  Patrick Venture, Benjamin
+
+
+Design Template – Kurt Taylor review and it is good and high level and suggested to have use case scenarios included will be good 
+
+
+
+Proposed Key date  review: 
+
+HW Emulater team: (openbmc infrastructure)
+
+-	Benjamin updated that it is getting ready and not sure on whether it is available to outside folks or not
+-	Sivas highlighted Patrick had mentioned that 
+
+
+
+OpenBMC team
+
+Upcoming / current openbmc work 
+
+Highest priority design  / test work from OpenBMC Team:  (February Release)
+
+-	Inband codeupdate feature
+-	LDAP User management
+-	Virtual Media
+-	User Management / Group Management
+-	KVM    ( Part of Feb release )
+-	Security changes
+-	RedFish
+
+
+Discussed on how to overcome REST vs Redfish
+
+-	Redfish / REST will be there together initially and then eventually Redfish will take over. 
+
+-	Need to re-write openbmctool using Redfish
+
+Problem to find the test case owner:
+
+-	Requested team to  pass the message related to  test sign off to their organization team members
+```
+
+
+```
 MoM of OpenBMC Test work group: 4 Oct 2018
 
 
