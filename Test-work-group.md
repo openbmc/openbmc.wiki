@@ -38,6 +38,10 @@ Test results to be published by **31 Jan 2019**
 
 •	4) Higher priority openbmc item design / test plan discussion
 
+•	5) DST time shift? Meeting time change - Is it possible to advance the time by an hour?
+
+
+
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
