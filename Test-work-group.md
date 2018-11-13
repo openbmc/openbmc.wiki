@@ -20,7 +20,7 @@ stress test / loop test. And have shared test results / test cases / test planni
 Agenda: Next Instance
 Next Instance Agenda:
 
-•	**1) Proposed Key Dates Discussion**
+•	**1) Proposed Key Dates Discussion**  - Need to align with Kurt and Brad and development on the readiness.
          
 Target test complete by 15 Jan 2019 before the release date 4 Feb 2019
          
@@ -32,13 +32,12 @@ Test cases to be reviewed by owner and provide feedback - 15 Dec 2018
 Test results to be published by **31 Jan 2019**
 	
 
-•	2) Common repository (Github / other repository) to share all company test results (Google Drive Conformance)
+•	2) Test Sign off - Less interested
 
-• 	3) FFDC improvement for all generic HW
+• 	3) HW test infrastructure availability
 
-•	4) Document on test scenario – Update from bigger forum
+•	4) Higher priority openbmc item design / test plan discussion
 
-•	5) Nuvoton Topic: How to test openbmc when BMC is not connected to the network
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
@@ -53,22 +52,16 @@ Attendees:
 Joseph Reynolds, Andrew Geissler, Michael Walsh,  Patrick Venture, Benjamin
 
 
-Design Template – Kurt Taylor review and it is good and high level and suggested to have use case scenarios included will be good 
+Design Template - Got it from Kurt Taylor 
+ Reviewed and it is good and found it as little high level and 
+suggested to have use case scenarios included will be good. 
 
-
-
-Proposed Key date  review: 
+Proposed Key date  review: Team fine with date. Need to align with Kurt Taylor and Brad.
 
 HW Emulater team: (openbmc infrastructure)
 
 -	Benjamin updated that it is getting ready and not sure on whether it is available to outside folks or not
--	Sivas highlighted Patrick had mentioned that 
-
-
-
-OpenBMC team
-
-Upcoming / current openbmc work 
+-	Sivas highlighted Patrick had mentioned that API will be exposed to outside and using that external folks can test it. 
 
 Highest priority design  / test work from OpenBMC Team:  (February Release)
 
@@ -81,7 +74,7 @@ Highest priority design  / test work from OpenBMC Team:  (February Release)
 -	RedFish
 
 
-Discussed on how to overcome REST vs Redfish
+Discussed on how to overcome REST vs Redfish:
 
 -	Redfish / REST will be there together initially and then eventually Redfish will take over. 
 
