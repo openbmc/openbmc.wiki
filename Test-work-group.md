@@ -69,13 +69,14 @@ HW Emulater team: (openbmc infrastructure)
 
 Highest priority design  / test work from OpenBMC Team:  (February Release)
 
--	Inband codeupdate feature
--	LDAP User management
+-	Inband codeupdate feature  - Design link shared with Joseph and he also reviewed
+-	LDAP User management   - LDAP test Plan to be shared with Joseph for review (AI - Done)
 -	Virtual Media
 -	User Management / Group Management
--	KVM    ( Part of Feb release )
+-	KVM ( Part of Feb release )
 -	Security changes
--	RedFish
+- 	RedFish
+
 
 
 Discussed on how to overcome REST vs Redfish:
