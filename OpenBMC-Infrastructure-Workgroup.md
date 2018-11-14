@@ -2,6 +2,8 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
+First meeting 11/28
+
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
