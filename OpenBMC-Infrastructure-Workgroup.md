@@ -8,18 +8,135 @@ https://ibm.webex.com/meet/andrewg
 
 ## Agenda
 
-- Documenting the existing flow
+- Overview by Andrew on what we have currently
+- Term definition (per repository CI vs. meta-* CI vs. openbmc/openbmc CI)
 - Alternatives to existing flow (ability to use freely provides clouds
 for open source projects, ...)
-- Managing the Jenkins nodes - Bringing new nodes online quickly
-(chef, puppet, ansible?)
-- Managing and optimizing the CI flow (repository CI, meta CI, openbmc CI)
--- Which systems do we build?
 - Process for adding hardware CI (mechanism for individuals to add HW
 CI to gerrit commits)
-- Optimizations to existing scripts (docker building, CI, QEMU)
 - Gerrit, Jenkins, and build node periodic update process
 - Overall maintenance and responsibilities for infrastructure
-- Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
-- Location to host doxygen output
+- Supporting release branches (and potentially downstream branches)
+- Potential Work Items
+  - Documenting the existing flow
+  - Managing the Jenkins nodes - Bringing new nodes online quickly
+(chef, puppet, ansible?)
+  - Managing and optimizing the CI flow (repository CI, meta CI, openbmc CI)
+    - Which systems do we build?
+  - Optimizations to existing scripts (docker building, CI, QEMU)
+    - What could we do to be faster or to get more coverage?
+  - Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
+  - Location to host doxygen output
 - Set priorities on above items
+
+## Current Infrastructure
+**Rackspace:** 1 Compute Node, Running openpower.xyz, used to build openpower images
+```
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                16
+On-line CPU(s) list:   0-15
+Thread(s) per core:    1
+Core(s) per socket:    1
+Socket(s):             16
+NUMA node(s):          1
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 62
+Model name:            Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Stepping:              4
+CPU MHz:               2800.038
+BogoMIPS:              5600.08
+Hypervisor vendor:     Xen
+Virtualization type:   full
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              25600K
+
+MemTotal:       30848656 kB
+```
+
+**Google:** 2 Compute Nodes, Used for bitbake and per-repository CI
+builder1, builder2
+```
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                16
+On-line CPU(s) list:   0-15
+Thread(s) per core:    2
+Core(s) per socket:    8
+Socket(s):             1
+NUMA node(s):          1
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 79
+Model name:            Intel(R) Xeon(R) CPU @ 2.20GHz
+Stepping:              0
+CPU MHz:               2200.000
+BogoMIPS:              4400.00
+Hypervisor vendor:     KVM
+Virtualization type:   full
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              56320K
+NUMA node0 CPU(s):     0-15
+
+MemTotal:       61847228 kB
+```
+
+**ITRenew:** 1 Compute Node, Used for bitbake and per-repository CI
+builder3
+```
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                40
+On-line CPU(s) list:   0-39
+Thread(s) per core:    2
+Core(s) per socket:    10
+Socket(s):             2
+NUMA node(s):          2
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 62
+Model name:            Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+Stepping:              4
+CPU MHz:               1296.531
+CPU max MHz:           3600.0000
+CPU min MHz:           1200.0000
+BogoMIPS:              5601.46
+Virtualization:        VT-x
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              25600K
+NUMA node0 CPU(s):     0-9,20-29
+NUMA node1 CPU(s):     10-19,30-39
+
+MemTotal:       65941832 kB
+```
+
+**IBM:** 2 Compute Nodes, Used for bitbake, per-repository CI, and hosts gerrit.openbmc-project.xyz
+builder4, ci1
+```
+Architecture:          ppc64le
+Byte Order:            Little Endian
+CPU(s):                80
+On-line CPU(s) list:   0-79
+Thread(s) per core:    8
+Core(s) per socket:    10
+Socket(s):             1
+NUMA node(s):          1
+Model:                 TN71-BP012
+L1d cache:             64K
+L1i cache:             32K
+L2 cache:              512K
+L3 cache:              8192K
+NUMA node0 CPU(s):     0-79
+
+MemTotal:       267683904 kB
+```
