@@ -1,3 +1,9 @@
+## Access Information
+
+We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
+
+https://ibm.webex.com/meet/andrewg 
+
 ## Agenda
 
 - Documenting the existing flow
