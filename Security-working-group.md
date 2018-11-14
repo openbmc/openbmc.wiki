@@ -40,16 +40,14 @@ The group is interested in the following initiatives.
 
 ### Current development work with security impact
 Reviews under https://gerrit.openbmc-project.xyz/:
-- 11511 - security response process/team
-- 11665 - security response team guidelines
-- 11919 - ipmi password implementation
-   - 11918 - user management first layer
-- 13364 - certificate management verification support
-- 13891 - dropbear SSH remove support for MAC MD5
-- 14444 - inband firmware update (blobs over IPMI)
-- 15163 - BMCWeb Configuration Guide
-- 15621 - Proposed answers to the DWF CNA Registration form
-- 15765 - BMCWeb Update Content-Security-Policy
+- [11919](https://gerrit.openbmc-project.xyz/11919) - ipmi password implementation
+   - [11918](https://gerrit.openbmc-project.xyz/11918) - user management first layer
+- [13364](https://gerrit.openbmc-project.xyz/13364) - certificate management verification support
+- [13891](https://gerrit.openbmc-project.xyz/13891) - dropbear SSH remove support for MAC MD5
+- [14444](https://gerrit.openbmc-project.xyz/14444) - inband firmware update (blobs over IPMI)
+- [15163](https://gerrit.openbmc-project.xyz/15163) - BMCWeb Configuration Guide
+- [15621](https://gerrit.openbmc-project.xyz/15621) - Proposed answers to the DWF CNA Registration form
+- [15765](https://gerrit.openbmc-project.xyz/15765) - BMCWeb Update Content-Security-Policy
 
 ### Working group Action Items
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
