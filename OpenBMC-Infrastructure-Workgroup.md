@@ -21,6 +21,7 @@ CI to gerrit commits)
   - Documenting the existing flow
   - Managing the Jenkins nodes - Bringing new nodes online quickly
 (chef, puppet, ansible?)
+  - Pruning the downloads, sstate, and docker containers reliably
   - Managing and optimizing the CI flow (repository CI, meta CI, openbmc CI)
     - Which systems do we build?
   - Optimizations to existing scripts (docker building, CI, QEMU)
