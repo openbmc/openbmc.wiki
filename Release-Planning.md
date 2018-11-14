@@ -20,6 +20,7 @@ https://ibm.webex.com/meet/krtaylor
 * Joseph: Interest in security review of network interfaces (per Security Working Group)
 * Design documentation spreadsheet update
 * AndrewG: LTS release plan - how do we enable downstream to follow upstream?
+* AndrewG: Release tooling - Creating branches, managing fixes, CI requirements
 
 ### 10/22/18
 * Release process documentation, please review:
