@@ -12,4 +12,6 @@ CI to gerrit commits)
 - Optimizations to existing scripts (docker building, CI, QEMU)
 - Gerrit, Jenkins, and build node periodic update process
 - Overall maintenance and responsibilities for infrastructure
+- Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
+- Location to host doxygen output
 - Set priorities on above items
