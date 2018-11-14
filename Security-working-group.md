@@ -47,6 +47,9 @@ Reviews under https://gerrit.openbmc-project.xyz/:
 - 13364 - certificate management verification support
 - 13891 - dropbear SSH remove support for MAC MD5
 - 14444 - inband firmware update (blobs over IPMI)
+- 15163 - BMCWeb Configuration Guide
+- 15621 - Proposed answers to the DWF CNA Registration form
+- 15765 - BMCWeb Update Content-Security-Policy
 
 ### Working group Action Items
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
@@ -54,7 +57,7 @@ Reviews under https://gerrit.openbmc-project.xyz/:
 - Action Item: Look into and apply a static code analysis CI. (Under review)
 - Action Item: whitelist extra security in CI (gcc or clang).
 - Action Item: Ed volunteers to seek out whether dropbear supports SHA1 and the size difference of using openssh instead of dropbear.
-- Action item: Joseph to write bmcweb configuration guide as a starting point for a security review.
+- Action item: Joseph to write bmcweb configuration guide (15163) as a starting point for a security review.
 
 ### Follow best practices from upstream projects
 - Generate list of upstream projects (including openBMC projects)
