@@ -12,6 +12,13 @@ https://ibm.webex.com/meet/krtaylor
 * Release planning tool (spreadsheet? github epics/stories/issues? trello?)
 * Master and stable branching - deferred until closer to release
 
+### 12/3/18
+* Release tooling - infrastructure for branches, fixes, CI
+* Release freeze - tabled conversation on what to do post freeze: branch/test or test/branch
+
+### 11/19/18
+* No meeting - Happy Thanksgiving!
+
 ### 11/5/18
 * Release process documentation, please review:
   * https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/13840/
