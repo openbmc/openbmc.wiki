@@ -21,6 +21,7 @@ Old Business
 - susan: style guide proposal
 
 New Business
+- vernon: ipmi default credentials
 
 ### 11/19/18
 No meeting this week due to Thanksgiving holiday.
