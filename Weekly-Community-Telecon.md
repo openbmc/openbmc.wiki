@@ -13,6 +13,17 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 12/3/18
+Old Business
+- brad: tsc report
+- kurt/emily: code of conduct
+- jason/tom: ipmi-sel proposal
+- susan: style guide proposal
+- andrew: [infrastructure workgroup](https://github.com/openbmc/openbmc/wiki/OpenBMC-Infrastructure-Workgroup) update
+- vernon: ipmi default credentials
+
+New Business
+
 ### 11/26/18
 Old Business
 - brad: tsc report
