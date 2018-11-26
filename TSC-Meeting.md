@@ -1,10 +1,64 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
-## 11/6/18
+## 11/16/18
 ### Agenda
 
 ### Minutes
+```
+sai - one topic should be community update
+sai - what’s happening since last year.  what are the changes.
+brad - so update my slides?
+sai - yes, community will want to know
+sai - and to go into details.
+ali - do we want to look back and forward?
+sai - how many talks?
+ali - one talk with status
+ali - we could have a talk about security and challenges?
+sai - do we have enough content?
+nancy - are we submitting as part of hw management
+sai - yes
+nancy - I thought we were doing our own?
+sai - that was part of hackathon / meetup
+james - this will be a different time than talks?
+sai - I asked for two days with 60/70 people
+james - they want talks to happen on hack day
+sai - just update?
+james - want demos in the side-room.
+sai - call for papers / talks can be in the hackathon
+ali - wouldn’t it become like a demo?
+ali - have you had a hackathon at ocp?
+sai - there was a hw one two years ago?
+sai - the purpose is to get people together to work on a feature and hardware
+ali - organically forming
+sai - yes, but still need some guidance and leadership
+sai - someone new - like the discussion andrew had at open power conf
+james - should we solicit ideas for key devs to lead talks
+james - how to design a bmc for security
+james - will there be a whiteboard?
+sai - brad should present the community update talk
+sai - what if we don’t get a room at ocp?
+sai - 80/90 % sure we’d get the room
+nancy - when will we know?
+sai - should know by end of december
+sai - there are more tracks, more people expected
+ail - should we meet with Bill Carter
+nancy - have you talked to other groups about sharing a room?
+sai - within facebook, yes
+sai - they are amenable
+nancy - so no submissions for hm track?
+sai - right.  but go ahead and see what people have if they want to talk?
+sai - if something is really interesting, we can have a look.
+ali - we should be prepared for security questions
+brad - when do we meet next?
+sai - lets move next tuesday to the tuesday following thanksgiving
+
+brads notes:
+high level ocp summit 2019 plan:
+brad to give the ’community status update’ in the hw management track
+devs should respond to Sai’s note on the list if they want to submit a talk about openbmc (to be tsc reviewed) _or_ talk at the hackathon
+people can feel free to submit talks to the hw management track (or any other) if they are sufficiently agnostic to fw implementation.
+```
 
 ## 11/6/18
 ### Agenda
