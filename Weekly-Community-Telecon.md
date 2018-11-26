@@ -35,6 +35,72 @@ Old Business
 New Business
 - vernon: ipmi default credentials
 
+Minutes
+```
+brad: tsc report
+brad: tsc did not meet 11/20
+brad: tsc will meet 11/27, but won’t be ready
+brad: new target will be end of January
+brad: will keep posting minutes at a minimum
+andrew: did you get a submission in for OCP?
+brad: tsc consensus was that brad will do a single OpenBMC talk
+brad: brad to submit this talk this week
+
+kurt/emily: code of conduct
+brad: merged!  thanks!
+brad: thanks emily!
+kurt: yep, merged
+kurt: I volunteered to make sure it is properly approved per the OpenBMC charter
+kurt: the charter says the TSC will adopt a new code of conduct.
+kurt: we can assume the review and approval was satisfied by the gerrit review
+kurt: not a bad idea to have the tsc confirm that
+brad: I will add that to the tsc meeting agenda
+brad: will leave on agenda until sign off from TSC and TLF
+
+jason: ipmi-sel proposal
+brad: are we making any progress?
+jason: I think we’re stuck
+jason: we’ve diverged on ipmi sensor infrastructure
+… long technical discussion between Tom and Jason here …
+brad: jason - the expectation would be that you propose an abstraction point
+brad: implement your side of it
+brad: and we will implement the OpenPOWER side of it
+jason: sel - we seem agreed - just need to fix sensor mapping
+jason: have some ideas on sensor mapping
+brad: how will you submit that idea?
+jason: code review and will reply to Toms thread.
+brad: are we still stuck?
+jason: no, I think I have a path forward now
+
+susan: style guide proposal
+susan: not much to add - just a refresher
+susan: effort to get consistency between Designers
+susan: eds initial reaction was that we should not do this
+susan: ed might be interested in GitHub pages, but don’t want documentation in different places
+susan: these seem like different types of documentation
+joseph: when coming into OpenBMC, you try to figure out where the docs are
+gunnar: is there is enough in the style guide that it warrants its own repo?
+susan: yes.  it will grow
+brad: what are we doing different here?
+iffy: GitHub pages - looks like a website
+brad: I think we need ed to make progress
+susan: I will reach out on IRC
+brad: I will reply with an idea about generating our current docs in a GitHub pages site.
+
+andrew: infrastructure workgroup kickoff wednesday
+
+vernon: default ipmi credentials
+brad: can automated CI be done without them?
+richard: yes - can use an unauthenticated channel like -I dbus to set the password
+brad: can someone help Vernon get the automated test updated?
+andrew: I will show Vernon what script needs to be updated.
+brad: will touch on this next week, make sure things are progressing.
+
+brad: call for topics
+brad: didn’t get to call for topics this week.
+brad: please feel free to add to the agenda in the wiki.
+```
+
 ### 11/19/18
 No meeting this week due to Thanksgiving holiday.
 
