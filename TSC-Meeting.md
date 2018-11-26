@@ -1,6 +1,11 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 11/27/18
+### Agenda
+
+Explicit TSC ratification of code of conduct (Brad) - https://gerrit.openbmc-project.xyz/13920
+
 ## 11/16/18
 ### Agenda
 
