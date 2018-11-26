@@ -19,6 +19,7 @@ Old Business
 - kurt/emily: code of conduct
 - jason: ipmi-sel proposal
 - susan: style guide proposal
+- andrew: [infrastructure workgroup](https://github.com/openbmc/openbmc/wiki/OpenBMC-Infrastructure-Workgroup) kickoff this wednesday
 
 New Business
 - vernon: ipmi default credentials
