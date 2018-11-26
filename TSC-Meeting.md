@@ -6,10 +6,13 @@ be posted here.
 
 1. Explicit TSC ratification of code of conduct (Brad) - https://gerrit.openbmc-project.xyz/13920
 2. OCP Event Planning (Sai)
+
    a) Presentation(s) in Workgroup Slots
+
    b) Firmware Hack streams
 3. Process of sharing Schematics (Sai)
 4. Community Health (Sai)
+
    a) Any issues needing for TSC intervention? 
 
 ## 11/16/18
