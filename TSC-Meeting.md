@@ -15,6 +15,54 @@ be posted here.
 
    a) Any issues needing for TSC intervention? 
 
+### Minutes
+```
+att: brad, sai, nancy, james, ali
+
+brad - ratification of code of conduct
+brad - https://gerrit.openbmc-project.xyz/13920
+
+brad - unless hear back from TSC members by end of day consider it ratified.
+sai/james/nancy/ali - ok.
+
+nancy - reserving spaces at Google.
+nancy - if google does the next hackathon, or the one after, need to book now.
+
+sai - brad have you submitted the abstract?
+brad - no, will do by friday
+sai - need to define hacking session streams
+sai - then we can identify people to lead those streams
+james - will check with my team members to see if anyone wants to lead
+
+sai - regarding presention
+sai - are you still planning on security presentation?
+james - need to talk to management first.
+james - is it relevant to OCP security?
+ali - james - you talking under hw management?
+james - yes.
+james - its the security aspect of hw management.
+james - good practices.  things to do/not to do.
+
+sai - for hack stream - take it back to the teams
+sai - find out what streams we want to form.
+
+sai - process of sharing schematics
+sai - there was a question on the mailing list
+nancy - not sure why Oscar was asking about this.
+nancy - he is on a different team
+nancy - just told him preferences were upstream
+nancy - its just some motherboard that you can buy
+brad - host it somewhere else, post a link
+brad - if it is hosted on GitHub.com/openbmc, it becomes a project problem.
+
+nancy - we were thinking about hosting the next hackathon at google?
+
+sai - brad, how is tsc process going?
+brad - hope to have something for next weeks call.
+brad - we can ratify at the 12/18 call and present to the community in early january.
+
+```
+
 ## 11/16/18
 ### Agenda
 
