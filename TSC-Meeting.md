@@ -1,6 +1,11 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 12/4/18
+### Agenda
+
+1. TSC interaction guidelines (Brad)
+
 ## 11/27/18
 ### Agenda
 
