@@ -8,9 +8,10 @@ https://ibm.webex.com/meet/andrewg
 
 ## Agenda
 
+- Term definition (per repository CI vs. meta-* CI vs. openbmc/openbmc CI)
 - Overview by Andrew on what we have currently
 - Review current [infrastructure](#current-infrastructure)
-- Term definition (per repository CI vs. meta-* CI vs. openbmc/openbmc CI)
+- Review current [infrastructure scripts](#infrastructure-scripts)
 - Alternatives to existing flow (ability to use freely provides clouds
 for open source projects, ...)
 - Process for adding hardware CI (mechanism for individuals to add HW
@@ -29,6 +30,7 @@ CI to gerrit commits)
     - What could we do to be faster or to get more coverage?
   - Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
   - Location to host doxygen output
+  - Move to new [jenkins.openbmc.org](https://jenkins.openbmc.org/)?
 - Set priorities on above items
 
 ## Current Infrastructure
@@ -142,3 +144,25 @@ NUMA node0 CPU(s):     0-79
 
 MemTotal:       267683904 kB
 ```
+
+### Infrastructure Scripts
+
+#### [Build](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-setup.sh)
+
+Build the required docker image and then build the requested bitbake image. There is some discussion about breaking this into 2 separate scripts, 1 to build the docker container and one to build the image using the docker container. This enables easier unit test of changes to the docker building script.
+
+#### [QEMU CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-qemu-robot-test.sh)
+
+This script calls [build-qemu-robot-docker.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-qemu-robot-docker.sh) to build the required docker container.
+
+run-qemu-robot-test.sh then calls [boot-qemu-test.exp](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/boot-qemu-test.exp) which will start up a QEMU session with the input bitbake image and wait for it to get to the login prompt.
+
+run-qemu-robot-test.sh waits for the QEMU docker container to indicate it has reached the login prompt and then calls [run-robot.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/run-robot.sh) which runs the QEMU CI robot tests against the QEMU docker container.
+
+#### [Unit Test CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-unit-test-docker.sh)
+
+This script calls [build-unit-test-docker.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-unit-test-docker.sh) to build the required docker container.
+
+run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/dbus-unit-test.py). This script launches a dbus session, which is required for some unit tests.
+
+dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
