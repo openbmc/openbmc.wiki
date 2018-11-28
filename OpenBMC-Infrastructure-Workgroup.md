@@ -28,6 +28,7 @@ CI to gerrit commits)
     - Which systems do we build?
   - Optimizations to existing scripts (docker building, CI, QEMU)
     - What could we do to be faster or to get more coverage?
+    - What type of work could we do to profile our existing flows?
   - Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
   - Location to host doxygen output
   - Move to new [jenkins.openbmc.org](https://jenkins.openbmc.org/)?
