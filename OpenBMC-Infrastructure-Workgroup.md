@@ -9,6 +9,7 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Overview by Andrew on what we have currently
+- Review current [infrastructure](#current-infrastructure)
 - Term definition (per repository CI vs. meta-* CI vs. openbmc/openbmc CI)
 - Alternatives to existing flow (ability to use freely provides clouds
 for open source projects, ...)
