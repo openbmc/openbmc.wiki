@@ -49,7 +49,7 @@ OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.go
 Updated Version: https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
 
 MoM of 29 Nov 2018 of OpenBMC test work group available at [MoM Nov 29 Test group meeting](https://docs.google.com/document/d/1I6GrpAYhjNvaNr5jz9kw0mJ86A4z0RnvR8R6TCJKvrY/edit?usp=sharing)
-https://docs.google.com/document/d/1I6GrpAYhjNvaNr5jz9kw0mJ86A4z0RnvR8R6TCJKvrY/edit?usp=sharing
+
 ```
 MoM of 1 Nov 2018 of Openbmc test work group call:
 
