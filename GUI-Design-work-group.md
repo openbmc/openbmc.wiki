@@ -18,15 +18,19 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/06/18
 **OLD BUSINESS** 
 - Style Guide 
-     - The benefit is creating a site is the ease of finding and consuming the 
-       information. Here is an example of what we would like to do, 
-       https://bradfrost.github.io/style-guide-guide/.
      - Currently published version https://ibm.invisionapp.com/share/EBNYECMH3Y2
+     - The future published version will be a website with navigation to each topic; 
+       to be hosted from either docs or phosfor-webui repos 
+       (first rough draft ____ADD LINK HERE_____)
+     - Who maintains the website?
+     - If someone changes and existing style or behavior, how does that change get 
+       implemented throughout the GUI?
 
 **NEW BUSINESS**
 - Provide feedback on UI feedback process
-     - made InVision mockups interactive
-     - provide feedback in GitHub for historical reference
+     - Are the interactive changes made to InVision mockups what was requested? Good?
+     - Please provide feedback in GitHub for historical reference, as changes get 
+       made to the mockups, comments could get lost
 - Provide feedback on UI panels
      - Date and Time _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
