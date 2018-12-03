@@ -24,7 +24,7 @@ Old Business
 
 New Business
 - Gunnar: OCP (03/14/19) update? Track?
-- Sivas:  Test sign up for February community release. - Reminder
+- Sivas:  [Test sign up for February community release.](https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing). - Reminder
 
 ### 11/26/18
 Old Business
