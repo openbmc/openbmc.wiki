@@ -18,7 +18,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/06/18
 **OLD BUSINESS** 
 - Style Guide 
-     - Currently published version https://ibm.invisionapp.com/share/EBNYECMH3Y2
+     - Currently published style guide https://ibm.invisionapp.com/share/EBNYECMH3Y2
      - The future published version will be a website with navigation to each topic; 
        to be hosted from either docs or phosfor-webui repos 
        (first rough draft ____ADD LINK HERE_____)
