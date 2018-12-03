@@ -21,9 +21,12 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - The benefit is creating a site is the ease of finding and consuming the 
        information. Here is an example of what we would like to do, 
        https://bradfrost.github.io/style-guide-guide/.
-     - Current published version https://ibm.invisionapp.com/share/EBNYECMH3Y2
+     - Currently published version https://ibm.invisionapp.com/share/EBNYECMH3Y2
 
 **NEW BUSINESS**
+- Provide feedback on UI feedback process
+     - made InVision mockups interactive
+     - provide feedback in GitHub for historical reference
 - Provide feedback on UI panels
      - Date and Time _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
@@ -31,8 +34,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
      - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
-     - Network _(draft 2)_
-       https://ibm.invisionapp.com/share/2JNYGJ15CQU#/318920546_Network_Assign_New_Static_IP
 
 ### 11/22/18
 **ON BREAK FOR US HOLIDAY)** 
