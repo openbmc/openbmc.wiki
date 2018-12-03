@@ -23,7 +23,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
        to be hosted from either docs or phosfor-webui repos 
        (first rough draft ____ADD LINK HERE_____)
      - Who maintains the website?
-     - If someone changes and existing style or behavior, how does that change get 
+     - If someone changes an existing style or behavior, how does that change get 
        implemented throughout the GUI?
 
 **NEW BUSINESS**
@@ -31,11 +31,24 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Are the interactive changes made to InVision mockups what was requested? Good?
      - Please provide feedback in GitHub for historical reference, as changes get 
        made to the mockups, comments could get lost
+     - Design team will start to document what function exists today vs what needs to be coded 
+       to meet the needs of our customers/design 
 - Provide feedback on UI panels
      - Date and Time _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
+         - How is the Data Last Refreshed content provided?
+         - Change panel title to "Set date and time manually or configure network time synchronization" 
+           to be more accurate (and therefore the NTP Server radio button label needs to be 
+           changed to "Network Time Synchronization ( NTP )"
+         - What will happen when "Different for BMC and Server" radio button is selected?. 
+           We have the concept of TimeOwners and are settable via settings mechanism. How is 
+           this tied to that?
+         - BMC is always UTC and does not take timezone into consideration. That being said, 
+           does this call for any interpretations?
      - SNMP Configuration _(draft 1)_
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
+       The format/syntax of the "Manager Host Name or IP Address" field will be validated 
+       while typing. The connection will be tested when the Test button is clicked (new code).
      - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
 
