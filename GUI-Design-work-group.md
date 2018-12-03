@@ -40,14 +40,23 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
          - What will happen when "Different for BMC and Server" radio button is selected?. 
            We have the concept of TimeOwners and are settable via settings mechanism. How is 
            this tied to that?
+         - Just curious, for the "Test" button: how is the connectivity test performed?
          - BMC is always UTC and does not take timezone into consideration. That being said, 
            does this call for any interpretations?
+         - The Time Zone field ("displays the default browser timezone by default, and is 
+           not editable") is mislabeled and is misleading. It should be labeled similar to: 
+           "your browser's time zone" and should not be on the same line as the BMC or 
+           Server's date+time. Can the web page show the BMC's default time zone 
+           (date +%z or date +%Z)?
      - SNMP Configuration _(draft 1)_
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
        The format/syntax of the "Manager Host Name or IP Address" field will be validated 
        while typing. The connection will be tested when the Test button is clicked (new code).
      - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
+         - How about displaying LDAP User uid and group id. Because system admin should 
+           know the local user uid and its group id as well. Otherwise, it will clash, 
+           right. Basically, want to see the LDAP user details info.
 
 ### 11/22/18
 **ON BREAK FOR US HOLIDAY)** 
