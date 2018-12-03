@@ -26,6 +26,95 @@ New Business
 - Gunnar: OCP (03/14/19) update? Track?
 - Sivas:  [Test sign up for February community release.](https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing). - Reminder
 
+Minutes
+```
+brad: tsc report
+brad: tsc met, ratified code of conduct
+brad: next meeting is 12/11
+brad: still targeting january for community roll-out of tsc interation process
+
+kurt/emily: code of conduct
+brad: signed off by TSC.
+brad: kurt, how is it going with TLF?
+kurt: sent to TLF.  Have not heard back yet.  Asking about CCLA tooling.
+brad: about ccla tooling - I have a note.  will forward.
+kurt: lets leave on agenda until next week.
+
+jason/tom: ipmi-sel proposal
+tom: jason responded to email
+tom: he is coming up with a proposal for fixed sensor numbers
+tom: we are heading in the right direction
+vernon: we are headed in the right direction.  but it is moving slowly.
+vernon: considering pushing to the intel repo.  until the rest of the project can catch up.
+brad: how does that work exactly?
+vernon: can install our handler first.
+
+susan: style guide proposal
+brad: any resolution here?
+susan: two directions being discussed
+susan: hosting through docs and phosphor-webui
+susan: not so much of a split where it would be split
+susan: we can talk this week wednesday or next week.
+susan: anyone that wants to participate can come wednesday
+susan: the envision flows are now interactive
+joseph: its like a design preview?
+susan: the style guide itself?
+susan: these are flat jpegs.
+susan: what we are showing wednesday is the website from a navigation standpoint.
+joseph: posted 4 gui based reviews for ldap and time server
+joseph: are those based on function we have or are going to have?
+susan: it depends.
+joseph: as a review it would help to know what function is present and what is blue-sky thinking.
+susan: would like some feedback on the envision stuff.
+
+andrew: infrastructure workgroup kickoff wednesday
+brad: how’d it go?
+andrew: it went well.  had some action items.
+andrew: get a facebook system added to CI.
+andrew: can remove from agenda.
+
+vernon: default ipmi credentials
+richard: I sent an interim patch to live for a few days
+richard: once CI infra is done,  patch can be removed
+vernon: waiting for comments from the ipmi maintainers
+vernon: who is doing the CI change.
+richard: I sent a patch.
+vernon: can remove from agenda
+
+gunnar: ocp update?  Track?
+gunnar: saw TSC meeting minutes.
+brad: have a look at sais note and respond if you are interested in OpenBMC @ OCP summit.
+
+sivas: test sign up for community release
+sivas: just a reminder.
+brad: just a reminder - please join the workgroup meeting today
+maury: have two rest server implementations
+maury: in general we want to move to bmcweb strategically
+maury: impression the community wants to do that too
+maury: to do that, we have to update a number of functions that we already delivered
+maury: there are issues on that front
+maury: the question comes up  - do we merge the previous functions with the old ?
+maury: or keep going towards the longer term goal
+maury: may not be able to make the community release
+maury: that is the general discussion we’d like to have.
+kurt: actually we could discuss now.  this is a technical meeting.
+… long conversation about ldap and certificates implementation
+… the plan condensed on not including ldap / cert support in the 2.6 release
+maury: will review this plan at the release planning workgroup
+joseph: should send a note to the list to solicit problems?
+brad: who will send out the email?
+maury: we’ll find someone.
+maury: will also discuss at release planning workgroup.
+kurt: if you know of content that isn’t going to make it, let everyone know.
+joseph: need to know which work items are being done so we can run test against them.
+
+brad: holiday meeting schedule
+brad: thinking about canceling the 24th and 31st.  sound right?
+… many affirmatives
+brad: ok, will cancel 24th and 31st
+brad: have a good week
+```
+
 ### 11/26/18
 Old Business
 - brad: tsc report
