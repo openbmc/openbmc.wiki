@@ -23,6 +23,7 @@ Old Business
 - vernon: ipmi default credentials
 
 New Business
+- Gunnar: OCP (03/14/19) update? Track?
 
 ### 11/26/18
 Old Business
