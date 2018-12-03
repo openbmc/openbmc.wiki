@@ -37,9 +37,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Date and Time _(draft 1)_ 
        https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
          - How is the Data Last Refreshed content provided?
-         - Change panel title to "Set date and time manually or configure network time synchronization" 
-           to be more accurate (and therefore the NTP Server radio button label needs to be 
-           changed to "Network Time Synchronization ( NTP )"
          - What will happen when "Different for BMC and Server" radio button is selected?. 
            We have the concept of TimeOwners and are settable via settings mechanism. How is 
            this tied to that?
