@@ -13,9 +13,10 @@ https://ibm.webex.com/meet/krtaylor
 * Master and stable branching - deferred until closer to release
 
 ### 12/3/18
-* Release tooling - infrastructure for branches, fixes, CI
 * Release freeze - tabled conversation on what to do post freeze: branch/test or test/branch
-* (Joseph for Sivas): The testing workgroup is using the release content spreadsheet to help ensure new features have function tests.  We would like to use it to find completed designs and dates when code is available.  However, some features have no WG lead listed, and we don't know what the designs are or what the test plans are.  Are these features still in the release, or can we get the required information?  What is the community practice here?
+* Release tooling - infrastructure for branches, fixes, CI
+* Release plan status update:(Joseph for Sivas): The testing workgroup is using the release content spreadsheet to help ensure new features have function tests.  We would like to use it to find completed designs and dates when code is available.  However, some features have no WG lead listed, and we don't know what the designs are or what the test plans are.  Are these features still in the release, or can we get the required information?  What is the community practice here?
+* Dec 31st meeting?
 
 ### 11/19/18
 * No meeting - Happy Thanksgiving!
