@@ -6,6 +6,7 @@ be posted here.
 
 1. TSC interaction guidelines (Brad)
 2. New CCLA signers: Aspeed & ARM (Brad)
+3. 2019 OCP summit clarity - https://lists.ozlabs.org/pipermail/openbmc/2018-November/013947.html (Brad)
 
 ## 11/27/18
 ### Agenda
