@@ -5,6 +5,7 @@ be posted here.
 ### Agenda
 
 1. TSC interaction guidelines (Brad)
+2. New CCLA signers: Aspeed & ARM (Brad)
 
 ## 11/27/18
 ### Agenda
