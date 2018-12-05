@@ -56,20 +56,20 @@ Minutes
 - Style Guide Change Process
      1. communicate style guide changes with the community via IRC and workgroup, 
         and get agreement
-     2. then create separate style guide change and web UI change issues
+     2. then create style guide issue (in phosphor-webui) and coupled web UI issue/s
      3. then code, review and accept changes using the normal process
 - Style Guide Addition Process
-     1. communicate new style guide pattern or behavior with the community 
-        via IRC and workgroup, and get agreement
-     2. then create style guide issues (web UI issue will be part of the panel 
-        design that instigated the pattern)
+     1. communicate new style guide pattern or behavior with the community via IRC
+        and workgroup, and get agreement
+     2. then create style guide issues in phosphor-webui (the web UI issue/s will   
+        likely be part of the panel design that instigated the pattern)
      3. then code, review and accept changes using the normal process
 - Style Guide Repo location: NEED TO MAKE A DECISION
-     - **Docs** repo would keep all documentation in one place, however ...
-     - **phosphor-webui** repo would cause issues style guide website and web 
+     * **Docs** repo would keep all documentation in one place, however ...
+     * **phosphor-webui** repo would cause issues style guide website and web 
        UI issues to be closely coupled, so that changes would have to be made to 
        both right away
-     - new **style-guide** repo would decouple the style guide website and web 
+     * new **style-guide** repo would decouple the style guide website and web 
        UI issues so that future patterns/behaviors can be documented without having 
        to update the web UI right away
 - Maintainers
