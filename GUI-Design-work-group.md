@@ -17,21 +17,23 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 1/9/19
 **OLD BUSINESS** 
-- Style Guide 
+- Review Style Guide process and agree on maintainers and repo (refer to minutes 
+  from 12-5-2018)
 
 **NEW BUSINESS**
-- Provide feedback on UI feedback process
-     - Are the interactive changes made to InVision mockups what was requested? Good?
-     - Please provide feedback in GitHub (comments in InVision can get lost when changes are made)
-     - The design team will start to note new vs existing function as an FYI- Provide feedback on UI panels
+- GUI design feedback
+     - Are the interactive behavior of InVision mockups good?
+     - Please provide feedback in GitHub (comments in InVision can get lost when 
+       changes are made)
+     - The design team will start to note new vs existing function as an FYI 
 - GUI header
-     - How is the Data Last Refreshed content provided?
+     - Q How is the Data Last Refreshed content provided?
 - Date and Time _(draft 1)_ 
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
-     - Do we need to allow "Different for BMC and Server" 
+     - Q  Do we need to allow "Different for BMC and Server" 
 - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
-     - How about displaying LDAP User uid and group id. Because system admin should 
+     - Q How about displaying LDAP User uid and group id. Because system admin should 
        know the local user uid and its group id as well. Otherwise, it will clash, 
        right. Basically, want to see the LDAP user details info.
 - SNMP Configuration _(draft 1)_
@@ -46,13 +48,13 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Currently published style guide https://ibm.invisionapp.com/share/EBNYECMH3Y2
      - The future published version will be a website with navigation to each topic; 
        to be hosted from either docs or phosfor-webui repos 
-       (first rough draft ____ADD LINK HERE_____)
      - Who maintains the website?
      - If someone changes an existing style or behavior, how does that change get 
        implemented throughout the GUI?
 
 Minutes
 ```
+- Derick (IBM) showed us a mockup of the proposed style guide website in a sample Github repo
 - Style Guide Change Process
      1. communicate style guide changes with the community via IRC and workgroup, 
         and get agreement
