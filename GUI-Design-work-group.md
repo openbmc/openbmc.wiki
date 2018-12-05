@@ -15,6 +15,30 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
+### 1/9/19
+**OLD BUSINESS** 
+- Style Guide 
+**NEW BUSINESS**
+- Provide feedback on UI feedback process
+     - Are the interactive changes made to InVision mockups what was requested? Good?
+     - Please provide feedback in GitHub (comments in InVision can get lost when changes are made)
+     - The design team will start to note new vs existing function as an FYI- Provide feedback on UI panels
+- GUI header
+     - How is the Data Last Refreshed content provided?
+- Date and Time _(draft 1)_ 
+  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
+     - Do we need to allow "Different for BMC and Server" 
+- LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
+  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
+     - How about displaying LDAP User uid and group id. Because system admin should 
+       know the local user uid and its group id as well. Otherwise, it will clash, 
+       right. Basically, want to see the LDAP user details info.
+- SNMP Configuration _(draft 1)_
+  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
+
+### 12/19/18
+**ON BREAK FOR END OF YEAR HOLIDAY** 
+
 ### 12/06/18
 **OLD BUSINESS** 
 - Style Guide 
@@ -25,41 +49,15 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Who maintains the website?
      - If someone changes an existing style or behavior, how does that change get 
        implemented throughout the GUI?
-
 **NEW BUSINESS**
 - Provide feedback on UI feedback process
      - Are the interactive changes made to InVision mockups what was requested? Good?
-     - Please provide feedback in GitHub for historical reference, as changes get 
-       made to the mockups, comments could get lost
-     - Design team will start to document what function exists today vs what needs to be coded 
-       to meet the needs of our customers/design 
-- Provide feedback on UI panels
-     - Date and Time _(draft 1)_ 
-       https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
-         - How is the Data Last Refreshed content provided?
-         - What will happen when "Different for BMC and Server" radio button is selected?. 
-           We have the concept of TimeOwners and are settable via settings mechanism. How is 
-           this tied to that?
-         - Just curious, for the "Test" button: how is the connectivity test performed?
-         - BMC is always UTC and does not take timezone into consideration. That being said, 
-           does this call for any interpretations?
-         - The Time Zone field ("displays the default browser timezone by default, and is 
-           not editable") is mislabeled and is misleading. It should be labeled similar to: 
-           "your browser's time zone" and should not be on the same line as the BMC or 
-           Server's date+time. Can the web page show the BMC's default time zone 
-           (date +%z or date +%Z)?
-     - SNMP Configuration _(draft 1)_
-       https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
-       The format/syntax of the "Manager Host Name or IP Address" field will be validated 
-       while typing. The connection will be tested when the Test button is clicked (new code).
-     - LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
-       https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
-         - How about displaying LDAP User uid and group id. Because system admin should 
-           know the local user uid and its group id as well. Otherwise, it will clash, 
-           right. Basically, want to see the LDAP user details info.
+     - Please provide feedback in GitHub (comments in InVision can get lost when changes are made)
+     - The design team will start to note new vs existing function as an FYI
+
 
 ### 11/22/18
-**ON BREAK FOR US HOLIDAY)** 
+**ON BREAK FOR US HOLIDAY** 
 
 
 ### 11/07/18
