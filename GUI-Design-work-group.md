@@ -18,6 +18,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 1/9/19
 **OLD BUSINESS** 
 - Style Guide 
+
 **NEW BUSINESS**
 - Provide feedback on UI feedback process
      - Are the interactive changes made to InVision mockups what was requested? Good?
@@ -49,11 +50,32 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - Who maintains the website?
      - If someone changes an existing style or behavior, how does that change get 
        implemented throughout the GUI?
-**NEW BUSINESS**
-- Provide feedback on UI feedback process
-     - Are the interactive changes made to InVision mockups what was requested? Good?
-     - Please provide feedback in GitHub (comments in InVision can get lost when changes are made)
-     - The design team will start to note new vs existing function as an FYI
+
+Minutes
+```
+- Style Guide Change Process
+     1. communicate style guide changes with the community via IRC and workgroup, 
+        and get agreement
+     2. then create separate style guide change and web UI change issues
+     3. then code, review and accept changes using the normal process
+- Style Guide Addition Process
+     1. communicate new style guide pattern or behavior with the community 
+        via IRC and workgroup, and get agreement
+     2. then create style guide issues (web UI issue will be part of the panel 
+        design that instigated the pattern)
+     3. then code, review and accept changes using the normal process
+- Style Guide Repo location: NEED TO MAKE A DECISION
+     - **Docs** repo would keep all documentation in one place, however ...
+     - **phosphor-webui** repo would cause issues style guide website and web 
+       UI issues to be closely coupled, so that changes would have to be made to 
+       both right away
+     - new **style-guide** repo would decouple the style guide website and web 
+       UI issues so that future patterns/behaviors can be documented without having 
+       to update the web UI right away
+- Maintainers
+     - Any front-end-developer can make changes to the style guide website. However, 
+       all changes should be agreed to by the community before code changes are made.
+```
 
 
 ### 11/22/18
