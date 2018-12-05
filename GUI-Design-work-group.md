@@ -21,6 +21,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
   from 12-5-2018)
 
 **NEW BUSINESS**
+- Should language support/translations be handled upstream or downstream?
 - GUI design feedback
      - Are the interactive behavior of InVision mockups good?
      - Please provide feedback in GitHub (comments in InVision can get lost when 
