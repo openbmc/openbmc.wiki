@@ -65,11 +65,11 @@ Minutes
         likely be part of the panel design that instigated the pattern)
      3. then code, review and accept changes using the normal process
 - Style Guide Repo location: NEED TO MAKE A DECISION
-     * **Docs** repo would keep all documentation in one place, however ...
-     * **phosphor-webui** repo would cause issues style guide website and web 
+     - Docs repo would keep all documentation in one place, however ...
+     - phosphor-webui repo would cause issues style guide website and web 
        UI issues to be closely coupled, so that changes would have to be made to 
        both right away
-     * new **style-guide** repo would decouple the style guide website and web 
+     - new style-guide repo would decouple the style guide website and web 
        UI issues so that future patterns/behaviors can be documented without having 
        to update the web UI right away
 - Maintainers
