@@ -52,8 +52,8 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
   all changes should be agreed to by the community before code changes are made
 
 - New style or pattern 
-  New styles or patterns are added to the SG Website code using the normal Gerit 
-  Style Guide Website process; no issue needs to be created 
+  New styles or patterns are added to the Style Guide Website code using the 
+  normal Gerit process; no issue needs to be created 
 
 - Change to an existing style or pattern 
   When changing an existing style or pattern, an 'issue' is created in the 
