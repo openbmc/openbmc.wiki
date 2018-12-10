@@ -46,12 +46,14 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/06/18 Open Community discussion
 ```
 - Maintainers
-     - Any front-end-developer can make changes to the style guide website. However, 
-       all changes should be agreed to by the community before code changes are made.
+  Any front-end-developer can make changes to the style guide website. However, 
+  all changes should be agreed to by the community before code changes are made.
 - New style or pattern 
-     1. new styles or patterns are added to the SG Website code using the normal Gerritt process; no issue needs to be created 
+  new styles or patterns are added to the SG Website code using the normal Gerritt 
+  process; no issue needs to be created 
 - Change to an existing style or pattern 
-     1. when changing an existing style or pattern, an 'issue' is created in the phsophor-webui repo which includes the change to the SG website
+  When changing an existing style or pattern, an 'issue' is created in the 
+  phsophor-webui repo which includes the change to the SG website
 ```
 
 
