@@ -15,7 +15,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
-### 1/9/19
+### 1/16/19
 **OLD BUSINESS** 
 - Review Style Guide process and agree on maintainers and repo (refer to minutes 
   from 12-5-2018)
@@ -40,7 +40,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - SNMP Configuration _(draft 1)_
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
 
-### 12/19/18, 1/3/19
+### 12/19/18, 1/2/19
 **ON BREAK FOR END OF YEAR HOLIDAY** 
 
 ### 12/06/18 Open Community decision
