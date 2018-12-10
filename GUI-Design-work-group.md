@@ -56,6 +56,9 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 Minutes
 ```
 - Derick (IBM) showed us a mockup of the proposed style guide website in a sample Github repo
+- Maintainers
+     - Any front-end-developer can make changes to the style guide website. However, 
+       all changes should be agreed to by the community before code changes are made.
 - Style Guide Addition Process
      1. communicate new style guide pattern or behavior with the community via IRC
         and workgroup, and get agreement
@@ -75,9 +78,6 @@ Minutes
      - new style-guide repo would decouple the style guide website and web 
        UI issues so that future patterns/behaviors can be documented without having 
        to update the web UI right away
-- Maintainers
-     - Any front-end-developer can make changes to the style guide website. However, 
-       all changes should be agreed to by the community before code changes are made.
 ```
 
 
