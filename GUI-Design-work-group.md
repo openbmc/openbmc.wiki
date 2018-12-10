@@ -48,7 +48,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/06/18 Open Community decision
 ```
 - Maintainers
-  Any front-end-developer can make changes to the style guide website; all  
+  Any front-end-developer/designer can make changes to the style guide website; all  
   changes should be agreed to by the community before code changes are made
 
 - New style or pattern 
