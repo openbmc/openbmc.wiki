@@ -17,8 +17,10 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 1/16/19
 **OLD BUSINESS** 
-- Review Style Guide process and agree on maintainers and repo (refer to minutes 
-  from 12-5-2018)
+- Style Guide Repo location: NEED TO MAKE A DECISION
+     - Docs repo (pro: would keep all documentation in one place; con: ...)
+     - phosphor-webui repo
+     - new style-guide repo 
 
 **NEW BUSINESS**
 - Should language support/translations be handled upstream or downstream?
