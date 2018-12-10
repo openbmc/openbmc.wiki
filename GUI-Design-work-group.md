@@ -56,16 +56,16 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 Minutes
 ```
 - Derick (IBM) showed us a mockup of the proposed style guide website in a sample Github repo
-- Style Guide Change Process
-     1. communicate style guide changes with the community via IRC and workgroup, 
-        and get agreement
-     2. then create style guide issue (in phosphor-webui) and coupled web UI issue/s
-     3. then code, review and accept changes using the normal process
 - Style Guide Addition Process
      1. communicate new style guide pattern or behavior with the community via IRC
         and workgroup, and get agreement
      2. then create style guide issues in phosphor-webui (the web UI issue/s will   
         likely be part of the panel design that instigated the pattern)
+     3. then code, review and accept changes using the normal process
+- Style Guide Change Process
+     1. communicate style guide changes with the community via IRC and workgroup, 
+        and get agreement
+     2. then create style guide issue (in phosphor-webui) and coupled web UI issue/s
      3. then code, review and accept changes using the normal process
 - Style Guide Repo location: NEED TO MAKE A DECISION
      - Docs repo would keep all documentation in one place, however ...
