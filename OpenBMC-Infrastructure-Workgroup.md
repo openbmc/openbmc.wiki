@@ -9,17 +9,9 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [11-27 Meeting Minutes](#11-27-meeting-minutes)
-- Term definition (per repository CI vs. meta-* CI vs. openbmc/openbmc CI)
-- Overview by Andrew on what we have currently
-- Review current [infrastructure](#current-infrastructure)
-- Review current [infrastructure scripts](#infrastructure-scripts)
-- Alternatives to existing flow (ability to use freely provides clouds
-for open source projects, ...)
-- Process for adding hardware CI (mechanism for individuals to add HW
-CI to gerrit commits)
+- Review action item spreadsheet and prioritize
 - Gerrit, Jenkins, and build node periodic update process
-- Overall maintenance and responsibilities for infrastructure
-- Supporting release branches (and potentially downstream branches)
+  - Need to define next outage - somewhere over Christmas break?
 - Potential Work Items
   - Documenting the existing flow
   - Managing the Jenkins nodes - Bringing new nodes online quickly
@@ -34,6 +26,15 @@ CI to gerrit commits)
   - Location to host doxygen output
   - Move to new [jenkins.openbmc.org](https://jenkins.openbmc.org/)?
 - Set priorities on above items
+
+## Links
+- Current [infrastructure](#current-infrastructure)
+- Current [infrastructure scripts](#infrastructure-scripts)
+
+## Terms
+- **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
+- **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
+- **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
 
 ## 11-27 Meeting Minutes
 
