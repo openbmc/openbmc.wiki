@@ -39,6 +39,8 @@ Old Business
 
 New Business
 - adriana: redfish and virtual media
+- andrew: upstream hardware for the community to support
+  - Minimum amount of systems that covers as much function and hardware as possible
 
 ### 12/3/18
 Old Business
