@@ -65,7 +65,7 @@ Minutes
 - Style Guide Change Process
      1. communicate style guide changes with the community via IRC and workgroup, 
         and get agreement
-     2. then create style guide issue (in phosphor-webui) and coupled web UI issue/s
+     2. then create style guide issue (in phosphor-webui) and web UI issue/s (which repo?)
      3. then code, review and accept changes using the normal process
 - Style Guide Repo location: NEED TO MAKE A DECISION
      - Docs repo would keep all documentation in one place, however ...
