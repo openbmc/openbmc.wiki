@@ -9,23 +9,10 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [11-27 Meeting Minutes](#11-27-meeting-minutes)
-- Review action item spreadsheet and prioritize
-- Gerrit, Jenkins, and build node periodic update process
-  - Need to define next outage - somewhere over Christmas break?
-- Potential Work Items
-  - Documenting the existing flow
-  - Managing the Jenkins nodes - Bringing new nodes online quickly
-(chef, puppet, ansible?)
-  - Pruning the downloads, sstate, and docker containers reliably
-  - Managing and optimizing the CI flow (repository CI, meta CI, openbmc CI)
-    - Which systems do we build?
-  - Optimizations to existing scripts (docker building, CI, QEMU)
-    - What could we do to be faster or to get more coverage?
-    - What type of work could we do to profile our existing flows?
-  - Move gerrit to [note-db](https://gerrit-review.googlesource.com/Documentation/note-db.html)?
-  - Location to host doxygen output
-  - Move to new [jenkins.openbmc.org](https://jenkins.openbmc.org/)?
-- Set priorities on above items
+- Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
+- Defining upstream targets supported by community
+  - Define criteria for a system
+    - Covers as much function as possible, easily accessible hardware, support by hardware owner to maintain and assist with HW CI failures.
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
