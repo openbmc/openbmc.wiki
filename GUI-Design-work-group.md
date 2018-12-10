@@ -43,7 +43,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ### 12/19/18, 1/3/19
 **ON BREAK FOR END OF YEAR HOLIDAY** 
 
-### 12/06/18 Open Community discussion
+### 12/06/18 Open Community decision
 ```
 - Maintainers
   Any front-end-developer can make changes to the style guide website; all  
