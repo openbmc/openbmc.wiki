@@ -38,6 +38,7 @@ Old Business
 - brad: ocp update
 
 New Business
+- adriana: redfish and virtual media
 
 ### 12/3/18
 Old Business
