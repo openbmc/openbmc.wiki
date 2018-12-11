@@ -23,6 +23,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - new style-guide repo 
 
 **NEW BUSINESS**
+- Should we use an open source icon font? e.g. Fontello or Font Awesome
 - Should language support/translations be handled upstream or downstream?
 - GUI design feedback
      - Are the interactive behavior of InVision mockups good?
