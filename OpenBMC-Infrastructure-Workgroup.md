@@ -2,18 +2,15 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
-**Next meeting 12/12 - 3:00pm Central Time**
+**Next meeting 1/9 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [11-27 Meeting Minutes](#11-27-meeting-minutes)
+- Review [12-12-18 Meeting Minutes](#12-12-18-meeting-minutes)
 - Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
-- Defining upstream targets supported by community
-  - Define criteria for a system
-    - Covers as much function as possible, easily accessible hardware, support by hardware owner to maintain and assist with HW CI failures.
 
 ## Issues
 - Intermittent QEMU failures
@@ -29,7 +26,43 @@ https://ibm.webex.com/meet/andrewg
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
 
-## 11-27 Meeting Minutes
+## 12-12-18 Meeting Minutes
+
+Actions:
+- Sai to look into upstream status of patches required for support of FB system. Goal is to get this system added to bitbake CI builds
+- Andrew - Add branch and testing discussion to community call about upcoming release
+
+Notes:
+- Reviewed [11-27-18 Meeting Minutes](#11-27-18-meeting-minutes)
+
+- Simulation Usage Discussion
+  - Some use of romulus and witherspoon QEMU by William when doing something that may be destructive to a system
+  - Sai noted that his company is focused on getting existing hardware working so not much simulation use
+  - Some companies have hardware constraints, some have people who can write simulation constraints
+- Does netbooting images alleviate some need for QEMU? (i.e. easier to recover HW)
+  - Wont get uboot testing, and will miss out on some aspect of code update flow (not covered in QEMU anyway) but would help recover hardware.
+- SPI chip emulator usage
+  - Emulates the flash chip to the BMC but it's super fast to update via a USB interface
+  - Pretty expensive but on a few CI systems could increase throughput and recovery time
+
+- Upcoming 2.6 Release Discussion
+  - Will probably need to branch everything, Andrew to add to community call for discussion
+  - Infrastructure scripts will need to be updated to support branches
+  - Jenkins jobs will need to be modified to build appropriate branches
+  - Agree to testing plan for release (1 POWER and 1 x86 system?)
+
+- Upstream Systems
+  - Email on mailing list on this topic "OpenBMC Upstream Reference System(s)"
+  - What are the steps to getting your system upstream and supported?
+    - Get it in upstream code base
+    - Get it built automatically as a part of meta and/or OpenBMC CI
+    - Get it built and then have QEMU and hardware CI run against it
+  - Should have some form of simulation available, like romulus and witherspoon do now in QEMU
+  - Different OpenBMC based system run very different OpenBMC stacks - are we converging over time?
+  - OpenBMC stacks are mostly different based on the host, so do we get a reference system for POWER, x86, and ARM initially? Maybe we converge those stacks over time? (mapper, bmcweb, mctp/pldm, ...).
+
+
+## 11-27-18 Meeting Minutes
 
 Actions:
 - Sai to update build-setup.sh with new Facebook system and Andrew to add to build list
