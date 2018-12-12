@@ -26,8 +26,13 @@ No meeting this week.
 
 ### 12/17/18
 Old Business
+- susan: style guide proposal
 
 New Business
+- ryan: proposal for coding front-end to make transation easier downstream
+- susan: do we allow setting different date and time for BMC and server/host
+  - if yes, how do we differentiate those two entities so that users understands what they are setting?
+
 
 ### 12/10/18
 Old Business
