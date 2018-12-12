@@ -9,7 +9,7 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [11-27 Meeting Minutes](#11-27-meeting-minutes)
-- Review any hot [issues][#issues]
+- Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 - Defining upstream targets supported by community
   - Define criteria for a system
