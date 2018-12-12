@@ -40,10 +40,7 @@ The group is interested in the following initiatives.
 
 ### Current development work with security impact
 Reviews under https://gerrit.openbmc-project.xyz/:
-- [13364](https://gerrit.openbmc-project.xyz/13364) - certificate management verification support
-- [15163](https://gerrit.openbmc-project.xyz/15163) - BMCWeb Configuration Guide
 - [15621](https://gerrit.openbmc-project.xyz/15621) - Proposed answers to the DWF CNA Registration form
-- [15765](https://gerrit.openbmc-project.xyz/15765) - BMCWeb Update Content-Security-Policy
 
 ### Working group Action Items
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
