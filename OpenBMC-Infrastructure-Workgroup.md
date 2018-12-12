@@ -9,10 +9,16 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [11-27 Meeting Minutes](#11-27-meeting-minutes)
+- Review any [hot issues][#issues]
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 - Defining upstream targets supported by community
   - Define criteria for a system
     - Covers as much function as possible, easily accessible hardware, support by hardware owner to maintain and assist with HW CI failures.
+
+## Issues
+- Intermittent QEMU failures
+  - https://github.com/openbmc/qemu/issues/14
+  - Some systems have no issues, others do. builder2 seems most reliable so working on a dedicated QEMU job to run all jobs through that system.
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
