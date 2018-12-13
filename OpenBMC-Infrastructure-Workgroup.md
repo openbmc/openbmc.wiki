@@ -273,3 +273,5 @@ dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-b
 ### [Jenkins Jobs](https://openpower.xyz/)
 
 [run-qemu-ci](https://openpower.xyz/job/run-qemu-ci/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
+
+[build-openbmc](https://openpower.xyz/job/build-openbmc/) builds input target out of input workspace and archives the results.
