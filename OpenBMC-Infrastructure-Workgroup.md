@@ -270,8 +270,21 @@ run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/o
 
 dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
 
-### [Jenkins Jobs](https://openpower.xyz/)
+### [Jenkins Jobs](https://openpower.xyz/view/CI/)
+
+[run-meta-ci](https://openpower.xyz/view/CI/job/run-meta-ci/) is the main job that triggers when a new gerrit commit is uploaded to a openbmc/meta-* layer.
+
+[build-openbmc](https://openpower.xyz/job/build-openbmc/) builds input target out of input workspace and archives the results.
 
 [run-qemu-ci](https://openpower.xyz/job/run-qemu-ci/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
 
-[build-openbmc](https://openpower.xyz/job/build-openbmc/) builds input target out of input workspace and archives the results.
+The call stack looks like the following:
+```
+run-meta-ci()
+  -> build-openbmc(palmetto)
+  -> build-openbmc(qemu)
+  -> build-openbmc(...)
+  -> build-openbmc(romulus)
+     -> run-qemu-ci()
+```
+So basically build all systems and run QEMU CI against the Romulus image.
