@@ -269,3 +269,7 @@ This script calls [build-unit-test-docker.sh](https://github.com/openbmc/openbmc
 run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/dbus-unit-test.py). This script launches a dbus session, which is required for some unit tests.
 
 dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
+
+### [Jenkins Jobs](https://openpower.xyz/)
+
+[run-qemu-ci](https://openpower.xyz/job/run-qemu-ci/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
