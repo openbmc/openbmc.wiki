@@ -48,6 +48,12 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 12/06/18 Open Community decision
 ```
+- During the Comm Call today, it was decided that we will NOT create an open-style-guide-website for now. For now, The IBM Design team will continue to maintain our InVision style guide, and review GUI panels for consistency. Ed (Intel) and Gunnar (IBM) will remain maintainers of the code.
+
+```
+
+### 12/06/18 Open Community decision
+```
 - Maintainers
   Any front-end-developer/designer can make changes to the Style Guide Website;   
   all changes should be agreed to by the community before code changes are made
