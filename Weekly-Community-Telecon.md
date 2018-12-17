@@ -49,6 +49,76 @@ New Business
   - Minimum amount of systems that covers as much function and hardware as possible
   - Readily available systems
 
+Minutes
+```
+brad: tsc report
+brad: tsc met, minutes are late, will do this week
+brad: started community interaction discussion
+brad: good discussion
+
+kurt/emily: code of conduct
+brad: Kurt, any word back from TLF?
+kurt: have not heard back from TLF.
+
+jason/tom: ipmi-sel proposal
+brad: what’s new here?
+brad: anything to talk about?
+vernon: james has been slowly getting stuff in the intel-oem layer
+brad: leave it on?
+vernon: leave it on for next week, and revisit then
+brad: tom or deepak - anything to add?
+deepak: handling moving things to an oem library
+deepak: should help with keeping the sel design common
+
+susan: style guide proposal
+brad: still needed on the agenda?
+iffy: susan is still working on it
+
+brad: ocp update
+brad: nothing new here
+brad: will get Sai to send something out
+
+adriana: redfish and virtual media
+adriana: putting the api - redfish virtual media schema
+vernon: not terribly familiar with redfish.
+vernon: send an email?
+
+andrew: reference hardware
+andrew: what should the community upstream supported hardware be?
+andrew: minimum set?  for testing?  maximum function?
+andrew: some ideas - ibm has upstreamed the most software.
+andrew: from a reference perspective for IBM it is the Romulus system.
+andrew: maybe a Raptor system?
+andrew: raspberrypi?
+andrew: a variety of servers are supported.
+andrew: would be good to have coverage on all three
+adriana: trying to test hardware only?  or qemu?
+andrew: end goal is to make sure function works
+vernon: would be awesome that wanted to get a system upstream had the possibility to?
+brad: can you put the patch in IRC?
+vernon: a futures patch to host-ipmid
+brad: could that have been handled differently or better?
+james: downstream we would do a bitbake of ipmi
+james: is there a way to test one repo?
+andrew: yeah, sure
+brad: how often does sstate get cleared?
+andrew: older than a month
+
+susan: proposal of a style guide went out
+susan: one person from Intel thought it was fine
+susan: SG addition - new behavior
+susan: would communicate to the community (irc, mailing list)
+susan: would make an issue to change in phosphor-webui
+susan: SG change
+susan: would communicate to the community (irc, mailing list)
+susan: would make an issue to change in phosphor-webui
+susan: would make an issue to change in gui itself
+joseph: how does the website review work?
+susan: the thinking is it will be the     same as everything else?
+
+susan: where to put the website?
+```
+
 ### 12/3/18
 Old Business
 - brad: tsc report
