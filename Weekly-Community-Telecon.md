@@ -35,7 +35,7 @@ Old Business
 - brad: ocp update
 
 New Business
-- ryan: proposal for coding front-end to make transation easier downstream
+- ryan: proposal for coding front-end to make translating the UI easier downstream for everyone
 - susan: do we allow setting different date and time for BMC and server/host
   - if yes, how do we differentiate those two entities so that users understands what they are setting?
 
