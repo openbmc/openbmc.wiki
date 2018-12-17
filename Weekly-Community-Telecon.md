@@ -36,9 +36,7 @@ Old Business
 
 New Business
 - ryan: proposal for coding front-end to make translating the UI easier downstream for everyone
-- susan: do we allow setting different date and time for BMC and server/host
-  - if yes, how do we differentiate those two entities so that users understands what they are setting?
-
+- susan: proposal for to allow setting different date and time for BMC and server/host from CLI only -- keeping the UI features for common use cases only?
 
 ### 12/10/18
 Old Business
