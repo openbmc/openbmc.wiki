@@ -10,7 +10,14 @@ https://ibm.webex.com/meet/krtaylor
 ## Agenda:
 ### Topic backlog
 * Release planning tool (spreadsheet? github epics/stories/issues? trello?)
-* Master and stable branching - deferred until closer to release
+
+### 12/31/18
+* No meeting (Happy New Year!)
+
+### 12/17/18
+* Release freeze - Jan 7th - not a meeting week, do we want to resume weekly meetings in January?
+* Release validation prior to branch, 3 days to test for major problems, organize? Test team or company representatives check-off? Or "no-news-is-good-news" plan?
+* Release status - company representatives, please update status for contributed features, vital to test effort after freeze/branch
 
 ### 12/3/18
 * Release freeze - tabled conversation on what to do post freeze: branch/test or test/branch
