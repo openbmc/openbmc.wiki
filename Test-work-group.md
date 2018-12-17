@@ -39,6 +39,7 @@ Test results to be published by **31 Jan 2019**
 •	4) Higher priority openbmc item design / test plan discussion
 
 •	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
+https://github.com/openbmc/openbmc-test-automation/issues/1091
 
 
 
