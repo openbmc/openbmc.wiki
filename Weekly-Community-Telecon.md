@@ -29,7 +29,6 @@ Old Business
 - brad: tsc report
 - kurt/emily: code of conduct
 - jason/tom: ipmi-sel proposal
-- susan: style guide proposal
 - susan/derick: decide on repo to host the style guide website
 - susan/derick: if we update the SG website and the UI At the same time (using 1 issue) then we risk 2 diff reviews for the same thing AND a lot of re-work if the community wants changes. Propose update website and gather feedback first, then update UI.
 - brad: ocp update
