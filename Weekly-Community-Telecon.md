@@ -37,6 +37,13 @@ New Business
 - ryan: proposal for coding front-end to make translating the UI easier downstream for everyone
 - susan: proposal for to allow setting different date and time for BMC and server/host from CLI only -- keeping the UI features for common use cases only?
 
+Minutes
+```
+- It was agreed that we will NOT create/maintain an open-style-guide-website. For now, 
+  the IBM Design team will continue to maintain our InVision style guide, and review GUI 
+  panels for consistency. Ed (Intel) and Gunnar (IBM) will remain maintainers of the code.
+```
+
 ### 12/10/18
 Old Business
 - brad: tsc report
