@@ -39,9 +39,75 @@ New Business
 
 Minutes
 ```
-- It was agreed that we will NOT create/maintain an open-style-guide-website. For now, 
-  the IBM Design team will continue to maintain our InVision style guide, and review GUI 
-  panels for consistency. Ed (Intel) and Gunnar (IBM) will remain maintainers of the code.
+brad: tsc report
+brad: no meeting last week, no update
+
+kurt/emily: code of conduct
+brad: Kurt, any word back from TLF?
+kurt: nothing back from TLF
+
+jason/tom: ipmi-sel proposal
+brad: what’s new here?
+vernon: Jason out for the holidays
+brad: will bring back up in January
+
+brad: ocp update
+brad: nothing new here
+brad: will get Sai to send something out
+brad: leave on the agenda for next year
+
+susan: user testing for date/time
+susan: confusion about 3 options for setting time bmc/host/both?
+susan: Do we need to offer this?
+susan: if we do, is the command line enough?
+ed: works for me
+
+susan: wanted to confirm last weeks decision of style guide updates
+susan: would it be better to change it in the website first, then in the gui panels?
+ed: don’t have a strong opinion on which order things are done
+ed: important thing is that you aren’t cuasing work for others.
+ed: made a style change, but the gui wasn’t updated
+
+susan: where should the website go?
+susan: docs, phosphor-webui?
+susan: can we vote?
+susan: any strong opinions?
+ed: who would maintain?
+ed: I don’t want to maintain
+ed: I don’t have experience maintaining a style guide
+susan: what to do then?
+ed: propose a maintainer for the style guide
+susan: this was invented so the style guide could be open
+susan: should we just go back to style guide in envision?
+ed: that works for me
+susan: ok, lets do that.  we can revisit if needed.
+brad: this was a communication fail
+brad: it seems like we’ve been talking about this for a couple weeks
+brad: now we are just scrapping the idea?
+brad: what happened?
+susan: the right people were not at the design team workgroup meetings
+brad: ok
+
+iffy: went through a proposal for internationalization
+brad: these kinds of things should go in development best practices?
+ed: yes
+ed: ng-translate defines a pattern for doing translations
+iffy: yep, I have that in my slides
+ed: this all sounds great to me!
+iffy: ng-translate?
+ed: I think so yes.  I’m not aware others.  ngtranslate seems to be the standard.
+ed: do you have a plan for translating things that are based on the bmc?
+ed: the sensor names for example are coming from the bmc.  how to handle?
+iffy: haven’t thought about this.
+brad: what about our dbus api?
+ed: on other bmcs they don’t translate
+ed: vocab for sensors aren’t that big
+ed: should be ok
+
+minutes from susan:
+It was agreed that we will NOT create/maintain an open-style-guide-website. For now,
+the IBM Design team will continue to maintain our InVision style guide, and review GUI
+panels for consistency. Ed (Intel) and Gunnar (IBM) will remain maintainers of the code.
 ```
 
 ### 12/10/18
