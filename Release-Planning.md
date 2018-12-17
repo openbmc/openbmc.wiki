@@ -19,7 +19,7 @@ https://ibm.webex.com/meet/krtaylor
 * Release freeze - Jan 7th - not a meeting week, do we want to resume weekly meetings in January?
 * Release validation prior to branch, 3 days to test for major problems, organize? Test team or company representatives check-off? Or "no-news-is-good-news" plan?
 * Release status - company representatives, please update status for contributed features, vital to test effort after freeze/branch
-* 2.7 Features
+* 2.7 Features, initial load before end of 2.6 release
 
 ### 12/3/18
 * Release freeze - tabled conversation on what to do post freeze: branch/test or test/branch
