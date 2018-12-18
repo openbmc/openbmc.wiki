@@ -14,6 +14,12 @@ be posted here.
 2. New CCLA signers: Aspeed & ARM (Brad)
 3. 2019 OCP summit clarity - https://lists.ozlabs.org/pipermail/openbmc/2018-November/013947.html (Brad)
 
+### Minutes
+```
+Brad did not take any minutes.  Most of the hour was spent going over an
+earlier revision of [these slides](files/openbmc-tsc-interaction-draft.pdf)
+```
+
 ## 11/27/18
 ### Agenda
 
