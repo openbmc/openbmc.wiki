@@ -8,6 +8,43 @@ be posted here.
 2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 3. Nuvoton binary boot block blob.
 
+Minutes
+```
+Next call will be the 15th.
+
+brad to send out calendar invite.
+brad to add webex connection info.
+brad: Sai - what’s up with OCP?
+sai: OCP agreed to give a room of 150 people for a firmware hackathon
+sai: openbmc, openrmc, osf (open bios), security
+sai: open source test framework - for testing things afterwards
+sai: next steps are for OCP to publish hackathon
+sai: OCP will update summit schedule
+sai: asked for a note to be sent to all upstreams
+sai: this is all pending OCP approval
+james: did Ed get with you brad to coordinate an OpenBMC talk at OCP?
+brad: no.  I haven’t heard from Ed.
+james: you might want to get some input from Ed.
+sai: what is the plan for reviewing your slides brad?
+brad: can throw them on a google drive and put a link to the email list
+james: three questions from people
+james: what does it take to upstream
+james: what are the capabilities?
+james: what is going on in the project?
+sai: are they on the mailing list?
+sai: did they look at any presentations?
+nancy: they are comparing to megarac
+sai: we never said we were complete
+brad: why aren’t these places coming to the community?
+sai: can I ask a favor from both of you? nancy, james
+sai: my engineer has some issues.  there are two ways.
+sai: how does he find out?
+sai: is there a better way?
+nancy: patrick is doing a code lab
+brad: what is a code lab?
+nancy: <described a code lab>
+```
+
 ## 12/4/18
 ### Agenda
 
