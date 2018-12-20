@@ -32,19 +32,17 @@ Test cases to be reviewed by owner and provide feedback - 15 Dec 2018
 Test results to be published by **31 Jan 2019**
 	
 
-•	2) Test Sign off - Less interested
+• 	2) HW test infrastructure availability
 
-• 	3) HW test infrastructure availability
+•	3) Higher priority openbmc item design / test plan discussion
 
-•	4) Higher priority openbmc item design / test plan discussion
-
-•	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
+•	4) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
 https://github.com/openbmc/openbmc-test-automation/issues/1091
 
-* Quality at the first place: Unit test results needed at the time of gerrit code review
+*       5) Quality at the first place: Unit test results needed at the time of gerrit code review
 
-* IPMI Inband code update -  Nancy to come back on test owner
-* IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
+*       6) IPMI Inband code update -  Nancy to come back on test owner
+*       7) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
