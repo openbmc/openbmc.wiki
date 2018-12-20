@@ -41,8 +41,10 @@ Test results to be published by **31 Jan 2019**
 •	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
 https://github.com/openbmc/openbmc-test-automation/issues/1091
 
+* Quality at the first place: Unit test results needed at the time of gerrit code review
 
-
+* IPMI Inband code update -  Nancy to come back on test owner
+* IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
