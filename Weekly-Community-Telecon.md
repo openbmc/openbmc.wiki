@@ -18,6 +18,8 @@ Old Business
 
 New Business
 
+- andrewg: Release plan - Critical fixes list, branch all repos?, criteria for putting fix in branch, testing plans
+
 ### 12/31/18
 No meeting this week.
 
