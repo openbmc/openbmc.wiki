@@ -23,8 +23,11 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
      - new style-guide repo 
 
 **NEW BUSINESS**
-- Should we use an open source icon font? e.g. Fontello or Font Awesome
-- Should language support/translations be handled upstream or downstream?
+- Decide on a consistent way to provide/code icons
+     - open source fonts (e.g. Fontello or Font Awesome) - limited to what exists, scales well, easy to code
+     - PNGs - not limited to what exists, need to ensure they are open, doesn't scale, easier to code
+     - SVGs - not limited to what exists, need to ensure they are open, can scale, harder to code
+- Prep GUI for language support/translations downstream (Iffy @ IBM)
 - GUI design feedback
      - Are the interactive behavior of InVision mockups good?
      - Please provide feedback in GitHub (comments in InVision can get lost when 
