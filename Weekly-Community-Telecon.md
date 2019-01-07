@@ -24,6 +24,104 @@ New Business
 
 - andrewg: Release plan - Critical fixes list, branch all repos?, criteria for putting fix in branch, testing plans
 
+Minutes
+```
+brad: tsc report
+brad: work in progress
+
+kurt/emily: code of conduct
+brad: Kurt, any word back from TLF?
+kurt: the code of conduct was approved!
+kurt: was accepted.  a couple tweaks were recommended
+kurt: will submit a patch hopefully today
+brad: will leave on until patch is out there
+
+jason/tom: ipmi-sel proposal
+brad: will bring back up in January
+brad: what’s new here?
+brad: are jason or tom on?
+brad: does anyone want to discuss this?
+<no response>
+brad: will bring back up next week
+brad: if no reply, will drop from the agenda
+
+brad: ocp update
+brad: some emails from sai
+brad: have a look
+
+brad: open call for topics
+kurt: cla reminder process
+kurt: release coming up
+
+andrew: release plan - critical fixes list, branch all repos?  criteria for putting fix in branch, testing plans
+andrew: known issues with master
+andrew: mapper problem (3450) - must have
+andrew: webui - user management changes
+andrew: gunnar what is up with that?
+gunnar: having trouble with user management page on ibm systems
+gunnar: could move back two commits
+andrew: ipmitool
+andrew: did the default ipmi user id removal get merged?
+richard: things should be good now.
+andrew: any other hot issues?
+matt: do you care that fan control is broken on witherspoon?
+andrew: we should fix that
+matt b: I have a fix up
+matt b: it will temporarily fix that
+andrew: any other hot issues that should try to get in?
+andrew: are we going to branch all the repos?
+andrew: what are the criteria?
+vernon: should be merged in master first
+brad: I agree.  are there additional criteria?
+vernon: additional testing bits?
+kurt: no new function
+maury: is there an expectation the failing testcases?
+brad: no autobump on release branch
+andrew: got most of the infrastructure changes done
+andrew: can still run ci
+joseph: question about release branch criteria
+joseph: same criteria before/after release?
+kurt: good question.  haven’t fully defined that
+kurt: its really hard to get something backported.
+kurt: back ports are typically very bad problems (security)
+
+brad: didn’t get to yocto 2.6
+kurt: its freeze week and release week.
+kurt: it isn’t hard and fast as today
+ed: what is left?
+brad: anything with yocto26 topic
+andrew: can a maintainer keep merging code?
+kurt: maintainers should be selective with what is being merged
+kurt: now is not the time to be merging major new function
+maury: look for critical fixes
+andrew: brad or kurt please send out an email?
+brad: kurt can you handle the communication?
+kurt: any other function that needs one last push?
+ed: quick last push not sure but what about kvm?
+andrew: don’t think we are there
+andrew: but even then, there is a webui commit
+ed: it isn’t stable
+kurt: I just posted the gerrit link for yocto 2.6.
+
+brad: anything else on 2.6?
+kurt: today was the target for a 2.6 tag.
+kurt: in the wg we agreed to a 3 day window of sanity testing
+kurt: when we tag, will enter into 3 day sniff test
+kurt: you pull and test on your platform
+kurt: if we don’t hear back, we will branch and enter window until feb 4th
+kurt: ->4th for updating documentation, etc
+kurt: communicate
+
+brad: cla process
+kurt: everyone has signed
+kurt: TLF has a tool
+kurt: no specifics on how it works
+kurt: going into the beta pool
+kurt: have been working with TLF rep
+brad: is this 3rd party gerrit?
+kurt: I think so
+```
+
 ### 12/31/18
 No meeting this week.
 
