@@ -9,13 +9,21 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [12-12-18 Meeting Minutes](#12-12-18-meeting-minutes)
+- Updates
+  - Job Refactor: https://openpower.xyz/view/CI/
+  - clang-tidy and Meson support
+  - Infrastructure updates
 - Review any [hot issues](#issues)
+- Discuss branch readiness
+  - Unit Test CI, Meta CI, OpenBMC CI
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
 - Intermittent QEMU failures
   - https://github.com/openbmc/qemu/issues/14
   - Some systems have no issues, others do. builder2 seems most reliable so working on a dedicated QEMU job to run all jobs through that system.
+- CI escapes 
+  - https://gerrit.openbmc-project.xyz/#/c/openbmc/sdbusplus/+/17164/
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
