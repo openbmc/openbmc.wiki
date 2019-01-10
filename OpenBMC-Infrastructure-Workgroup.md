@@ -2,28 +2,20 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
-**Next meeting 1/9 - 3:00pm Central Time**
+**Next meeting 1/23 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [12-12-18 Meeting Minutes](#12-12-18-meeting-minutes)
+- Review [01-09-19 Meeting Minutes](#12-12-18-meeting-minutes)
 - Updates
-  - Job Refactor: https://openpower.xyz/view/CI/
-  - clang-tidy and Meson support
-  - Infrastructure updates
 - Review any [hot issues](#issues)
-- Discuss branch readiness
+- Discuss branch testing status
   - Unit Test CI, Meta CI, OpenBMC CI
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
-- Intermittent QEMU failures
-  - https://github.com/openbmc/qemu/issues/14
-  - Some systems have no issues, others do. builder2 seems most reliable so working on a dedicated QEMU job to run all jobs through that system.
-- CI escapes 
-  - https://gerrit.openbmc-project.xyz/#/c/openbmc/sdbusplus/+/17164/
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
@@ -33,6 +25,34 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 01-09-19 Meeting Minutes
+
+Actions:
+- Sai to look into upstream status of patches required for support of FB system. Goal is to get this system added to bitbake CI builds
+- Brad and Kurt - Discuss upstream machine within community call and release workgroup (see minutes below).
+
+Notes:
+- Why do we need an upstream machine?
+  - Allows people to verify their work
+  - Allows CI infrastructure to verify someones work
+  - Allows for a very crisp definition of what needs to work to get changes into openbmc/openbmc
+  - The machines in meta-* are starting to get out of control. There's no clear statement on what it means once you get a machine into openbmc/openbmc. Some are clearly not maintained, some don't build, some don't work, ...
+  - Moving the majority of machines out of openbmc/openbmc and into third party distributed repositories allows a leaner focus by the OpenBMC community
+  - How do we pick which machines are in upstream openbmc/openbmc? Vote? At a minimum hardware CI needs to be provided by machine owner.
+
+- CI escape discussion
+  - A change was made sdbusplus that broke phosphor-dbus-interfaces. Our current CI uses a cached phosphor-dbus-interfaces in the docker container so it was not rebuilt with the sdbusplus change under test
+  - Need to either figure out all repositories that depend on repository under test OR ...
+  - Just bitbake the reference machines with the repository under test
+    - This will require a large increase in build infrastructure systems
+
+- HW CI Testing
+  - First, need people to want their machines tested
+  - Then need them to setup internal jenkins servers to test commits and comment on them in gerrit
+  
+- Brainstorming
+  - If you want your system in openbmc/openbmc then you need a jenkins instance setup that builds for it against all commits that affect a layer it uses
 
 ## 12-12-18 Meeting Minutes
 
