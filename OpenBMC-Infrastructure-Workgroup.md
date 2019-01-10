@@ -8,7 +8,7 @@ https://ibm.webex.com/meet/andrewg
 
 ## Agenda
 
-- Review [01-09-19 Meeting Minutes](#12-12-18-meeting-minutes)
+- Review [01-09-19 Meeting Minutes](#01-09-19-meeting-minutes)
 - Updates
 - Review any [hot issues](#issues)
 - Discuss branch testing status
