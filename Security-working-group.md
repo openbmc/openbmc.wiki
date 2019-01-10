@@ -113,7 +113,7 @@ This section is to help motivate OpenBMC developers to focus on security topics.
    + https://airbus-seclab.github.io/ilo/ZERONIGHTS2018-Slides-EN-Turning_your_BMC_into_a_revolving_door-perigaud-gazet-czarny.pdf
 - A [**supply chain attack**](https://en.wikipedia.org/wiki/Supply_chain_attack) motivates the need for firmware digital signatures.
    + https://arstechnica.com/tech-policy/2014/05/photos-of-an-nsa-upgrade-factory-show-cisco-router-getting-implant/
-   + But what if your capacitor was actually a microcontroller? https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies
+   + But what if your capacitor was actually a microcontroller? https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies  and  https://youtu.be/C7H3V7tkxeA?t=904
 - An attack on upstream projects fetched into the OpenBMC project:
    + https://gerrit.openbmc-project.xyz/#/c/16215
 - Why we need to fix security problems quickly:
