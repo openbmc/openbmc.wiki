@@ -23,6 +23,75 @@ Old Business
 
 New Business
 
+Minutes
+```
+brad: tsc report
+brad: work in progress
+
+brad: CoC update?
+kurt: CoC was accepted
+kurt: We already had most of the suggestions
+kurt: go ahead and remove the agenda
+
+jason/tom: ipmi-sel?
+brad: tom what are you working on?
+tom: moving some ibm specific things into the open power oem library
+brad: should we remove?  can we make progress on IRC?
+tom: we should be able to make progress on mailing list / irc
+brad: anyone else?  otherwise removing from agenda
+brad: going, going, gone - removing from agenda
+
+brad: ocp update
+brad: dropping from agenda
+brad: ask questions on list
+brad: going to drop this from the agenda
+
+kurt: release update
+kurt: we tagged
+kurt: everyone should be testing on their platform
+kurt: making sure release candidate is sound
+kurt: freeze ends today
+kurt: should talk in IRC about show-stoppers or defects found
+kurt: should talk in IRC about how we tag a fix needing to be backported
+kurt: how should we do that?
+brad: went over the yocto process
+brad: what do you think?
+kurt: I’ll summarize:
+kurt: developer submit to master as usual (HEAD:refs/for/master)
+kurt: can also submit to thud (HEAD:refs/for/thud)
+kurt: maintainer can ack/nack thud backport
+kurt: or
+kurt: developer submits to master only
+kurt: maintainer suggests back port (or does it themselves)
+kurt: lets try it
+
+brad: open call for topics
+andrew: infra workgroup
+andrew: one action item was to bring to the community call
+andrew: official upstream system ( reference platform)
+kurt: requirement that reference platform be tested and how to do that
+
+andrew: going over the meeting minutes from the last infrastructure workgroup meeting
+andrew: reference platform(s)
+andrew: its how the community verifies that changes work
+andrew: it gives concrete meaning on what it means to be upstreamed
+kurt: systems that haven’t been updated for this release
+kurt: should we mark as deprecated?
+brad: send a mail to the original submitter and the list a month after 2.6?
+brad: let them know platform is being moved out of openbmc/openbmc?
+kurt: I like an openbmc-contrib idea.  could stage things out
+kurt: could also put new platforms here initially
+ed: is there somewhere written down what problem we are trying to solve?
+kurt: there was an email
+ed: I remember that email
+ed: It was around orchestration and management
+ed: seems like we are adding more of that without solving any problems
+ed: it doesn’t seem like it solves the problem
+kurt: we have scaling problem
+<long problem statement discussion from brad>
+brad: I should reply to the know with my thoughts on the motivation for reference platforms
+```
+
 ### 01/07/19
 Old Business
 - brad: tsc report
