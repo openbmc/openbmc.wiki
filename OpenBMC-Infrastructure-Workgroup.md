@@ -16,6 +16,8 @@ https://ibm.webex.com/meet/andrewg
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
+- https://gerrit.openbmc-project.xyz/#/c/openbmc/phosphor-rest-server/+/17329/
+  - Broke code update, and was not a part of code update repo, so HW CI testing did not catch it
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
