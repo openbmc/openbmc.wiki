@@ -38,6 +38,7 @@ Notes:
   - Allows CI infrastructure to verify someones work
   - Allows for a very crisp definition of what needs to work to get changes into openbmc/openbmc
   - The machines in meta-* are starting to get out of control. There's no clear statement on what it means once you get a machine into openbmc/openbmc. Some are clearly not maintained, some don't build, some don't work, ...
+  - Someone puts a nasty bbappend hack in their layer, Brad has to merge that into openbmc/openbmc. It's not his layer they're changing, but he's the maintainer of openbmc/openbmc. Causes some conflict.
   - Moving the majority of machines out of openbmc/openbmc and into third party distributed repositories allows a leaner focus by the OpenBMC community
   - How do we pick which machines are in upstream openbmc/openbmc? Vote? At a minimum hardware CI needs to be provided by machine owner.
 
