@@ -16,12 +16,6 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ## Agenda:
 
 ### 1/16/19
-**OLD BUSINESS** 
-- Style Guide Repo location: NEED TO MAKE A DECISION
-     - Docs repo (pro: would keep all documentation in one place; con: ...)
-     - phosphor-webui repo
-     - new style-guide repo 
-
 **NEW BUSINESS**
 - Decide on a consistent way to provide/code icons
      - open source fonts (e.g. Fontello or Font Awesome) - limited to what exists, scales well, easy to code
