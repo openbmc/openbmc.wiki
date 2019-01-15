@@ -8,6 +8,59 @@ be posted here.
 2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 3. Nuvoton binary boot block blob.
 
+Minutes
+```
+brad - anyone want to talk about summit
+sai - room approved - 8-5 both days
+sai - I created a google doc to hash out talks
+nancy - rons team?
+sai - I sent them a couple emails
+sai - plan to have a blog before the event
+sai - will have a blog for open source meetup
+james - did ed reach out to you?
+brad - not yet
+james - I have to change my prez a bit
+nancy - has ben stolz approached you?
+james - no he hasn’t
+james - I’m working on mine
+james - one thing to talk about is what is being disclosed with the bridges
+sai - jan 23rd is 1st draft slides
+brad - wow, that snuck up.
+brad - will try and get slides out in the next couple days
+brad - only two people coming from ibm
+sai - I saw two topics, pldm from deepak, mctp from jeremy
+nancy - how many from everyone else coming?
+james - intel will have an army there
+sai - facebook will have a lot too
+sai - platinum members get some number of free tickets.
+brad - I don’t know if IBM is a platinum member
+
+james: one of our new requirements is security scans on binary blobs
+james: CVEs have signatures
+sai: is the tool open source?
+james: I think there is an open source version of it
+james: there is a paid version
+
+nancy: we should allow members of the community to commit binary blobs that are considered IP
+james: agreed, with the caveat that their needs to be security scans
+nancy: our security team will review the code under NDA
+sai: does this start a bad precedent?  What about a binary application?
+sai: do they have a workaround?  a plan b?
+james: they would supply that recipe in a different way
+brad: should we kick the can down the road?
+sai: should we have an exception process?
+james: we should have guidelines
+nancy: my proposal is accept what they have now.
+nancy: accept on conditional basis that they work with vendors going forward to make it open
+brad: sounds great
+sai: sure.  want to know what binary blob does.
+sagar: as long as there is an exception that says was already started
+nancy: these are the goals - set a high standard.
+nancy: it shows we aren’t inflexible.
+brad: come find me when you are ready to get the code merged.
+nancy: I will reach out to them, and get to agree to the plan.
+```
+
 ## 12/18/18
 ### Agenda
 
