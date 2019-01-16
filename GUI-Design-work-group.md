@@ -48,7 +48,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ```
 - Icons
   Decided on SVG file format for icons.  
-  When compared to PNG and icon fonts, they perform better, have more flexible 
+  When compared to PNG and icon fonts, SVGs perform better, have more flexible 
   styling options, the image is sharper when scaling, positioning is easier, and 
   they are more accessible for screen readers without having to do a workaround. 
 
