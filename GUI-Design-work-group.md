@@ -17,49 +17,47 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 02/06/19
 **NEW BUSINESS**
-- LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
-  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
-     - Q How about displaying LDAP User uid and group id. Because system admin should 
-       know the local user uid and its group id as well. Otherwise, it will clash, 
-       right. Basically, want to see the LDAP user details info.
-     - Q Can we test the 
-- SNMP Configuration _(draft 1)_
-  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
+- GUI design feedback
+     - Is the interactive behaviors provided in InVision mockups useful?
+     - Please provide feedback in GitHub, not InVision
+- GUI panel design reviews
+     GUI header 
+     - Q How is the Data Last Refreshed content provided?
+
+     LDAP configuration and Roles groups 
+     https://ibm.invisionapp.com/share/B9NYI6RMDJQ#/318942513_LDAP_Disabled
+     - Q Consider showing LDAP User details
+     - Q Consider displaying LDAP User uid and group id -- system admin should 
+       know the local user uid and its group id as well
+     - Q Should we limit access to this page to the Admin role only?
+     
+     User Account Management
+     https://ibm.invisionapp.com/share/B9NYI6RMDJQ#/318975108_1_Users_Empty
+     - Q Should we limit access to this page to the Admin role only?
 
 
 
 ### 1/16/19
 **NEW BUSINESS**
-- Decide on icon formate how. 
-     - IBM recommends SVGs to accommodate retina scale factor 2, smaller file size, more accessible, etc.
-- Prep GUI for language support/translations downstream (Iffy @ IBM)
-- GUI design feedback
-     - Are the interactive behavior of InVision mockups good?
-     - Please provide feedback in GitHub (comments in InVision can get lost when 
-       changes are made)
-- GUI header
-     - Q How is the Data Last Refreshed content provided?
-- Date and Time _(draft 1)_ 
+- Decide on icon format: IBM recommends SVGs over PNG or icon font  (Iffy, IBM)
+- Decide on a service for globalization to support/translations downstream; IBM recommending angular translate or G11N Pipeline (Iff, IBM)
+- Date and Time (Susan, IBM)
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
-     - Q  Do we need to allow "Different for BMC and Server" 
+     - Q  Do we need to include "Different for BMC and Server" in the GUI?
 
 ```
 - Icons
-  Decided on SVG file format for icons. When compared to PNG 
-  and icon fonts, they perform better, have more flexible styling options, the image is
-  sharper when scaling, positioning is easier, and they are more accessible for screen
-  readers without having to do a workaround. 
+  Decided on SVG file format for icons.  
+  When compared to PNG and icon fonts, they perform better, have more flexible 
+  styling options, the image is sharper when scaling, positioning is easier, and 
+  they are more accessible for screen readers without having to do a workaround. 
 
 - Translation infrastructure
-  Angular Translate and G11N Pipeline are the are the two services we are looking at 
-  for globalization. They are quite similar and both meet appropriate "open" criteria. 
-  Looking for feedback from the community on preference.
-  https://github.com/angular-translate/angular-translate 
-  https://www.npmjs.com/package/g11n-pipeline 
+  Decided on Angular Translate for OpenBMC GUI globalization service  
 
 - Date and Time
-  It was determined that the use case for setting the date and time of the BMC and 
-  Server separately would be considered "advanced, and therefore it should not be in 
+  It was decided setting the date and time of the BMC and Server separately is an 
+  advanced feature and not widely used, and therefore it should not be included in
   the GUI, rather it will be offered from the command line only.
 ```
 
