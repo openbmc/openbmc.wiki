@@ -15,6 +15,19 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
+### 02/06/19
+**NEW BUSINESS**
+- LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
+  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
+     - Q How about displaying LDAP User uid and group id. Because system admin should 
+       know the local user uid and its group id as well. Otherwise, it will clash, 
+       right. Basically, want to see the LDAP user details info.
+     - Q Can we test the 
+- SNMP Configuration _(draft 1)_
+  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
+
+
+
 ### 1/16/19
 **NEW BUSINESS**
 - Decide on icon formate how. 
@@ -29,13 +42,27 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - Date and Time _(draft 1)_ 
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
      - Q  Do we need to allow "Different for BMC and Server" 
-- LDAP Settings - Group Roles and LDAP configuration _(draft 1)_ 
-  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318942513_LDAP_Disabled
-     - Q How about displaying LDAP User uid and group id. Because system admin should 
-       know the local user uid and its group id as well. Otherwise, it will clash, 
-       right. Basically, want to see the LDAP user details info.
-- SNMP Configuration _(draft 1)_
-  https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935034_SNMP_Default
+
+```
+- Icons
+  Decided on SVG file format for icons. When compared to PNG 
+  and icon fonts, they perform better, have more flexible styling options, the image is
+  sharper when scaling, positioning is easier, and they are more accessible for screen
+  readers without having to do a workaround. 
+
+- Translation infrastructure
+  Angular Translate and G11N Pipeline are the are the two services we are looking at 
+  for globalization. They are quite similar and both meet appropriate "open" criteria. 
+  Looking for feedback from the community on preference.
+  https://github.com/angular-translate/angular-translate 
+  https://www.npmjs.com/package/g11n-pipeline 
+
+- Date and Time
+  It was determined that the use case for setting the date and time of the BMC and 
+  Server separately would be considered "advanced, and therefore it should not be in 
+  the GUI, rather it will be offered from the command line only.
+```
+
 
 ### 12/19/18, 1/2/19
 **ON BREAK FOR END OF YEAR HOLIDAY** 
