@@ -54,6 +54,8 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 - Translation infrastructure
   Decided on Angular Translate for OpenBMC GUI globalization service  
+  Angular translate is going to integrate the best with the templating and defines 
+  the best examples that we can just follow. We don't need anything special.
 
 - Date and Time
   It was decided setting the date and time of the BMC and Server separately is an 
