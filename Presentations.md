@@ -7,6 +7,7 @@
 OpenBMC Hackathon 2018-Oct [agenda](https://lists.ozlabs.org/pipermail/openbmc/2018-September/013477.html) and [presentations](https://drive.google.com/drive/folders/1aF0cy9_jwJrFvytv2jp1pI3Rf-uXHACI).
 
 [OCP 2018](https://www.opencompute.org/files/OCP18-OpenBMC-State-of-Development.pdf)
+
 [OCP 2019 - draft](files/OCPGLO19_OpenBMC_Project_Update-draft.pdf)
 
 # TSC presentations
