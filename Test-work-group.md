@@ -20,29 +20,22 @@ stress test / loop test. And have shared test results / test cases / test planni
 Agenda: Next Instance
 Next Instance Agenda:
 
-•	**1) Proposed Key Dates Discussion**  - Need to align with Kurt and Brad and development on the readiness.
-         
-Target test complete by 15 Jan 2019 before the release date 4 Feb 2019
-         
-HW Emulator Availability - 31 Dec 2018
-	 
-Test cases to be reviewed by owner and provide feedback - 15 Dec 2018          
-         https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
-         
-Test results to be published by **31 Jan 2019**
-	
-
+•	*1) Test Result publication * - 31 Jan 2019
+ 	
 • 	2) HW test infrastructure availability
 
-•	3) Higher priority openbmc item design / test plan discussion
+•	3) Higher priority openbmc item design / test plan discussion - Do we need to invite
+anyone and request them to present the design?
 
-•	4) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
+•	4) Redfish Automation Plan: 
+
+•	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
 https://github.com/openbmc/openbmc-test-automation/issues/1091
 
-*       5) Quality at the first place: Unit test results needed at the time of gerrit code review
+*       6) Quality at the first place: Unit test results needed at the time of gerrit code review
 
-*       6) IPMI Inband code update -  Nancy to come back on test owner
-*       7) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
+*       7) IPMI Inband code update -  Nancy to come back on test owner
+*       8) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
