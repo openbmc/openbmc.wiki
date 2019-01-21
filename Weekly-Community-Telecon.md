@@ -17,10 +17,10 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 Old Business
 - brad: tsc report
 - andrew/kurt: release update
-- sivas: Quality at the first place: Unit test results needed at the time of 
-         gerrit code review (both dev/test code)
 
 New Business
+- sivas: Quality at the first place: Unit test results needed at the time of
+         gerrit code review (both dev/test code)
 
 ### 01/14/19
 Old Business
