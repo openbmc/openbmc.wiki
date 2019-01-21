@@ -22,6 +22,87 @@ New Business
 - sivas: Quality at the first place: Unit test results needed at the time of
          gerrit code review (both dev/test code)
 
+Minutes
+```
+brad: tsc met, but did not get to discuss interaction guidelines for TSC.
+brad: any general 2.6 update to share?
+kurt: we've branched
+kurt: should be focused on testing
+kurt: should be focused on getting documentation updated
+kurt: I'm about 3/4 way through release notes
+kurt: need eyes to look at that please
+kurt: anything else that needs to be added, please let me know.
+kurt: sent out a list email - please reply
+kurt: andrew?
+andrew: from infrastructre pov everything is set up
+andrew: haven't turned on for individual repos, if there are changes
+sivas: unit test
+ed: aren't these already run by CI
+ed: we have a tested by flag
+ed: patrick and william are trying to get things unit-testable
+brad: yep - so plenty of examples for improving
+brad: open call for topics?
+susan: can we talk about icons
+ed: sure
+susan: accessibility is the motivation for svg
+susan: eu has some laws (gdpr)
+susan: eu has new laws coming for accessibility
+ed: when you say accessible what do you mean?
+susan: tabbing through a table header (screen readers, etc)
+susan: same happens for buttons or icons
+susan: accessible settings are based on ids in the html
+susan: they don't relate to the image format
+ed: once compressed fonts aren't that big
+ed: we can tree-shake too
+susan: so can glyph icons be compressed smaller than svg?
+ed: they aren't necessarily smaller - both vector graphics
+ed: the difference are negligible
+ed: tree-shaking we get rid of the icons that aren't used
+susan: and that is what is happening with the font icons?
+susan: how many font icons are being used?
+ed: a dozen or so?
+ed: the big thing from my pov is those are really helpful because they are there and you can pull from them.  all consistent.  all responsive.
+ed: if we go to pure svg icons, now you lose the ability to pull in new icons
+susan: you need someone to create them, is that why?
+susan: from a design view, the icons might not be consistent
+ed: if the goal is consistency, use an oss icon pack
+susan: they are limited, not consistent
+ed: what was fontawesome missing?
+ed: fontawesome accepts submissions
+ed: I'm not saying we can't have any svgs
+susan: we can use both - is that an ok compromise
+ed: I don't think svg vs font impacts accessibility
+ed: today the size issue is javascript, not icons or fonts
+kurt: if ibm is creating a set of custom things that are made available and open source
+kurt: we aren't differentiating ourselves with that
+ed: svg vs fonts is orthonginal to library vs custom
+susan: just wanting to set a guideline for new contributors
+susan: when a user goes to a panel, it behaves the same regardless of who designed the page
+ed: is there a difference today?
+ed: the arrow is from glyphicons(serverinfo)
+ed: there are others
+ed: are we finding accessibility problems today with glyphicons?
+ed: can we get them documented in a bug
+ed: that makes it easier
+susan: sure, I will have my team help open bugs with that
+susan: should we meet after that?
+ed: it will probably be an ongoing discussion
+kurt: can we just use the existing icons?
+susan: in Riot there was a discussion about propsing designs using issues
+susan: just wanted to make sure Ed that you feel good about the answer to that
+susan: these were designs we wanted the community to provide feedback on
+susan: these are things that IBM is planning on coding.
+susan: do you want changes made?
+ed: I clicked on one that said 'you are not an IBM employee'
+ed: I don't look until there is code
+susan: it is more about do you have the right content
+susan: is it an ntp server?
+susan: we want a test button?
+susan: those sort of things - are those ok?
+susan: next week I do want to ask some questions about date and time
+brad: please try on the mailing list first
+```
+
 ### 01/14/19
 Old Business
 - brad: tsc report
