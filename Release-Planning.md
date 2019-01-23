@@ -12,6 +12,13 @@ https://ibm.webex.com/meet/krtaylor
 * Release planning tool (spreadsheet? github epics/stories/issues? trello?)
 * Maintenance duration for release branches, n-1?
 
+### 1/28/19
+* 2.6 Release status
+* Release notes
+* Documentation
+* 2.7 Requirements
+* Stable branch - statement of support
+
 ### 1/14/19
 * 2.6 Release Tag/Branch
 * 2.6 Content that didn't make it - Company reps status update
