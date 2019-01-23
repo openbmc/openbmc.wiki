@@ -2,23 +2,18 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
-**Next meeting 1/23 - 3:00pm Central Time**
+**Next meeting 2/6 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [01-09-19 Meeting Minutes](#01-09-19-meeting-minutes)
+- Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
 - Updates
-  - Discuss branch testing status
-    - Unit Test CI, Meta CI, OpenBMC CI
-  - [Required thud branches](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014840.html)
 - Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
-- https://gerrit.openbmc-project.xyz/#/c/openbmc/phosphor-rest-server/+/17329/
-  - Broke code update, and was not a part of code update repo, so HW CI testing did not catch it
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
@@ -28,6 +23,29 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 01-23-19 Meeting Minutes
+
+Actions:
+- Sai to look into upstream status of patches required for support of FB system. Goal is to get this system added to bitbake CI builds
+
+Notes:
+
+- Thud Branch
+  - No changes have been backported yet so difficult to know status of infrastructure
+  - In theory, everything in place to support it except for per repository CI dependent repositories
+  - Wait until there is an actual issue before pushing on thud branches in per repository CI dependent repositories
+
+- Library Versioning
+  - Long term, we should look into versioning our libraries
+  - Versions can change when API broken or new function added and repos can specify their library version depdencies.
+
+- CI Improvements
+  - Break HW CI up into stages
+    - Quick validation to ensure basics work, then longer running tests that update gerrit later
+- Meson movement
+  - Different groups are starting to look into moving to it.
+  - Everything should be in place, vendoring may be challenging if a repos use it
 
 ## 01-09-19 Meeting Minutes
 
