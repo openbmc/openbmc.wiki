@@ -10,9 +10,10 @@ https://ibm.webex.com/meet/andrewg
 
 - Review [01-09-19 Meeting Minutes](#01-09-19-meeting-minutes)
 - Updates
+  - Discuss branch testing status
+    - Unit Test CI, Meta CI, OpenBMC CI
+  - [Required thud branches](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014840.html)
 - Review any [hot issues](#issues)
-- Discuss branch testing status
-  - Unit Test CI, Meta CI, OpenBMC CI
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
