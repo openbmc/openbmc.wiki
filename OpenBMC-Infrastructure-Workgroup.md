@@ -9,7 +9,10 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
-- Updates
+- Release workgroup discussion on tracking
+  - If we use zenhub, then can we get rid of gerrit and move solely to github?
+  - Should we just use gerrit/bugzilla?
+  - We need our own LDAP server to better handle permissions vs. giving someone keys to kingdom in openbmc/openbmc
 - Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
