@@ -22,6 +22,63 @@ New Business
 - andrewg: [Required thud branches](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014840.html)
 - susan: translation infrastructure
 
+Minutes
+```
+brad: no update, tsc meets tomorrow
+brad: kurt, andrew - release update?
+kurt: general status
+kurt: should have a release notes patch pushed out today
+kurt: would appreciate eyes on that
+kurt: started working 2.7 requirements, think on that
+kurt: release planning today
+andrew: our test team has identifed 3 bugs to be backported
+andrew: if there are other problems, please let us know?
+brad: what day are we shooting for?
+kurt: week of feb 4th
+
+brad: open call for topics?
+
+brad: andrew?  required thud branches?
+andrew: put support for thud into the CI scripts
+andrew: its all in the email
+andrew: did discuss in the infra workgroup last week
+andrew: discussed library versioning
+andrew: taking a reactive approach.
+andrew: everyone ok with that?
+andrew: is it worth the effort of going through what I had in the email?
+
+brad: gunnar or iffy - did you know what susan wanted to talk about
+gunnar: not sure what she wanted?
+
+gunnar: are we merging bmcweb today?
+andrew: yeah!
+susan: is ed on?
+ed: yep
+susan: we talked in a bunch of forums
+susan: ed and gunnar both had concerns about committing some code
+susan: we are not going to integrate code now
+ed: what is the plan on an actual translation
+susan: we don't have plans for at least a year
+susan: don't quote me on that
+gunnar: does anyone have plans sooner?
+ed: we could do a chinese translation
+ed: but was going to wait for infrastructure merge
+susan: I thought the concern was performance related?
+gunnar: the only thing translated was the header?
+susan: so if we change all the words to varables so they could be?
+susan: would that help?
+ed: the patch needs to be carried forward to completion
+susan: so resource issue is not a problem?
+ed: no
+susan: the only issue then is finish up the conversions?
+gunnar: also need to make runtime selectable
+
+brad: any more topics?
+susan: I was supposed to do some homework, didn't get that far
+susan: will do it next week
+ed: sounds good to me
+```
+
 ### 01/21/19
 Old Business
 - brad: tsc report
