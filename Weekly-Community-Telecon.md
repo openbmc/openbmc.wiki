@@ -19,7 +19,7 @@ Old Business
 - andrew/kurt: release update
 
 New Business
-- susan: consistnet icons set and use process
+- susan: consistent icons set and use process
 
 ### 01/28/19
 Old Business
