@@ -20,6 +20,7 @@ Old Business
 
 New Business
 - andrewg: [Required thud branches](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014840.html)
+- susan: translation infrastructure
 
 ### 01/21/19
 Old Business
