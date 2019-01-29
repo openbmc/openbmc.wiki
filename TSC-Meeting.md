@@ -8,6 +8,94 @@ be posted here.
 2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 3. Nuvoton binary boot block blob.
 
+Minutes
+```
+att: brad, sai, james, nancy, sagar
+
+brad - ocp
+brad - please review my slides
+brad - can I remove from the agenda?
+sai - so reply to the list?
+brad - please!
+brad - anything else on the summit?
+sai - I see 5 to 6 topics
+sai - deepak, ed, jeremy, emily
+james - for the meetup?
+james - what about security track?
+sai - looks like we are ok?
+nancy - these are topics for presentations?
+sai - no, for table-talks at the hackathon
+nancy - should we ask what people want to hack on?
+sai - people working on the same project get together and code it up
+sai - there are no presentations
+sai - completely free of presentations
+brad - deepak asked if topics were approved?
+brad - I sent him to the list.  sai, can you reply?
+sai - yep
+sai - all topics are approved
+nancy - did IBM approve more people?
+brad - no, just me and deepak
+sai - jeremy proposed an idea?  it will be done by one of you?
+brad - I don't think so
+brad - can nilan do it?
+james - I'll check on that
+sai - can we see if Jeremy signed up?
+brad - sure, I'll ask.
+james - can we do it remotely?
+sai - maybe?
+james - we should try
+james - for the security track
+james - there are no participants?
+james - should we cancel it?
+nancy - I think Ben might go.  I'll let him know.
+sai - there is still time
+nancy - people have to sign up?
+james - I thought so.  I was expecting that.
+nancy - I don't think my team knows you need to sign up.
+brad - should I leave on the agenda?
+sai - lets keep it until the summit
+brad - ok.
+
+brad - can we switch agenda items 2 & 3?
+... - sure
+nancy - I talked to nuvoton
+nancy - their boot block has parts
+nancy - ip protected things (customers customization)
+nancy - that doesn't need to be in the image
+nancy - security related things?
+nancy - for secure boot fetures, if you disclose how things...you lose security certification points?
+james - what security body does that?
+james - we should challenge that
+nancy - maybe we should put it out on the mailing list?
+james - yeah
+nancy - other bits they are happy to open source
+nancy - asked for a proposal and roadmap
+nancy - we can temp accept their boot block in the interim
+brad - do you want the code merged now?
+nancy - lets wait until the plan comes back
+brad - anything else on that?
+nancy - there was a related question
+nancy - they have their own uboot
+nancy - its old
+nancy - they don't want to do it yet
+nancy - they are going to re-write it, to go upstream
+nancy - in the interim, is that ok?
+brad - sure, but what about the precedent?
+nancy - I think we go with it for now?
+... - thats fine
+brad - I'll add a u-boot topic for two weeks from now
+
+brad - [walked through TSC forums presentation forums 1 & 2]
+brad - [general consensus around forums #1 and #2]
+james - I like the list - gives people a framework
+sai - what if a maintainer is targeting an individual?
+brad - that seems like a CoC violation?  Consult the CoC process.
+brad - does the code of conduct cover all private concerns?
+... - yes
+brad - can I go ahead with the creation of the tsc mailing list?
+... - yes
+```
+
 ## 1//15/19
 ### Agenda
 
