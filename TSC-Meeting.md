@@ -1,6 +1,14 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 2/12/19
+### Agenda
+
+1. 2019 OCP summit clarity update - https://lists.ozlabs.org/pipermail/openbmc/2018-November/013947.html (Brad)
+2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+3. Nuvoton binary boot block blob update (Nancy)
+4. Old U-boot (Brad)
+
 ## 1/29/19
 ### Agenda
 
