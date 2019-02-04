@@ -19,7 +19,6 @@ Old Business
 - andrew/kurt: release update
 
 New Business
-- susan: consistent icons set and use process
 - andrew: Redfish Logging Longterm - https://gerrit.openbmc-project.xyz/#/c/openbmc/bmcweb/+/12018/
 
 ### 01/28/19
