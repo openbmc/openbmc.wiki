@@ -21,6 +21,118 @@ Old Business
 New Business
 - andrew: Redfish Logging Longterm - https://gerrit.openbmc-project.xyz/#/c/openbmc/bmcweb/+/12018/
 
+Minutes
+```
+brad: tsc met, made some progress on community interaction guidelines
+brad: approval of a TSC mailing list.
+ed: what is wrong with the main list?
+ed: need to document when to send to what list?
+brad: will push documentation eventually.
+
+brad: release update kurt/andrew?
+brad: its this week?
+kurt: yes.
+kurt: lets hop in irc and talk
+kurt: posted release notes - would appreciate review
+kurt: need focus on what we are doing for this release
+kurt: more verbiage on what features were completed.
+kurt: also need more input on what limitations we have
+kurt: things that didn't get finished or partially implemented
+kurt: bugs that won't be backported
+kurt: please hop on IRC an comment
+kurt: documentation.  anyone wants to make sure documentation is up to date.
+kurt: last push for documentation.
+kurt: probably won't complete the release today
+kurt: really do need some attention on this.  please hop in IRC and help get this release wrapped up.
+kurt: andrew?
+kurt: brad backported the fixes we found
+brad: should we grab aspeed 4.19.19?
+kurt: lets talk about it on irc.
+
+brad: open call for topics?
+susan: reminder that our gui workgroup is wednesday
+susan: going to be reviewing the network panel.
+susan: hoping Ratan can join.
+
+brad: susan - icons?
+susan: I wanted to remove.  we had chat on irc and have direction
+gunnar: was also sent to the mailing list.
+
+andrew: ed, gunnar, anthony, please perk up.
+andrew: the code review has been going on for a long time
+andrew: irc chats a couple times
+andrew: wanted to take a sec to pick a direction
+andrew: LogServices - usually have a log1 - indication of a system log
+andrew: you can have multiple log instances
+andrew: you can different types - events, sel, or oem
+andrew: I'm trying to understand within phosphor-logging we have dbus objects and sels.
+andrew: it seems like both could fit?
+andrew: Just wanted to talk this out.
+ed: sure.  at the end of the day, the dbus logs are not fast enough.
+ed: existing bmcs can store 4000 log events.
+ed: we need something at least comparable.
+andrew: they should be under LogServices events?
+ed: no, it shouldn't be under events.
+ed: some put it under 1.  most systems call it something with a unique name
+ed: to dis-ambiguate from other event types.
+ed: in redfish, an event has a specific meaning.
+andrew: the phosphor-logging implementation using the dbus apis not maintainable?
+ed: not sure about not maintainable?  it doesn't meet the need.
+andrew: thats why we came up with the other implementation.
+andrew: so how do we move forward?
+ed: the todo list needs to be completed.
+andrew: agreed.
+ed: who owns that?
+andrew: anthony.
+
+brad: open call for topics
+
+maury: I have one about showcasing topics.
+maury: we try to do agile
+maury: at the end we do some demos
+maury: that might not be interesting, but as some things come togther might be interesting?
+maury: would anyone be interested in doing some showcases?
+maury: or seeing what we've done?
+maury: something that got merged into master?
+maury: we could do one function for the last 10 minutes of this call?
+maury: flexible there?
+maury: what do people think?
+...: <crickets...>
+maury: good idea?  bad idea?
+ed: we do youtube videos internally
+maury: that interesting
+ed: we might still present the video in the meeting.
+ed: we don't post externally today, but moving forward we could...
+brad: we do this too.
+kurt: anything we can do to communicate what we are doing is a win.
+ed: anyone have a good cross platform app for recording desktop?
+kurt: quicktime player on a mac.
+kurt: can record screen and speak to it.
+matt b: vlc does screen recording too.
+maury: kurt, tie into release workgroup?
+kurt: lets not limit to one meeting.  I will mention it.
+kurt: but lets keep discussing it here too.
+kurt: love the idea of once a month having a workgroup lead schedule a brief rundown on function
+brad: I will leave on the agenda.
+
+brad: any more topics?
+gunnar: can we circle back to logging?
+brad: go for it.
+gunnar: the dbus logging service - entry type: event
+gunnar: the redfish defined event.
+gunnar: are we doing to convert the dbus logs to events?
+andrew: does it map well?
+gunnar: I'm not sure.
+gunnar: resolved does not map well.
+andrew: ok so openbmc oem and then upstream that?
+ed: for redfish event type - you need a message registry
+brad: are you supporting events
+ed: I need to understand more.
+brad: would you have the same number as sels?
+ed: no, they are orthogonal.
+
+```
+
 ### 01/28/19
 Old Business
 - brad: tsc report
