@@ -20,6 +20,8 @@ Old Business
 
 New Business
 - susan: consistent icons set and use process
+- andrew: Redfish Logging Longterm - https://gerrit.openbmc-project.xyz/#/c/openbmc/bmcweb/+/12018/
+- public demos?
 
 ### 01/28/19
 Old Business
