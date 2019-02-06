@@ -39,8 +39,7 @@ The group is interested in the following initiatives.
 - Fuzzing
 
 ### Current development work with security impact
-Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/) and [the OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz):
-- [15621](https://gerrit.openbmc-project.xyz/15621) - Proposed answers to the DWF CNA Registration form
+Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/) and the [OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz):
 - email [Secure boot](https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html)
 - email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html)
 - email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
