@@ -9,10 +9,15 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
+- New gerrit group based authentication plans
 - Release workgroup discussion on tracking
   - If we use zenhub, then can we get rid of gerrit and move solely to github?
   - Should we just use gerrit/bugzilla?
   - We need our own LDAP server to better handle permissions vs. giving someone keys to kingdom in openbmc/openbmc
+- gitsm issues with dbus-broker and CI11 packages
+  - http://git.yoctoproject.org/cgit.cgi/poky/commit/?id=1979d9162a335b7d4718a6697ca57bfa16237f0e
+- Jenkins node numbers
+  - New jenkins design requires 2x the nodes (1 main job which calls a build job). Running into starvation issues occasionally with the nodes.
 - Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
