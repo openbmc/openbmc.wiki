@@ -39,12 +39,15 @@ The group is interested in the following initiatives.
 - Fuzzing
 
 ### Current development work with security impact
-Reviews under https://gerrit.openbmc-project.xyz/:
+Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/) and [the OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz):
 - [15621](https://gerrit.openbmc-project.xyz/15621) - Proposed answers to the DWF CNA Registration form
+- email [Secure boot](https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html)
 - email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html)
 - email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
+- email [CVE 2019-6260](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html)
 
 ### Working group Action Items
+
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
 - Action Item(Google): Submit fixes to make ipmi-pass optional.
 - Action Item: Look into and apply a static code analysis CI. (Under review)
