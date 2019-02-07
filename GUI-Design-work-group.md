@@ -17,24 +17,11 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ### 02/06/19
 **NEW BUSINESS**
-- GUI design feedback
-     - Is the interactive behaviors provided in InVision mockups useful?
-     - Please provide feedback in GitHub, not InVision
-- GUI panel design reviews
-     GUI header 
-     - Q How is the Data Last Refreshed content provided?
+- Network panel updates and new IPV6 feature
 
-     LDAP configuration and Roles groups 
-     https://ibm.invisionapp.com/share/B9NYI6RMDJQ#/318942513_LDAP_Disabled
-     - Q Consider showing LDAP User details
-     - Q Consider displaying LDAP User uid and group id -- system admin should 
-       know the local user uid and its group id as well
-     - Q Should we limit access to this page to the Admin role only?
-     
-     User Account Management
-     https://ibm.invisionapp.com/share/B9NYI6RMDJQ#/318975108_1_Users_Empty
-     - Q Should we limit access to this page to the Admin role only?
-
+```
+multiple panel changes, updated design prototype will be communicated via email
+```
 
 
 ### 1/16/19
