@@ -1,5 +1,5 @@
 ## Access Information:
-**1st and 3rd Wednesday of the month, 10:00am Central Time (1600 UTC currently)**
+**1st and 3rd Wednesday of the month, 7:30am Central Time**
 
 video: https://ibm.webex.com/join/susantj
 
@@ -14,6 +14,14 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
+
+### 02/06/19
+**NEW BUSINESS**
+- LDAP setup and LDAP user groups
+- Local User Mangement panel design suggestions (to be consistent with LDAP panel)
+- Date and Time
+- Firmware
+
 
 ### 02/06/19
 **NEW BUSINESS**
