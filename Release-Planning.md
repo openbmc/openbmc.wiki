@@ -14,7 +14,7 @@ https://ibm.webex.com/meet/krtaylor
 
 ### 2/11/19
 * 2.6 Release status - 2.6.0 tagged!
-* Release notes megred
+* Release notes merged
 * Stable branch - statement of support
   * Backporting yocto Thud fixes? Quarterly? Point releases (https://wiki.yoctoproject.org/wiki/Stable_branch_maintenance), Only if someone requests? By severity/impact?
 * 2.7 tooling
