@@ -20,6 +20,7 @@ Old Business
 - maury/kurt: demos, videos & sharing
 
 New Business
+- deepak: PLDM - how to collaborate/track community work - github issues?
 
 ### 2/4/19
 Old Business
