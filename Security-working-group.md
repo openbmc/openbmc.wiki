@@ -44,6 +44,7 @@ Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org
 - email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html)
 - email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
 - email [CVE 2019-6260](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html)
+- Gerrit Design [16183 - Backup & restore BMC settings](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163)
 
 ### Working group Action Items
 
