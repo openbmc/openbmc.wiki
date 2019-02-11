@@ -13,6 +13,15 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 2/18/19
+Old Business
+- brad: tsc report
+- andrew/kurt: release update
+- maury/kurt: demos, videos & sharing
+- deepak: PLDM - how to collaborate/track community work - github issues?
+
+New Business
+
 ### 2/11/19
 Old Business
 - brad: tsc report
