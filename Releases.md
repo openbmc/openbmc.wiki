@@ -1,5 +1,7 @@
 # OpenBMC Releases
 
+For more information, see [openbmc/docs/release_notes.md](https://github.com/openbmc/docs/blob/master/release_notes.md).
+
 | Release Version | Release Date | Current Version | Supported | Release Notes |
 | :---: | :---: | :---: | :---: | :---: |
 | 2.7 | August 2019 |   | Planning |  |
