@@ -13,13 +13,16 @@ https://ibm.webex.com/meet/krtaylor
 * Maintenance duration for release branches, n-1?
 
 ### 2/11/19
-* 2.6 Release status
-* Release notes
+* 2.6 Release status - 2.6.0 tagged!
+* Release notes megred
 * Stable branch - statement of support
   * Backporting yocto Thud fixes? Quarterly? Point releases (https://wiki.yoctoproject.org/wiki/Stable_branch_maintenance), Only if someone requests? By severity/impact?
 * 2.7 tooling
   * Github/Zenhub vs Trello vs Bugzilla
+  * epics/issues per repo
 * 2.7 requirements
+  * interview?
+
 
 ### 1/28/19
 * 2.6 Release status
