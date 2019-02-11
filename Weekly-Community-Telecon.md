@@ -22,6 +22,108 @@ Old Business
 New Business
 - deepak: PLDM - how to collaborate/track community work - github issues?
 
+Minutes
+```
+brad: no tsc meeting last week - meets tomorrow.
+
+brad: kurt - release update?
+kurt: hoping we can tag the branch today
+kurt: release notes are progressing nicely.
+kurt: gunnar tagged some folks.
+kurt: we should not wait on tag for the release notes
+kurt: documentation effor tlooks lin good shape
+kurt: release planning meeting today - company reps should bring 2.7 requirements.
+kurt: also wants to pick a new management tool
+gunnar: I just merged the release notes.
+brad: within three hours I'll tag
+kurt: by end of meeting.
+kurt: there were questions about release tag formatting.
+kurt: will update
+andrew: are you going to tag the subrepos?
+brad: lets wait until a need arises.
+george: are more changes coming to 2.6?
+brad/andrew: no
+
+brad: anything on demos?
+kurt: would be good to share.
+kurt: table until maury can discuss?
+brad: ed you want a reminder?
+ed: I'm looking into opening those up.
+susan: ed attended last gui workgroup where we shared networing page
+susan: ed and the intel team helped us tweak the page to make it more accurate.
+susan: by doing those things it really helps
+brad: will leave on for now
+kurt: idea would be to get something scheduled in the community call
+nancy: are we just looking for demos or tutorials
+kurt: a demo would be a high level pass with some function, where you are at with it.
+kurt: a tutorial was not really the intent
+
+brad: deepak wanted to talk about pldm
+deepak: I got some feedback over the mailing list and on gerrit
+deepak: interest to collaborate
+deepak: there was a question how to avoid duplicate work
+deepak: what does everyone think the best tooling would be?
+deepak: github issues under the pldm repo?
+kurt: we are talking about this in release planning
+kurt: I was leaning towards one big epic/issue
+kurt: individual repo epics/issues is an interesting idea.
+kurt: will bring up in the release planning meeting today.
+kurt: if anyone has any strong feelings, please come and discuss at release planning.
+deepak: would also want to open github issues in both ibm-openbmc as well as openbmc/pldm
+kurt: yep - we all have the same problem - how to reference upstream work in our product releases.
+deepak: the description of the work can be upstream.  something like zenhub can attach milestones.
+kurt: zenhub can't do that today, but that might be coming soon.
+brad: leave on the agenda?
+deepak: leave it on the agenda
+deepak: subscribing to gerrit notifications for the pldm repo is a good way to keep aware of what is going on there
+supreeth: sounds good to me.
+
+brad: open call for topics
+ratan: ed is around, related to ldap deconfiguration
+ed: I haven't had a chance to read.
+brad: two mctp designs.
+brad: ed, are we doing duplicate work?
+ed: jk is looking at mctp from a new channel to communicate to the host
+ed: that isn't a usecase of mine
+ed: I need it to talk to add in cards
+brad: I need that too.
+ed: I didn't see detail on what transports we are going to build first
+ed: I didn't see details on what the kernel interface
+ed: I looked for jeremy on irc.
+ed: it doesn't look like there is any wasted work.
+ed: we should probably work to join the proposals
+ed: not #1 on my priority list
+supreeth: from what I gather from review of jks source, he is constructing a base layer
+supreeth: for i2c need to add phys header for mctp packet itself.
+supreeth: it is a modular approach.
+supreeth: you should consume the library jk is creating.
+supreeth: and then invoke the i2c driver / userspace.
+ed: I've posted comments on jeremys review
+ed: some of it is I might be missing details on the design doc
+ed: right now it looks like its running over a serial port
+supreeth: there is a mctp over serial
+ed: some bmcs have hardware support for pcie mctp.
+supreeth: now that lot of folks, we need to have a meeting where we discuss details.
+supreeth: to avoid duplicate work
+supreeth: other question involving mctp
+supreeth: need a public one
+supreeth: if it has the serial binding it needs to be separate.
+brad: I will send a note - supreeth please respond with what you'd like to see
+ed: is there a better forum to talk with jk on?
+brad: i'll mention that people were looking for him on irc.
+
+brad: any other topics?
+
+ed: one thing for bmcweb - we are trying to get modern cipher suites again
+ed: hoping they are less broken
+ed: would be nice if people can check the patch out ahead a time.
+ed: if you see weird connection issues.
+brad: andrew who do we have for that?
+andrew: joseph, george
+ed: will ad joseph.  george is already on.
+gunnar: yeah lets test beforehand.
+```
+
 ### 2/4/19
 Old Business
 - brad: tsc report
