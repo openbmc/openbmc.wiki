@@ -9,6 +9,76 @@ be posted here.
 3. Nuvoton binary boot block blob update (Nancy)
 4. Old U-boot (Brad)
 
+Minutes
+```
+sai: find out who can lead the mctp talk.
+sagar: I'll be there along with Yugi.
+sagar: I'll ask him as well about mctp
+sai: brad, any additional feedback on the slides?
+brad: nope.
+sai: there was the linux kernel report.
+sai: number of lines of code, number of repos since the last year
+brad: do you think we should put platforms?
+sai: yeah at this time.  maybe later can tweak.
+sai: good discussion on secure boot
+sai: would it make sense to add as a table topic
+brad: I think we are a little early
+brad: well, does Intel want to do that?
+james: should be part of the security discussion
+james: an output from threat analysis
+sai: others might not know about that
+james: you mean call it out separtely.
+james: I agree, will add it to the security tab.
+brad: anything else on topic #1
+
+brad: anything to share on nuvoton?
+nancy: in the next two weeks we'll have something to propose and put it out there
+nancy: continue to hold off on merging nuvoton bsp until something has been shared on the list
+sai: nancy can you briefly describe the plan
+nancy: open source non secure parts.
+nancy: they have a timeline for when they plan to do that.
+brad: between plan release and execution of the plan, we can accept the boot block?
+...: yep!
+
+sai: what is the plan for u-boot update to 2016?
+sai: is anyone working on it?
+nancy: we are asking nuvoton to upstream theirs.
+brad: no plan.
+sai: google using upstream u-boot
+sai: the ast2500 is upstream.  is it being validated and used?
+nancy: we use it.
+sai: so if I pull in regular upstream, it should work?
+nancy: I think we patch.
+sai: we are starting a couple projects.  wondering what we should use.
+sai: james - what are you doing?
+james: we have our own prebootloader
+james: we do have a fork of uboot
+james: we are trying to upstream our changes.
+brad: we could drop ast2400 support?
+james: I'm ok with that
+nancy: I'd be ok with that.
+sai: is there a way for a platform to choose which uboot?
+brad: yeah - preferred_provider
+brad: should I remove from the agenda?
+sai: how do we share?
+nancy: can copy the openbmc mailing list
+brad: take off the agenda?
+sai: agreed
+
+brad: lets keep going through the tsc slide
+...:everyone agreed to recording the calls
+james: using irc for the quick chats.
+james: day is so fragmented.
+james: habit I'm struggling with it.
+james: able to focus in the meeting
+sai: my take on irc
+sai: dedicated to irc
+sai: good to see faces
+nancy: I feel the same way
+brad: ok.  so informal vote :-)
+brad: I can live with biweekly and no irc meetings
+```
+
 ## 1/29/19
 ### Agenda
 
