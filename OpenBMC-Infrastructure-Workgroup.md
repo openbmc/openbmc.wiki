@@ -18,6 +18,8 @@ https://ibm.webex.com/meet/andrewg
   - http://git.yoctoproject.org/cgit.cgi/poky/commit/?id=1979d9162a335b7d4718a6697ca57bfa16237f0e
 - Jenkins node numbers
   - New jenkins design requires 2x the nodes (1 main job which calls a build job). Running into starvation issues occasionally with the nodes.
+- s2600wf was broken - add to CI?
+  - https://gerrit.openbmc-project.xyz/#/c/openbmc/meta-intel/+/18389/
 - Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
