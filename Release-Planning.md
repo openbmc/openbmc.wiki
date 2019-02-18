@@ -8,10 +8,16 @@ https://ibm.webex.com/meet/krtaylor
 #### [Release content spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
-### Topic backlog
-* Release planning tool (spreadsheet? github epics/stories/issues? trello?)
-* Maintenance duration for release branches, n-1?
-
+### 2/25/19
+* 2.7 Requirements
+  * Tooling: Github/Zenhub proposal
+  * Epics/Issues per repo? openbmc/openbmc?
+  * CLA/CCLA gerrit groups -> auto-magically populate openbmc github organization (issue assignment)
+* Release retrospective
+  * Branch/Tag vs Tag/Branch
+  * Tagging format
+  * Release notes
+ 
 ### 2/11/19
 * 2.6 Release status - 2.6.0 tagged!
 * Release notes merged
