@@ -23,6 +23,69 @@ Old Business
 
 New Business
 
+Minutes
+```
+brad: tsc met last week
+brad: tsc agreed to record meetings.
+brad: want to make sure thats legal first :-)
+brad: just need one more tsc meeting to wrap up.
+brad: will add a docs/tsc page.
+
+brad: andrew/kurt - release update?
+kurt: yes, we are done.  we have tagged.
+kurt: off and running for next release
+kurt: interesting thread on tagging the documentation repo
+kurt: version of documentation that aligns with release tag.
+kurt: any additional comments?
+andrew: don't like the tag.
+kurt: talked about in release planning - we 2.6.240
+brad: 2.6.240?
+nancy: so what can we do?
+ed: something to tag the master branch.  so we can have incrementing numbers?
+kurt: the heartburn is not necessarily the tag name, but the rc1.
+brad: we could do like yocto.
+kurt: this goes away if we test against master.
+brad: so long term, we maybe try tag and then branch
+brad: short term, I can do a dev-2.7 tag
+brad: andrew, can you propose a tag in #openbmc?
+andrew: sure.
+brad: can take off the agenda?
+kurt: yep, I will add to release planning meeting agenda
+
+brad: I have Maury/Kurt for demos.  Anything to talk about?
+maury: we are doing internal demos.  can we demo here?
+brad: everyone ok with doing a demo here?
+maury: we can do youtube.
+ed: probably better to not do it in this call.
+kurt: should be live.
+ed: I just worry about audience.
+kurt: like everything else, lets just try it and see how it works.
+maury: it is going to depend on the content.
+maury: andrew, maybe we can see if any items are worth making external.
+andrew: seems like pldm might be a good candidate.
+
+brad: whats up with pldm issues?
+deepak: will send email to the list we could use help with, and describe what we are working on.
+deepak: but long term we need to find tooling.
+deepak: being discussed in release planning
+brad: so what do we do with this?
+maury: couldn't github issues work?
+...: long chat about how to work around github permissioning
+kurt: the goal - a rep from each org, be responsible for ccla
+andrew: there is a github api for adding someone to an organization
+kurt: lets take this forward in release management planning meeting
+reed: I've done a lot of this automation too
+kurt: cool
+kurt: is anyone opposed to group management being automated over to github?
+...: <crickets>
+brad: so can this be tracked in release workgroup? taken off the agenda?
+kurt: deepak - you ok with that?
+deepak: as long as I get the minutes.  can't make the meet because of timezone
+
+brad: open call for topics?
+brad: kurt will be running the meeting next week.
+```
+
 ### 2/11/19
 Old Business
 - brad: tsc report
