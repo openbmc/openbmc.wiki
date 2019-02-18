@@ -17,6 +17,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 Old Business
 - brad: tsc report
 - andrew/kurt: release update
+  - New tag (or os-release change) to ensure os-release looks like "2.6.0.240" vs. "2.6.0-rc1-240"?
 - maury/kurt: demos, videos & sharing
 - deepak: PLDM - how to collaborate/track community work - github issues?
 
