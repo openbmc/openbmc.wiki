@@ -13,6 +13,7 @@ https://ibm.webex.com/meet/krtaylor
   * Tooling: Github/Zenhub proposal
   * Epics/Issues per repo? openbmc/openbmc?
   * CLA/CCLA gerrit groups -> auto-magically populate openbmc github organization (issue assignment)
+  * Release milestones - Design, code1 code2, freeze, etc
 * Release retrospective
   * Branch/Tag vs Tag/Branch
   * Tagging format
