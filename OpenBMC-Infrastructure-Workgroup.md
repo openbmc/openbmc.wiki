@@ -9,6 +9,7 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
+- Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
 - New gerrit group based authentication
   - https://github.com/openbmc/docs/blob/master/designs/ci-authorization.md
   - New script coming to synch gerrit id's to github organization so people can be assigned issues
