@@ -2,30 +2,14 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
-**Next meeting 2/20 - 3:00pm Central Time**
+**Next meeting 3/6 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
+- Review [02-20-19 Meeting Minutes](#02-20-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-- New gerrit group based authentication
-  - https://github.com/openbmc/docs/blob/master/designs/ci-authorization.md
-  - New script coming to synch gerrit id's to github organization so people can be assigned issues
-- Release workgroup discussion on tracking
-  - If we use zenhub, then can we get rid of gerrit and move solely to github?
-  - Should we just use gerrit/bugzilla?
-  - We need our own LDAP server to better handle permissions vs. giving someone keys to kingdom in openbmc/openbmc
-  - Get rid of github? Move to just gerrit?
-- Disaster recovery - very minimal backup of gerrit and no testing to ensure it can be restored
-- gitsm issues with dbus-broker and CI11 packages
-  - http://git.yoctoproject.org/cgit.cgi/poky/commit/?id=1979d9162a335b7d4718a6697ca57bfa16237f0e
-- Jenkins node numbers
-  - New jenkins design requires 2x the nodes (1 main job which calls a build job). Running into starvation issues occasionally with the nodes.
-- s2600wf was broken - add to CI?
-  - https://gerrit.openbmc-project.xyz/#/c/openbmc/meta-intel/+/18389/
-- Review any [hot issues](#issues)
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
@@ -38,6 +22,30 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 02-20-19 Meeting Minutes
+
+Actions: None
+
+Notes:
+
+- New gerrit group based authentication
+  - https://github.com/openbmc/docs/blob/master/designs/ci-authorization.md
+  - New script coming to synch gerrit id's to github organization so people can be assigned issues
+- New filesystem analysis on every build
+  - https://openpower.xyz/job/openbmc-build/distro=ubuntu,label=builder,target=witherspoon/lastSuccessfulBuild/artifact/deploy/images/results.txt
+  - bmcweb and www taking up lots of space.  Legacy options like port 3000 dbus api we could disable in bmcweb?
+- Disaster recovery - very minimal backup of gerrit and no testing to ensure it can be restored
+  - Really need to at least verify we can recover with the data that is backed up (Andrew)
+  - Kurt working with Linux Foundation to try and get them to help host
+- gitsm issues with dbus-broker and CI11 packages
+  - https://github.com/openbmc/openbmc/issues/3480
+  - http://git.yoctoproject.org/cgit.cgi/poky/commit/?id=1979d9162a335b7d4718a6697ca57bfa16237f0e
+  - William is also seeing on his internal servers as well. Had upstream proposal to switch dbus-broker over to release (vs. sub modules) but no solution yet to CI11.
+  - Free beer(s) from Andrew for anyone who figures this one out
+- s2600wf was broken - add to CI?
+  - https://gerrit.openbmc-project.xyz/#/c/openbmc/meta-intel/+/18389/
+  - Wait for someone to ask for it
 
 ## 01-23-19 Meeting Minutes
 
