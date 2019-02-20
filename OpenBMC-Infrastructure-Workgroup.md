@@ -9,11 +9,15 @@ https://ibm.webex.com/meet/andrewg
 ## Agenda
 
 - Review [01-23-19 Meeting Minutes](#01-23-19-meeting-minutes)
-- New gerrit group based authentication plans
+- New gerrit group based authentication
+  - https://github.com/openbmc/docs/blob/master/designs/ci-authorization.md
+  - New script coming to synch gerrit id's to github organization so people can be assigned issues
 - Release workgroup discussion on tracking
   - If we use zenhub, then can we get rid of gerrit and move solely to github?
   - Should we just use gerrit/bugzilla?
   - We need our own LDAP server to better handle permissions vs. giving someone keys to kingdom in openbmc/openbmc
+  - Get rid of github? Move to just gerrit?
+- Disaster recovery - very minimal backup of gerrit and no testing to ensure it can be restored
 - gitsm issues with dbus-broker and CI11 packages
   - http://git.yoctoproject.org/cgit.cgi/poky/commit/?id=1979d9162a335b7d4718a6697ca57bfa16237f0e
 - Jenkins node numbers
