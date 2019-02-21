@@ -32,10 +32,13 @@ anyone and request them to present the design?
 •	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
 https://github.com/openbmc/openbmc-test-automation/issues/1091
 
-*       6) Quality at the first place: Unit test results needed at the time of gerrit code review
+•	6) Quality at the first place: Unit test results needed at the time of gerrit code review
 
-*       7) IPMI Inband code update -  Nancy to come back on test owner
-*       8) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
+•	7) IPMI Inband code update -  Nancy to come back on test owner
+•	8) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
+•	9) Joseph Reynolds: Discuss ideas for end-user impact statement and change log.
+•	10) Joseph Reynolds: How do we organize how Redfish schema are tested?
+
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
