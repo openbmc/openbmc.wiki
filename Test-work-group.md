@@ -38,9 +38,9 @@ https://github.com/openbmc/openbmc-test-automation/issues/1091
 
 •	8) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
 
-•	9) Joseph Reynolds: Discuss ideas for end-user impact statement and change log.
+•	9) Joseph Reynolds: Discuss ideas for end-user impact statement and change log.  RESPONSE: Sounds good.
 
-•	10) Joseph Reynolds: How do we organize how Redfish schema are tested?
+•	10) Joseph Reynolds: How do we organize how Redfish schema are tested?  ANSWER: Under openbmc-test-automation/redfish/ directories.
 
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
