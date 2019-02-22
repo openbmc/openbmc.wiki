@@ -17,8 +17,14 @@ Objective of this work group is to get to know all the functions what is coming 
 release (Need to align with release planning) and test those function thoroughly including 
 stress test / loop test. And have shared test results / test cases / test planning.  
 
-Agenda: Next Instance
-Next Instance Agenda:
+Agenda: Next Instance:
+
+1)  Higher priority openbmc item design / test plan discussion - Do we need to invite
+anyone and request them to present the design? - IP KVM design can be presented here
+
+2) Rahul Maheswari Discussion item:
+
+Discussed and opened Agenda:
 
 
 •	1)  Higher priority openbmc item design / test plan discussion - Do we need to invite
