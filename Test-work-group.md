@@ -24,6 +24,8 @@ anyone and request them to present the design? - IP KVM design can be presented 
 
 2) Rahul Maheswari Discussion item:
 
+3) Joseph Reynold update from Release work group meeting
+
 Discussed and opened Agenda:
 
 
