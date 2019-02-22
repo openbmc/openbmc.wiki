@@ -11,6 +11,8 @@ Meeting number (Passcode): 928 662 307
 The online meeting access is:
  - https://ibm.webex.com/meet/sivas.srr
 
+MoM folder: https://drive.google.com/drive/folders/1Cps88uPHB87RkQY3uDFKdVwrTmFQBtYa?usp=sharing
+
 # Objective:
 
 Objective of this work group is to get to know all the functions what is coming in a given
