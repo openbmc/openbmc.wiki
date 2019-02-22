@@ -20,27 +20,24 @@ stress test / loop test. And have shared test results / test cases / test planni
 Agenda: Next Instance
 Next Instance Agenda:
 
-•	*1) Test Result publication * - 31 Jan 2019
- 	
-• 	2) HW test infrastructure availability
 
-•	3) Higher priority openbmc item design / test plan discussion - Do we need to invite
+•	1)  Higher priority openbmc item design / test plan discussion - Do we need to invite
 anyone and request them to present the design?
 
-•	4) Redfish Automation Plan: 
+•	2) Redfish Automation Plan: 
 
-•	5) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
+•	3) Dreport instead of MYFFDC https://github.com/openbmc/openbmc-test-automation/issues/1118
 https://github.com/openbmc/openbmc-test-automation/issues/1091
 
-•	6) Quality at the first place: Unit test results needed at the time of gerrit code review
+•	4) Quality at the first place: Unit test results needed at the time of gerrit code review
 
-•	7) IPMI Inband code update -  Nancy to come back on test owner
+•	5) IPMI Inband code update -  Nancy to come back on test owner
 
-•	8) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
+•	6) IPMI User management -  Anup Pandya - Is any one from Intel going to sign on this. ?
 
-•	9) Joseph Reynolds: Discuss ideas for end-user impact statement and change log.  RESPONSE: Sounds good.
+•	7) Joseph Reynolds: Discuss ideas for end-user impact statement and change log.  RESPONSE: Sounds good.
 
-•	10) Joseph Reynolds: How do we organize how Redfish schema are tested?  ANSWER: Under openbmc-test-automation/redfish/ directories.
+•	8) Joseph Reynolds: How do we organize how Redfish schema are tested?  ANSWER: Under openbmc-test-automation/redfish/ directories.
 
 
 OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
