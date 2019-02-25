@@ -14,6 +14,7 @@ https://ibm.webex.com/meet/krtaylor
   * Epics/Issues per repo? openbmc/openbmc?
   * CLA/CCLA gerrit groups -> auto-magically populate openbmc github organization (issue assignment)
   * Release milestones - Design, code1 code2, freeze, etc
+  * Start enforcing "no design, no merge" policy?
 * Release retrospective
   * Branch/Tag vs Tag/Branch
   * Tagging format
