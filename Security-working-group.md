@@ -45,6 +45,7 @@ Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org
 - email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
 - email [CVE 2019-6260](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html)
 - email [Redfish User Auth](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html)
+- email [IPMI redesign](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html)
 - Gerrit design [16183 - Backup & restore BMC settings](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163)
 - Gerrit design [18186 - Firmware update over Redfish](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186/)
 
