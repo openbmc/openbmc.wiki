@@ -20,6 +20,8 @@ Old Business
 
 New Business
 - Susan: GUI workgroup call this Wednesday 3/6/19, Topics: Network, Firmware, LDAP management (and patterns for Local User Management 
+- Richard: Manufacturing mode & community inputs regarding the same
+- Richard: Removing root user from user-management (i.e. phosphor-user-manager), and introducing new default user openbmcuser ? Reason: root user shouldn't be under exposed user list to the interfaces like IPMI/REDFISH etc, this also limits removing all user accounts if needed (root can't be deleted).
 
 
 ### 2/25/19
