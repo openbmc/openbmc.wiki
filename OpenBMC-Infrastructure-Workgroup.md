@@ -10,6 +10,8 @@ https://ibm.webex.com/meet/andrewg
 
 - Review [02-20-19 Meeting Minutes](#02-20-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
+- Our first tiogapass fail in openbmc/openbmc
+  - https://gerrit.openbmc-project.xyz/#/c/openbmc/openbmc/+/18852/
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Issues
