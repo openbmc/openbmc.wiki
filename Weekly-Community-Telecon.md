@@ -16,13 +16,115 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 
 ### 3/4/19
 Old Business
-- ??
+- brad: tsc report
 
 New Business
 - Susan: GUI workgroup call this Wednesday 3/6/19, Topics: Network, Firmware, LDAP management (and patterns for Local User Management 
 - Richard: Manufacturing mode & community inputs regarding the same
 - Richard: Removing root user from user-management (i.e. phosphor-user-manager), and introducing new default user openbmcuser ? Reason: root user shouldn't be under exposed user list to the interfaces like IPMI/REDFISH etc, this also limits removing all user accounts if needed (root can't be deleted).
+- Maury: focused hackathons
 
+Minutes
+```
+susan: just a reminder
+susan: looking at changes to firmware panel
+susan: I would like to see changes to local user management
+susan: so it follows already established patterns.
+susan: these are what IBM wants to show.
+susan: if any other teams want to show, would be great for time.
+
+richard: want to talk about manufacturing commands in the factory
+richard: button workon ok.  led working fine?  testing before leaving factory
+richard: do you provide special commands.  how to make sure they aren't not executing in field.
+brad: ibm certainly does manufacturing testing
+joseph: function that is more interesting when bmc is being serviced?
+richard: right - to test that hardware is ok?
+joseph: turn off function so it can't be used?
+richard: fan testing.  test at 25% pwm.  see if temp range ok.  test at 50% pwm, check again.
+richard: but at the same time, these commands can't be exposed to the end-user.
+richard: security risk to expose those.
+tom: how do you it richard?  using test binaries.  or special ipmi commands?
+richard: enter mode through special commands.
+joseph: are those built into the image.
+richard: built in.
+richard: how to secure it even more.
+ratan: to answer - we disable certain users.
+ratan: we have a firewall, turn it on.
+
+richard: next topic - exposing root user.
+richard: by default root user is exposed and default password.
+richard: we don't want any users to be in the system
+richard: we don't want root in redfish ipmi
+joseph: I assume when you grab a copy of the system, and you fork, you can turn off root sign-on.
+brad: anyone have issue with this direction?
+george: from a test perspective, what do I have to do?
+ed: there is a california law coming that bans default passwords.
+ed: it is specific to network interfaces
+
+ratan: when we say default password is illegal - can we have default password during mfg?
+ed: what matters is what you ship.  the defaults should be shippable.
+brad: why?
+ed: secure by default.
+brad: ok so secure by default and not shippable by default?
+
+maury: one dilemma with hackathons is getting all the right people together
+maury: and getting travel ( we have a global team )
+maury: I've gotten the sense that the hackathons might be less effective if you
+maury: don't pair up the right people
+maury: one of the thoughts was lets target more focused topics
+maury: lets reach out, find out who are the experts.
+maury: pldm for example.
+maury: get those people together and let them focus on the work, design, hacking.
+maury: if you break it up, you could be sending lots of people on airplanes.
+maury: we use webex for this - its a way to establish webex.
+maury: do something first in a webex?
+maury: talk about requirements, design, refactoring
+maury: lets get the people together first.
+maury: would that be a more effective way of doing hackathons.
+maury: in the end, we'll have a reason to travel (focused on an individual topic)
+ed: how is that different than the working groups?
+maury: could be the same.  we have higher level ones.
+maury: maybe we have to target even more.  with just the tech experts interested in that topic.
+ed: you want the topics to be more specific.
+maury: if you are just focused on pldm.  lets get them together.
+maury: they could be very short-lived workgroups.
+maury: the intent was to minimize hackathons and focus more on specific topics, trying to accomplish what a hackathon might have accomplished.
+nancy: not hearing anything different than the other techniques today.
+maury: something about a hackathon is its about building relationships.
+maury: build relationships without traveling.
+maury: maybe its just extending the working groups into more specific topics then.
+gunnar: I don't think the working groups replace a hackathon.
+nancy, ed: me too.
+maury: what do you get out of the hackathon?
+nancy: I've found them valuable for building relationships.  I find it useful from a lead perspective.
+nancy: my management also finds it valuable.  our team is smaller.
+maury: whats the definition of a hackathon then?
+maury: maybe we should have this discussion again after the next hackathon.
+nancy: I have been thinking about the next one.
+nancy: google hosting a related event, it might/could include OpenBMC.
+nancy: problem with workgroups is someone has to lead it.
+nancy: not everyone attends.
+nancy: can you add next hackathon as a topic
+nancy: I wanted to review based on what Google is planning for the fall.
+
+george: all this hackathon sounds more like a development thing.
+george: for the community is there anything with test?
+ed/maury: there is a test work groups.
+maury: beyond that I'm not aware of anything
+joseph: test should do test-driven development
+
+ratan: question regarding bmcweb review?
+ratan: do you have too much code coming in?
+ratan: how can we expedite?
+ed: I don't understand
+ratan: too much code coming in?
+ratan: can we expedite somehow?
+ed: what code reviews need to be expedited?
+ed: I check every day
+ed: if there are some you think I missed, you can point them out.
+ratan: I can send the list.
+ed: can you check that all comments have been addressed?
+```
 
 ### 2/25/19
 Old Business
