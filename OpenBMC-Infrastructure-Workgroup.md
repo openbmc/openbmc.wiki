@@ -20,6 +20,8 @@ https://ibm.webex.com/meet/andrewg
   - Request to add gerrit delete plugin
 - wget of ipmi tarball intermittently failing
   - sourceforge is becoming unstable (https://sourceforge.net/p/ipmitool/news/)
+- /usr/loca/share installation issues in docker
+  - https://github.com/openbmc/openbmc-build-scripts/issues/25
 - Dedicating some time in next sprint to infrastructure
   - Verify disaster recovery
   - Gerrit server upgrade
