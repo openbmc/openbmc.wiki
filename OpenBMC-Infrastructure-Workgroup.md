@@ -16,6 +16,7 @@ https://ibm.webex.com/meet/andrewg
 - Gerrit server crashed twice, without any relevant FFDC in last 2 weeks
   - Time to update to latest 2.15.X or go for 2.16?
   - https://www.gerritcodereview.com/2.16.html (PolyGerrit view is only option)
+    - https://gitenterprise.me/2017/10/19/gerrit-user-summit-polygerrit-ux/
   - Request to add gerrit delete plugin
 - wget of ipmi tarball intermittently failing
   - sourceforge is becoming unstable (https://sourceforge.net/p/ipmitool/news/)
