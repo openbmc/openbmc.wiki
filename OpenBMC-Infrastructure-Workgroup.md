@@ -18,7 +18,7 @@ https://ibm.webex.com/meet/andrewg
   - https://www.gerritcodereview.com/2.16.html (PolyGerrit view is only option)
   - Request to add gerrit delete plugin
 - wget of ipmi tarball intermittently failing
-  - sourceforge is deprecating support of the tar file?
+  - sourceforge is becoming unstable (https://sourceforge.net/p/ipmitool/news/)
 - Dedicating some time in next sprint to infrastructure
   - Verify disaster recovery
   - Gerrit server upgrade
