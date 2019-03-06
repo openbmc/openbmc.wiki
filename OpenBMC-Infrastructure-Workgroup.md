@@ -12,9 +12,20 @@ https://ibm.webex.com/meet/andrewg
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
 - Our first tiogapass fail in openbmc/openbmc
   - https://gerrit.openbmc-project.xyz/#/c/openbmc/openbmc/+/18852/
+  - Move to meta layer CI?
+- Gerrit server crashed twice, without any relevant FFDC in last 2 weeks
+  - Time to update to latest 2.15.X or go for 2.16?
+  - https://www.gerritcodereview.com/2.16.html (PolyGerrit view is only option)
+  - Request to add gerrit delete plugin
+- wget of ipmi tarball intermittently failing
+  - sourceforge is deprecating support of the tar file?
+- Dedicating some time in next sprint to infrastructure
+  - Verify disaster recovery
+  - Gerrit server upgrade
+  - Anything else critical?
+- What to do with rootfs analysis?
+  - Archive? Cron job to issue warning on large size increases?
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
-
-## Issues
 
 ## Links
 - Current [infrastructure](#current-infrastructure)
