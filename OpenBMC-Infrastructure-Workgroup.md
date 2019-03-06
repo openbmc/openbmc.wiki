@@ -2,32 +2,14 @@
 
 We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
 
-**Next meeting 3/6 - 3:00pm Central Time**
+**Next meeting 3/20 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [02-20-19 Meeting Minutes](#02-20-19-meeting-minutes)
+- Review [03-06-19 Meeting Minutes](#03-06-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-- Our first tiogapass fail in openbmc/openbmc
-  - https://gerrit.openbmc-project.xyz/#/c/openbmc/openbmc/+/18852/
-  - Move to meta layer CI?
-- Gerrit server crashed twice, without any relevant FFDC in last 2 weeks
-  - Time to update to latest 2.15.X or go for 2.16?
-  - https://www.gerritcodereview.com/2.16.html (PolyGerrit view is only option)
-    - https://gitenterprise.me/2017/10/19/gerrit-user-summit-polygerrit-ux/
-  - Request to add gerrit delete plugin
-- wget of ipmi tarball intermittently failing
-  - sourceforge is becoming unstable (https://sourceforge.net/p/ipmitool/news/)
-- /usr/loca/share installation issues in docker
-  - https://github.com/openbmc/openbmc-build-scripts/issues/25
-- Dedicating some time in next sprint to infrastructure
-  - Verify disaster recovery
-  - Gerrit server upgrade
-  - Anything else critical?
-- What to do with rootfs analysis?
-  - Archive? Cron job to issue warning on large size increases?
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
@@ -38,6 +20,36 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 03-06-19 Meeting Minutes
+
+- Gerrit synch to github
+  - Andrew to ask Reed for design doc to distro list with proposal on synching gerrit to github
+- gitsm issue
+  - https://github.com/openbmc/openbmc/issues/3480
+  - Still a problem and still on this teams list to get to the bottom of (or at least get a workaround in place for)
+- Our first tiogapass fail in openbmc/openbmc
+  - Move tiogapass to meta layer
+  - Andrew to look into removing meta-* layers that are not tested by the systems in CI
+    - Email list to let them know they will need to verify manually if this is done in gerrit
+- Gerrit server crashed twice, without any relevant FFDC in last 2 weeks
+  - Team decision to go straight to late 2.16 release
+  - This will by default use the new PolyGerrit view. William has been using without issue.
+  - Andrew to work on upstreaming scripts that are used to upgrade gerrit
+- wget of ipmi tarball intermittently failing
+  - Andrew to email Alexander (and list) and see if we can get github to host the required tarball
+- /usr/loca/share installation issues in docker
+  - https://github.com/openbmc/openbmc-build-scripts/issues/25
+  - William and Andrew have on the TODO list. Unclear if it's build script or repo related.
+- Dedicating some time in next sprint to infrastructure
+  - Verify disaster recovery
+  - Gerrit server upgrade
+  - wget and /usr/local and gitsm issue
+- What to do with rootfs analysis?
+  - Michael to update script to take a max size as input
+  - Andrew to have jenkins job provide max size and fail if it is reached
+  - Not perfect but at least gets us some sort of indication that things are going bad. This will not fail code integration, just the post-integration build.
+  - 2nd phase would be to create a separate job that pulls down file and plots graph of different sizes of files over time
 
 ## 02-20-19 Meeting Minutes
 
