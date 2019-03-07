@@ -28,6 +28,8 @@ anyone and request them to present the design? - IP KVM design can be presented 
 
 3) Joseph Reynold update from Release work group meeting
 
+4) Maintainer / Reviewer number of people minimum needed - (2) from my perspective
+
 Discussed and opened Agenda:
 
 
