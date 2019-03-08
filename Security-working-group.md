@@ -40,6 +40,7 @@ The group is interested in the following initiatives.
 
 ### Current development work with security impact
 Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/) and the [OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz):
+- email [remove unused SetPassword D-Bus method](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015427.html)
 - email [Secure boot](https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html)
 - email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html)
 - email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
