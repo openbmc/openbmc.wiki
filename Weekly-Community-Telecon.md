@@ -27,6 +27,8 @@ Old Business
 - richard: exposing root
 
 New Business
+- andrewg: Lots of autobumps failing, should we be opening bugs on these or tracking in some way?
+  - https://gerrit.openbmc-project.xyz/#/q/status:open+project:openbmc/meta-phosphor+branch:master+topic:autobump
 
 ### 3/4/19
 Old Business
