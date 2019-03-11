@@ -30,6 +30,80 @@ New Business
 - andrewg: Lots of autobumps failing, should we be opening bugs on these or tracking in some way?
   - https://gerrit.openbmc-project.xyz/#/q/status:open+project:openbmc/meta-phosphor+branch:master+topic:autobump
 
+Minutes
+```
+richard: can bring back up next week
+
+andrew: lots of autobumps aren't working
+andrew: biggest one are ipmi
+andrew: user manager
+andrew: state manager
+andrew: obmc-console
+andrew: should we do more to highlight this?
+ratan: for user manager, that was failing because of dependencies
+richard: need to merge with phosphor-dbus-interfaces (for user manager)
+richard: for ipmi - vernon provided fix that hasn't gotten +2
+andrew: sounds like we are ok with andrew/brad adding people to the review?
+richard: autobump should be first priority
+andrew: host ipmid has been broken since feb 27th
+brad: very small sample size of maintainers on the phone...
+ratan: we have not faced this problem before
+brad: we are updating new interfaces instead of just adding new ones
+ratan: is there a better way
+richard: is it ok to rebase patches?
+brad: yeah!
+brad: vernon did you understand the question?
+vernon: yeah, that works for me
+vernon: it can be hard to dig through the links but Andrew helps me.
+
+brad: open call for topics
+joseph: when the commit goes into the repo, then its in the repo when its merged
+joseph: then autobump when openbmc repo is updated.  is that correct?
+joseph: you don't need to have the autobump finished right?
+joseph: you could update you own metadata for it?
+
+joseph: we talked in security workgroup...could go over that
+brad: sure, go ahead
+joseph: other people might want to join the security wg.
+joseph: we agreed to have additional security workgroup meetings
+joseph: there was some resistence to that
+joseph: if we have a single workgroup, we have a single wiki for it.
+joseph: we can have multiple meeting times.
+brad: meetings aren't good for big OSS projects.
+anoo: kurt set up meeting bot in IRC.  we haven't used it ever.  we could give it a try.
+anoo: hurdle is people don't know how it works.  might be worth a try
+kurt: don't have the bot setup
+kurt: we do have an openbmc-meeting channel.
+kurt: anyone can jump in there and have a gathering.
+kurt: go for it.
+ratan: pldm and mctp - hoping we aren't having workgroup and still we are collaborating.
+brad: how is it working?
+ed: its a much more concrete problem?
+ed: not much to discuss
+joseph: will try to push agenda items into the email.
+
+brad: any more topics?
+
+kurt: plug for designs
+kurt: beginning of 2.7 cycle.
+kurt: quite a few work items.  not everything is there.  need to get list finished up
+kurt: if you are working on a major feature, without a design doc, please get one started.
+kurt: let me know if you have any questions.
+kurt: lets get these work items, issues, designs created.
+kurt: just a plug for that.
+brad: is it written down somewhere?
+kurt: sent email, talking in irc, and release planning meeting.
+
+joseph: firewall design, was a little light on why we needed it
+joseph: what I want to do going forward is have a network vulv assessment.
+joseph: bmc is in the lab network.  what kinds of things openbmc is doing and needs to do to protect itself.
+joseph: we have things in place already.  passwords, etc.
+joseph: we don't have a document that explains all that.
+joseph: that is the piece I think I want to put in place as a prereq to putting forward a firewall design.
+ed: sounds reasonable.  same as security wg last week right?
+ed: no objections in that meeting.
+```
+
 ### 3/4/19
 Old Business
 - brad: tsc report
