@@ -21,6 +21,8 @@ Old Business
 New Business
 
 - Gunnar: How was the OCP Summit?
+- Andrew: Gerrit upgrade tomorrow morning
+- Andrew: Will stop testing meta-* layers which are not tested by current machines in CI
 
 ### 3/11/19
 Old Business
