@@ -24,6 +24,58 @@ New Business
 - Andrew: Gerrit upgrade tomorrow morning
 - Andrew: Will stop testing meta-* layers which are not tested by current machines in CI
 
+Minutes
+```
+brad - nothing new on tsc report
+brad - focused hackathons - maury not on
+
+gunnar: I saw the video
+brad: anyone want to say anything
+brad: <gave an overview of what he saw at the summit>
+gunnar: how many people from OpenBMC at the meeting?
+brad:
+gunnar: will OpenBMC keep going to OCP since it is a LF project
+deepak: FB had an interesting demo of the tiogapass system running OpenBMC 2.6
+
+brad: keep an eye out for fallout from ocp
+
+brad: maury - do you want to talk about focused hackathons?
+maury: not today - lets revisit next week.
+
+maury: speaking of the hackathon - was there any discussion about an upcoming hackathon
+brad: the TSC did talk about it privately, everyone seems more flexible
+
+gunnar: so more meetup and less code writing
+brad: didn't see any hacking or pair programming
+nancy: there wasn't critical mass
+
+gunnar: I would like to see a hackathon this year
+brad: what would we hack on this fall?
+gunnar: some presentations and getting everyone together
+gunnar: we could poll the community for things to hack on
+
+andrew: set up test gerrit to gerrit 2.15.  go play around with it
+andrew: will do the upgrade tomorrow.
+andrew: small outage window tomorrow.  before west coast is online.
+
+andrew: going to stop testing meta layers that aren't tested.
+andrew: but Nancy if you have a system that builds, we'll add it.
+nancy: I'll go back and take a look.
+andrew: just a general fyi - I put the affected meta layers in the note thread.1
+
+brad: open call for topics?
+brad: trying to get us starting on time
+kurt: I'll be doing the same
+
+gunnar: lots of design docs out there.  really looking for some reviews before merge.
+
+richard: sent default user account email.
+brad: how does this impact testing?
+richard: that is a problem.  have some ideas.
+
+brad - going to start meeting at 11:04 next week....getting back to on-time
+```
+
 ### 3/11/19
 Old Business
 - brad: tsc report
