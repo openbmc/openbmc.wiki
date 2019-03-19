@@ -1,8 +1,8 @@
 ## Access Information
 
-We meet every other Wednesday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
+We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting 3/20 - 3:00pm Central Time**
+**Next meeting 4/3 - 3:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
