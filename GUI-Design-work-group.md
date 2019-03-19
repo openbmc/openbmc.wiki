@@ -15,13 +15,28 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
-### 02/06/19
+### 03/20/19
 **NEW BUSINESS**
-- LDAP setup and LDAP user groups
-- Local User Mangement panel design suggestions (to be consistent with LDAP panel)
-- Date and Time
-- Firmware
+- what GUI panels are other teams working on?
+- new Firmware panel layout based on user feedback
+- Local User Management panel suggestions to follow LDAP panel patterns 
 
+**OLD BUSINESS**
+- Network + IPV6 panel updates since our last meeting
+
+```
+notes
+```
+
+### 03/06/19
+```
+no attendees
+```
+
+### 02/20/19
+```
+no attendees
+```
 
 ### 02/06/19
 **NEW BUSINESS**
