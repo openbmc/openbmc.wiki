@@ -1,6 +1,6 @@
 # OpenBMC Releases
 
-For more information, see [openbmc/docs/release_notes.md](https://github.com/openbmc/docs/blob/master/release/release_notes.md).
+For more information, see [openbmc/docs/release_notes.md](https://github.com/openbmc/docs/blob/master/release/release-notes.md).
 
 | Release Version | Release Date | Current Version | Supported | Release Notes |
 | :---: | :---: | :---: | :---: | :---: |
