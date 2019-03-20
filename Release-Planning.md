@@ -8,6 +8,15 @@ https://ibm.webex.com/meet/krtaylor
 #### [Release content spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 3/25/19
+* 2.7 Requirements
+  * Github issues
+    * https://github.com/openbmc/openbmc/labels/Release2.7
+    * Still needing input from Google, Intel, Facebook, Microsoft and any other companies
+  * Design milestone - March 25th
+    *https://gerrit.openbmc-project.xyz/#/q/(topic:design+OR+topic:designs)+(status:open+OR+status:merged)
+    * No design, no merge - at maintainers descretion
+
 ### 3/11/19
 * 2.7 Requirements
   * Github issues
