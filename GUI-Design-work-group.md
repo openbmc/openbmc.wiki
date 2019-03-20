@@ -1,3 +1,5 @@
+Please post all GUI related work in the phosphor-webui repo: https://github.com/openbmc/phosphor-webui
+
 ## Access Information:
 **1st and 3rd Wednesday of the month, 10:00am Central Time**
 
