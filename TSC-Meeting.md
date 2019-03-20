@@ -9,6 +9,7 @@ be posted here.
 3. Old U-boot (Brad)
 4. Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
 5. Discuss ARM TSC seat request.
+6. Discuss OSF certification.  ArmC certification?
 
 ## 3/12/19
 ### Agenda
