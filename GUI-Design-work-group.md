@@ -15,6 +15,11 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 ## Agenda:
 
+### 04/03/19
+- Review merged 'Event Log' designs
+- Review Firmware design proposals
+- Continue to discuss the process of sharing with the community 
+
 ### 03/20/19
 **NEW BUSINESS**
 - what GUI panels are other teams working on?
@@ -25,7 +30,14 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - Network + IPV6 panel updates since our last meeting
 
 ```
-notes
+- Sharing designs for Network Settings
+- Discussed the time of the meeting. Concluded that changing it back to 7:30 AM CST would be best to accommodate for India and China geos.
+- Discussed how companies share what they are working on in relation to the GUI. Concluded that everything must be documented in an issue in the phosphor repo (https://github.com/openbmc/phosphor-webui) so that everyone is aware of what is being worked on at any given moment. Designs should not be merged without having had been shared in the workgroup. 
+- Decided to share current firmware design proposals next meeting so that people in China can also give their feedback.
+```
+
+```
+Attendees: Becca Shaw, Nicole Conser, Jandra Aranguren, Ryan Arnell, Appu Puli, Rahul Maheshwari
 ```
 
 ### 03/06/19
