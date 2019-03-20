@@ -1,6 +1,6 @@
 ## Access Information:
 
-We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2100 UTC)
+We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2000 UTC)
 
 https://ibm.webex.com/meet/krtaylor
 
