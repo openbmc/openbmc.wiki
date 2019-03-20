@@ -18,9 +18,12 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 ## Agenda:
 
 ### 04/03/19
-- Review merged 'Event Log' designs
-- Review Firmware design proposals
-- Continue to discuss the process of sharing with the community 
+- Review merged 'Event Log' designs & discuss next steps (Intel)
+- Review 'Sensors' designs & discuss next steps (Intel)
+- Review Firmware design proposals & discuss next steps(IBM) 
+- Continue to discuss the process of sharing and communicating with the community. 
+  -- How might we make other companies aware of what are working on? 
+  -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best? 
 
 ### 03/20/19
 **NEW BUSINESS**
