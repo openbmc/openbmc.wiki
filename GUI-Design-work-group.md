@@ -22,7 +22,7 @@ Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 - Review 'Sensors' designs & discuss next steps (Intel)
 - Review Firmware design proposals & discuss next steps(IBM) 
 - Continue to discuss the process of sharing and communicating with the community. 
-  -- How might we make other companies aware of what are working on? 
+  -- How might we establish a process collaboration so that any company can make the community aware of any GUI design work they are doing as well as be up to date on what others are working on? 
   -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best? 
 
 ### 03/20/19
