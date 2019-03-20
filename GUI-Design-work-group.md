@@ -12,7 +12,6 @@ Other toll free numbers: https://ibm.webex.com/cmp3200/webcomponents/widget/glob
 
 passcode: 927 911 682
 
-Visit https://ibm.webex.com/join/susantj to obtain an up to date meeting number.
 
 
 ## Agenda:
