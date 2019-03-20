@@ -19,7 +19,7 @@ passcode: 927 911 682
 ### 04/03/19
 - Review merged 'Event Log' designs & discuss next steps (Intel)
 - Review 'Sensors' designs & discuss next steps (Intel)
-- Review Firmware design proposals & discuss next steps(IBM) 
+- Review Firmware design proposals & discuss next steps (IBM) 
 - Continue to discuss the process of sharing and communicating with the community. 
   -- How might we establish a process collaboration so that any company can make the community aware of any GUI design work they are doing as well as be up to date on what others are working on? 
   -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best? 
@@ -42,6 +42,7 @@ passcode: 927 911 682
   (https://github.com/openbmc/phosphor-webui) so that everyone is aware of what 
   is being worked on at any given moment. Designs should not be merged without 
   having had been shared in the workgroup. 
+- Demonstrated how to use Invision to provide comments on wireframes (no license needed to view/comment)
 - Decided to share current firmware design proposals next meeting so that people 
   in China can also give their feedback.
 ```
