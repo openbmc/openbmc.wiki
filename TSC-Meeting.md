@@ -7,6 +7,8 @@ be posted here.
 1. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 2. Nuvoton binary boot block blob update (Nancy)
 3. Old U-boot (Brad)
+4. Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
+5. Discuss ARM TSC seat request.
 
 ## 3/12/19
 ### Agenda
