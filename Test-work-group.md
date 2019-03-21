@@ -36,6 +36,7 @@ anyone and request them to present the design? - IP KVM design can be presented 
     - Openbmc code is open source, test automation code is open source, 
     - Leverage tool like https://github.com/openbmc/openbmc-test-automation/blob/master/tools/convert_ip_to_dummy
     - Help in better code review. 
+7) New GUI Design walk thru from GUI team - Susan to check with Gunnar and come back to us. 
 
 Discussed and opened Agenda:
 
