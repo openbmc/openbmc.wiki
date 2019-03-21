@@ -26,7 +26,12 @@ anyone and request them to present the design? - IP KVM design can be presented 
 
 2) Rahul Maheswari Discussion item:
 
-3) Joseph Reynold update from Release work group meeting
+3) Joseph Reynold update from Release work group meeting:
+    Update from Joseph: 
+    Hello Sivas.  I asked about `IP KVM` at the Monday's Release Planning meeting.  Maury said the following:
+    - This feature is intended to be part of OpenBMC release 2.7.
+    - We need kernel 5.1 drivers to be released, which we intend to back-port to 5.0 by mid March 2019.
+    - When the port is done, we anticipate quickly having the IP KVM support ready.
 
 4) Maintainer / Reviewer number of people minimum needed - (2) from my perspective
 
