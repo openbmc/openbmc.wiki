@@ -30,6 +30,13 @@ anyone and request them to present the design? - IP KVM design can be presented 
 
 4) Maintainer / Reviewer number of people minimum needed - (2) from my perspective
 
+5) Advance 1 hour earlier to start this meeting to match with DST on
+
+6) Test case results to be updated in gerrit / using some repository  by hiding internal info. 
+    - Openbmc code is open source, test automation code is open source, 
+    - Leverage tool like https://github.com/openbmc/openbmc-test-automation/blob/master/tools/convert_ip_to_dummy
+    - Help in better code review. 
+
 Discussed and opened Agenda:
 
 
