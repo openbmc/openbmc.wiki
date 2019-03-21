@@ -49,7 +49,7 @@ passcode: 927 911 682
 
 ```
 Attendees: Becca Shaw, Nicole Conser, Jandra Aranguren, Ryan Arnell, Appu Puli, 
-Rahul Maheshwari
+Rahul Maheshwari, Kuiying Wang
 ```
 
 ### 03/06/19
