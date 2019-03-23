@@ -20,6 +20,7 @@ Old Business
 - richard: exposing root
 
 New Business
+ - Surya/Richard - Reg net-ipmid exposing D-Bus interface for Session objects etc.
 
 ### 3/18/19
 Old Business
