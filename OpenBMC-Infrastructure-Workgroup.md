@@ -10,6 +10,11 @@ https://ibm.webex.com/meet/andrewg
 
 - Review [03-06-19 Meeting Minutes](#03-06-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
+- Proposal from Ed to push results.txt to a git repository
+  - https://openpower.xyz/job/openbmc-build/distro=ubuntu,label=builder,target=witherspoon/lastSuccessfulBuild/artifact/deploy/images/results.txt 
+  - Easily monitor changes to the rofs over times (commit would have results.txt and code version)
+  - Add new configs over time
+  - If all seems good, request official openbmc/ repo to store the data in
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
