@@ -23,6 +23,73 @@ New Business
  - Surya/Richard - Reg net-ipmid exposing D-Bus interface for Session objects etc.
  - Ratan         - Needs discussion with Ed on LDAP.
 
+Minutes
+```
+brad - do we want to talk about focused hackathons?
+maury - tempted to not push on this too hard
+maury - what would help me is to make sure we are talking about hackathon and not a meetup
+maury - A meetup is meet, talk about designs
+maury - a hackathon is lets crank out some code.
+maury - as long as we know the intent, that would really help me out.
+maury - I won't pursue at this time.
+nancy - no solid plans for the fall.
+brad - will drop from agenda?
+maury - sounds good.
+
+brad - richard?
+richard - no response to my note
+richard - quick check with who is on the bridge?
+brad - what is the impact?
+andrew - from a CI we'd need to get a workaround in place?
+richard - two points
+richard - do we have systems where you want to ship with default user name and password?
+richard - instead of root as default, can we create something else?
+andrew - does that impact running commands from the shell?
+brad - is there a high level design?
+ed - one conflict we are going to have is logging in as root.  we don't have a good solution for that.
+richard - I want to get rid of exposing uid 0
+brad - will leave on the agenda to make sure we are getting traction going forward.
+
+richard - net ipmi commands not exposed over dbus.  sol config parameters.  same with session information.
+brad - <gave a long rant about why design templates are useful>
+deepak - isn't this something that the ipmi architecture solves?
+kurt - is there an issue for this in github?
+richard - yes, one was opened today?
+kurt - can you post a link?
+kurt - will that be a release 2.7 feature?
+brad - can they be marked as 2.8?
+kurt - yep
+
+brad - ratan, you have the floor
+ratan - thanks ed for reviewing
+ratan - as part of get request, ldap property would not be there.
+ratan - in ldap there account provider type.
+ratan - doing patch for ldap property it works ok.
+ratan - ran validator for ldap config there and not there and it passed
+ratan - need some inputs on more changes
+ed - the schema doesn't change whether or not there is a configuration present?
+
+ratan - system comes up and there is no ldap configuration
+ratan - we have default values
+ratan - user patches with valid values
+
+ratan - need to blow up the properties under ldap
+
+ratan - backend supports one type of configuration
+ratan - either ldap or AD
+ratan - in the schema we have ldap and ad property
+ratan - both props are type EAP
+ratan - EAP type has property account provider type - which can be either LDAP or AD
+ratan - can we use any type of ldap configuration?
+ed - we would not support patching type
+ed - not supported message - or resource not supported.  action not supported is what you want probably.
+ratan - suppose user disabled ldap service
+ratan - and user enables AD, what happens to ldap
+
+ed - can we agree it would be better to get a series of patches that gets ldap in first?
+ratan - yes
+```
+
 ### 3/18/19
 Old Business
 - brad: tsc report
