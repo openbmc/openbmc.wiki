@@ -21,6 +21,7 @@ Old Business
 
 New Business
  - Surya/Richard - Reg net-ipmid exposing D-Bus interface for Session objects etc.
+ - Ratan         - Needs discussion with Ed on LDAP.
 
 ### 3/18/19
 Old Business
