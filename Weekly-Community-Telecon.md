@@ -20,14 +20,16 @@ Old Business
 - richard: exposing root
 
 New Business
- - Surya/Richard - Reg net-ipmid exposing D-Bus interface for Session objects etc.
+ - Surya/Richard - Reg net-ipmid exposing D-Bus interface for Session objects
+                   etc.
  - Ratan         - Needs discussion with Ed on LDAP.
 
 Minutes
 ```
 brad - do we want to talk about focused hackathons?
 maury - tempted to not push on this too hard
-maury - what would help me is to make sure we are talking about hackathon and not a meetup
+maury - what would help me is to make sure we are talking about hackathon and
+        not a meetup
 maury - A meetup is meet, talk about designs
 maury - a hackathon is lets crank out some code.
 maury - as long as we know the intent, that would really help me out.
@@ -42,15 +44,19 @@ richard - quick check with who is on the bridge?
 brad - what is the impact?
 andrew - from a CI we'd need to get a workaround in place?
 richard - two points
-richard - do we have systems where you want to ship with default user name and password?
+richard - do we have systems where you want to ship with default user name and
+          password?
 richard - instead of root as default, can we create something else?
 andrew - does that impact running commands from the shell?
 brad - is there a high level design?
-ed - one conflict we are going to have is logging in as root.  we don't have a good solution for that.
+ed - one conflict we are going to have is logging in as root.  we don't have a
+     good solution for that.
 richard - I want to get rid of exposing uid 0
-brad - will leave on the agenda to make sure we are getting traction going forward.
+brad - will leave on the agenda to make sure we are getting traction going
+       forward.
 
-richard - net ipmi commands not exposed over dbus.  sol config parameters.  same with session information.
+richard - net ipmi commands not exposed over dbus.  sol config parameters.
+          same with session information.
 brad - <gave a long rant about why design templates are useful>
 deepak - isn't this something that the ipmi architecture solves?
 kurt - is there an issue for this in github?
@@ -79,14 +85,17 @@ ratan - backend supports one type of configuration
 ratan - either ldap or AD
 ratan - in the schema we have ldap and ad property
 ratan - both props are type EAP
-ratan - EAP type has property account provider type - which can be either LDAP or AD
+ratan - EAP type has property account provider type - which can be either LDAP
+        or AD
 ratan - can we use any type of ldap configuration?
 ed - we would not support patching type
-ed - not supported message - or resource not supported.  action not supported is what you want probably.
+ed - not supported message - or resource not supported.  action not supported
+     is what you want probably.
 ratan - suppose user disabled ldap service
 ratan - and user enables AD, what happens to ldap
 
-ed - can we agree it would be better to get a series of patches that gets ldap in first?
+ed - can we agree it would be better to get a series of patches that gets ldap
+     in first?
 ratan - yes
 ```
 
