@@ -5,7 +5,10 @@ We meet every other Monday (see agenda below), 3:00pm Central Time (currently 20
 https://ibm.webex.com/meet/krtaylor
 
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
-#### [Release content spreadsheet](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
+
+#### [Release content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
+
+#### [Release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
 ### 3/25/19
@@ -15,7 +18,7 @@ https://ibm.webex.com/meet/krtaylor
     * Still needing input from Google, Intel, Facebook, Microsoft and any other companies
   * Design milestone - March 25th
     *https://gerrit.openbmc-project.xyz/#/q/(topic:design+OR+topic:designs)+(status:open+OR+status:merged)
-    * No design, no merge - at maintainers descretion
+    * No design, no merge - at maintainers discretion
 
 ### 3/11/19
 * 2.7 Requirements
