@@ -12,6 +12,102 @@ be posted here.
 6. Discuss OSF certification.  ArmC certification?
 7. Discuss Alliance Partner with DMTF.
 
+Minutes
+```
+att: brad, sai, sagar, james, nancy
+
+sai: I have to leave 30 minutes in
+brad: lets skip 1-3 for now
+
+brad: for number four, sagar, can you deal with this?
+sagar: sure thing
+
+brad: item #5
+brad: has everyone had a chance to discuss?
+james, brad: had brief discussions
+sai, nancy, not yet.
+
+brad: lets have an round the table then
+brad: sai, you are first
+sai: discussing and postponing a long time
+sai: first todo was to identify a way for adding new members
+sai: had trouble coming to consensus.
+sai: last thing I remember, lets wait until someone makes a request.
+sai: someone has to sponsor - this would be a good member
+sai: this was a proposed model.
+sai: what do they expect?  why do they want to join?  5 or 10 things they want to get out of joining tsc, that they can't get out of being community member.
+sai: step0^.  step1, who sponsors them.  step2^ vote.
+
+james: in our governance guidelines, we have a contribution list.
+james: one of the criteria is to be contributing member.
+james: arm is a contributing member of the community.
+james: they've been to the hackathons.  they are offering some valuable guidance.
+james: they are doing code reviews.
+james: just one guy.  supreeth.
+james: I see the value add in having them on the TSC.
+james: I'm not suprised they asked.
+
+sagar: I have not talked to my team.
+sagar: after we came from ocp we had some critical issues.
+sagar: would like to get opinion from my team.
+
+nancy: I'm curious what they think being on the tsc means.
+nancy: what do they think the TSC does?
+nancy: are they signing up to help build and enable the community?
+
+brad: IBM supports an immediate tsc seat for ARM.
+brad: would like the new arm seat holder to drive to formalizing a process for adding/removing tsc seats.
+brad: I don't think it makes sense when we have current tsc seats from companies that haven't contributed (much).
+
+sagar: I am aware of this, and I share the same concern, but
+sagar: we have many systems in productions using openbmc.
+sagar: we are working with partners to upstream things to mainline.
+sagar: I don't have a commit date.
+
+nancy: we shouldn't use that as the (low)bar.
+james: that is how we bootstrapped
+sai: that was just bootstrapping of founding members.
+
+sai: can we ask what arms view?
+brad: Nancy, can you send the question?
+nancy: ok
+
+brad: move on to item number 6?
+nancy: having an open system firmware certification?
+nancy: that sounds interesting, might want to talk to tsc.  so here I am.
+james: I'd have to find out what these are.
+james: ocp security meeting today they talked about cloud security initiative.
+james: firmware best practices.
+james: what we already do at intel.
+
+brad: why is this any different than other security certifications (that were rejected in the past)
+nancy: maybe we can get some more information and see if it is something we are interested in?
+james: need to get more info to understand it better.
+
+brad: move on to number 7?
+nancy: we are doing a lot with the dmtf standards.
+nancy: they have alliance partnerships, which I think are free
+nancy: you have to define what you are getting out of it.
+brad: seems like a good idea.
+nancy: they are work registers.
+nancy: openstack is there. opencompute is there.
+nancy: we could do OpenBMC.
+sagar: what does it mean to be an alliance partner?
+james: sounds good.
+sagar: agreed
+
+brad: circle back to item 1
+brad: nothing new on item 1
+brad: moving on to item 2
+nancy: originally going to release source for parts they can open.
+brad: some secret parts?
+nancy: I don't need the secret parts.
+nancy: nuvoton getting read to upstream uboot
+
+brad: item 3
+brad: IBM will probably have a resource allocated to getting Apseed support into upstream u-boot.
+```
+
 ## 3/12/19
 ### Agenda
 
