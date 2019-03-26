@@ -33,7 +33,7 @@ passcode: 927 911 682
 **OLD BUSINESS**
 - Network + IPV6 panel updates since our last meeting
 
-###Notes
+### Notes
 ```
 - Sharing designs for Network Settings
 - Discussed the time of the meeting. Concluded that changing it back to 7:30 AM 
