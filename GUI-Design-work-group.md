@@ -14,9 +14,8 @@ passcode: 927 911 682
 
 
 
-### Agenda:
-
 ## 04/03/19
+### Agenda:
 - Review merged 'Event Log' designs & discuss next steps (Intel)
 - Review 'Sensors' designs & discuss next steps (Intel)
 - Review Firmware design proposals & discuss next steps (IBM) 
