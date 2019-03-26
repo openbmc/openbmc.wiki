@@ -1,6 +1,16 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 4/9/19
+### Agenda
+
+1. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+2. Nuvoton binary boot block blob update (Nancy)
+3. Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
+4. Discuss ARM TSC seat request.
+5. Discuss OSF certification.  ArmC certification?
+6. Discuss Alliance Partner with DMTF.
+
 ## 3/26/19
 ### Agenda
 
