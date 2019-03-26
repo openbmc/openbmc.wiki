@@ -23,6 +23,7 @@ passcode: 927 911 682
   -- How might we establish a process collaboration so that any company can make the community aware of any GUI design work they are doing as well as be up to date on what others are working on? 
   -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best? 
 
+
 ## 03/20/19
 **NEW BUSINESS**
 - what GUI panels are other teams working on?
@@ -32,6 +33,7 @@ passcode: 927 911 682
 **OLD BUSINESS**
 - Network + IPV6 panel updates since our last meeting
 
+###Notes
 ```
 - Sharing designs for Network Settings
 - Discussed the time of the meeting. Concluded that changing it back to 7:30 AM 
