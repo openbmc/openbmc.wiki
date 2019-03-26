@@ -25,6 +25,7 @@ passcode: 927 911 682
 
 
 ## 03/20/19
+### Agenda
 **NEW BUSINESS**
 - what GUI panels are other teams working on?
 - new Firmware panel layout based on user feedback
@@ -53,26 +54,31 @@ Attendees: Becca Shaw, Nicole Conser, Jandra Aranguren, Ryan Arnell, Appu Puli,
 Rahul Maheshwari
 ```
 
-### 03/06/19
+## 03/06/19
+### Notes
 ```
 no attendees
 ```
 
-### 02/20/19
+## 02/20/19
+### Notes
 ```
 no attendees
 ```
 
-### 02/06/19
+## 02/06/19
+### Agenda
 **NEW BUSINESS**
 - Network panel updates and new IPV6 feature
 
+### Notes
 ```
 multiple panel changes, updated design prototype will be communicated via email
 ```
 
 
-### 1/16/19
+## 1/16/19
+### Agenda
 **NEW BUSINESS**
 - Decide on icon format: IBM recommends SVGs over PNG or icon font  (Iffy, IBM)
 - Decide on a service for globalization to support/translations downstream; IBM recommending angular translate or G11N Pipeline (Iff, IBM)
@@ -80,6 +86,7 @@ multiple panel changes, updated design prototype will be communicated via email
   https://ibm.invisionapp.com/share/RQNYHJ0VBDY#/318935065_Manual_Default_Same
      - Q  Do we need to include "Different for BMC and Server" in the GUI?
 
+### Notes
 ```
 - Icons
   Decided on SVG file format for icons.  
@@ -99,10 +106,11 @@ multiple panel changes, updated design prototype will be communicated via email
 ```
 
 
-### 12/19/18, 1/2/19
+## 12/19/18, 1/2/19
 **ON BREAK FOR END OF YEAR HOLIDAY** 
 
-### 12/06/18 Open Community decision
+## 12/06/18 Open Community decision
+### Notes
 ```
 - During the Comm Call today, it was decided that we will NOT create an open-style-
   guide-website for now. For now, The IBM Design team will continue to maintain our 
@@ -111,7 +119,8 @@ multiple panel changes, updated design prototype will be communicated via email
 
 ```
 
-### 12/06/18 Open Community decision
+## 12/06/18 Open Community decision
+### Notes
 ```
 - Maintainers
   Any front-end-developer/designer can make changes to the Style Guide Website;   
@@ -127,7 +136,8 @@ multiple panel changes, updated design prototype will be communicated via email
 ```
 
 
-### 12/06/18
+## 12/06/18
+### Agenda
 **OLD BUSINESS** 
 - Style Guide 
      - Currently published style guide https://ibm.invisionapp.com/share/EBNYECMH3Y2
@@ -137,7 +147,7 @@ multiple panel changes, updated design prototype will be communicated via email
      - If someone changes an existing style or behavior, how does that change get 
        implemented throughout the GUI?
 
-Minutes
+### Notes
 ```
 - Derick (IBM) showed us a mockup of the proposed style guide website in a sample Github repo
 - Maintainers
@@ -165,11 +175,11 @@ Minutes
 ```
 
 
-### 11/22/18
+## 11/22/18
 **ON BREAK FOR US HOLIDAY** 
 
 
-### 11/07/18
+## 11/07/18
 **Process for gathering community feedback on GUI panel designs** 
 
 - Proposal A
@@ -200,7 +210,7 @@ components, behaviors, terminology, voice, etc.**
 - Proposal BB = Use GitHub pages
   
 
-Minutes
+### Notes
 ```
 - GUI Panel Design Revie
      - Attendees agreed on Solution A for sharing GUI panel designs and gathering 
@@ -221,7 +231,7 @@ Minutes
 - Status of transition to Redfish API
 ```
 
-### 10/24/18
+## 10/24/18
 **How to design GUI across different UX design/FED teams** 
 - intro members from each design team (Susan and Richard)
 - list features each team plans to work on through 1Q2019 (IBM Susan and Intel Richard)
@@ -238,7 +248,7 @@ Minutes
 - IBM is currently looking for customers to test designs and gather feedback (IBM Susan)
      - does Intel do user research?
 
-Minutes
+### Notes
 ```
 - Attendees: Intel (Ed and Apuli) and IBM (Susan, Iffy, Alissa, Jandra, Gunnar 
   and Derick)
@@ -272,7 +282,7 @@ Minutes
 ```
 
 
-### 10/17/18
+## 10/17/18
 **Pre-code design review process**
 
 Mockups of graphical interface panels could include low-fidelity wireframes, 
@@ -282,7 +292,7 @@ and others. There will be no code available to review.
 - how/where do we provide feedback
 - how/where do we track revisions
 
-Minutes
+### Notes
 ```
 - Consider creating a new "design-docs" subdirectory
 - Be sure to include use case / description of the feature
