@@ -15,7 +15,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 4/1/19
 New Business
-- shawn m: Redfish: Discuss using sensor -> inventory item associations to get sensor status and presence
+- shawn m: Redfish: Discuss using sensor <-> inventory item associations to get sensor status and presence
 
 ### 3/25/19
 Old Business
