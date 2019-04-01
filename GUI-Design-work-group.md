@@ -16,14 +16,15 @@ passcode: 927 911 682
 
 ## 04/03/19
 ### Agenda:
+- Continue to discuss the process of sharing and communicating with the community. 
+  -- How might we establish a process of collaboration so that any company can make the community aware of any GUI design work they are doing as well as be up to date on what others are working on? 
+  -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best?
+- Review Firmware design proposals & discuss next steps (IBM)
 - Review merged 'Event Log' designs & discuss next steps (Intel)
-- Review 'Sensors' designs & discuss next steps (Intel)
-- Review Firmware design proposals & discuss next steps (IBM) 
+- Review 'Sensors' designs & discuss next steps (Intel) 
 - Review new Backup and Restore design (IBM)
 - Review new Remote Logging server configuration design (IBM)
-- Continue to discuss the process of sharing and communicating with the community. 
-  -- How might we establish a process collaboration so that any company can make the community aware of any GUI design work they are doing as well as be up to date on what others are working on? 
-  -- How might we be in constant communication (as needed) aside from these biweekly meetings? Is email the best? 
+ 
 
 
 ## 03/20/19
