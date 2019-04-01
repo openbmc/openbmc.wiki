@@ -18,6 +18,102 @@ New Business
 - shawn m: Obtaining fan/temperature sensor status for Redfish
   - https://docs.google.com/presentation/d/1n16Hn4j4WlKBuL53aG8PCoRP69UbzXAkuF54sUQo3xk/edit?usp=sharing
 
+Old Business
+- brad: tsc report
+- richard: exposing root
+
+Minutes
+```
+brad - no update on the TSC report
+brad - richard not here
+
+shawn - working on getting fan and temp support in redfish
+shawn - we need to return accurate status
+shawn - health field and state field
+shawn - I'd like to return as absent if the hw resource is missing
+shawn - I need to find a way for the redfish thermal sensors to return accurate health state and present state
+shawn - I wanted to use existing dbus object paths interfaces and properties
+ed - can you send the slides to the list
+shawn - sure
+shawn - sensor health.
+shawn - we could obtain from the functional property of OperationalStatus.
+shawn - this interface isn't usually implemented on sensor object paths.
+shawn - there are two apps that do inventory.
+shawn - hoping the concepts are the same.
+shawn - here are a couple inventory paths.
+shawn - that represents the physical hardware.
+shawn - we could link sensors to an inventory item.
+matt - for sensor health. say you have a fan that burned out (rotor doesn't spin)
+ed - most redfish implementations don't differentiate between a failed sensor and failed item.
+matt b - how does anyone decide what is broken then?
+ed - for i2c sensors, we have other sensors for that.
+matt b - but nothing from a fan perspective to de-lineate between fan, wire, controller chip.
+ed - not that I'm aware of.
+ed - is it not better to get the ball rolling?
+ed - we've talked about a sensor status interface.
+ed - everyone was looking at adding something new.
+shawn - would it be on the sensor OP or the inventory item?
+shawn - assume its good, then if an interface exists, override.
+matt b - the tricky part is it ties to whether a fault file exists.
+ed - in the case where you have parallel redundant fans, and you pull two?
+matt - no, in the case of witherspoon, we have an external fan controller chip
+matt - it only exposes a fault file for half of the rotors.
+matt - because that fault file exists, it will expose that property for only those four rotors.
+matt - my issue is, how do I decide if the others are functional?
+shawn - what does Redfish expect?
+ed - those are two different conditions
+ed - the rotor spinning at twelve - that should be in the sensor interface.
+ed - whether or not the fan is present, is a function of the inventory.
+ed - the overall redfish status is a merge of the two.
+shawn - if the sensor is able to read status at all, its ok?
+ed - no, we can still trigger a fault in redfish.
+ed - in Dbus, those are two different interfaces.
+shawn - so merge them?
+shawn - thats a different function than what I was thinking about.
+ed - looking at the warning and critical interfaces.
+gunnar - shouldn't you also look at functional, not just the presence.
+ed - implementations tend to not.
+shawn - functional status on the sensor.
+shawn - functional status on the inventory item.
+shawn - we've got missing - (presence)
+shawn - comparing the actual value to the thresholds
+ed - redfish shouldn't be thresholding.
+ed - it depends on the fail case.  there is no rollup.
+ed - you are aggregating different dbus conditions into one dbus property.
+shawn - whatever we need to do.
+
+susan - design wg meeting moved.  we've moved it back to 7:30 central time.  I know thats hard for west coast.  I felt like that was a good compromise.
+susan - my team would like to talk about the network panel.  also working on engineering design for remote logging.
+susan - I know that Intel is working on a couple panels.  More than welcome to share those.
+
+brad - shawn back to you.
+shawn - the sensor state - enum with 10 or 15 values.
+shawn - bmcweb always shows enabled.
+shawn - proposal was to have an association.
+shawn - is this a good way to determine if the sensor is present?
+ed - that sounds reasonable to me.
+shawn - might be weird edge cases.
+
+shawn <gave a summary>
+shawn -  am I close?
+ed - sounds pretty close.
+shawn - do we need to effect the health too?
+ed - oh, we are talking about using two properties.
+shawn - so there is a status object in the redifsh output.
+shawn - health and state are returned - these are the two I was trying to set.
+shawn - for state, that is the one where I was going to have it show absent if absent.
+shawn - for health, it is one of three things, ok, warning, or critical.
+gunnar - I'm trying to look at other things (processor, dimms)
+ed - and I'm looking through the spec.
+ed - best thing is to take this to the list.
+ed - we can go to the redfish forum to find the intent.
+ed - I'm sure they've thought of it and just not documented it.
+shawn - I will just try to write down what I said.
+gunnar - in the sensors - there are dbus properties, there are critical/warning.  look at the status.a
+ed - step one, figuring out what we want long term.
+ed - step two, cut it up.
+```
+
 ### 3/25/19
 Old Business
 - brad: tsc report
