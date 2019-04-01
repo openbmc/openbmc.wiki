@@ -13,6 +13,13 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 4/8/19
+New Business
+
+Old Business
+- brad: tsc report
+- richard: exposing root
+
 ### 4/1/19
 New Business
 - shawn m: Obtaining fan/temperature sensor status for Redfish
