@@ -16,7 +16,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ### 4/1/19
 New Business
 - shawn m: Obtaining fan/temperature sensor status for Redfish
-- https://docs.google.com/presentation/d/1n16Hn4j4WlKBuL53aG8PCoRP69UbzXAkuF54sUQo3xk/edit?usp=sharing
+  - https://docs.google.com/presentation/d/1n16Hn4j4WlKBuL53aG8PCoRP69UbzXAkuF54sUQo3xk/edit?usp=sharing
 
 ### 3/25/19
 Old Business
