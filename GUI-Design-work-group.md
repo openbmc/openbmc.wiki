@@ -35,7 +35,8 @@ b.    Implement disable/enable feature for SOL
 c.    Implement SOL log download in SOL page
 d.    Force boot to bios
 e.    SSL certificate upload
-This probably merits further discussion given that SSL certificate upload is already being worked on: https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/15513
+This probably merits further discussion given that SSL certificate upload is already being worked on: 
+https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/15513
  
 - Presented Firmware panel prototype; discussed comments provided by Kwin/Intel 
   (via InVision), the panel will be updated to reflect these comments and posted to 
@@ -47,7 +48,8 @@ This probably merits further discussion given that SSL certificate upload is alr
   -  Delete 'RUNNING/BACK-UP' from the image version label
 - Presented Remote Logging panel prototype; no comments
 - Briefly discussed how/when to provide reminders for this call. 
-- Please everyone edit our agenda with features you're working on and want to review, or topics you want to discuss
+- Please everyone edit our agenda with features you're working on and want to review, 
+or topics you want to discuss
 ```
 ```
 Attendees: Susan Jasinski, Nicole Conser, Jandra Aranguren, Ryan Arnell, Kuiying Wang
