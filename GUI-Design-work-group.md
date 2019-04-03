@@ -35,8 +35,8 @@ b.    Implement disable/enable feature for SOL
 c.    Implement SOL log download in SOL page
 d.    Force boot to bios
 e.    SSL certificate upload
-This probably merits further discussion given that SSL certificate upload is already being worked on: 
-https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/15513
+This probably merits further discussion given that SSL certificate upload is already
+being worked on: https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/15513
  
 - Presented Firmware panel prototype; discussed comments provided by Kwin/Intel 
   (via InVision), the panel will be updated to reflect these comments and posted to 
