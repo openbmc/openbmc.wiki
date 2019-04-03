@@ -68,13 +68,11 @@ Rahul Maheshwari
 ```
 
 ## 03/06/19
-### Notes
 ```
 no attendees
 ```
 
 ## 02/20/19
-### Notes
 ```
 no attendees
 ```
