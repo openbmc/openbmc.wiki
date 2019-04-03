@@ -29,17 +29,25 @@ passcode: 927 911 682
  
 ### Notes
 ```
-- Please add designs to the agenda for review or topics that you want to discuss
-- Presented Firmware panel prototype; discussed comments provided by Intel team 
+– Kwin shared the GUI features he is currently working on for the Intel team: 
+a.    Show system information includes Model/Manufacturer/SerialNumber/BiosId
+b.    Implement disable/enable feature for SOL
+c.    Implement SOL log download in SOL page
+d.    Force boot to bios
+e.    SSL certificate upload
+This probably merits further discussion given that SSL certificate upload is already being worked on: https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/15513
+ 
+- Presented Firmware panel prototype; discussed comments provided by Kwin/Intel 
   (via InVision), the panel will be updated to reflect these comments and posted to 
-  the community email 
+  the community email. Comments: 
   -  How Release Data data is gathered?
   -  Missing date info on when the update occurred
   -  Only one "Update image" button is needed (this was a mistake in the prototype)
   -  Suggest Active/Backup to replace Primary/Secondary terminology
   -  Delete 'RUNNING/BACK-UP' from the image version label
 - Presented Remote Logging panel prototype; no comments
-- Briefly discuss how/when to provide reminders for this call
+- Briefly discussed how/when to provide reminders for this call. 
+- Please everyone edit our agenda with features you're working on and want to review, or topics you want to discuss
 ```
 ```
 Attendees: Susan Jasinski, Nicole Conser, Jandra Aranguren, Ryan Arnell, Kuiying Wang
