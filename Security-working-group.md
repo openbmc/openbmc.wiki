@@ -64,18 +64,7 @@ The group is interested in the following initiatives.
 - Fuzzing
 
 ### Current development work with security impact
-Some of these are scraped from the [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/) and the [OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz):
-- email [remove unused SetPassword D-Bus method](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015427.html)
-- email [Secure boot](https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html)
-- email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html)
-- email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
-- email [CVE 2019-6260](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html)
-- email [Redfish User Auth](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html)
-- email [IPMI redesign](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html)
-- email [Reg default user account](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015488.html)
-- email [API authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015485.html)
-- Gerrit design [16183 - Backup & restore BMC settings](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163)
-- Gerrit design [18186 - Firmware update over Redfish](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186/)
+Moved to [wiki/Work-in-progress](https://github.com/openbmc/openbmc/wiki/Work-in-progress) with the #security tag.
 
 ### Working group Action Items
 
