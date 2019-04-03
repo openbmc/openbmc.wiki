@@ -27,6 +27,31 @@ The agenda and meeting notes are in [Google Docs](https://docs.google.com/docume
 
 Meetings are informal.  If you have a topic, add it to the agenda, or simply attend a meeting and introduce your topic there.
 
+## Security feature wish list
+- Remove IPMI (RMCP)
+- Use selected SE Linux features
+- Default password - move away from the default root/0penBmc
+- Use passwordless technology
+- Don't run processes with root authority
+- Isolate processes with technology like ARM TrustZone
+- Implement mTLS
+- Secure boot
+- Support for Trusted Platform Management (TPM)
+- Linux Integrity Management Architecture (IMA)
+- RUST language
+- Replace host IPMI with PLDM & MCTP
+- Kernel address randomization, etc.
+
+## Security assurance wish list
+- Checklist to help developers and testers think about security.
+- Identify core security packages (and document their modes) Examples: busybox, openssl, dropbear.
+- Identify configurations that are secure by default and provide mechanism (default recipe or add-on layer that sets them).
+- Identify kernel security mode patches.
+- Automated security testing during the code review process.  OpenBMC uses the Gerrit code review server which uses a Jenkins server to check the source code.  This should be leveraged to perform additional scans.
+- There is strong interest in following best practices from upstream projects.  The OpenBMC Yocto/bitbake build process can generate a Bill of materials (BOM) that includes information about all packages it retrieves (such as SPDX packages).  That is the starting point for Open source license compliance.  For security work, we would havw to get security advisories and CVEs for the packages we use.
+- Write security assurance guides.  There have been multiple independent efforts to document various aspects of the security architecture, but the work is difficult, and time limited.
+
+
 ## Ideas for Initiatives
 The group is interested in the following initiatives.
 
