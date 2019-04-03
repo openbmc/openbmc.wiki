@@ -1,7 +1,7 @@
 Please post all GUI related work in the phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## Access Information:
-**1st and 3rd Wednesday of the month, 10:00am Central Time**
+**1st and 3rd Wednesday of the month, 7:30am Central Time**
 
 video: https://ibm.webex.com/join/susantj
 
