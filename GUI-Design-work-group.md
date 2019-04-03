@@ -24,7 +24,18 @@ passcode: 927 911 682
 - Review new Backup and Restore design (IBM)
 - Review new Remote Logging server configuration design (IBM)
  
-
+### Notes
+```
+- Please add designs to the agenda for review or topics that you want to discuss
+- Presented Firmware panel prototype; discussed comments provided by Intel team 
+  (via InVision), the panel will be updated to reflect these comments and posted to 
+  the community email 
+- Presented Remote Logging panel prototype; no comments
+- Briefly discuss how/when to provide reminders for this call
+```
+```
+Attendees: Susan Jasinski, Nicole Conser, Jandra Aranguren, Ryan Arnell, Kuiying Wang
+```
 
 ## 03/20/19
 ### Agenda
