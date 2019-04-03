@@ -2,7 +2,7 @@
 
 We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting 4/3 - 2:00pm Central Time**
+**Next meeting April 3rd - 2:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
@@ -15,6 +15,11 @@ https://ibm.webex.com/meet/andrewg
   - Easily monitor changes to the rofs over times (commit would have results.txt and code version)
   - Add new configs over time
   - If all seems good, request official openbmc/ repo to store the data in
+  - Similar proposal started in IRC the other day on health metrics
+- Unable to import new github repositories to gerrit
+  - https://bugs.chromium.org/p/gerrit/issues/detail?id=10657
+- Adding Redfish Validation run to CI jobs
+  - Any concern with finding bugs in the autobump phase?
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
