@@ -30,6 +30,11 @@ passcode: 927 911 682
 - Presented Firmware panel prototype; discussed comments provided by Intel team 
   (via InVision), the panel will be updated to reflect these comments and posted to 
   the community email 
+  -  How Release Data data is gathered?
+  -  Missing date info on when the update occurred
+  -  Only one "Update image" button is needed (this was a mistake in the prototype)
+  -  Suggest Active/Backup to replace Primary/Secondary terminology
+  -  Delete 'RUNNING/BACK-UP' from the image version label
 - Presented Remote Logging panel prototype; no comments
 - Briefly discuss how/when to provide reminders for this call
 ```
