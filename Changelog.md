@@ -21,6 +21,6 @@ This affects REST API authentication.  See https://github.com/openbmc/docs/blob/
 Added new Redfish schema (various).
 Added tests for Redfish security - https://gerrit.openbmc-project.xyz/c/openbmc/openbmc-test-automation/+/17859
 
-Updated which ciphers the https server bmcweb accepts - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/18083
+Updated which ciphers the https server BMCWeb accepts - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/18083
 
-Implemented KVM websocket proxy in bmcweb - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16976
+Implemented KVM websocket proxy in BMCWeb - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16976
