@@ -1,25 +1,45 @@
 # Selected development work items currently in progress
-This has notes about development work currently in progress.  This is intended to help tie together requirements, designs, code, documentation, and tests.  The primary use cases include testers and developers to quickly locate functions, security working group reviews, and input to the changelog and release notes.
+This has information about development work currently in progress such as requirements, designs, code, documentation, and tests.  The primary use cases include testers and developers to quickly locate functions, security working group reviews, and input to the changelog.
 
-You can help by (a) adding items that matter to you and (b) adding information to existing items.  Links are encouraged:
- - The [openbmc email list](https://lists.ozlabs.org/pipermail/openbmc/)
- - The [OpenBMC Gerrit code reviews](https://gerrit.openbmc-project.xyz)
- - The [OpenBMC organization](https://github.com/openbmc)
-
-You can help by moving completed items to the changelog wiki.
+You can help by (a) adding items that matter to you, (b) adding or correcting information, and (c) moving completed items to the [Changelog](https://github.com/openbmc/openbmc/wiki/Changelog).  Links are encouraged:
+ - The [email list](https://lists.ozlabs.org/pipermail/openbmc/).
+ - The [Gerrit code reviews](https://gerrit.openbmc-project.xyz).
+ - OpenBMC organization docs or issues.
 
 ## Items
-Experimental: This uses hashtags (like `#security`) to help group items.
 
-- email [remove unused SetPassword D-Bus method](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015427.html) #security
-- email [Secure boot](https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html) #security
-- email [Certificate upload via Redfish](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html) #security
-- email [mTLS HTTP authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html) #security
-- email [CVE 2019-6260](https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html) #security
-- email [Redfish User Auth](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html) #security
-- email [IPMI redesign](https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html) #security
-- email [Reg default user account](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015488.html) #security
-- email [API authentication](https://lists.ozlabs.org/pipermail/openbmc/2019-March/015485.html) #security
-- Gerrit design [16183 - Backup & restore BMC settings](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163) #security
-- Gerrit design [18186 - Firmware update over Redfish](https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186/) #security
+**Remove unused SetPassword D-Bus method** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-March/015427.html
 
+**BMC Secure Boot** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-February/014998.html
+
+**Certificate management** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-January/014837.html
+https://github.com/openbmc/openbmc-test-automation/issues/1501
+
+**mTLS HTTP authentication** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
+
+**CVE 2019-6260** [#security]
+Tests to validate the hardware configuration.
+https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html
+
+**Redfish User Auth** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html
+
+**IPMI redesign** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html
+
+**Don't offer a default user account** [#security]
+https://lists.ozlabs.org/pipermail/openbmc/2019-March/015488.html
+
+**API authentication** [#security]
+Additional layer of access control.  Manufacturer, vendor, or system owner can authorize access to certain APIs which are needed only for extraordinary situations such as manufacturing test or BMC debugging service calls.
+https://lists.ozlabs.org/pipermail/openbmc/2019-March/015485.html
+
+**Backup & restore BMC settings** [#security]
+https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163
+
+**Firmware update over Redfish** [#security]
+https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186
