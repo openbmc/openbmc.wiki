@@ -43,3 +43,5 @@ https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163
 
 **Firmware update over Redfish** [#security]
 https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186
+
+***removing python from the firmware image***
