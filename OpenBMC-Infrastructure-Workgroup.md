@@ -2,24 +2,14 @@
 
 We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting April 3rd - 2:00pm Central Time**
+**Next meeting April 17th - 2:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [03-06-19 Meeting Minutes](#03-06-19-meeting-minutes)
+- Review [April 3rd Meeting Minutes](#04-03-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-- Proposal from Ed to push results.txt to a git repository
-  - https://openpower.xyz/job/openbmc-build/distro=ubuntu,label=builder,target=witherspoon/lastSuccessfulBuild/artifact/deploy/images/results.txt 
-  - Easily monitor changes to the rofs over times (commit would have results.txt and code version)
-  - Add new configs over time
-  - If all seems good, request official openbmc/ repo to store the data in
-  - Similar proposal started in IRC the other day on health metrics
-- Unable to import new github repositories to gerrit
-  - https://bugs.chromium.org/p/gerrit/issues/detail?id=10657
-- Adding Redfish Validation run to CI jobs
-  - Any concern with finding bugs in the autobump phase?
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
@@ -30,6 +20,27 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 04-03-19 Meeting Minutes
+
+- Gerrit synch to github
+  - Andrew asked Reed to attend release planning meeting next week to discuss
+- CLA / Gerrit group discussion
+  - Everyone agrees that tying the CLA and gerrit group (CI permission) makes sense
+  - Kurt still working with Linux Foundation on getting automated process for CLA's
+- gitsm issue
+  - Clearing bitbake cache and rebuilding docker container on builder4 fixed it
+  - upstream yocto has official fix, almost have that incorporate in openbmc master
+- tiogapass moved to meta-ci layer to catch fails earlier
+- 2.16 gerrit upgrade
+  - Overall looking more stable, only issue is https://bugs.chromium.org/p/gerrit/issues/detail?id=10657
+- What to do with results.txt (filesystem size analysis)
+  - Push to github repo, then write tools to use that data
+- Action Items
+  - Andrew: wget of ipmi tarball - where we at with this? Can we get from github?
+  - Andrew: Did https://github.com/openbmc/openbmc-build-scripts/issues/25 get fixed?
+  - George: Add redfish validator to HW CI job once we have a clean run
+
 
 ## 03-06-19 Meeting Minutes
 
