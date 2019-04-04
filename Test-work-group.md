@@ -45,6 +45,7 @@ anyone and request them to present the design? - IP KVM design can be presented 
 
 Discussed and opened Agenda:
 
+ OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
 •	1)  Higher priority openbmc item design / test plan discussion - Do we need to invite
 anyone and request them to present the design?
