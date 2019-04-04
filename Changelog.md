@@ -1,12 +1,26 @@
 # Changelog
-This experimental changelog was started part way through OpenBMC 2.7 development.  It lists changed function, organized by [OpenBMC release](https://github.com/openbmc/openbmc/wiki/Releases).  It is intended to include noteworthy changes only, such as new functions and end-user impacts (differences someone using the external interfaces of an OpenBMC-based system would notice).
+This experimental changelog was started part way through OpenBMC 2.7 development. 
+
+This shows noteworthy changes that were merged into the project for each [OpenBMC release](https://github.com/openbmc/openbmc/wiki/Releases).  For example, new functions and end-user impacts (differences someone using the external interfaces of an OpenBMC-based system would notice).  This is not intended to be a complete list.
 
 Intended use cases:
- - Testers to help ensure test coverage, test case location, and testing results.
+ - Testers to help ensure test coverage, show test case location, and test results.
  - Release managers to gauge progress toward goals.
  - Security folks to give extra focus to security changes.
  - Technical writers to quickly identify changes.
  - Creating [release notes](https://github.com/openbmc/docs/blob/master/release/release-notes.md).
 
-## 2.7
-TODO
+You can help by adding or correcting facts and moving items from the [Work-in-progress wiki](https://github.com/openbmc/openbmc/wiki/Work-in-progress).
+
+## 2.7 changes (2/2019 to 7/2019)
+
+Changed the default web server to BMCWeb: https://github.com/openbmc/bmcweb/
+This affects REST API authentication.  See https://github.com/openbmc/docs/blob/master/REST-cheatsheet.md.
+(The previous scheme is described here: https://github.com/openbmc/docs/blob/a493305a34257aadd30a261d42996563ba9669aa/REST-cheatsheet.md.)
+
+Added new Redfish schema (various).
+Added tests for Redfish security - https://gerrit.openbmc-project.xyz/c/openbmc/openbmc-test-automation/+/17859
+
+Updated which ciphers the https server bmcweb accepts - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/18083
+
+Implemented KVM websocket proxy in bmcweb - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16976
