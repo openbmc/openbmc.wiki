@@ -15,6 +15,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 4/8/19
 New Business
+- email: [Announcing new wikis: Changelog and Work-in-progress](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015759.html)
 
 Old Business
 - brad: tsc report
