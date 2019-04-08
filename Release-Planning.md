@@ -22,7 +22,9 @@ https://ibm.webex.com/meet/krtaylor
     * New milestone? Another informal release?
   * Change meeting time
     * Monday or Wednesday 11:00 Central (9am Pacific)?
-
+  * Metrics
+    * Contributions (merges), reviews, monthly, by project
+    * Make public - where?
 
 ### 3/25/19
 * 2.7 Requirements
