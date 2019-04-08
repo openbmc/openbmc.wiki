@@ -21,6 +21,84 @@ Old Business
 - brad: tsc report
 - richard: exposing root
 
+Minutes
+```
+richard - submitted doc, it got merged.  please go through.
+joseph - that just says what we want to do.
+joseph - are we going to have a design based on that?
+richard - adding new openbmc test user.
+richard - implementing oem command
+brad - is that in what got merged?
+richard - the doc covers basic design, and how the flow looks.
+brad - can I take off the agenda.
+richard - will work with CI team, to go through phases.
+
+joseph - I went ahead and sent a couple emails.
+joseph - I created two new wikis
+joseph - one is a work in progress.
+joseph - the security wg has had one.
+joseph - we'll have to be aggressive about moving things off the list.
+joseph - when its done, it would move to the changelog wiki.
+brad - is this in a security context only or project -wide?
+joseph - project wide?
+kurt - why wouldn't we just use the github issues list?  like we do for release planning?
+joseph - github issues are too messy.
+brad - why not use the github issues list for work in progress list.
+kurt - worried about having two steps for users.
+joseph - the alternative to the wip wiki is to do a query over the issues?
+kurt - yeah, if we had a big list of issues, it might be a problem, but we only have 13.
+kurt - if there is a security concern, we can tag them somehow.
+brad - do we want small issues in github then?
+
+joseph - where should I open the issues.
+kurt - start with openbmc/openbmc.  long run, we can open in per-repo projects.
+joseph - so the direction I'm hearing is, I should work to put wip wiki items
+joseph - I should create openbmc/openbmc issues.
+joseph - so for the changelog - what do we think of that?
+
+brad - open call for topics?
+richard - mfg mode?  do we require any special modes.
+
+joseph - does it have to be mfg mode?
+joseph - are you changing it back?
+joseph - multi-level security.
+joseph - you have to be authorised (discretionary)
+joseph - second level - labeled security (system owner)
+joseph - lock people out even if someone wants to give you access.
+joseph - would it be cleaner to do as a different form of multi-level security?
+richard - by default it won't be in mfg mode.
+joseph - you enter the mode by adding a certificate?
+ed - more like signing a csr that says yes I want to be in this mode
+joseph - if you forget that you are in that mode?
+joseph - you would look for that certificate?
+ed - there tends to be timeouts
+richard - it requires the knowledge of the user.
+
+brad - is it just mfg mode?
+richard - there are few modes.  deployment.  deployed.
+
+brad - open call for topics
+jason - question on qemu and ci
+jason - just started looking wolfpass qemu model.
+jason - looking for pointers on what kind of things are done on ci.
+
+joseph - infrastructure wiki - it has lots of details.
+
+ratan - during ldap configuration we have password that needs to be changed?
+ratan - don't need to send the password over dbus?
+ratan - is that a security issue?
+ratan - we can change it via dbus property
+
+brad - can bmcweb write the password?
+ed - that doesn't work because bmcweb won't always run as root.
+
+brad - how do you do it?
+ed - you pass a file descriptor
+ed - send the file descriptor over dbus.
+
+ed - the other option is we send the ldap secret over dbus, and document it.
+```
+
 ### 4/1/19
 New Business
 - shawn m: Obtaining fan/temperature sensor status for Redfish
