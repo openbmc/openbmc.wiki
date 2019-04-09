@@ -1,6 +1,13 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 4/23/19
+### Agenda
+
+1. brad: Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+2. brad: Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
+3. nancy: Discuss Alliance Partner with DMTF.
+
 ## 4/9/19
 ### Agenda
 
