@@ -11,6 +11,93 @@ be posted here.
 5. Discuss OSF certification.  ArmC certification?
 6. Discuss Alliance Partner with DMTF.
 
+Minutes
+```
+att: brad, nancy, james, sagar, sai
+
+sagar: brad, can you update the doc?
+brad: I'd really like for you to do it.  Can we wait another two weeks and
+      bring it back up?
+sagar: sure.
+
+brad: I still don't have anything on item #1
+sai: list made?
+brad: andrew (rightfully so) holding me hostage to getting the description done
+
+brad: anything on the boot block update?
+nancy: they are halfway to open-sourcing it.
+brad: weren't we waiting on something?
+nancy: nope - just the binary boot blob to be opened, which is happening
+brad: can remove from the agenda?
+nancy: yep
+
+brad: are we ready to vote on this?
+james: i'm ready to vote
+nancy: ready
+brad: sagar, sai?
+sagar: yep
+sai: yep
+
+brad: should the invite be conditional on formalizing a process for
+      adding/removing new members?
+sagar: could be based on openbmc track at linaro?
+brad: do we want a condition?
+james: no
+nancy: no
+sai: no
+sagar: no
+brad: lets vote then.  All those in favor of adding ARM to the OpenBMC TSC?
+brad: yes
+james: yes
+nancy: yes
+sai: yes
+sagar: yes
+
+sai: right now we have odd number of tsc members.  there cannot be a tie.
+sai: there might be six.  we need a tie breaker.
+brad: does 4-2 work?
+james: yes
+nancy: yes
+sagar: yes
+sai: yes
+
+brad: who announces?
+brad: is it me?
+...: yes
+
+brad: should we ask who the rep is?
+james: ask who it is.
+brad: they can pick whoever they want?
+...:yes
+
+brad: but do we want to have that?  going forward?
+<long discussion on this topic>
+james: allowing the existing TSC to vote on new chair holders from existing companies is an interesting idea.
+brad: Just food for thought at this point.  I'll bring it back up again sometime.
+
+brad: osfc / armc - nancy any update on these?
+nancy: osf was brought up at security meeting.
+nancy: is nancy interested in providing the certification.
+nancy: didn't we say individuals would pursue it?
+james: what does it mean for the toolkit to be certified?
+nancy: maybe out of scope?
+brad: should I leave on the agenda then until we can ask
+
+nancy: reach out to dmtf - haven't had a chance.  adding right back to todo list
+
+brad: any new topics?
+nancy: hackathon
+sai: osfc - fb two days, google two days.
+james: I thought we said every six months.
+sai: do we want to meet?
+nancy: its the beginning of september 3-6
+nancy: the idea is we could have an openbmc track there (osfc)
+james: one day presentations, two days hacking
+
+sai: anyone planning on attending computex at taipai?
+sagar: linaro connect around the same time
+```
+
 ## 3/26/19
 ### Agenda
 
