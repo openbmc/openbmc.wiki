@@ -15,6 +15,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 4/15/19
 New Business
+- deepak : enable logging of redfish calls to the journal - in order to stream them out
 
 Old Business
 - brad: tsc report
