@@ -13,6 +13,12 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 4/22/19
+New Business
+
+Old Business
+- brad: tsc report
+
 ### 4/15/19
 New Business
 - deepak : enable logging of redfish calls to the journal - in order to stream them out
