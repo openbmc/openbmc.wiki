@@ -21,6 +21,78 @@ New Business
 Old Business
 - brad: tsc report
 
+brad: nothing new on tsc
+
+brad: deepak you have the floor
+deepak: we use rsyslog
+deepak: some customers wanted some kind of audit logging.
+deepak: not audit logging proper, but logging rest api calls.
+deepak: the old rest server could log the rest api calls.
+deepak: they'd be logged to the journal and streamed out via rsyslog
+deepak: can we continue to do this via bmcweb?
+deepak: or should we come up with some other audit logging solution?
+ed: so I missed some of the context
+ed: if done correctly in a way that meets gdpr requirements and doesn't cause a
+performance impact it should be fine to put in bmcweb.
+ed: did I understand?
+deepak: I think so.
+ed: need to scrub passwords and user data
+ed: would be nice to be async
+ed: username
+brad: username?  how does that work
+ed: you have to opt in.
+ed: off by default and disableable might be ok.
+joseph: what user data could we collect?
+brad
+deepak: without the username there might not be much to audit.
+deepak: what is the best way to verify?
+ed: one other thing - you mentioned rsyslog, have a look at redfish
+deepak: we are interested in redfish logging too.
+brad: leave on the agenda?
+deepak: yeah, leave for one more week.
+
+brad: gunnar, go ahead
+gunnar: wanted to talk about gui sensor page.
+gunnar: it displays all sensors in the system.
+gunnar: there is a feature added so you can select which chassis
+gunnar: that is fine, but we should really look at the new sensor collection?
+gunnar: and not thermal/power redfish schemas.  those are a subset of the
+sensor collection.
+gunnar: do you agree?
+ed: yes, I think.
+ed: we still need to be careful of the power/thermal schemas.
+ed: you have power, you have thermal.  sensors collection are things that don't
+fit.
+gunnar: I thought of it as all your sensors.
+ed: we should ask on the redfish forum.
+ed: you would think they'd define that.  superset or something else.
+gunnar: apulis change...I thought I had looked, but it seems to be missing some
+sensors.  we've regressed.
+gunnar: we've lost some of the sensors on the page.
+ed: is that because they aren't in Redfish?
+gunnar: yes.
+gunnar: it has been merged.
+gunnar: I'll ask the question on the redfish forum.
+gunnar: I read something that I thought meant it was for all the sensors in a
+chassis?
+gunnar: how do you feel about reverting?
+ed: not great, but understand.
+ed: the thing we need to get the bottom of it, is the one chassis patch
+gunnar: I don't see how you are getting current sensors.
+ed: I'll hop on IRC.
+ed: but I guess I don't have a problem with reverting it.
+ed: well if we go to sensor collections, its the same thing right?
+gunnar: you'd have something where you select what chassis youu have.
+ed: I thought he was doing a flat list.
+ed: lets hop on IRC and put together a plan.
+
+brad: open call for topics?
+brad: mapper?
+gunnar: matt did a bunch of work on the associations.
+gunnar: aren't associations going to stay around?
+
+joseph: previous topic - user account added - that is where you need to get access.
+
 ### 4/8/19
 New Business
 - email: [Announcing new wikis: Changelog and Work-in-progress](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015759.html)
