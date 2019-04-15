@@ -16,6 +16,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ### 4/15/19
 New Business
 - deepak : enable logging of redfish calls to the journal - in order to stream them out
+- Gunnar: GUI Sensor page, what should it look at for Redfish
 
 Old Business
 - brad: tsc report
