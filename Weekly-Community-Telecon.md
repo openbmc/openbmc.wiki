@@ -30,6 +30,7 @@ Old Business
 brad: nothing new on tsc
 
 brad: deepak you have the floor
+
 deepak: we use rsyslog
 deepak: some customers wanted some kind of audit logging.
 deepak: not audit logging proper, but logging rest api calls.
