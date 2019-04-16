@@ -7,6 +7,7 @@ be posted here.
 1. brad: Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 2. brad: Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
 3. nancy: Discuss Alliance Partner with DMTF.
+4. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 
 ## 4/9/19
 ### Agenda
