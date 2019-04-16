@@ -10,6 +10,8 @@ https://ibm.webex.com/meet/andrewg
 
 - Review [April 3rd Meeting Minutes](#04-03-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
+- Witherspoon128 coming, this is a frankenstein-like system that will support PLDM/MCTP
+  - Would like to put this into CI but also want to discuss thoughts with the community on how to do it
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
