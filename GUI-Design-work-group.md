@@ -52,8 +52,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
 #### Icons
 - Using Carbon icons - https://github.com/IBM/carbon-icons
 - Intel asking how they can add new icons
-- If customization of icons in downstream repos is required we need to implement the SVG sprite solution to make the customization a simple and easily maintainable process
-  - ❓Should we be customizing icons
+- Brief discussion on custom downstream icons. Previous agreements were that all icons would come from one open library unless that icon didn't exist.
 - Any work being completed should have an associated issue in phosphor-webui describing the work
 
 - Reviewed Generate Certificates
