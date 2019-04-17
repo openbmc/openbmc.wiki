@@ -29,8 +29,8 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
 
 ### Agenda:
 1. Discuss transparency of work
-  - How to determine if someone is actively working on an issue
-  - How to indicate that a design is ready for UI development to begin
+  * How to determine if someone is actively working on an issue
+  * How to indicate that a design is ready for UI development to begin
 2. Review Generate Certificate UI
 
 ### Notes
@@ -42,7 +42,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
   - Will use the design prototypes linked in the phosphor-webui design tickets
 
 #### Process for Transparency of Work being completed
-- If picking up design for implementation:
+* If picking up design for implementation:
   1. Email community of the intent
   2. Comment on the issue and mention the person assigned to the issue
   3. Open new ticket in phospor-webui for GUI Work
@@ -73,6 +73,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
 - [ ] Kwin: Send out list of upstream issues Intel needs to focus on in Q2
 - [ ] Discuss moving SVG sprite stories to phosphor-webui to be picked up by community
 - [ ] Determine how to indicate when a design story in the `Design Review` column is ready for implementation
+- [ ] Determine how to indicate that a community member is actively working on a story that is tracked outside of phosphor-webui
 
 ## 04/03/19
 ### Agenda:
