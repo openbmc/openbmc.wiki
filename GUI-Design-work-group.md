@@ -1,7 +1,8 @@
 Please post all GUI related work in the phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## Access Information:
-**1st and 3rd Wednesday of the month, 7:30am Central Time**
+**Every other Wednesday @ 7:30am Central Time**<br>
+**Next Meeting**: Wednesday, May 1st, 2019
 
 **Meeting number**: 925 130 142<br>
 **Password**: obmc_design <br>
@@ -17,6 +18,13 @@ You can also dial 173.243.2.68 and enter your meeting number.
 **United States Toll**: +1-669-234-1178 <br>
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
+
+## 4/17/19
+### Agenda:
+- Discuss transparency of work
+  - How to show if someone is actively working on an issue
+  - How to indicate that a design is ready to developed
+- Review WIP
 
 ## 04/03/19
 ### Agenda:
