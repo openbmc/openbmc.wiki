@@ -34,38 +34,37 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
 2. Review Generate Certificate UI
 
 ### Notes
-- Intel work flow
-  - Work from an internal private list of work
-    - Briefly discussed how our work is open and attached to phosphor-webui issues 
-  - Q2 plan to finish all customer requirements
-  - Will share the list of bugs and work to be completed upstream
-  - Will use the design prototypes linked in the phosphor-webui design tickets
+#### Intel
+* Work from an internal private list of work
+    * Briefly discussed how our work is open and attached to phosphor-webui issues 
+* Q2 plan to finish all customer requirements
+* Will share the list of bugs and work to be completed upstream
+* Will use the design prototypes linked in the phosphor-webui design tickets
 
 #### Need for Transparency of Work
-* If picking up design for implementation:
-  1. Email community of the intent
-  2. Comment on the issue and mention the person assigned to the issue
-  3. Open new ticket in phospor-webui for GUI Work
-  4. Add description and the work to be completed
-  5. Request in IRC/Maillist/Comment in ticket to have Ed or other maintainers assign the issue and update the status
+If picking up design for implementation:
+1. Email community of the intent
+2. Comment on the issue and mention the person assigned to the issue
+3. Open new ticket in phospor-webui for GUI Work
+4. Add description and the work to be completed
+5. Request in IRC/Maillist/Comment in ticket to have Ed or other maintainers assign the issue and update the status
 
-#### Icons
-- Using Carbon icons - https://github.com/IBM/carbon-icons
-- Intel asking how they can add new icons
-- Brief discussion on custom downstream icons. Previous agreements were that all icons would come from one open library unless that icon didn't exist.
-- Any work being completed should have an associated issue in phosphor-webui describing the work
+#### Icon Discussion
+* Using Carbon icons * https://github.com/IBM/carbon-icons
+* Intel asking how they can add new icons
+* Brief discussion on custom downstream icons. Previous agreements were that all icons would come from one open library unless that icon didn't exist.
+* Any work being completed should have an associated issue in phosphor-webui describing the work
 
-- Reviewed Generate Certificates
-  - InVision Prototype: https://ibm.invisionapp.com/share/K8NYRVZVEC5#/319081092_1A-- 
-  - Basic_Generate_Certificates
-    - Kwin had a question about empty states. Jandra showed the mockup
-    - Questions about where to find the icons (and other assets) came up 
-      - Reviewed the Style Guide and briefly discussed the agreement to use Carbon Icons
+#### Design Reviews
+* Generate Certificates InVision Prototype (https://ibm.invisionapp.com/share/K8NYRVZVEC5#/319081092_1A--)
+    * Kwin had a question about empty states. Jandra showed the mockup
+    * Questions about where to find the icons (and other assets) came up 
+    * Reviewed the Style Guide and briefly discussed the agreement to use Carbon Icons
 
-- Reviewed Style Guide
-  https://ibm.invisionapp.com/d/main#/console/15339466/318902250/preview
+* Style Guide (https://ibm.invisionapp.com/d/main#/console/15339466/318902250/preview)
 
-- ❗️Appu will no longer be attending calls
+### Announcements
+* ❗️Appu will no longer be attending calls
 
 ### Action Items
 - [ ] Jandra: Send out link to Carbon icons to the mail list
