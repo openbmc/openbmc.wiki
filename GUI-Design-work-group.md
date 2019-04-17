@@ -49,7 +49,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
   4. Add description and the work to be completed
   5. Request in IRC/Maillist/Comment in ticket to have Ed or other maintainers assign the issue and update the status
 
-### Icons
+#### Icons
 - Using Carbon icons - https://github.com/IBM/carbon-icons
 - Intel asking how they can add new icons
 - If customization of icons in downstream repos is required we need to implement the SVG sprite solution to make the customization a simple and easily maintainable process
@@ -68,7 +68,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
 
 - ❗️Appu will no longer be attending calls
 
-## Action Items
+### Action Items
 - [ ] Jandra: Send out link to Carbon icons to the mail list
 - [ ] Kwin: Send out list of upstream issues Intel needs to focus on in Q2
 - [ ] Discuss moving SVG sprite stories to phosphor-webui to be picked up by community
