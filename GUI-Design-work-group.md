@@ -41,7 +41,7 @@ Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmer
   - Will share the list of bugs and work to be completed upstream
   - Will use the design prototypes linked in the phosphor-webui design tickets
 
-#### Process for Transparency of Work being completed
+#### Need for Transparency of Work
 * If picking up design for implementation:
   1. Email community of the intent
   2. Comment on the issue and mention the person assigned to the issue
