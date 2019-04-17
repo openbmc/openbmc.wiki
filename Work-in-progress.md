@@ -44,4 +44,10 @@ https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163
 **Firmware update over Redfish** [#security]
 https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186
 
-***removing python from the firmware image***
+**removing python from the firmware image**
+https://gerrit.openbmc-project.xyz/q/rmpython
+
+**LDAP config**
+https://gerrit.openbmc-project.xyz/q/LDAP  and https://github.com/openbmc/phosphor-user-manager#ldap-configuration
+
+
