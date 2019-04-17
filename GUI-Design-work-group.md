@@ -25,7 +25,8 @@ You can also dial 173.243.2.68 and enter your meeting number.
 2. Discuss icon implementation process and discussion of downstream icon customization
 
 ## 4/17/19
-Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmers, Derick Montague
+Jandra Aranguren (IBM), Ryan Arnell (IBM), Kuiying Wang (Intel), Appu Puli (Intel), Dixsie Wolmers (IBM), Derick Montague (IBM)
+
 
 ### Agenda:
 1. Discuss transparency of work
