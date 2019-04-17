@@ -19,15 +19,60 @@ You can also dial 173.243.2.68 and enter your meeting number.
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
+## 5/1/19 _(Upcoming)_
+### Agenda
+1. Discuss Intel issues and task list
+2. Discuss icon implementation process and discussion of downstream icon customization
+
 ## 4/17/19
+Attendees: Jandra Aranguren, Ryan Arnell, Kuiying Wang, Appu Puli, Dixsie Wolmers, Derick Montague
+
 ### Agenda:
-- Discuss transparency of work
-  - How to show if someone is actively working on an issue
-  - How to indicate that a design is ready to developed
-- Review WIP
+1. Discuss transparency of work
+  - How to determine if someone is actively working on an issue
+  - How to indicate that a design is ready for UI development to begin
+2. Review Generate Certificate UI
 
 ### Notes
-WIP
+- Intel work flow
+  - Work from an internal private list of work
+    - Briefly discussed how our work is open and attached to phosphor-webui issues 
+  - Q2 plan to finish all customer requirements
+  - Will share the list of bugs and work to be completed upstream
+  - Will use the design prototypes linked in the phosphor-webui design tickets
+
+#### Process for Transparency of Work being completed
+- If picking up design for implementation:
+  1. Email community of the intent
+  2. Comment on the issue and mention the person assigned to the issue
+  3. Open new ticket in phospor-webui for GUI Work
+  4. Add description and the work to be completed
+  5. Request in IRC/Maillist/Comment in ticket to have Ed or other maintainers assign the issue and update the status
+
+### Icons
+- Using Carbon icons - https://github.com/IBM/carbon-icons
+- Intel asking how they can add new icons
+- If customization of icons in downstream repos is required we need to implement the SVG sprite solution to make the customization a simple and easily maintainable process
+  - ❓Should we be customizing icons
+- Any work being completed should have an associated issue in phosphor-webui describing the work
+
+- Reviewed Generate Certificates
+  - InVision Prototype: https://ibm.invisionapp.com/share/K8NYRVZVEC5#/319081092_1A-- 
+  - Basic_Generate_Certificates
+    - Kwin had a question about empty states. Jandra showed the mockup
+    - Questions about where to find the icons (and other assets) came up 
+      - Reviewed the Style Guide and briefly discussed the agreement to use Carbon Icons
+
+- Reviewed Style Guide
+  https://ibm.invisionapp.com/d/main#/console/15339466/318902250/preview
+
+- ❗️Appu will no longer be attending calls
+
+## Action Items
+- [ ] Jandra: Send out link to Carbon icons to the mail list
+- [ ] Kwin: Send out list of upstream issues Intel needs to focus on in Q2
+- [ ] Discuss moving SVG sprite stories to phosphor-webui to be picked up by community
+- [ ] Determine how to indicate when a design story in the `Design Review` column is ready for implementation
 
 ## 04/03/19
 ### Agenda:
