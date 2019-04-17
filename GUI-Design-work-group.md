@@ -26,6 +26,9 @@ You can also dial 173.243.2.68 and enter your meeting number.
   - How to indicate that a design is ready to developed
 - Review WIP
 
+### Notes
+WIP
+
 ## 04/03/19
 ### Agenda:
 - Continue to discuss the process of sharing and communicating with the community. 
