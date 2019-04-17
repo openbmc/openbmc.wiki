@@ -51,4 +51,6 @@ https://gerrit.openbmc-project.xyz/q/rmpython
 https://gerrit.openbmc-project.xyz/q/LDAP  and https://github.com/openbmc/phosphor-user-manager#ldap-configuration
 
 **Redfish logging**
-https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/20110 in docs/redfish-logging-in-bmcweb.md
+BMCWeb function: https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/19790
+Docs in docs/redfish-logging-in-bmcweb.md: https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/20110
+Testing: https://github.com/openbmc/openbmc-test-automation/issues/1559
