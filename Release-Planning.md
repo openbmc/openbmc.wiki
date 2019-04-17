@@ -11,6 +11,13 @@ https://ibm.webex.com/meet/krtaylor
 #### [Release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+
+### 4/22/19 (?)
+* (Joseph Reynolds): Proposal to enhance the [release process](https://github.com/openbmc/docs/blob/master/release/release-process.md) so that when a release is frozen (being readied for release) [Release Planning] will ask for advice from community members if that release is ready for release.
+Expected activity might be:
+  - The [Security Working Group] validate https and ssh security ciphers, and HTTP headers, etc. are as intended, for example compared with ever-changing industry standards.
+  - The [Test Work Group] running tests against updated security items as well as overall function regression testing.
+
 ### 4/8/19
 * 2.7 Requirements
   * Github issues
