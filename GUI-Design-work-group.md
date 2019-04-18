@@ -36,7 +36,7 @@ Nicole Conser (IBM), Jandra Aranguren (IBM), Ryan Arnell (IBM), Kuiying Wang (In
 * Work from an internal private list of work
     * Briefly discussed how our work is open and attached to phosphor-webui issues 
 * Q2 plan to finish all customer requirements
-* Will share the list of bugs and work to be completed upstream
+* Will create bugs and stories upstream in phosphor-webui
 * Will use the design prototypes linked in the phosphor-webui design tickets
 
 #### Need for Transparency of Work
