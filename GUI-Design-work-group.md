@@ -65,11 +65,11 @@ If picking up design for implementation:
 * ❗️Appu will no longer be attending calls
 
 ### Action Items
-- [ ] Jandra: Send out link to Carbon icons to the mail list
-- [ ] Kwin: Send out list of upstream issues Intel needs to focus on in Q2
-- [ ] Discuss moving SVG sprite stories to phosphor-webui to be picked up by community
-- [ ] Determine how to indicate when a design story in the `Design Review` column is ready for implementation
-- [ ] Determine how to indicate that a community member is actively working on a story that is tracked outside of phosphor-webui
+* ~Jandra: Send out link to Carbon icons to the mail list~
+* Kwin: Add upstream issues Intel needs to focus on in Q2 to phosphor-webui
+* Discuss moving SVG sprite stories to phosphor-webui to be picked up by community
+* Determine how to indicate when a design story in the `Design Review` column is ready for implementation
+* Determine how to indicate that a community member is actively working on a story that is tracked outside of phosphor-webui
 
 ## 04/03/19
 ### Agenda:
