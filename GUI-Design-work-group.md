@@ -1,19 +1,16 @@
-Please post all GUI related work in the phosphor-webui repo: https://github.com/openbmc/phosphor-webui
+## GUI related work
+phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
-## Access Information:
+## When
 **Every other Wednesday @ 7:30am Central Time**<br>
 **Next Meeting**: Wednesday, May 1st, 2019
 
+## Meeting Info
 **Meeting number**: 925 130 142<br>
 **Password**: obmc_design <br>
 **Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=m49792ce33d5af28f2823638d351732f3<br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
-### Join by video system
-Dial 925130142@ibm.webex.com<br>
-You can also dial 173.243.2.68 and enter your meeting number.
-
-### Join by phone
 **United States Toll Free**: +1-844-531-0958<br>
 **United States Toll**: +1-669-234-1178 <br>
 **Access code**: 925 130 142<br>
