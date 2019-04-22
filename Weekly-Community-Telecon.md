@@ -13,12 +13,91 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 4/29/19
+New Business
+
+Old Business
+- brad: tsc report
+- Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
+
+Minutes
+```
+```
+
 ### 4/22/19
 New Business
 - Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
 
 Old Business
 - brad: tsc report
+
+Minutes
+```
+brad: will do general tsc minutes
+
+brad: andrew?
+brad: ed isn't here
+andrew: we are adding function that doesn't have a schema?
+andrew: hp, dell, supermicro, they oem things all the time
+andrew: in upstream OpenBMC are we going to allow that?
+andrew: or do we only want to support standard non oem things?
+nancy: I'm ok with oem commands that are OpenBMC specific
+nancy: but can we work with redfish community to make them more standard.
+andrew: the problem I'm having is getting response from dmtf
+andrew: no feedback.  weekly meeting is always canceled
+andrew: struggling with dmtf process
+nancy: I'm setting up an alliance partnership between dmtf and openbmc.
+nancy: orgs work together to mutual benefit.
+nancy: how that happens I'm not sure.
+nancy: google just joined recently.
+nancy: we should go ahead with oem
+nancy: but still work with them.
+nancy: maybe we just need a bigger voice.
+andrew: how do we decide?
+andrew: anything we can do to speed the process up.
+nancy: I started an email thread with people at dmtf.
+nancy: I'll cc you and brad on it.
+joseph: I had proposed that instead of everyone proposing oem, we get an OpenBMC OEM agreement.
+nancy: I think that might work really well with our alliance partnership
+ratan: if multiple companies have the same interface, its really good.
+maury: getting OpenBMC community support of an OEM interface would give leverage to influence the DMTF.
+supreeth: tianacore edk2 we have the same problem - implementation is faster than specification
+supreeth: tianacore we can submit the implementation and then change the spec.
+supreeth: if we have alliance with dmtf, we should raise that approach with dmtf alliance and see what they say.
+
+gunnar: your change will go in, its just maybe bad timing?
+andrew: we'll see.
+andrew: whenever I go Lenovo has a lot of time.
+andrew: I think a lot of it is just getting on the queue.
+andrew: it can take weeks/months to get on the agenda
+
+brad: what about value add?
+nancy: having the ability to add oem commands in convenient.
+nancy: I don't think we should disallow.
+deepak: even some existing schema have oem properties
+deepak: you can get ipmi sels out through the log service
+deepak: in those instances we'd need a plugin framework
+deepak: is not allowing that a deviation from the schema?
+
+gunnar: I have a question for nancy about the alliance
+gunnar: what will it entail?
+nancy: hoping it will allow openbmc members participate more easily
+nancy: you have to setup terms
+nancy: we can work to figure out what those terms are.
+nancy: short term goal was to make it easier for OpenBMC community members to have a voice.
+supreeth: there are existing members in dmtf as well as OpenBMC (companies)
+supreeth: arm is part of redfish workgroup
+supreeth: once the alliance gets finalized would you suggest individual companies stop participating and participate as a single OpenBMC group?
+nancy: let me find out.
+
+brad: open call for topics?
+
+supreeth: question for deepak
+supreeth: did you get a chance to present the pldmtool?  make any progress?
+deepak: no we haven't talked since the last pmci meeting.  we are working on it.
+supreeth: guess we need to cooporate on that.
+deepak: we should post on the list and pmci working group mailing lists.
+```
 
 ### 4/15/19
 New Business
@@ -28,6 +107,8 @@ New Business
 Old Business
 - brad: tsc report
 
+Minutes
+```
 brad: nothing new on tsc
 
 brad: deepak you have the floor
@@ -100,6 +181,7 @@ gunnar: matt did a bunch of work on the associations.
 gunnar: aren't associations going to stay around?
 
 joseph: previous topic - user account added - that is where you need to get access.
+```
 
 ### 4/8/19
 New Business
