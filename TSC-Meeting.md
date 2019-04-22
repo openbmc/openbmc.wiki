@@ -9,6 +9,7 @@ be posted here.
 3. nancy: Discuss Alliance Partner with DMTF.
 4. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 5. sai: OpenBMC promotion opportunities at various OCP conferences world-wide @https://www.opencompute.org/news/ocp-is-hitting-the-road-check-out-these-amazing-global-events-coming-up-that-you-dont-want-to-miss?
+6. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
 
 ## 4/9/19
 ### Agenda
