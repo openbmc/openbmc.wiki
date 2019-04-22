@@ -12,7 +12,11 @@ https://ibm.webex.com/meet/krtaylor
 
 ## Agenda:
 
-### 4/22/19 (?)
+### 4/22/19
+* 2.7 Requirements
+  * Github issues
+    * https://github.com/openbmc/openbmc/labels/Release2.7
+    * Still needing input
 * (Joseph Reynolds): Proposal to enhance the [release process](https://github.com/openbmc/docs/blob/master/release/release-process.md) so that when a release is frozen (being readied for release) [Release Planning] will ask for advice from community members if that release is ready for release.
 Expected activity might be:
   - The [Security Working Group] validate https and ssh security ciphers, and HTTP headers, etc. are as intended, for example compared with ever-changing industry standards.
