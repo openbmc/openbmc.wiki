@@ -1,6 +1,16 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 5/7/19
+### Agenda
+
+1. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+2. brad: Sagar, please add yourself to https://github.com/openbmc/docs#technical-steering-committee
+3. nancy: Discuss Alliance Partner with DMTF.
+4. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
+5. sai: OpenBMC promotion opportunities at various OCP conferences world-wide @https://www.opencompute.org/news/ocp-is-hitting-the-road-check-out-these-amazing-global-events-coming-up-that-you-dont-want-to-miss?
+6. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
+
 ## 4/23/19
 ### Agenda
 
@@ -10,6 +20,100 @@ be posted here.
 4. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 5. sai: OpenBMC promotion opportunities at various OCP conferences world-wide @https://www.opencompute.org/news/ocp-is-hitting-the-road-check-out-these-amazing-global-events-coming-up-that-you-dont-want-to-miss?
 6. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
+
+Minutes
+```
+att: brad, james, sagar, nancy
+brad: nothing new to report on item number 1
+brad: anything on item 1?
+
+brad: how is signing the CLA going?
+sagar: legal team has not come back to me.
+sagar: yugi left microsoft
+sagar: looking to see who is going to help
+sagar: ccla will need to be changed
+brad: you should be on the ccla though right.
+sagar: yeah, good.  we can change later.
+brad: its easy add/remove names.
+brad: will leave on the agenda
+nancy: does MS legal have an objection?
+sagar: nope - just need to adapt to yugis departure.
+sai: legal needs to review that a name change?
+sagar: what are the first steps so we can start modifying code.
+sagar: legal said it looks ok, we just need to add names.
+sagar: hopefully it should be faster going forward.
+
+brad: nancy update on partner alliance?
+nancy: not sure if LF or DMTF or OpenBMC and LF?
+nancy: talked to my legal - we are not independant.  It would be with LF.
+nancy: OpenBMC can enter it, just need Mike Dolan's blessing.
+nancy: I will send out an email.
+sai: next step is to contact Mike Dolan?
+nancy: I'm still not sure if it is a legal agreement.
+nancy: we should start thinking about what we want the alliance to look like.
+sai: Is this something that Kurt can help?
+nancy: I can send out some links.  Please have a look.
+sai: is there any fee?
+nancy: to my knowledge no.
+
+brad: sai - osfc?
+sai: right after the holiday.   what should be our plan.  how do we want to engage.
+nancy: is the fee an issue?  was hoping for some clarity from you all today.
+james: I'm concerned about the cost.
+nancy: I'm not married to the idea.  it was just convenient.
+nancy: but then who will host it.
+brad: we aren't planning on hosting one.
+james: we should continue because its our only option?
+nancy: no point if a lot of people can't go though?
+sai: how many from IBM if we had at osfc?
+brad: maybe two?   I don't have any info.
+james: two or three?
+sagar: three I have approval for.
+sagar: I haven't looked into hosting.
+sagar: hackathon shouldn't have a fee, but sometimes not much choice.
+sagar: I'll ask wiwynn and AMI if they will have someone.
+sai: if it was free, would it change anything?
+sai: if we had to go this route, getting used to paying - 10? 15?  It doesn't make sense to have these kinds of meetups.
+sai: I don't think we have critical mass to call it a hackathon.
+sai: Do we really want to meet every year?
+nancy: we were talking about it on the community call - seemed like developer interest.
+sai: how much critical mass can attend these events.
+sai: the fees go towards sponsoring things - scholarships, or enabling travel.
+sai: for osfc, we may not even have 10 people.
+sai: what is the critical mass?
+nancy: at least 25
+brad: should we do a poll?
+nancy: what are our options then for hackathons?
+nancy: someone has to sponsor it
+james: hackathons on demand.  when someone wants to sponsor one.
+sai: for now we should poll the community?
+sai: what kind of questions to ask?
+brad: I like the idea of asking for sponsors.
+sai: we could poll for osfc, and let everyone know its a paid event.
+nancy: when does it have to be done by?
+brad: who is sending out the poll?
+sai: nancy I think?
+nancy: I'm tied up with the alliance stuff.
+sai: ok, I will take it.
+
+sai: ocp road trip this year.
+sai: it is an opportunity for us to be there.
+sai: it would be a great opportunity.
+sai: we have to find people that are interested in that.
+brad: send a note to the list as first step?
+sai: we might need a standard deck.
+
+sai: norm left the ocp forum.  it is opportunity to have its own voice inside ocp.
+james: I still need to talk to Sharad.
+sai: by 2021/2022 want OSF logo on all OCP systems.
+nancy: what does hw management co-lead do.
+sai: monthly call
+sai: they talking about pldm/redfish.
+james: I want more than just those things.  common security, etc.
+
+brad: should we fill the agenda for next time?
+sai: we can use the wiki.
+```
 
 ## 4/9/19
 ### Agenda
