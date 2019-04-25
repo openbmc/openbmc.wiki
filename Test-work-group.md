@@ -21,27 +21,18 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 Agenda: Next Instance:
 
-1)  Higher priority openbmc item design / test plan discussion - Do we need to invite
-anyone and request them to present the design? - IP KVM design can be presented here
 
-2) Rahul Maheswari Discussion item:
+1) Old: Maintainer / Reviewer number of people minimum needed - (2) from my perspective
 
-3) Joseph Reynold update from Release work group meeting:
-    Update from Joseph: 
-    Hello Sivas.  I asked about `IP KVM` at the Monday's Release Planning meeting.  Maury said the following:
-    - This feature is intended to be part of OpenBMC release 2.7.
-    - We need kernel 5.1 drivers to be released, which we intend to back-port to 5.0 by mid March 2019.
-    - When the port is done, we anticipate quickly having the IP KVM support ready.
 
-4) Maintainer / Reviewer number of people minimum needed - (2) from my perspective
-
-5) Advance 1 hour earlier to start this meeting to match with DST on
-
-6) Test case results to be updated in gerrit / using some repository  by hiding internal info. 
+2) Old:  Test case results to be updated in gerrit / using some repository  by hiding internal info. 
     - Openbmc code is open source, test automation code is open source, 
     - Leverage tool like https://github.com/openbmc/openbmc-test-automation/blob/master/tools/convert_ip_to_dummy
     - Help in better code review. 
-7) New GUI Design walk thru from GUI team - Susan to check with Gunnar and come back to us. 
+
+3) Old: New GUI Design walk thru from GUI team - Susan to check with Gunnar and come back to us. 
+
+4) New: https://github.com/openbmc/openbmc/issues/3522 - Discussion on BMC performance check 
 
 Discussed and opened Agenda:
 
