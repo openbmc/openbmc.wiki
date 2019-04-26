@@ -24,7 +24,7 @@ be posted here.
 
 Minutes
 ```
-att: brad, james, sagar, nancy
+att: brad, james, sagar, nancy, sai
 brad: nothing new to report on item number 1
 brad: anything on item 1?
 
