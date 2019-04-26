@@ -15,7 +15,7 @@ Also, feel free to use #openbmc-meeting for side discussions, but check that a w
 
 Building an image
 ========
-OpenBMC is based on [Yocto](https://yoctoproject.org) project. The image recipe we use is called `obmc-phosphor-image`, so building is done as usual in Yocto by running `bitbake obmc-phosphor-image`.
+OpenBMC is based on the [Yocto](https://yoctoproject.org) project. The image recipe we use is called `obmc-phosphor-image`, so building is done as usual in Yocto by running `bitbake obmc-phosphor-image`.
 
 There is a convenient `setup` script that allows for easy environment configuration for any of the supported targets. You can source `setup` without arguments to get the full list. There is one special target called `qemuarm` that builds OpenBMC for QEMU. Other listed targets are for real hardware.
 
