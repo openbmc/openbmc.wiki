@@ -13,6 +13,18 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 5/6/19
+New Business
+ratan: another topic for oem snmp client solution - no client configuration
+
+Old Business
+- brad: tsc report
+- Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
+
+Minutes
+```
+```
+
 ### 4/29/19
 New Business
 
@@ -22,6 +34,27 @@ Old Business
 
 Minutes
 ```
+brad: Terrible minutes today folks, I was heavily into the disucssion.  Sorry ABT.
+
+brad: (recapped TSC meeting minutes)
+
+brad: should we talk about oem?
+ed: dont like ipmi
+ed: all dynamic llinking
+ed: hard to get guarantees at compile time
+ed: everyone seems to have their own brand
+ed: makes it hard for distributed change
+ed: because of how seperate it is.
+brad: willing to chat with others?
+ed: yeah no problem
+gunnar: invite them to the community call?
+joseph: what are the redfish choices?
+brad: an oauth api?
+
+ratan: we have management controller that needs other oem things
+
+joseph: eclypsium is a security org that targets bmcs is going to talk at security workgroup
+ratan: another topic for oem snmp client solution - no client configuration
 ```
 
 ### 4/22/19
