@@ -42,6 +42,25 @@ Meetings are informal.  If you have a topic, add it to the agenda, or simply att
 - Replace host IPMI with PLDM & MCTP
 - Kernel address randomization, etc.
 
+## Security end-of-release checklist (DRAFT WIP)
+
+This is the security end-of-release checklist (per 2019-04-17 security work group meeting), part of the [OpenBMC Release Process](https://github.com/openbmc/docs/blob/master/release/release-process.md).
+
+Ensure the following items are as intended:
+ - https connection protocols supported
+ - http response headers presented
+ - ssh connection protocols supported
+ - hardware debug features locked down
+ - more?
+
+The steps are:
+1. Determine the values we intend to support, and validate the release is as intended.  The values we intend would ideally be agreed on before the code freeze with reference to resources, for example, gerrit code reviews or OWASP.
+2. Get the actual value for each item after code freeze and before the formal release.  This should be performed against a reference implementation.  The checks should be done by code inspection and by testing, engaging the Test Work Group.
+3. Document intended security settings and actual values.  For example, use meeting minutes or an email to the community.  The report should have the following items:
+    - OpenBMC release commit: (insert release tag here)
+    - Configuration checked: (insert TEMPLATECONF string here)
+    - Notes: examples: BMCWeb is the only reference implementation, so its handling of https and http headers is reported, as it applies universally.  Most platforms support AST2500, so its hardware configuration is reported, but it is not universals, so reports from other configurations are welcome.
+
 ## Security assurance wish list
 - Checklist to help developers and testers think about security.
 - Identify core security packages (and document their modes) Examples: busybox, openssl, dropbear.
