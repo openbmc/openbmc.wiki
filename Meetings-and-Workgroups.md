@@ -8,3 +8,4 @@ This is a summary page of the meetings that occur and the workgroups that exist 
 |[Security working group](Security-working-group)|Wednesday on even weeks, 19:00 UTC|https://meet.google.com/fcr-ogje-etj|
 |[Test work group](Test-work-group)|Thursday on even weeks, 15:30 UTC|https://ibm.webex.com/meet/sivas.srr|
 |[TSC Meeting](TSC-Meeting)|Tuesday on odd weeks, 19:00 UTC|None|
+|[Release Planning](Release-Planning)|Monday on odd weeks, 20:00 UTC|https://ibm.webex.com/meet/krtaylor|
