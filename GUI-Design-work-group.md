@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 7:30am Central Time**<br>
-**Next Meeting**: Wednesday, May 1st, 2019
+**Next Meeting**: Wednesday, May 8th, 2019
 
 ## Meeting Info
 **Meeting number**: 925 130 142<br>
@@ -16,7 +16,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
-## 5/1/19 _(Upcoming)_
+## 5/8/19 _(5/1 Meeting cancelled and moved to 5/8)_
 ### Agenda
 1. Discuss Intel issues and task list
 2. Discuss icon implementation process and discussion of downstream icon customization
