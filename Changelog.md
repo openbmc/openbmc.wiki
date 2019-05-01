@@ -12,6 +12,11 @@ Intended use cases:
 
 You can help by adding or correcting facts and moving items from the [Work-in-progress wiki](https://github.com/openbmc/openbmc/wiki/Work-in-progress).
 
+Other ways to get changes:
+ - scrape issues: https://github.com/openbmc/openbmc/issues
+ - scrape gerrit reviews: https://gerrit.openbmc-project.xyz/#/q/is:closed
+ - scrape emails: https://lists.ozlabs.org/pipermail/openbmc/
+
 ## 2.7 changes (2/2019 to 7/2019)
 
 Changed the default web server to BMCWeb: https://github.com/openbmc/bmcweb/
@@ -24,3 +29,5 @@ Added tests for Redfish security - https://gerrit.openbmc-project.xyz/c/openbmc/
 Updated which ciphers the https server BMCWeb accepts - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/18083
 
 Implemented KVM websocket proxy in BMCWeb - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16976
+
+Testing notes: https://github.com/openbmc/openbmc-test-automation/issues/1534
