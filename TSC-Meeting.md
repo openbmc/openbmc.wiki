@@ -11,6 +11,7 @@ be posted here.
 5. sai: OpenBMC promotion opportunities at various OCP conferences world-wide @https://www.opencompute.org/news/ocp-is-hitting-the-road-check-out-these-amazing-global-events-coming-up-that-you-dont-want-to-miss?
 6. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
 7. brad: copying the project email list when corresponding.
+8. james: CLA patent section concerns from Raptor Engineering.
 
 ## 4/23/19
 ### Agenda
