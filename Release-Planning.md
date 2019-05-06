@@ -11,6 +11,12 @@ https://ibm.webex.com/meet/krtaylor
 #### [Release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 5/6/19
+* 2.7 Requirements
+  * Github issues
+    * https://github.com/openbmc/openbmc/labels/Release2.7
+    * Designs need to be complete and linked into release 2.7 issues
+  * Branch/test or test/branch discussions again, with new requirements from security testing? (Joseph?)
 
 ### 4/22/19
 * 2.7 Requirements
