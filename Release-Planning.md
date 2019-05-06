@@ -22,7 +22,7 @@ https://ibm.webex.com/meet/krtaylor
     * https://github.com/openbmc/openbmc/labels/Release2.7
     * Designs need to be complete and linked into release 2.7 issues
   * Branch/test or test/branch discussions again, with new requirements from security testing? (Joseph?)
-  * Meeting time, no longer a requirement from me, still want to change time?
+  * Meeting time, moving no longer a requirement, still want to change time?
 
 ### 4/22/19
 * 2.7 Requirements
