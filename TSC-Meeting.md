@@ -13,6 +13,114 @@ be posted here.
 7. brad: copying the project email list when corresponding.
 8. james: CLA patent section concerns from Raptor Engineering.
 
+Minutes
+```
+att: brad, sagar, supreeth, sai, nancy, james
+
+1 - brad no update here.
+2 - brad: I see this done, Sagar, thanks.
+
+5 - sai: have not sent call for participation.
+sagar: is there going to be people at regional ocp in sept.
+sai: will start sep 26/27.
+sagar: we are thinking to present something there.
+sagar: telemetry related.
+sagar: initial chat during break-out.
+sagar: we will be planning to present someething.
+sagar: will be like a work with community model.
+sagar: text and binary based telemetry
+sai: will proposal be sent out before ocp?
+sai: are you presenting on this feature?  or for openbmc?
+sagar: would like to present for openbmc.
+sai: last year we did together, me and james.
+sai: can we continue that tradition?
+sai: so nancy, are you planning to be in amsterdam for ocp regional?
+nancy: maybe.
+nancy: I won't know for awhile.
+sai: brad or supreeth?
+supreeth: is this different from osfc?
+supreeth: arm joined as platinum, so we'll probably be there.
+supreeth: planned to present, might not be on openbmc.
+sai: sagar can you get the slot?
+sagar: sure.  I'll ask for approval this week.
+
+brad: so does that cover #5?
+sai: for #5 I have to still send out call for participation.
+sagar: when is the ocp regional day in china?
+sai: the link has the details.
+nancy: its the end of may.
+sai: may 30 is ocp taiwain.  india is jun 15.  china jun 25. japa jun 27.
+brad: should I leave it on?  check on the note?
+sai: yep sounds good.  check next time.
+
+6 - sai:
+sai: waiting for james.
+sai: deadline has been extended by a week.
+
+brad - gave a rant about copying the list
+
+brad - gave some background on cla request from raptor.
+
+3 - nancy
+brad: anything new here
+nancy: nope, haven't heard back and I haven't pinged.
+
+4 - sai
+nancy: what were the results from the spreadsheet sai?
+sai: 5 people from aspeed
+sai: and dong signed but said no.
+sai: it is time to decide?
+sai: do we have critical mass?
+supreeth: what number constitues critical mass?
+sai: good question.  30-40 at google.  50-60 at Intel.
+nancy: also diversity of companies.
+sai: based on the spreadsheet it is not encouraging.
+supreeth: this is in september.  should we allow more time?
+nancy: need to decide if we are going to stay with osfc or do something different.
+sai: there are a lot of logistics.
+sai: other option was we wait for someone to host/sponsor and take it from there.
+nancy: I'm afraid noone will want to sponsor.
+supreeth: we could have a track in Linaro.  I'll need to check with Dong.
+nancy: the problem was registration fees.  is there a registration fee?
+supreeth: yes.
+sai: is it part of embedded linux?
+supreeth: no. its Linaro.  happens twice a year.
+sagar: it looks like the dates are the same as ocp in amsterdam.
+brad: are we going to call it?
+nancy: looking for decision from you.
+sai: we can probably get another 10 people.
+nancy: nuvoton will probably show up.
+sai: so maybe it will be around 20.  but 5 of them won't be there for presentations.
+nancy: do we want to do three days of hacking and no presentations?
+nancy: nothing says we have to follow osfc structure.
+sai: only logistics are two days at google and two days at facebook.
+james: 20 people is critical mass for just hacking for sure.
+sai: should we go ahead?
+james: I think so.  it is still fee based.
+nancy: or we wait for someone else to volunteer.
+nancy: I guess it really comes down to are we all happy with not having one.
+nancy: was this brought up in the community call?
+sai: mailing list.
+brad: so is it a 1-0 vote?
+sagar: will there be some maintainers present?
+brad: is this a go then for osfc?
+nancy: how about if we get more numbers we'll stick more to hacking.
+sai: nancy - do you want to call for presentations then?
+nancy: we were saying the first day people would be flying in.  one day at google and two days at facebook.
+sai: but you'll book for tuesday?
+nancy: yep.
+sagar: so for the presentations is it speakers for osfc?
+nancy: it'll be seperate.
+sagar: I'd pick this over ocp in amsterdam.  I can get more people that way.
+sai: ocp has bigger reach though.
+
+brad: can we close it out?
+sai: next step is to book room and call for topics, whenever we feel like it.
+nancy: when do we decide if we have enough presentations?
+sai/nancy: need registration to go through first.
+
+```
+
 ## 4/23/19
 ### Agenda
 
