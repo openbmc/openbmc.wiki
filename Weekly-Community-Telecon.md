@@ -13,6 +13,14 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 5/13/19
+New Business
+
+Old Business
+- brad: tsc report
+- Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
+- ratan: another topic for oem snmp client solution - no client configuration
+
 ### 5/6/19
 New Business
 ratan: another topic for oem snmp client solution - no client configuration
