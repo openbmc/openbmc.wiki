@@ -23,6 +23,35 @@ Old Business
 
 Minutes
 ```
+andrew: logging: changing phosphor logging again
+andrew: infra: we have a new system coming at ibm - witherspoon 128
+andrew: initial pldm and mctp support.  should we use community resources to build that?
+andrew: hardware CI running internally.
+andrew: it tests the mctp/pldm stack - pro
+andrew: using community resources - con
+andrew: please respond to my list email or in the infrastructure workgroup
+
+ed: jeremy wants to write it as a kernel module.
+deepak: that was a longer term approach.  I don't think jeremy is chasing that right now
+
+ed: backlog of code reviews, design reviews
+ed: so if its correct or error free
+brad: are you seeing code that doesn't have +1s or isn't reviewed.
+
+ed: there aren't a lot of patches.
+ed: it takes a lot of times when I have to write 50 comments per patch
+ed: I don't want to impose a policy of ed has to have a +1.
+
+joseph: would it be fair to get a list of reviews?
+joseph: we could tell the ibm team to run that query.
+
+brad: can we set your priority?
+
+ed: give me 48 hours and I'll get to that email.
+
+kurt: here is a thought.
+kurt: planning a workgroup would be good.
+kurt: you can talk for specific subjects for an hour at a time.
 ```
 
 ### 4/29/19
