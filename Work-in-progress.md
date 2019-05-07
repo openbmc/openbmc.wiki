@@ -57,3 +57,7 @@ Testing: https://github.com/openbmc/openbmc-test-automation/issues/1559
 
 **Virtual media**
 https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16747
+
+**Return 404 when URLs are Not Found** [#security]
+https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/21163
+
