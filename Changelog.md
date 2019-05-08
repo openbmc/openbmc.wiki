@@ -31,3 +31,12 @@ Updated which ciphers the https server BMCWeb accepts - https://gerrit.openbmc-p
 Implemented KVM websocket proxy in BMCWeb - https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16976
 
 Testing notes: https://github.com/openbmc/openbmc-test-automation/issues/1534
+
+**User management** [#security]
+Ties together Redfish and IPMI user accounts.
+https://github.com/openbmc/openbmc-test-automation/issues/1718
+https://github.com/openbmc/openbmc-test-automation/issues/1523
+
+**Certificate management** [#security]
+APIs to handle http server and LDAP client certificates.
+https://github.com/openbmc/openbmc-test-automation/issues/1715
