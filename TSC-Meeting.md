@@ -11,6 +11,7 @@ be posted here.
 5. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
 6. brad: copying the project email list when corresponding.
 7. james: CLA patent section concerns from Raptor Engineering.
+8. brad: discuss https://lists.ozlabs.org/pipermail/openbmc/2019-May/016229.html
 
 ## 5/7/19
 ### Agenda
