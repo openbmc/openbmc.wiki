@@ -16,6 +16,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
+## 5/22/19 
+### Agenda
+1. Intel updates on icon changes
+2. Intel updates on design layout changes
+3. Verify testing process alignment has been established
+
+
 ## 5/8/19 _(5/1 Meeting cancelled and moved to 5/8)_
 ### Agenda
 1. Discuss Intel issues and task list
