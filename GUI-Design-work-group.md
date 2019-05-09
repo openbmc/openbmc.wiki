@@ -33,7 +33,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
   * Just tested KVM and Virtual Media
   * What panels are going to come in the following weeks? And how should we inform the test team? 
   * We need to start testing before a feature is merged
-  * **Will continue discussing the possibility of adding a label, lane, or assignment on issues so that the test team can be aware of what is ready to test and when. **
+  * **Will continue discussing the possibility of adding a label, lane, or assignment on issues so that the test team can be aware of what is ready to test and when.**
 
 * DESIGN
   * Intel has many customers, they've been getting feedback and plan to change aspects of the existing designs.       Kuiying has been tasked with this and will share updates on what the changes are and the status next time we meet. 
