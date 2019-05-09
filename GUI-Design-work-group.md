@@ -21,6 +21,29 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 1. Discuss Intel issues and task list
 2. Discuss icon implementation process and discussion of downstream icon customization
 
+### Notes
+* TESTING
+  * Just tested KVM and Virtual Media
+  * What panels are going to come in the following weeks? And how should we inform the test team? 
+  * We need to start testing before a feature is merged
+  * **Will continue discussing the possibility of adding a label, lane, or assignment on issues so that the test team can be aware of what is ready to test and when. **
+
+* DESIGN
+  * Intel has many customers, they've been getting feedback and plan to change aspects of the existing designs.       Kuiying has been tasked with this and will share updates on what the changes are and the status next time we meet. 
+      * **Planning to do some layout changes (ex. Overview, log sensors, navigation bar, etc.)** 
+      * **Intel will share through a demo and will share what the comments from customers were** 
+      * Have heard that customers want to customize the UI (to match their branding) 
+  * Intel and IBM both actively using Carbon
+      * However, **Intel has 10 icons** (Ex. logo, home, power, reboot) that they want to change. In the next meeting, we will discuss if these are merged upstream or downstream, so that the upstream has visually consistent icons and components
+  * IBM shared design proposals for Remote Logging and Boot Options:
+  * **Boot Options:** https://ibm.invisionapp.com/share/8ENYRVXAPFD#/319095138_1-_Boot_Options_-_System_On 
+      * Got feedback on the immediate/orderly terminology; Intel suggested cold/warm
+      * Intel asked about 'Boot to BIOS'; this is currently called 
+      * Github Issue: https://github.com/openbmc/phosphor-webui/issues/82 
+  * **Remote Logging:** https://ibm.invisionapp.com/share/8ENYRVXAPFD#/319095138_1-_Boot_Options_-_System_On
+      * Github Issue: https://github.com/openbmc/phosphor-webui/issues/82 
+
+
 ## 4/17/19
 Nicole Conser (IBM), Jandra Aranguren (IBM), Ryan Arnell (IBM), Kuiying Wang (Intel), Appu Puli (Intel), Dixsie Wolmers (IBM), Derick Montague (IBM)
 
