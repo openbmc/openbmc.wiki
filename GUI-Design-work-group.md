@@ -19,7 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 5/22/19 
 ### Agenda
 1. Intel updates on icon changes
-2. Intel updates on design layout changes
+2. Intel shares research findings and updates on design layout
 3. Verify testing process alignment has been established
 
 
