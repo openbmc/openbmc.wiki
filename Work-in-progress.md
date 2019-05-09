@@ -2,9 +2,10 @@
 This has information about development work currently in progress such as requirements, designs, code, documentation, and tests.  The primary use cases include testers and developers to quickly locate functions, security working group reviews, and input to the changelog.
 
 You can help by (a) adding items that matter to you, (b) adding or correcting information, and (c) moving completed items to the [Changelog](https://github.com/openbmc/openbmc/wiki/Changelog).  Links are encouraged:
- - The [email list](https://lists.ozlabs.org/pipermail/openbmc/).
- - The [Gerrit code reviews](https://gerrit.openbmc-project.xyz).
- - OpenBMC organization docs or issues.
+ - To [email list](https://lists.ozlabs.org/pipermail/openbmc/).
+ - To [Gerrit code reviews](https://gerrit.openbmc-project.xyz).
+ - To [test plans](https://github.com/openbmc/openbmc-test-automation/issues).
+ - To OpenBMC organization docs or issues.
 
 ## Items
 
@@ -60,4 +61,8 @@ https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16747
 
 **Return 404 when URLs are Not Found** [#security]
 https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/21163
+
+**Firmware update over TFTP** [#security]
+Allows firmware downloads via TFTP.
+https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/20700/2/designs/firmware-update-over-redfish.md
 
