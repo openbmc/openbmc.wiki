@@ -12,6 +12,11 @@ https://ibm.webex.com/meet/andrewg
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
 - Witherspoon128 coming, this is a frankenstein-like system that will support PLDM/MCTP
   - Would like to put this into CI but also want to discuss thoughts with the community on how to do it
+- What do to do about gerrit/github [issue](https://bugs.chromium.org/p/gerrit/issues/detail?id=10657)?
+  - Try a gerrit server [upgrade](https://www.gerritcodereview.com/2.16.html)?
+- Proposal to add GSJ system to openbmc meta ci
+  - Any issues? Adds Nuvoton and Quanta layers. Still need [kernel](https://github.com/openbmc/openbmc/issues/3542) support in 
+- Intermittent QEMU issues resolved by removing python applications?
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
