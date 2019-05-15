@@ -2,21 +2,15 @@
 
 We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting May 15th - 2:00pm Central Time**
+**Next meeting May 29th - 2:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [April 3rd Meeting Minutes](#04-03-19-meeting-minutes)
+- Review [May 15th Meeting Minutes](#05-15-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-- Witherspoon128 coming, this is a frankenstein-like system that will support PLDM/MCTP
-  - Would like to put this into CI but also want to discuss thoughts with the community on how to do it
-- What do to do about gerrit/github [issue](https://bugs.chromium.org/p/gerrit/issues/detail?id=10657)?
-  - Try a gerrit server [upgrade](https://www.gerritcodereview.com/2.16.html)?
-- Proposal to add GSJ system to openbmc meta ci
-  - Any issues? Adds Nuvoton and Quanta layers. Still need [kernel](https://github.com/openbmc/openbmc/issues/3542) support in 
-- Intermittent QEMU issues resolved by removing python applications?
+  - A few new systems added, debug tarballs must be explicitly built now
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
@@ -27,6 +21,29 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 05-15-19 Meeting Minutes
+
+- Witherspoon128 coming, this is a frankenstein-like system that will support PLDM/MCTP
+  - Would like to put this into CI but also want to discuss thoughts with the community on how to do it
+  - Brad: We should be able to enable mctp/pldm on any machine, just need a recipe
+  - Images are orthogonal to machines
+  - "I want to build a witherspoon-128 that has PLDM/MCTP OR IPMI inband"
+  - The complexity comes when your matrix gets bigger and bigger (do you want Redfish, PEL logging, ...)
+  - Patrick always has to take OpenBMC default and strip out lots of things, need software concept there?
+  - William: All our machines have software features tied to the machine
+  - Brad: Would like to see a lot less machine meta data and more software feature recipes
+  - Needs more discussion
+- What do to do about gerrit/github [issue](https://bugs.chromium.org/p/gerrit/issues/detail?id=10657)?
+  - Try a gerrit server [upgrade](https://www.gerritcodereview.com/2.16.html)?
+  - William to see if Nancy can get us any help?
+- Proposal to add GSJ system to openbmc meta ci
+  - Any issues? Adds Nuvoton and Quanta layers. Still need [kernel](https://github.com/openbmc/openbmc/issues/3542) support in 
+  - Yes, team agrees it would be nice to get Nuvoton in
+- Intermittent QEMU issues resolved by removing python applications?
+  - Made it occur less, still there. See if we can make bitbake lower priority so QEMU gets priority
+- Action: Ensure QEMU has higher priority then bitbake. Dedicate CPU cores to QEMU job?
+
 
 ## 04-03-19 Meeting Minutes
 
