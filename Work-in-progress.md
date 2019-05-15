@@ -66,3 +66,5 @@ https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/21163
 Allows firmware downloads via TFTP.
 https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/20700/2/designs/firmware-update-over-redfish.md
 
+**Redfish BMC date time: Development link: https://github.com/ibm-openbmc/dev/issues/257
+Test result: https://github.com/openbmc/openbmc-test-automation/issues/1759
