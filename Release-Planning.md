@@ -11,6 +11,12 @@ https://ibm.webex.com/meet/krtaylor
 #### [Release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 6/3/19
+* 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
+  * Milestones
+    * Freeze - 7/8/19
+    * Release - 8/5/19
+
 ### 5/20/19
 * 2.7 Release Deliverables
   * https://github.com/openbmc/openbmc/labels/Release2.7
