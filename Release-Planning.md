@@ -14,6 +14,7 @@ https://ibm.webex.com/meet/krtaylor
 ### 5/20/19
 * 2.7 Release Deliverables
   * https://github.com/openbmc/openbmc/labels/Release2.7
+  * Design updates?
 * Branch/test or test/branch discussions again, with new requirements from security testing? (Joseph?)
 
 ### 5/6/19
