@@ -18,10 +18,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 5/22/19 
 ### Agenda
-1. Intel updates on icon changes
-2. Intel shares research findings and updates on design layout
-3. Verify testing process alignment has been established
-4. Current System log page design features discussion 
+1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
+2. Share research findings and updates on design layout (Intel)
+3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
+4. Current System log page design features discussion (IBM)
 
 ## 5/8/19 _(5/1 Meeting cancelled and moved to 5/8)_
 ### Agenda
