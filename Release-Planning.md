@@ -14,8 +14,8 @@ https://ibm.webex.com/meet/krtaylor
 ### 6/3/19
 * 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
   * Milestones
-    * Freeze - 7/8/19
-    * Release - 8/5/19
+    * [Freeze](https://github.com/openbmc/docs/blob/master/release/release-process.md#freeze) - 7/8/19
+    * [Release](https://github.com/openbmc/docs/blob/master/release/release-process.md#release) - 8/5/19
 
 ### 5/20/19
 * 2.7 Release Deliverables
