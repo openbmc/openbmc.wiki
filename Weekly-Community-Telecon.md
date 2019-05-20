@@ -21,6 +21,21 @@ Old Business
 - Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
 - ratan: another topic for oem snmp client solution - no client configuration
 
+Minutes
+```
+andrew: three pieces
+andrew: making some good progress with upstream on dmtf.
+andrew: i'm ok with that.
+andrew: but second piece -what would that look like.
+andrew: sounds like everyone needs to agree it makes sense to do it.
+andrew: we don't want to do oem commands as a community.
+andrew: what does a company do.
+andrew: dynamic library loading?  config flag options?
+brad: not much to talk about without the maintainer.
+brad: its just ibm on the call today, except richard.
+brad: lets try again next week.
+```
+
 ### 5/6/19
 New Business
 ratan: another topic for oem snmp client solution - no client configuration
