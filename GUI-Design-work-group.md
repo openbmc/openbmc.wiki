@@ -21,7 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 1. Intel updates on icon changes
 2. Intel shares research findings and updates on design layout
 3. Verify testing process alignment has been established
-
+4. Current System log page design features discussion 
 
 ## 5/8/19 _(5/1 Meeting cancelled and moved to 5/8)_
 ### Agenda
