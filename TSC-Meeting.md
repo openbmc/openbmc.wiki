@@ -10,9 +10,9 @@ be posted here.
 4. sai: OpenBMC promotion opportunities at various OCP conferences world-wide @https://www.opencompute.org/news/ocp-is-hitting-the-road-check-out-these-amazing-global-events-coming-up-that-you-dont-want-to-miss?
 5. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
 6. brad: copying the project email list when corresponding.
-7. nancy: embedded linux conference?  possible share a session with LinuxBoot
 7. james: CLA patent section concerns from Raptor Engineering.
 8. brad: discuss https://lists.ozlabs.org/pipermail/openbmc/2019-May/016229.html
+9. nancy: embedded linux conference?  possible share a session with LinuxBoot
 
 ## 5/7/19
 ### Agenda
