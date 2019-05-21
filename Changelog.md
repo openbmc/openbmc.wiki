@@ -40,3 +40,8 @@ https://github.com/openbmc/openbmc-test-automation/issues/1523
 **Certificate management** [#security]
 APIs to handle http server and LDAP client certificates.
 https://github.com/openbmc/openbmc-test-automation/issues/1715
+
+**Virtual Media**
+WebUI: https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/19439
+Websocket handler: https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/17561/16
+And https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16747
