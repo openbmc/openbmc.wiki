@@ -13,6 +13,7 @@ be posted here.
 7. james: CLA patent section concerns from Raptor Engineering.
 8. brad: discuss https://lists.ozlabs.org/pipermail/openbmc/2019-May/016229.html
 9. nancy: embedded linux conference?  possible share a session with LinuxBoot
+10. sai: WiWynn making OCP platforms available @ https://ocp-all.groups.io/g/OCP-OSF/message/47
 
 ## 5/7/19
 ### Agenda
