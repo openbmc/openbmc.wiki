@@ -1,6 +1,18 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 6/4/19
+### Agenda
+
+1. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+2. nancy: Discuss Alliance Partner with DMTF.  Please take a look at the other partnerships https://www.dmtf.org/about/registers
+3. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
+4. sai: co-lead role for OCP/HW-Mgmt forum (vacated by Norm/IBM) @ https://ocp-all.groups.io/g/OCP-HWmgt/message/18
+5. james: CLA patent section concerns from Raptor Engineering.
+6. brad: discuss https://lists.ozlabs.org/pipermail/openbmc/2019-May/016229.html
+7. nancy: embedded linux conference?  possible share a session with LinuxBoot
+8. brad: roll call for 6/18
+
 ## 5/21/19
 ### Agenda
 
