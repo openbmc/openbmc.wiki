@@ -13,6 +13,39 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 5/20/19
+New Business
+
+Old Business
+- brad: tsc report
+- Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
+- ratan: another topic for oem snmp client solution - no client configuration
+
+Minutes
+```
+brad: no meeting next week
+
+brad: what is the value of this call?  Do we still want to have it?
+joseph: you are pushing for work to happen in other forms
+joseph: value is for people that get stuck in other channels.
+brad: so if we don't have attendance people aren't getting stuck?
+joseph: work ebbs and flows
+anoo: I've seen cases where there is a topic discussed on irc
+anoo: bring it up on the call and things get resolved in five minutes
+anoo: maybe this is a place holder.  sometimes having a call is more efficient.
+vernon: its worth having on the calendar.  can always get time back if there are no topics.
+brad: great, will keep it going.  thanks for the feedback.
+
+brad: no meeting next week
+brad: memorial day, US holiday.
+
+brad; should we remove oem topic?
+andrew: the piece that wasn't fully resolved - how can we do it downstream?
+brad: will keep that on for when ed joins
+
+brad: open call for topics?
+```
+
 ### 5/13/19
 New Business
 
