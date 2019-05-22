@@ -15,6 +15,103 @@ be posted here.
 9. nancy: embedded linux conference?  possible share a session with LinuxBoot
 10. sai: WiWynn making OCP platforms available @ https://ocp-all.groups.io/g/OCP-OSF/message/47
 
+Minutes
+```
+att: brad, james, nancy, sai, supreeth
+
+brad:  nothing new on #1
+brad: nancy #2?
+nancy: they said no
+nancy: they don't want to be tied to an implementation
+nancy: I am going to reply
+supreeth: did you speak to jeff ?
+nancy: talked to Jeff Autor.
+nancy: did notice that they have partnerships with other open source projects.
+nancy: still gathering information.
+supreeth: tom and deepak proposed a pldmtool repo.
+supreeth: they have it in their agenda.
+supreeth: they seem open to it.
+sai: what are the benefits?
+brad: hopefully it can make it faster
+nancy: hoping it gives openbmc a more unified voice
+nancy: hoping for access without the full cost.
+nancy: alliance partnerships are all published on their websites.
+supreeth: arm would like to see oem defined implementation added to standards.
+nancy: I'll put a link in there with the other partnership docs.
+brad: leave on the agenda?
+james: yep
+
+brad: number 3?
+sai: nancy are you able to book a room?
+nancy: we should be able to.
+sai: from fb side there is no space issue.
+nancy: did we put the notice out on the mailing list?
+sai: once we get the rooms we can give all the details.
+nancy: I will ping chris to see how its going.
+sai: lets keep it open for awhile.
+brad: will do
+
+sai: I didn't get any interaction.
+sai: I plan to attend one event myself.
+sai: presentation I have not yet thought of.  Not sure if I will present or just attend.
+nancy: which ones do we want representatives?
+sai: taiwan, beijing.
+nancy: anyone going to any of them?
+sai: no.
+nancy: are you going to amsterdam sai?
+sai: I have not decided yet.
+supreeth: dong may go to ocp in amsterdam.
+supreeth: he may give arm status on OpenBMC.
+sai: we can probably close it up.
+brad: ok will remove
+
+brad: number #5?
+sai: James - any approval from your management?
+james: not yet.  I feel spread too thin.
+nancy: there might be someone on my side that might be interested.
+sai: is it an openbmc person?
+nancy: no.
+sai: this forum is pretty much discussing openbmc.
+sai: if anyone can find a good rep, that would be great.
+supreeth: what is this?
+sai: previously it was Norm James.  Looking for something new.
+sai: we can wait another week.  maybe next time we can discuss nancy finding someone, otherwise can close this.
+
+brad - gave a rant about copying the list
+
+brad: gave an overview on what is going on with Raptor.
+
+nancy: do we want to have an openbmc/coreboot introduction or discussion at elc.
+james: is it the one in portland?
+sai: its in san diego.
+james: sounds good.  not sure who can go.
+nancy: ok, well think on it.
+brad: I'll leave it on the agenda.
+
+brad: item # 10?
+sai: wiwynn they are making ocp platforms available for developers
+sai: tiogapass and microsoft.
+sai: just fyi.  no ask here.  if anyone wants to buy one, this is the way.
+
+supreeth: is huawei a member?
+james: they are exploring.
+james: they asked how they should get engaged.
+james: get involved with the community on the mailing list.
+james: expecting them to start watching.
+supreeth: they are a partner and we had to withdraw from several forums.
+supreeth: was just wondering if openbmc has that.
+brad: bring it up again?
+supreeth: not an issue yet.
+brad: go ahead and leave it there.
+
+james: vacation schedule?
+brad: how about I ask for attendence for the next call at the end of each meeting?
+james: sounds good
+brad: ok - will everyone be here in two weeks?
+...yes 
+
+```
+
 ## 5/7/19
 ### Agenda
 
