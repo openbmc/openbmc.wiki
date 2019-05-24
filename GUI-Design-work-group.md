@@ -2,8 +2,8 @@
 phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
-**Every other Wednesday @ 7:30am Central Time**<br>
-**Next Meeting**: Wednesday, May 22nd, 2019
+**Every other Wednesday @ 10am Central Time**<br>
+**Next Meeting**: Wednesday, June 5th, 2019
 
 ## Meeting Info
 **Meeting number**: 925 130 142<br>
@@ -22,6 +22,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 2. Share research findings and updates on design layout (Intel)
 3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
 4. Current System log page design features discussion (IBM)
+
+### Notes
+Only IBM Design team was present. Meeting was adjourned at 7:45.
 
 ## 5/8/19 _(5/1 Meeting cancelled and moved to 5/8)_
 ### Agenda
