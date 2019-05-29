@@ -21,6 +21,7 @@ stress test / loop test. And have shared test results / test cases / test planni
 
 Agenda: Next Instance:
 
+Joseph 5/29) How will end-of-release testing work with security WG?  See https://github.com/openbmc/openbmc/wiki/Security-working-group#security-end-of-release-checklist-draft-wip.
 
 1) Old: Maintainer / Reviewer number of people minimum needed - (2) from my perspective
 
