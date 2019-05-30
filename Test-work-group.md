@@ -23,7 +23,7 @@ Agenda: Next Instance:
 
 Joseph 5/29) How will end-of-release testing work with security WG?  See https://github.com/openbmc/openbmc/wiki/Security-working-group#security-end-of-release-checklist-draft-wip.
 
-Sivas 5/29) Update on test specification on upcoming community release
+Sivas 5/29) Update on test specification on upcoming community release - https://github.com/openbmc/openbmc-test-automation/issues/1769
 
 Sivas 5/29) Our test team started updating work-in-progress wiki https://github.com/openbmc/openbmc/wiki/Work-in-progress as discussed earlier 
 
