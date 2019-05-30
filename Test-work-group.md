@@ -23,6 +23,17 @@ Agenda: Next Instance:
 
 Joseph 5/29) How will end-of-release testing work with security WG?  See https://github.com/openbmc/openbmc/wiki/Security-working-group#security-end-of-release-checklist-draft-wip.
 
+Sivas 5/29) Update on test specification on upcoming community release
+
+Sivas 5/29) Our test team started updating work-in-progress wiki https://github.com/openbmc/openbmc/wiki/Work-in-progress as discussed earlier 
+
+OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
+
+OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
+Updated Version: https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
+
+Old Agenda:
+===========================================================================
 1) Old: Maintainer / Reviewer number of people minimum needed - (2) from my perspective
 
 
@@ -58,10 +69,7 @@ https://github.com/openbmc/openbmc-test-automation/issues/1091
 •	8) Joseph Reynolds: How do we organize how Redfish schema are tested?  ANSWER: Under openbmc-test-automation/redfish/ directories.
 
 
-OpenBMC Feature Test Sign-on https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
-OpenBMC test cases in XL sheet: [OpenBMC test cases in XL sheet](https://docs.google.com/spreadsheets/d/14UFFokv6kifk_2leUU_77yOFSNkv7sCE_KEAhaYXkyg/edit?usp=sharing)
-Updated Version: https://docs.google.com/spreadsheets/d/1TW706qauln3EPQNd11lOzvnRVM8_-ll-WCvdxm5NR6Y/edit?usp=sharing
 
 MoM of 10 Jan 2019 of OpenBMC test work group available at [MoM Jan 10 2019 test group meeting](https://docs.google.com/document/d/1y4C_6p21YbERzYQUnz4ofVGQWOGHXJl2cxMRAvAuvMk/edit?usp=sharing)
 
