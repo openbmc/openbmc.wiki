@@ -29,6 +29,13 @@ https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html
 **Redfish User Auth** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html
 
+**IPMI Redfish combinations for user management** [#security]
+Test results - https://github.com/openbmc/openbmc-test-automation/issues/1717
+
+**IPMI User Management**[#security]
+IPMI Test results - https://github.com/openbmc/openbmc-test-automation/issues/1523
+
+
 **IPMI redesign** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html
 
