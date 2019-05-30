@@ -42,24 +42,15 @@ Meetings are informal.  If you have a topic, add it to the agenda, or simply att
 - Replace host IPMI with PLDM & MCTP
 - Kernel address randomization, etc.
 
-## Security end-of-release checklist (DRAFT WIP)
-
-This is the security end-of-release checklist (per 2019-04-17 security work group meeting), part of the [OpenBMC Release Process](https://github.com/openbmc/docs/blob/master/release/release-process.md).
-
-Ensure the following items are as intended:
- - https connection protocols supported
- - http response headers presented
- - ssh connection protocols supported
- - hardware debug features locked down
- - more?
-
-The steps are:
-1. Determine the values we intend to support, and validate the release is as intended.  The values we intend would ideally be agreed on before the code freeze with reference to resources, for example, gerrit code reviews or OWASP.
-2. Get the actual value for each item after code freeze and before the formal release.  This should be performed against a reference implementation.  The checks should be done by code inspection and by testing, engaging the Test Work Group.
-3. Document intended security settings and actual values.  For example, use meeting minutes or an email to the community.  The report should have the following items:
-    - OpenBMC release commit: (insert release tag here)
-    - Configuration checked: (insert TEMPLATECONF string here)
-    - Notes: examples: BMCWeb is the only reference implementation, so its handling of https and http headers is reported, as it applies universally.  Most platforms support AST2500, so its hardware configuration is reported, but it is not universals, so reports from other configurations are welcome.
+## Security end-of-release checklist
+Here are some things the community will look for as it prepares for a release.  We should send an email to the community with our thoughts on these topics:
+1. Check industry standards for the following:
+   - https connection protocols supported
+   - ssh connection protocols supported
+   - http response headers presented
+   - TODO: more!  This is a sample starter list.  Perhaps in the future we can work through a security assurance guide.
+2. Document changes which have security implications (bugs or features).  If the security or testing appears to be inadequate, comment on what improvements are needed.
+3. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
 
 ## Security assurance wish list
 - Checklist to help developers and testers think about security.
