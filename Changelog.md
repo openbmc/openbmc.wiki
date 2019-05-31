@@ -48,5 +48,6 @@ Websocket handler: https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/17561/1
 And https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/16747
 
 **Redfish BMC Date Time**
+
 Redfish BMC date time: Development link: https://github.com/ibm-openbmc/dev/issues/257 
 Test result: https://github.com/openbmc/openbmc-test-automation/issues/1759
