@@ -28,6 +28,7 @@ https://lists.ozlabs.org/pipermail/openbmc/2019-January/014963.html
 
 **Redfish User Auth** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-February/015237.html
+Are the authorities correct; is everyone admin? https://github.com/openbmc/bmcweb/issues/62
 
 **IPMI Redfish combinations for user management** [#security]
 Test results - https://github.com/openbmc/openbmc-test-automation/issues/1717
