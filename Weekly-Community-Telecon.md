@@ -23,6 +23,49 @@ Old Business
 - Andrew G: [Redfish OEM commands in OpenBMC](https://lists.ozlabs.org/pipermail/openbmc/2019-April/015916.html)
 - ratan: another topic for oem snmp client solution - no client configuration
 
+minutes:
+```
+brad: can I take off oem?
+andrew: it sort of an ed discussion.
+andrew: he hasn't been joining
+andrew: we'll need to do it eventually.
+andrew: hopefully the answer isn't fork bmcweb.
+brad: will remove then until we really need to do it?
+andrew: sounds good.
+
+brad: can do an openbmc oem command?
+brad: do we need to talk about it here?
+
+ratan: agreed.  can do the same for dump.
+brad: ok, wiil take this off the agenda.
+
+sivas: whats up with 3547?
+ratan: we can make the changes.
+
+brad: 3547 is a bug report - please bring it back up if someone disagrees that its a bug.
+brad: for 3522, have someone at your company propose a design to implement the feature.
+
+brad: ed joined.  should we re-visit oem?
+andrew: can we do compile options?
+andrew: you didn't seem interested in dynamic libraries.
+ed: I'm fine with maintainer folders.
+
+ed: can we have a mapping?
+andrew: don't you still need an oem mapping?
+ed: not really.   you could but it isn't required.
+andrew: cool, I'll have to look into that.
+
+ratan: we store data on the bmc.
+ratan: how can we do that?
+ratan: is it ok if we have our own schema?
+ratan: we can have a rest way?
+brad: so, if we make a non-redfish api, and it can be compiled out, that is ok?
+ed: yeah, that works.
+
+brad: open call for topics?
+
+```
+
 ### 5/27/19
 No meeting this week due to US memorial day holiday.
 
