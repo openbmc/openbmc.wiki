@@ -36,12 +36,12 @@ Test results - https://github.com/openbmc/openbmc-test-automation/issues/1717
 **IPMI User Management**[#security]
 IPMI Test results - https://github.com/openbmc/openbmc-test-automation/issues/1523
 
-
 **IPMI redesign** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-February/015255.html
 
-**Don't offer a default user account** [#security]
+**Don't offer a default user account or password** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-March/015488.html
+For IPMI: https://github.com/openbmc/docs/blob/master/user_management.md#deployment---out-of-factory
 
 **API authentication** [#security]
 Additional layer of access control.  Manufacturer, vendor, or system owner can authorize access to certain APIs which are needed only for extraordinary situations such as manufacturing test or BMC debugging service calls.
@@ -52,9 +52,6 @@ https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18163
 
 **Firmware update over Redfish** [#security]
 https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/18186
-
-**removing python from the firmware image**
-https://gerrit.openbmc-project.xyz/q/rmpython
 
 **LDAP config**
 https://gerrit.openbmc-project.xyz/q/LDAP  and https://github.com/openbmc/phosphor-user-manager#ldap-configuration
