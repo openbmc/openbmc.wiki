@@ -15,6 +15,13 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 6/3/19
 New Business
+
+Old Business
+- brad: tsc report
+
+
+### 6/3/19
+New Business
 - sivas https://github.com/openbmc/openbmc/issues/3547 - Redfish standard alignment
 - sivas https://github.com/openbmc/openbmc/issues/3522 - Performance related
 
