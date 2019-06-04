@@ -1,6 +1,16 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 6/18/19
+### Agenda
+1. brad: roll call for 7/2
+2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+3. nancy: Discuss Alliance Partner with DMTF.  Please take a look at the other partnerships https://www.dmtf.org/about/registers
+4. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
+5. james: CLA patent section concerns from Raptor Engineering.
+6. nancy: embedded linux conference?  possible share a session with LinuxBoot
+
+
 ## 6/4/19
 ### Agenda
 
@@ -12,6 +22,79 @@ be posted here.
 6. brad: discuss https://lists.ozlabs.org/pipermail/openbmc/2019-May/016229.html
 7. nancy: embedded linux conference?  possible share a session with LinuxBoot
 8. brad: roll call for 6/18
+
+Minutes
+```
+att: brad, james, supreeth, sai, nancy, sagar
+
+brad: I don't have anything new on #1
+
+brad: floor is yours nancy for #2.
+nancy: not sure if we should proceed or not.
+james: what were the goals?
+brad: would be nice if things could be made to go faster.  not sure if that can be done with an alliance partnership.
+supreeth: openbmc is ahead of the standard in some cases.
+sai: can you elaborate?
+supreeth: let me think on it.
+james: we need somewhere we can have a stronger alliance with ocp.  they can help.
+james: I'm still not sure what the value is.
+supreeth: pcmi workgroup works with consensus of all companies.
+supreeth: it might just be slow to do.
+
+brad: we need to move on.
+brad: what do we do while we are adding to the spec?
+brad: will add this agenda.
+
+brad: anyone out on the 18th?
+sai: I will be out.
+sagar: I will be out.
+brad: keep it?
+brad: ok.  keep it and get time back.
+
+brad: number 3?
+sai: nancy did you check with chris.  did you get the room?
+sai: waiting to see if we have the room, then we can engage the community.
+sagar: I submitted the talk for ocp regional summin in europe.
+sagar: the proposal was to have two topics.
+sagar: one is openbmc current progress and features
+sagar: another is on telemetry.
+sagar: one talk covering two sections.
+sai: anyone else planning to join that?
+supreeth: Dong is attending.
+
+sagar: I talked to a couple odms for osfc.
+sagar: have wiwynn and ami voted to participate in osfc?
+sai: I don't see it.
+sagar: I'll ask them.
+
+brad: number 4?
+nancy: I reached out to archna.  they have two nominations.  nominations are closed.
+sai: they are voting now.
+sai: so you can take it off the agenda.
+brad: will remove
+
+brad: about to have a call between legal teams.  will bring back in two weeks.
+
+brad: I don't remember why I put item 6.  lets remove.
+
+brad: nancy anything on #7.
+nancy: Did I have something I was supposed to do.
+nancy: I wanted more details about what sessions.
+james: thats in san diego.
+
+brad: anything else?
+brad: should we go back to number2 ?
+sagar: I was going through work register on that website.
+sagar: is it that we are representing ocp here?
+sagar: I didn't understand it.
+sai: ocp might be a subset.
+
+sai:dmtf is a paid membership.
+nancy: well, that is why the alliance was suggested.
+nancy: the larger question was do you think we need to have a larger unified voice?
+james: I think we should definitely have a unified voice.
+
+```
 
 ## 5/21/19
 ### Agenda
