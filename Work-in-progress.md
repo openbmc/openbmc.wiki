@@ -70,6 +70,7 @@ https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/21163
 **Firmware update over TFTP** [#security]
 Allows firmware downloads via TFTP.
 https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/20700/2/designs/firmware-update-over-redfish.md
+NOTE: This is opt-in at compile time due to security considerations.
 
 **OpenBMC Community Test Specification**
 https://github.com/openbmc/openbmc-test-automation/issues/1769
