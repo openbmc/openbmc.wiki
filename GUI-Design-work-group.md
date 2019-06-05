@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, June 5th, 2019
+**Next Meeting**: Wednesday, June 19th, 2019
 
 ## Meeting Info
 **Meeting number**: 925 130 142<br>
