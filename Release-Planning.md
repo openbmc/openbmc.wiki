@@ -6,11 +6,17 @@ https://ibm.webex.com/meet/krtaylor
 
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
 
-#### [Release content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
+#### [2.7 Release content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
 
 #### [Release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 6/17/19
+* 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
+  * Milestones
+    * [Freeze](https://github.com/openbmc/docs/blob/master/release/release-process.md#freeze) - 7/8/19
+    * [Release](https://github.com/openbmc/docs/blob/master/release/release-process.md#release) - 8/5/19
+
 ### 6/3/19
 * 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
   * Milestones
