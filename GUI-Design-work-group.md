@@ -16,6 +16,16 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
+## 6/5/19 
+### Agenda (carried over from last session)
+1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
+2. Share research findings and updates on design layout (Intel)
+3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
+4. Current System log page design features discussion (IBM)
+
+### Notes
+Only IBM Design team was present. Meeting was adjourned at 7:45.
+
 ## 5/22/19 
 ### Agenda
 1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
