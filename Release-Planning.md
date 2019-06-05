@@ -16,6 +16,10 @@ https://ibm.webex.com/meet/krtaylor
   * Milestones
     * [Freeze](https://github.com/openbmc/docs/blob/master/release/release-process.md#freeze) - 7/8/19
     * [Release](https://github.com/openbmc/docs/blob/master/release/release-process.md#release) - 8/5/19
+  * Branch vs Tag discussion
+    * Branch/test and continue development on master
+    * Tag/test, freeze master, branch on release
+  * Yocto refresh - branch and rollback to 7.0?
 
 ### 6/3/19
 * 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
