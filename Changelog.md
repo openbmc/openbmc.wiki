@@ -54,3 +54,5 @@ Test result: https://github.com/openbmc/openbmc-test-automation/issues/1759
 
 **removed python from the firmware image**
 https://gerrit.openbmc-project.xyz/q/rmpython
+
+**Removed incorrect function: IPMI MC Reset Warm**
