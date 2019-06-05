@@ -4,5 +4,5 @@ For more information, see [openbmc/docs/release_notes.md](https://github.com/ope
 
 | Release Version | Release Date | Current Version | Supported | Release Notes |
 | :---: | :---: | :---: | :---: | :---: |
-| 2.7 | August 2019 |   | Planning |  |
+| 2.7 | August 2019 |   | In development |  |
 | 2.6 | February 2019 | 2.6.0 | Stable | https://github.com/openbmc/docs/blob/master/release/release-notes.md#26-feb-4-2019 |
