@@ -20,6 +20,55 @@ New Business
 Old Business
 - brad: tsc report
 
+minutes:
+```
+brad: [went through the TSC minutes]
+brad: any topics?
+
+joseph: please go review my security documents.
+joseph: a second attempt at a formal risk model for OpenBMC.
+joseph: don't want to discuss here.
+brad: did you talk about this in security working group?
+joseph: yep, it seemed well received, they said write a document.
+joseph: OpenBMC is pretty abstract, so it is hard.
+joseph: it has useful information as is.
+joseph: it is a work in progress.
+
+brad: anything else?
+kurt: we are nearing freeze time for the release.
+kurt; talking about branch and test vs test and branch in the release planning WG.
+kurt: I have a drawing.  I'll post it.
+kurt: please have a look.
+kurt: please jump in the mailing list.
+brad: when is freeze day?
+kurt: week of the 8th of July.
+kurt: release week is the week of the 5th of August.
+
+derick: working locally and pointing at a bmc, only certain requests are working.
+derick: we are getting an xsrf token generated when on the bmc directly, but not locally.
+derick: we can login, and that post is ok.
+ed: right, thats how it works.
+derick: even with the INSECURE option?
+ed: oh.
+ed: there are only 4 spots where you can get kicked.  do you know which?
+ed: do gets suceed but posts fail?
+derick: posts work for login but nothing else.
+ed: it sounds like the xsrf flag is not working.
+derick: without that flag I can't login.
+ed: login is a special handler, because it defends other urls, it has slightly different semantics.
+ed: it is on the whitelist, but isn't itself whitelisted.
+ed: if I had to guess, something with the flag is not working.
+ed: its the only place where we have significant difference between get/post.
+derick: thanks!
+joseph: so you have enough info to go forward.
+joseph: and the cross site scripting tokens aren't working? with the flag?
+ed: oh - are you getting any content security policy warnings.
+derick: I'm getting a 500 when I call the account service.
+derick: there are a few different ones I can never get.
+ed: 500 or 401?
+derick: I'm getting unauthorized.
+
+```
 
 ### 6/3/19
 New Business
