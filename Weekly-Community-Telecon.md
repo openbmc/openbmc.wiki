@@ -13,8 +13,9 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
-### 6/3/19
+### 6/10/19
 New Business
+- joseph: FYA, security docs are in review that talk about fundamental BMC concepts, and should be of interest to technical leaders.  https://lists.ozlabs.org/pipermail/openbmc/2019-June/016616.html
 
 Old Business
 - brad: tsc report
