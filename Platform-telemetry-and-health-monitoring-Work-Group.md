@@ -1,3 +1,12 @@
+**Notes:**
+
+(Joseph Reynolds 2019-06-12): I've added this to the Security Working Group agenda.  And I've decorated that agenda item with my notes, including: 
+* I understand this is an application for https://en.wikipedia.org/wiki/Telemetry where the BMC collects data and sends it to an external telemetry server on the BMC’s management network.  For example, this could be done via `collectd` (https://collectd.org/) and use the cryptographic extensions of the `collectd` network plugin.
+* Apply the CIA triad (https://en.wikipedia.org/wiki/CIA_triad) to the telemetry data stream:
+* How important is it to authenticate that the telemetry data received came from the correct BMC?  For example, what if someone provided false data to the telemetry server or tampered with it (changed it) as it went across the network?  Or two different BMCs’ telemetry stream are not staying separate? 
+* How important is it that the telemetry data arrive in a timely manner?  For example, what if it never arrives?
+* How important is it that the telemetry data remain confidential?  For example, what if someone were to read it?
+
 MOM ( 6/10/19 ) 
 
 **Round Table -  Introduction and high-level expectations:**
