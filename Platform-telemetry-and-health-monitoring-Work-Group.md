@@ -1,9 +1,9 @@
-MOM ( 6/10 ) 
+MOM ( 6/10/19 ) 
 
 **Round Table -  Introduction and high-level expectations:**
 
 Neeraj Ladkani, Sagar Dharia ( Microsoft) :
-        To Create a generic framework that supports BMC FW and near real-time platform health. Support scenarios to support unresponsive BMCs and interfaces  ( black box ).It should help debug unresponsive hosts  ( OS hangs, CPU IERRs, Memory uncorrectable errors, PCIe errors) 
+        To Create a generic framework that supports BMC FW and near real-time platform health. Support scenarios to debug unresponsive BMCs and interfaces  ( black box ). It should help debug unresponsive hosts  ( OS hangs, CPU IERRs, Memory uncorrectable errors, PCIe errors) 
 	
 Kun Yi ( Google): 
 	A Service that can run on BMC as endpoint, provide real-time health reports by large automation systems 
