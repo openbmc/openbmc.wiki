@@ -21,6 +21,7 @@ https://github.com/openbmc/openbmc-test-automation/issues/1501
 
 **mTLS HTTP authentication** [#security]
 https://lists.ozlabs.org/pipermail/openbmc/2019-January/014861.html)
+Design: https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22410
 
 **CVE 2019-6260** [#security]
 Tests to validate the hardware configuration.
