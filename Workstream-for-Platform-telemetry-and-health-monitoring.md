@@ -1,0 +1,60 @@
+MOM ( 6/10 ) 
+
+**Round Table -  Introduction and high-level expectations:**
+
+Neeraj Ladkani, Sagar Dharia ( Microsoft) :
+        To Create a generic framework that supports BMC FW and near real-time platform health. Support scenarios to support unresponsive BMCs and interfaces  ( black box ).It should help debug unresponsive hosts  ( OS hangs, CPU IERRs, Memory uncorrectable errors, PCIe errors) 
+	
+Kun Yi ( Google): 
+	A Service that can run on BMC as endpoint, provide real-time health reports by large automation systems 
+	
+Vijay Khemka ( Facebook ) :
+	A Health monitoring demon that can read BMC health and post it outside BMC
+	Highly configurable so that it can be suitable for most of the use cases and scenarios. 
+
+Srinivas ( IBM ): 
+	Platform Health monitoring 
+
+Viswa (IBM) :
+	To support BMC Crash dump and report.
+	Interested in hardware events like I2C recovery. 
+	
+Kisan  ( Cisco ):
+	Would like event-driven telemetry that can help monitor internal platform events and expose over redfish 
+	
+Siva ( IBM ) : 
+	 how can we add these requirements for OpenBMC test framework ?
+
+**Notes:**
+
+	• Meeting time: Votes for PST time zone, next meeting time: Tuesday ( 06/25) 9:30 AM PST 
+	• Need to create a wiki page for this track. 
+	• Four sub-tracks 
+	
+		a. What to capture:
+			i. BMC subsystem: CPU usage, memory usage, storage, Linux subsystem
+			ii. Host subsystem: host CPU, Memory, GPU, IO, FPGA, Network, Sensors, OS subsystem, Thermal, Hardware subsystem
+			
+		b. How to capture: 
+			 i. collectd sounds promising so far, supports third-party plugins. 
+				□ Kun and Neeraj to provide an update in next meeting tradeoffs using collectd 
+			
+		c. Where to capture:
+			i. Information can be in volatile memory ( Memory ) 
+			ii. Critical information should be storage (SPI, EEPROM, SD, eMMC ) 
+			
+		d. How to retrieve:
+			i. IPMI over LAN is not preferred due to security reasons. 
+			Ii. plain text vs binary ? 
+			iii. Redfish is preferred 
+				□ Viswa to provide an update in next meeting if we can support exporting raw blobs over redfish. 
+				
+	• Configurability is very critical in solution so that it can be tailored for most needs. 
+	• Should support OEM ways to do things so that it can be extended if required. 
+	• Space requirements should be considered in the design for certain implementations. 
+	• Should be aligned with security requirements.
+
+
+Feel free to add if I missed capturing any specific details. 
+
+Neeraj
