@@ -54,5 +54,6 @@ Test result: https://github.com/openbmc/openbmc-test-automation/issues/1759
 
 **removed python from the firmware image**
 https://gerrit.openbmc-project.xyz/q/rmpython
+ Test Result: Verified python is not available using which python used build 2.7.0-dev-860-g13aa51428
 
 **Removed incorrect function: IPMI MC Reset Warm**
