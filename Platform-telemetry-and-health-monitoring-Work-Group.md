@@ -24,9 +24,11 @@ Vijay Khemka ( Facebook ) :
 Srinivas ( IBM ): 
 	Platform Health monitoring 
 
-Viswa (IBM) :
-	To support BMC Crash dump and report.
-	Interested in hardware events like I2C recovery. 
+Vishwa (IBM) : There was an interest in the group to handle the crash dump also as part of this framework, and Vishwa mentioned that it could be outside of this and can be plugged into the sas-report and ABRT standard crash reporting mechanisms. 
+	Interested in hardware events like I2C recovery, FSI, spurious interrupts etc..
+        Streaming the metrics given by OCC to external clients
+        Health Monitoring daemon that can watch the flash wear and tear in addition to doing things that are being
+        mentioned by others already.
 	
 Kisan  ( Cisco ):
 	Would like event-driven telemetry that can help monitor internal platform events and expose over redfish 
