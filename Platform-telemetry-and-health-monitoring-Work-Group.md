@@ -31,7 +31,7 @@ Viswa (IBM) :
 Kisan  ( Cisco ):
 	Would like event-driven telemetry that can help monitor internal platform events and expose over redfish 
 	
-Siva ( IBM ) : 
+Sivas ( IBM ) : 
 	 how can we add these requirements for OpenBMC test framework ?
 
 **Notes:**
