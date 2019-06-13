@@ -50,7 +50,8 @@ Here are some things the community will look for as it prepares for a release.  
    - http response headers presented
    - TODO: more!  This is a sample starter list.  Perhaps in the future we can work through a security assurance guide.
 2. Document changes which have security implications (bugs or features).  If the security or testing appears to be inadequate, comment on what improvements are needed.
-3. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
+3. Review security-related test cases. (list?)
+4. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
 
 ## Security assurance wish list
 - Checklist to help developers and testers think about security.
