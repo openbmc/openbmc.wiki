@@ -19,6 +19,70 @@ New Business
 
 Old Business
 
+minutes:
+```
+jayanth: allowing the user to upload certs.  no validation there.
+ed: it does include verification.
+ed: there was no certificate service.
+ed: what is the issue with that?
+jayanth: assume user uploaded one.
+jayanth: cert manager validates, and says good.
+jayanth: bmcweb, restart, fail, and restart with self-signed cert.
+jayanth: is assumes you have the root certificate.
+ed: ok, sounds like a bug.
+ed: that code did get merged late last week.
+ed: if the bug still exists, reopen it.
+jayanth: I'll update the bug I think.
+
+jayanth: nmi stuff?
+nancy: do we want to mention osfc and openbmc
+nancy: I just go the email about it.
+nancy: last week I finalized with osfc.  we will have an openbmc track at osfc in september.
+nancy: this will be the openbmc hackathon.
+nancy: anyone going to osfc so we might have a wider audience.
+nancy: there will be a call for presentations at the end of the month jun 30th.
+nancy: we might want to shuffle things around.  our hackathons have been a bit self organizing.
+nancy: ticket regs are open already.
+nancy: two days at google and two days at facebook.  two days of presentations, two days of hacking.
+
+ed: jason is trying to walk through the whole chassis ipmi commands and power state schema in redfish.
+ed: and get an interface that supports each one.
+ed: one is nmi.
+ed: at least on x86, we just assert a gpio
+ed: I will check on it and come back next week
+brad: will leave on the agenda,
+
+sivas: issue 3557
+ed: the ntp daemon needs to do the validation.
+ratan: testing of single ip address is possible or not?
+ed: no.  redfish clarified that.
+ed: they updated the section of the spec that deals with arrays.
+ratan: rajesh opened a dmtf forum thread and got a different answer.
+ed: put the link in the bug or on irc.
+ed: I could have misread the spec.
+ed: I thought we were doing what the spec said.
+ratan: we can discuss on irc.
+
+ratan: ldap service can be used?
+ratan: ad, ldap are type of account provider.
+ratan: I have opened a thread with Jeff A on dmtf.
+ratan: do you see something else I should do?
+ed: the most important thing is that we are impmlementing to the spec.
+ed: it looks odd that its called ldap service within ldap directory.
+ed: but if that is how redfish defines, it, I can't change it.
+ratan: I understand the concern.
+ed: is there a redfish forum thread?
+ratan: I paste it into the gerrit thread.
+ed: I seem to vaguely remember that.  I don't remember specifics about which properties to setup for AD.
+ed: I have not fully dug into the AD patches.
+ratan: it would be good if you can look at others too.
+ed: I got the bmcweb patch list down to less than 50 last week.
+ed: I will get there.
+ed: just make sure it complies to the spec.
+ratan: the validator passes.
+ed: the service validator isn't going to test error conditions, bad inputs, etc.
+
+```
 
 ### 6/10/19
 New Business
