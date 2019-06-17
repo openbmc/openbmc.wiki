@@ -15,8 +15,10 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 6/17/19
 New Business
+Rahul - https://github.com/openbmc/bmcweb/issues/91 - Installed CA signed server certificate does not show in Openssl showcert output.
 
 Old Business
+
 
 ### 6/10/19
 New Business
