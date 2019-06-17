@@ -19,7 +19,7 @@ https://ibm.webex.com/meet/krtaylor
   * [Branch vs Tag discussion](https://github.com/openbmc/openbmc/issues/3555)
     * Branch/test and continue development on master
     * Tag/test, freeze master, branch on release
-  * Yocto refresh - branch and rollback to 7.0?
+  * Yocto refresh - branch and rollback to 2.7.0?
 
 ### 6/3/19
 * 2.7 Release [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
