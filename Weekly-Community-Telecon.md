@@ -13,6 +13,14 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 6/24/19
+New Business
+-
+
+Old Business
+- brad: tsc report
+- brad: NMI interlock
+
 ### 6/17/19
 New Business
 - Rahul/Jayanth : https://github.com/openbmc/bmcweb/issues/91 - Installed CA signed server certificate does not show in Openssl showcert output.
