@@ -1,6 +1,14 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 7/2/19
+### Agenda
+1. brad: roll call for 7/16
+2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
+3. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
+4. james: CLA patent section concerns from Raptor Engineering.
+5. nancy: embedded linux conference?  possible share a session with LinuxBoot
+
 ## 6/18/19
 ### Agenda
 1. brad: roll call for 7/2
@@ -10,6 +18,68 @@ be posted here.
 5. james: CLA patent section concerns from Raptor Engineering.
 6. nancy: embedded linux conference?  possible share a session with LinuxBoot
 
+Minutes
+```
+att: brad, james, supreeth, nancy
+
+brad: anyone here on 7/2?
+
+nancy: no
+supreeth: no
+james: yes
+brad: not sure
+
+brad: nail down att next time over email.
+supreeth: can you refresh the invite brad?
+brad: sure.
+
+brad: nothing new to share for #2.
+
+nancy: I think we said we would discuss it next time.
+brad: you mean today or in two weeks?
+nancy: it is more effective if you sit on the board.
+nancy: you have more voting power.
+
+brad: things are going ok over here.  status quo might be ok.
+supreeth: we are good, we have reps.
+
+nancy: redfish does seem to be a bit of a barrier.
+nancy: if we drop now, we can pick back up later.
+brad: should we just drop this for now?
+james, nancy: sounds good.
+brad: I will drop this from the agenda.
+brad: thanks nancy.
+supreeth: one thing - what was the goal of the alliance.
+supreeth: are openbmc implementers ready to contribute to redfish?
+nancy: my goal was identifying parts that didn't meet the needs of the openbmc community.
+supreeth: so for example there is no lpc mctp binding.
+supreeth: we can ask in the forum but they expect us to present.
+nancy: this doesn't really matter, we aren't pursuing the alliance anyway.
+brad: fair point.
+brad: lets move on.
+
+brad: anything on osfc?
+nancy: I'm going to put an email on the list.
+nancy: there is a call for presentations.  they want everything up front.
+nancy: there is a deadline for that.  deadline for presentations is end of the month.
+nancy: just a note, presenters get compensated.  speaker scholarship.
+
+brad: nothing new on raptor and ccla.
+brad: any issues there?
+james: still trying to get some feedback from our legal team.
+
+nancy: lets leave the last one on until I hear back from Ron.
+
+supreeth: for ocp summit in amsterdam
+supreeth: we have two talks.  if need be we can put some openbmc content on it.
+nancy: what are the two talks?
+supreeth: arm serverbase
+supreeth: ... with openbmc
+nancy: sounds good.
+
+nancy: do you want to do one in the middle?
+supreeth: I won't be around.  week after 4th could be ok.
+```
 
 ## 6/4/19
 ### Agenda
