@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, June 19th, 2019
+**Next Meeting**: Wednesday, July 3rd, 2019
 
 ## Meeting Info
 **Meeting number**: 925 130 142<br>
@@ -15,6 +15,26 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: +1-669-234-1178 <br>
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
+## 7/3/19
+### Agenda (carried over from last session)
+1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
+2. Share research findings and updates on design layout (Intel)
+3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
+4. Current System log page design features discussion (IBM)
+
+## 6/19/19
+### Agenda (carried over from last session)
+1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
+2. Share research findings and updates on design layout (Intel)
+3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
+4. Current System log page design features discussion (IBM)
+5. ~~Button consolidation and icon directive~~
+
+## Notes
+* Only IBM community members were present.
+* Agenda item #5:  https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/22396
+   - Discussed how the `btn` and `btn-primary`, `btn-secondary`, and `btn-tertiary` button style
+   - Discussed how to use the icon directive `<icon class="nav-icon" file="name-of-svg-in-svg-dir.svg"></icon>`
 
 ## 6/5/19 
 ### Agenda (carried over from last session)
