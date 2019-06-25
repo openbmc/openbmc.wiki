@@ -13,13 +13,55 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
-### 6/24/19
+### 7/8/19
 New Business
 -
 
 Old Business
 - brad: tsc report
+
+### 7/1/19
+no meeting this week
+
+### 6/24/19
+New Business
+- brad: move meeting to later?
+
+Old Business
+- brad: tsc report
 - brad: NMI interlock
+
+minutes:
+```
+brad: should we have a meeting next week?
+brad: everyone ok with canceling next week?
+joseph: only thing coming up is 2.7 release
+brad: release planning next week is still on.
+brad: will go ahead and cancel.
+
+brad: <summarized the tsc meeting minutes>
+gunnar: so we are not pursing dmtf?
+brad: no, benefit unclear, push back.  right nancy?
+nancy: yep, pretty much
+
+brad: anything on nmi?
+
+brad: any new topics?
+anoo: adding diagrams to docs repo?
+anoo: ascii diagrams?
+anoo: does the gui have any experience?
+anoo: I will send out something to the list.
+spinler: fwiw the design template says to use ascii art.
+brad: Indeed, you should follow the existing process and allow the reviewer to push for a different tool.
+anoo: ok
+
+brad: do we want to consider moving the call again?
+brad: participation has been weak lately.
+ratan: evening time?
+andrew: maybe scale it back to once a month?
+brad: this seems like the best thing to do for now.
+brad: not taking any action yet.
+```
 
 ### 6/17/19
 New Business
