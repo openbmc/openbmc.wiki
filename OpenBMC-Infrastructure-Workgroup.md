@@ -10,7 +10,14 @@ https://ibm.webex.com/meet/andrewg
 
 - Review [May 15th Meeting Minutes](#05-15-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-  - A few new systems added, debug tarballs must be explicitly built now
+  - gsj has replaced qemu
+  - still working on getting Swift in
+- Nice support is in and enabled now (reduce bitbake build priority to give QEMU priority)
+- Anything special for the 2.7 release?
+  - meta-ci? openbmc-ci? individual repo ci?
+- Downstream building of witherspoon-128 ok? Should we give downstream votes or just the gerrit comment?
+- Infrastructure maintenance next week
+  - https://www.gerritcodereview.com/2.16.html (2.16.9), security patches on all nodes, reboot
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
