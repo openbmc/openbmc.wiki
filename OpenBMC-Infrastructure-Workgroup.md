@@ -2,22 +2,14 @@
 
 We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting June 26th - 2:00pm Central Time**
+**Next meeting July 10th - 2:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
 ## Agenda
 
-- Review [May 15th Meeting Minutes](#05-15-19-meeting-minutes)
+- Review [June 26th Meeting Minutes](#06-26-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
-  - gsj has replaced qemu
-  - still working on getting Swift in
-- Nice support is in and enabled now (reduce bitbake build priority to give QEMU priority)
-- Anything special for the 2.7 release?
-  - meta-ci? openbmc-ci? individual repo ci?
-- Downstream building of witherspoon-128 ok? Should we give downstream votes or just the gerrit comment?
-- Infrastructure maintenance next week
-  - https://www.gerritcodereview.com/2.16.html (2.16.9), security patches on all nodes, reboot
 - Review [action item spreadsheet](https://docs.google.com/spreadsheets/d/1Y-AqTr3DIFoX6bTJgJn4_wTDFjXeYMRcpNM06io0r1A/edit?usp=sharing) and prioritize
 
 ## Links
@@ -28,6 +20,22 @@ https://ibm.webex.com/meet/andrewg
 - **Unit Test CI**: CI run on individual repositories, does make check, clang checks, cpp scans
 - **Meta CI**: Extracts openbmc.git, puts meta layer under test into it and does bitbake then QEMU run
 - **OpenBMC CI**: Final phase of CI, performs a bitbake and runs in QEMU
+
+## 06-26-19 Meeting Minutes
+- Nice support is in and enabled now (reduce bitbake build priority to give QEMU priority)
+  - Using nice -1 right now, watch things, maybe nice -19 is better
+- gcc9 is going to require Ubuntu 19.10
+  - William to put up some commits for updates to CI docker
+- Anything special for the 2.7 release?
+  - At a minimum, build openbmc/openbmc changes for the tag
+  - Wait for community feedback before doing any extra work
+- Downstream building of witherspoon-128 ok? Should we give downstream votes or just the gerrit comment?
+  - Long term we need reference platform(s). These would get votes, non-reference systems can give recommendations but not prevent a merge
+  - We don't have reference platforms so for now it's whatever we want. witherspoon-128 will give -1 on a fail, no score (just success comment) on success
+  - We don't want downstream machines to stop upstream changes, hence why we need reference platform(s). TSC should drive this discussion.
+- Infrastructure maintenance next week
+  - https://www.gerritcodereview.com/2.16.html (2.16.9), security patches on all nodes, reboot
+  - no complaints, disable cron job hacks to clean up bitbake caches and instead just delete everything each quarter
 
 ## 05-15-19 Meeting Minutes
 
