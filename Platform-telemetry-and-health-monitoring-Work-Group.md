@@ -1,3 +1,22 @@
+-------------------------------------------------------------------------------
+
+ MOM ( 6/24/19)
+
+Tom proposed redfish telemetry https://www.dmtf.org/documents/redfish-spmf/redfish-telemetry-white-paper-010a
+
+*  Can we leverage existing redfish spec for telemetry collections? 
+*  Current redfish telemetry defines triggers and trigger actions. 
+*  Software running outside can send redfish request to BMC to start collecting system telemetry and request data in the same format
+*  Paul can share redfish mock-up for telemetry report 
+*  Binary blobs:  Should they be used or we can use redfish telemetry collection? 
+*  Once data is generated, we can define matric report generation 
+*  The same scheme can be used to push and pull from BMC 
+*  Can we propose "BMC subsystem metric" like BMC CPU, Memory and IO as a metric? 
+
+**Meeting time** Tuesdays: 9:30 AM PST and 9:00 PM PST ( rotate bi-weekly)
+
+-------------------------------------------------------------------------------
+
 **Notes:**
 
 (Joseph Reynolds 2019-06-12): I've added this to the Security Working Group agenda.  And I've decorated that agenda item with my notes, including: 
