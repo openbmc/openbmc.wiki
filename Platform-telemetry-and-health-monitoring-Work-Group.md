@@ -2,7 +2,7 @@
 
  MOM ( 6/24/19)
 
-Tom proposed redfish telemetry https://www.dmtf.org/documents/redfish-spmf/redfish-telemetry-white-paper-010a
+Paul(Dell) proposed redfish telemetry https://www.dmtf.org/documents/redfish-spmf/redfish-telemetry-white-paper-010a
 
 *  Can we leverage existing redfish spec for telemetry collections? 
 *  Current redfish telemetry defines triggers and trigger actions. 
