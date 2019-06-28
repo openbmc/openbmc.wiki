@@ -18,7 +18,7 @@ Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:0
 
 The video and phone access --> **NEW in July 2019** <--: 
 * Join via Web: https://ibm.webex.com/meet/joseph.reynolds1
-* Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958 [Or click here for other phone numbers](https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1)
+* Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958.  [Click here for other phone numbers](https://ibm.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=756982637&tollFree=1)
 * Visit the Webex web site for more ways to join or for an updated access code.
 
 The previous access is no longer be used.
