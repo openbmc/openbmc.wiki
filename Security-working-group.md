@@ -1,9 +1,8 @@
 **External links:**
-  [**Attend the meeting**](https://meet.google.com/fcr-ogje-etj)
+  [**Attend the meeting**](https://ibm.webex.com/meet/joseph.reynolds1)
 | [**Meeting Minutes**](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI)
 | [**Report an issue**](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md)
 | [**Security advisories**](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory)
-
 
 ## Purpose
 The security working group helps move toward security ideals.
@@ -17,10 +16,12 @@ Recent topics are:
 ## Access information
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
 
-This event has a video call:
-* Join: https://meet.google.com/fcr-ogje-etj
-* +1 530-500-4187 PIN: 121198#
-* View more phone numbers: https://tel.meet/fcr-ogje-etj?pin=1705218207071&hs=7
+The video and phone access --> **NEW in July 2019** <--: 
+* Join via Web: https://ibm.webex.com/meet/joseph.reynolds1
+* Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958 [Or click here for other phone numbers](https://ibm.webex.com/cmp3200/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=642980082&tollFree=1)
+* Visit the Webex web site for more ways to join or for an updated access code.
+
+The previous access is no longer be used.
 
 ## Agenda items and notes from previous meetings
 The agenda and meeting notes are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
