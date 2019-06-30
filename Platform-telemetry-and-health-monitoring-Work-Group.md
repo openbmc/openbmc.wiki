@@ -9,7 +9,7 @@
 * How can we determine unresponsive host/hypervisors due to HW/SW issues.
 * How can we collect information to debug unresponsive hosts/hypervisors ( Inband and Out of Band) 
   
-**Meeting time**: 
+**Meeting time(Bi-Weekly)**: 
 
 Tuesdays: 9:30 AM PST and 9:00 PM PST ( rotate bi-weekly)
 
