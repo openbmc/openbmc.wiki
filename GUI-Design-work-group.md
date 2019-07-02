@@ -21,6 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 2. Share research findings and updates on design layout (Intel)
 3. Review gathered user feedback on User Management panel and discuss a possible redesign (IBM)
 4. Current System log page design features discussion (IBM)
+5. Review TPM Required Policy mockups (IBM)
 
 ## 6/19/19
 ### Agenda (carried over from last session)
