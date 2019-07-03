@@ -23,6 +23,18 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 4. Current System log page design features discussion (IBM)
 5. Review TPM Required Policy mockups (IBM)
 
+### Notes
+Only IBM Design team was present.
+> Reviewed Network Settings designs
+- Decided the fields DNS servers and IP address tables would always be text input fields (as opposed to in read-only mode with an edit mode that can trigger input fields.
+- No need for a 'add static IP address' button until we support zeroconfig. 
+- Agreed to review test plan early next week.
+
+> Reviewed Local User Management designs
+- Showed proposals for how a sys admin might perform a manual unlock of a user; need to revisit and determine if there is an API for unlocking a user, or what happens when the timeout value is set to 0. 
+- Updated the password requirements displayed in the mockups. 
+
+
 ## 6/19/19
 ### Agenda (carried over from last session)
 1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
