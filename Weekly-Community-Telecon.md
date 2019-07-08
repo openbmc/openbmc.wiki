@@ -16,8 +16,8 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ### 7/8/19
 New Business
 - 2.7 Branch
--- Tag 2.7-rc1?
--- Update master tag to 2.8-dev
+  - Tag 2.7-rc1?
+  - Update master tag to 2.8-dev
 
 Old Business
 - brad: tsc report
