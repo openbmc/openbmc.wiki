@@ -22,6 +22,27 @@ New Business
 Old Business
 - brad: tsc report
 
+minutes:
+```
+brad: tsc did not meet last week.
+brad: tsc resuming normal schedule 7/16.
+
+brad: doing release tags today (-dev and -rc1)
+brad: kurt anything on release?
+kurt: we'll keep doing development and merges in master.
+kurt: release candidate tagged 2.7-rc1 today, please start testing
+kurt: keep in mind for the freeze - test asap
+kurt: please post back to the list or irc.
+kurt: good to know if it works everywhere.
+kurt: I'll remind everyone to write documentation
+brad: anything else on the release
+andrew: I'll get a job going on Gerrit
+brad: oh like a daily (not a gerrit trigger)
+
+brad: any other topics?
+brad: see you next week.
+```
+
 ### 7/1/19
 no meeting this week
 
