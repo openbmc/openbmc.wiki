@@ -12,7 +12,7 @@ https://ibm.webex.com/meet/krtaylor
 
 ## Agenda:
 ### 7/22/19
-* No meeting?
+* I have a conflict, no meeting?
 
 ### 7/15/19
 * 2.7 Release content cleanup [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
