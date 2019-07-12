@@ -11,6 +11,15 @@ https://ibm.webex.com/meet/krtaylor
 #### [Old release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 7/22/19
+* No meeting?
+
+### 7/15/19
+* 2.7 Release content cleanup [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
+  * Testing progress?
+  * Milestones
+    * [Release](https://github.com/openbmc/docs/blob/master/release/release-process.md#release) - 8/5/19
+
 ### 7/1/19
 * 2.7 Release content review [Deliverables](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=label%3ARelease2.7+)
   * Milestones
