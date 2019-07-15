@@ -15,7 +15,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ## Agenda:
 ### 7/15/19
 New Business
-
+- Devender/Jayanth - RSA certificate support
 Old Business
 - brad: tsc report
 
