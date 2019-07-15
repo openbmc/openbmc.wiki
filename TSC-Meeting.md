@@ -7,7 +7,6 @@ be posted here.
 2. Continue TSC interaction guidelines presentation (Brad).  Slides can be [found here](files/openbmc-tsc-interaction-draft.pdf).
 3. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 4. james: CLA patent section concerns from Raptor Engineering.
-5. nancy: embedded linux conference?  possible share a session with LinuxBoot
 
 ## 7/2/19
 ### Canceled
