@@ -13,6 +13,12 @@ password: 925 498 328
 Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number.
 
 ## Agenda:
+### 7/22/19
+New Business
+-
+Old Business
+- brad: tsc report
+
 ### 7/15/19
 New Business
 - Devender/Jayanth - RSA certificate support
