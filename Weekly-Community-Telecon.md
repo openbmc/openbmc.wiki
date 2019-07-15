@@ -19,6 +19,43 @@ New Business
 Old Business
 - brad: tsc report
 
+minutes:
+```
+jayanth: pushed code for csr
+jayanth: for rsa 2048 takes 25 seconds, 4096 more than a minute
+jayanth: for ecc < 1sec.
+jayanth: do we want to support for 2048?
+jayanth: ed suggested to create private key at the start.
+jayanth: two points to discuss
+jayanth: do we want to support rsa?
+ed: can we limit the key size?  we are only limited for csr things.
+ed: if you don't like what openbmc chose, you can upload your own private key.
+ed: if you wanted to only support 2048, I'd be ok with that.
+ed: the only code I don't want is the code that doesn't meet response time requirements.
+jayanth: the 2048 is taking close 25 seconds.
+ed: that isn't acceptable.
+ed: third option is generate key on startup.
+jayanth: only issue is if key compromised, you can't replace.
+ed: you can upload a new one.
+ed: and you should factory reset anyway.
+
+kurt: a week into freeze.
+kurt: no test results posted.
+kurt: no documentation patches.
+kurt: no feature cleanup.
+kurt: I hate to nag.  but for freeze we need to test asap.
+kurt: we need bug cleanup.
+kurt: please put some time and effort into it.
+sivas: some testing is WIP
+kurt: I have seen some testcase activity for ldap, thats great.
+ratan: you haven't tested ldap on master?
+ratan: you can try it on master too.
+
+nancy: quick update on osfc
+nancy: prez submits were reviewed last week.
+nancy: they should be notifying people shortly.
+```
+
 ### 7/8/19
 New Business
 - 2.7 Branch
