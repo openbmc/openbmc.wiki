@@ -8,6 +8,49 @@ be posted here.
 3. sai: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 4. james: CLA patent section concerns from Raptor Engineering.
 
+Minutes
+```
+att - brad, james, nancy, supreeth, sagar
+
+brad: roll call for the 30th
+nancy: probably
+james, supreeth sagar: yes
+brad: no
+
+brad: will check for quorum for next call via email.
+brad: should I keep item #2 on the agenda?
+james: suggest tabling until you can come back to it.
+brad: ok, sounds good.
+
+brad: anything on hackathon?
+nancy: we had pretty good turnout for presentations.
+nancy: hope we get good registration
+supreeth: got a full prez on first two days.
+supreeth: lighting talk is just 5 minutes right?
+nancy: right.
+nancy: the server manageability one
+supreeth: yep.
+supreeth: someone wanted that to be a slide deck?
+nancy: ok.
+nancy: did you want to give it in the OpenBMC track?
+nancy: there will be two different rooms.
+supreeth: OpenBMC would be nice, but either one works.
+nancy: ok, I will do that.
+nancy: if nothing happens, please remind me.
+nancy: an observation, in the osfc comm, ubmc is a hot topic.
+nancy: they don't know about openbmc.
+nancy: ubmc is an openbmc alternative implemented in go.
+nancy: designed for a specific use case.
+
+brad: raptor signed, so this can be taken off?  that ok?
+james: yep.
+
+brad: anything not on the agenda?
+
+supreeth: trying to implement openocd and integrate into openbmc
+brad: cool, suggest sending email to the list asap.
+```
+
 ## 7/2/19
 ### Canceled
 
