@@ -15,6 +15,18 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: +1-669-234-1178 <br>
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
+
+## 7/17/19
+### Agenda 
+1. Review progress on Boot Options front-end development (IBM)
+2. Share initial designs for Firmware (IBM) 
+3. Discuss final changes made to Event Logs (IBM)
+4. Discuss final changes for Local User Management panel (IBM)
+5. TENTATIVE - Review progress on IPV4 Network Settings front-end development (IBM) 
+6. IF THERE IS INTEL REPRESENTATION - Updates on Intel-specific icon changes mentioned last meeting (Intel)
+7. IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
+
+
 ## 7/3/19
 ### Agenda (carried over from last session)
 1. Updates on Intel-specific icon changes mentioned last meeting (Intel)
