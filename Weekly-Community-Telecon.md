@@ -20,6 +20,47 @@ New Business
 Old Business
 - brad: tsc report
 
+minutes:
+```
+brad: I'm out, canceling for next week.
+brad: george, how is warrior going?
+andrew: I can cover.
+andrew: features from 2.7.  backport redfish validator fixes?
+andrew: something like that...do we backport them?
+andrew: rest/redfish logging?
+andrew: I think the rule is unless it is critical?
+andrew: but we don't have any rules?  can we make our own?
+andrew: kurt could you weigh in?
+
+gunnar: we have a customer that wants a longer root password than 20 chars.
+gunnar: by default root is in ipmi group.
+gunnar: so by default you can only have 20 chars.
+brad: remove them from the group?
+tom: need to create a different user for ipmi
+gunnar: didn't see a way to do that using the gui?
+brad: does it work?
+gunnar: the customer can't create a new user
+
+kurt: two weeks into freeze.
+kurt: release cycle.  have not seen any test results.
+kurt: would be nice to see some test results.
+kurt: no documentation updates.
+kurt: no release github issues have been updated.
+kurt: I know everyone is testing.  please post results.
+kurt: please update your docs.
+kurt: please have a look at the release update issues.
+
+sivas: ldap I tested and updated the results in the wiki.
+sivas: I put them in the change log wiki.
+kurt: we decided to use github issues.  please put them there.
+joseph: it is so much easier to put it in the change log wiki.
+joseph: i have a todo.
+kurt: i'm fine, as long as we decide that.
+kurt: why is the wiki easier?
+kurt: everybody needs to use it, is the key.
+
+```
+
 ### 7/15/19
 New Business
 - Devender/Jayanth - RSA certificate support
