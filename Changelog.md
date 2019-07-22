@@ -57,3 +57,6 @@ https://gerrit.openbmc-project.xyz/q/rmpython
  Test Result: Verified python is not available using which python used build 2.7.0-dev-860-g13aa51428
 
 **Removed incorrect function: IPMI MC Reset Warm**
+
+**Redfish LDAP Create Config & Authentication**
+Test Result: Able to create Secured LDAP config and login as well -updated at https://github.com/openbmc/openbmc/issues/3578
