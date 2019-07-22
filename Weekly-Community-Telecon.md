@@ -16,6 +16,7 @@ Visit https://ibm.webex.com/join/bradleyb to obtain an up to date meeting number
 ### 7/22/19
 New Business
 - George: Warrior build Test report and good to have changes summary
+
 Old Business
 - brad: tsc report
 
