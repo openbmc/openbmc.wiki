@@ -16,6 +16,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
+## 7/31/19
+### Agenda
+TBD
+- IF THERE IS INTEL REPRESENTATION - Updates on Intel-specific icon changes mentioned last meeting (Intel)
+- IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
+
 ## 7/17/19
 ### Agenda 
 1. Review progress on Boot Options front-end development (IBM)
