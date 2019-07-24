@@ -2,7 +2,7 @@
 
 We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
 
-**Next meeting July 24th - 2:00pm Central Time**
+**Next meeting Aug 7th - 2:00pm Central Time**
 
 https://ibm.webex.com/meet/andrewg 
 
