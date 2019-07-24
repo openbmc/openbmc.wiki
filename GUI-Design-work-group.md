@@ -37,7 +37,6 @@ TBD
 - Reviewed firmware designs
 - Reviewed Event Logs design changes
 - Discussed design changes to Local User Management (formerly User Management)
-- 
 
 ## 7/3/19
 ### Agenda (carried over from last session)
