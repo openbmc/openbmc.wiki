@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, July 3rd, 2019
+**Next Meeting**: Wednesday, July 31st, 2019
 
 ## Meeting Info
 **Meeting number**: 925 130 142<br>
@@ -26,6 +26,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 6. IF THERE IS INTEL REPRESENTATION - Updates on Intel-specific icon changes mentioned last meeting (Intel)
 7. IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
 
+### Notes
+- Only IBM community members joined
+- Reviewed firmware designs
+- Reviewed Event Logs design changes
+- Discussed design changes to Local User Management (formerly User Management)
+- 
 
 ## 7/3/19
 ### Agenda (carried over from last session)
