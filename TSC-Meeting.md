@@ -1,10 +1,14 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
-## 7/30/19
+## 8/13/19
 ### Agenda
 1. brad: roll call for 8/13
 2. sai/nancy: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
+3. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-July/017126.html
+
+## 7/30/19
+Cancelled
 
 ## 7/16/19
 ### Agenda
