@@ -18,7 +18,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 7/31/19
 ### Agenda
-TBD
+- Firmware update
+- Local User Management review
+- Server Power Operations
+- Changes to the navigation structure
+- CPU / GPU Throttling
+- Event Logs
 - IF THERE IS INTEL REPRESENTATION - Updates on Intel-specific icon changes mentioned last meeting (Intel)
 - IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
 
