@@ -19,7 +19,7 @@ https://teams.microsoft.com/dl/launcher/launcher.html?url=%2f_%23%2fl%2fmeetup-j
 +1 323-849-4874   United States, Los Angeles (Toll) 
 (866) 679-9995   (Toll-free) 
 
-** Requirement Gathering Sheet
+** Requirement Gathering Sheet **
 https://docs.google.com/spreadsheets/d/12gMMXB9r_WfWDf5wz-Z_zXsz6RNheC6p2LKp7HePAEE/edit?usp=sharing
 
 ------------------------------------------------------------------------------
