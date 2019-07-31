@@ -16,7 +16,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 925 130 142<br>
 [Global call-in numbers](https://ibm.webex.com/ibm/globalcallin.php?serviceType=MC&eventID=773501917&tollFree=1)
 
-## 7/31/19
+## 8/14/19
 ### Agenda
 - Server Power Operations
 - Firmware update
