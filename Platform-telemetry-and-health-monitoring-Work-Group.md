@@ -62,11 +62,12 @@ We need to see how to make RR data available to the users. For example: How does
 Vishwa indicated a need to achieve this using PLDM framework.
 Vishwa to provide links for PLDM and IBM implementation to the team.
 
-The current thought is that, we would leave it on the implementation to chose what is needed for that environment. Default would be IPMI OEM. If PLDM is desired, it needs to be plugged in accordingly.
+Vijay suggested that, we would leave it on the implementation to chose what is needed for that environment. Default would be IPMI OEM. If PLDM is desired, it needs to be plugged in accordingly.
 
 Please help correct /add.
 
-Vishwa..
+[Vishwa]
+
 -------------------------------------------------------------------------------
 
  MOM ( 6/24/19)
