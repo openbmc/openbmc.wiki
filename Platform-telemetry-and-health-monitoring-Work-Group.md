@@ -23,6 +23,50 @@ https://teams.microsoft.com/dl/launcher/launcher.html?url=%2f_%23%2fl%2fmeetup-j
 https://docs.google.com/spreadsheets/d/12gMMXB9r_WfWDf5wz-Z_zXsz6RNheC6p2LKp7HePAEE/edit?usp=sharing
 
 ------------------------------------------------------------------------------
+**Minutes of meeting : 08/06/19 @ 10:00 PM IST**
+
+**Attendees:** 
+Neeraj ( Microsoft )
+Vijay ( Facebook )
+Paul Vancill ( Dell )
+Kun Yi ( Google )
+Naidu et al ( Intel )
+Vishwa ( IBM )
+
+I remember we had 2 more. Sorry, can not quite recall names.
+
+**Areas discussed:**
+
+**Redfish Telemetry** : Team spent some time discussing about the Redfish telemetry proposal that Paul has put for review. 
+
+Paul would make a patch-set-2 and then upload. Overall, team agrees that Redfish telemetry model would suit the needs. Also mentioned that he would be sharing some pointers on Telemetry mockup.
+
+Intel mentioned that they already have a Telemetry implementation that is working. Looking for that to be upstreamed. Intel to share the details on their current implementation to the mailing list.
+
+On the data transfer, we agree that support for HTTP Push / pull and SSE are needed.
+Vishwa mentioned that Ratan ( IBM ) is doing something on those lines. Vishwa has involved Ratan on the redfish telemetry proposal on gerrit
+.........................
+**Inband Redfish**: Paul Vancill mentioned about some implementation of having USB eth between Host and BMC and thus being able to use Redfish for the Inband communication as well. However, team understands that, it involves having a stack to make that happen and is something beyond the current workstream.
+.........................
+**Metric collection**: Team agrees that, collectd storing metric as **RoundRobin(RR)** files is the right thing to do. ( Note: librrd does provide good number of APIs to handle the data / files )
+
+Kun already has the collectd brought into OpenBMC and will push it soon the repo is created.
+
+Vishwa and Kun touched on the IO Hell that is attributed to RR files. Kun mentioned that, as long as the number of data points do not exceed way too much, we don't have an issue. Also, there are ways to work around IO hell.
+
+We need to see how to make RR data available to the users. For example: How does Redfish telemetry framework use this etc..
+.................................................
+**Inband Metric transfer**: Kun's current proposal talks about using protobuf as a means to                                          transfer metric inband.
+Vishwa indicated a need to achieve this using PLDM framework.
+Vishwa to provide links for PLDM and IBM implementation to the team.
+
+The current thought is that, we would leave it on the implementation to chose what is needed for that environment. Default would be IPMI OEM. If PLDM is desired, it needs to be plugged in accordingly.
+...............................................
+
+Please help correct /add.
+
+!! Vishwa !!
+-------------------------------------------------------------------------------
 
  MOM ( 6/24/19)
 
