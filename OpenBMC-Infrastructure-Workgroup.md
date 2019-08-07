@@ -1,12 +1,10 @@
 ## Access Information
 
-We meet every other Wednesday (see agenda below), 2:00pm Central Time (currently 2000 UTC)
+Workgroup has been disbanded 
 
-**Next meeting Aug 7th - 2:00pm Central Time**
+**Next meeting None**
 
-https://ibm.webex.com/meet/andrewg 
-
-## Agenda
+## Previous Agendas
 
 - Review [June 26th Meeting Minutes](#06-26-19-meeting-minutes)
 - Review recent changes to infrastructure gerrit [repo](https://gerrit.openbmc-project.xyz/#/q/project:openbmc/openbmc-build-scripts)
