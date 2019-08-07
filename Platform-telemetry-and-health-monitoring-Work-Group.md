@@ -45,9 +45,10 @@ Intel mentioned that they already have a Telemetry implementation that is workin
 
 On the data transfer, we agree that support for HTTP Push / pull and SSE are needed.
 Vishwa mentioned that Ratan ( IBM ) is doing something on those lines. Vishwa has involved Ratan on the redfish telemetry proposal on gerrit
-.........................
-**Inband Redfish**: Paul Vancill mentioned about some implementation of having USB eth between Host and BMC and thus being able to use Redfish for the Inband communication as well. However, team understands that, it involves having a stack to make that happen and is something beyond the current workstream.
-.........................
+
+**Inband Redfish**: Paul Vancill mentioned about some implementation of having USB eth between Host and BMC and thus being able to use Redfish for the Inband communication as well. However, team understands that, it involves having a stack to make that happen and is something beyond the current work stream.
+
+
 **Metric collection**: Team agrees that, collectd storing metric as **RoundRobin(RR)** files is the right thing to do. ( Note: librrd does provide good number of APIs to handle the data / files )
 
 Kun already has the collectd brought into OpenBMC and will push it soon the repo is created.
@@ -55,17 +56,17 @@ Kun already has the collectd brought into OpenBMC and will push it soon the repo
 Vishwa and Kun touched on the IO Hell that is attributed to RR files. Kun mentioned that, as long as the number of data points do not exceed way too much, we don't have an issue. Also, there are ways to work around IO hell.
 
 We need to see how to make RR data available to the users. For example: How does Redfish telemetry framework use this etc..
-.................................................
+
+
 **Inband Metric transfer**: Kun's current proposal talks about using protobuf as a means to                                          transfer metric inband.
 Vishwa indicated a need to achieve this using PLDM framework.
 Vishwa to provide links for PLDM and IBM implementation to the team.
 
 The current thought is that, we would leave it on the implementation to chose what is needed for that environment. Default would be IPMI OEM. If PLDM is desired, it needs to be plugged in accordingly.
-...............................................
 
 Please help correct /add.
 
-!! Vishwa !!
+Vishwa..
 -------------------------------------------------------------------------------
 
  MOM ( 6/24/19)
