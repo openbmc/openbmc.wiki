@@ -18,6 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 8/14/19
 ### Agenda
+- Login - expired password
 - Server Power Operations
 - Firmware update
 - Local User Management review (TBD)
