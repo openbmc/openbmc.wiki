@@ -6,7 +6,6 @@ be posted here.
 1. brad: roll call for 8/13
 2. sai/nancy: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 3. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-July/017126.html
-4. sivas: (will not be there): How we can make others contribute to openbmc-test-automation repository, test and update test results - This is related to mail send to community. 
 
 ## 7/30/19
 Cancelled
