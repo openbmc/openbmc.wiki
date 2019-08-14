@@ -57,7 +57,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
   - Left and top margins on server settings sections
 * Local User Management (Progress Status - FED)
   - Decided to move root to first row
-  - Discussed the order of checkbox
+  - Discussed the order of checkmarks in the privilege tables and decided to leave it as is because roles might change and it isn't intuitive to order just for visual checkmark cleanliness.
 
 
 ## 7/31/19
