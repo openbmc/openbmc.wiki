@@ -6,13 +6,12 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 **Next Meeting**: Wednesday, August 28th, 2019
 
 ## Meeting Info
-**Meeting number**: TBD <br>
-**Password**: TBD <br>
-**Meeting Link**: TBD <br>
+**Meeting number**: 922 477 725 <br>
+**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=ma668120f8b481aa631801a669078d463 <br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
-**United States Toll**: TBD <br>
-**Access code**: TBD <br>
+**United States Toll**: 1-669-234-1178 <br>
+**Access code**: 922 477 725 <br>
 
 
 ## 8/14/19
