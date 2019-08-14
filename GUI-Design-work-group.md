@@ -28,6 +28,39 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - IF THERE IS INTEL REPRESENTATION - Updates on Intel-specific icon changes mentioned last meeting (Intel)
 - IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
 
+### Attendees
+`Yoshie Muranaka (IBM)`
+`Jandra Aranguren (IBM)`
+`Ryan Arnell (IBM)`
+`Mira Murali (IBM)`
+`Dixsie Wolmers (IBM)`
+`Rahul Maheshwari (IBM)`
+`Derick Montague (IBM)`
+`Scoot (?)`
+`Z (?)`
+`Jagan Sukumar (?) `
+`Zelia Cholland`
+`Thiago (?)`
+`David (?)`
+`Marieely (?)`
+
+### Notes
+* Reviewed Login - expired password
+  - No need to ask for current password again
+  - Is the copy the appropriate message? Not clear if this is only for the first login or for all expired password scenarios
+* Reviewed Firmware
+  - Not clear 'Reboot host and bmc' button becomes disabled because the settings have not been saved.
+  - Verified with FED that Activating and Rebooting toast messages are doable.
+  - Consider adding a visual queue to clearly indicate the next boot image has been changed after activation without reboot.
+* Reviewed Power Operations
+  - Is there a scenario in which a customer might only have AIX, only Linux, or only IBMi?
+  - Make 'Default partition environment' dropdown the same width as the others for easy eye scan 
+  - Left and top margins on server settings sections
+* Local User Management (Progress Status - FED)
+  - Decided to move root to first row
+  - Discussed the order of checkbox
+
+
 ## 7/31/19
 ### Agenda
 - Firmware update
