@@ -35,7 +35,6 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 `Mira Murali (IBM)`
 `Dixsie Wolmers (IBM)`
 `Rahul Maheshwari (IBM)`
-`Derick Montague (IBM)`
 `Scoot (?)`
 `Z (?)`
 `Jagan Sukumar (?) `
