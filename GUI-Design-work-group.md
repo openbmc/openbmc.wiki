@@ -8,7 +8,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 ## Meeting Info
 **Meeting number**: TBD <br>
 **Password**: TBD <br>
-**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=m49792ce33d5af28f2823638d351732f3<br>
+**Meeting Link**: TBD <br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: TBD <br>
