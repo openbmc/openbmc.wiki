@@ -11,57 +11,96 @@ be posted here.
 2. sai/nancy: OpenBMC track at upcoming Open Source Firmware Summit @ https://osfc.io/.
 3. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-July/017126.html
 
-att: everyone
+**att**: everyone
 
-brad: I will not be avail 27th
-sai: meet at osfc anyway?
-nancy: who will be at osfc?
-james: not me
-sagar: i'll be there
-supreeth: I'll be there
-brad: I'll be there
-sagar: tues - fri
-sagar: do we plan to meet tuesday?
+**brad**: I will not be avail 27th
 
-brad: how about we cancel on the 3rd, meet at osfc?
-everyone: sounds good
+**sai**: meet at osfc anyway?
 
-brad: everyone ok for sept10?
-james, nancy, sagar no
-brad: cancel the 10th then?
-nancy: sai, yes.
+**nancy**: who will be at osfc?
 
-sai: 24th then?
-sagar: I think so.
-sai: I'll be avail.
-nancy: probably
-james: yes
-supreeth: yes
+**james**: not me
 
-brad: ok, next tsc call is the 24th.
+**sagar**: i'll be there
 
-sai: who is coming?
-supreeth: yep.
-sai: all 4 days
-supreeth: yep
-sai: is there an agenda nancy?
-nancy: I didn't do the schedule.  it is out.
-nancy: the schedule was set by organizers.
-sai: what day should we have a dinner?
-sai: wednesday night?
-nancy: let everyone know they should buy their tickets and register.
+**supreeth**: I'll be there
 
-nancy: you can still present a lightning talk.
-james: so there are still opportunities for talks?
-nancy: the idea is it should augment any hacking.
+**brad**: I'll be there
 
-sai: send something to the list?
-nancy: I did.  a few weeks ago. nancy I did it on IRC yesterday.
-nancy: I can send something out.
+**sagar**: tues - fri
 
-brad: could someone reply to the note?
-james: sure
-nancy: sure, I'll send something out.
+**sagar**: do we plan to meet tuesday?
+
+
+**brad**: how about we cancel on the 3rd, meet at osfc?
+
+**everyone**: sounds good
+
+
+**brad**: everyone ok for sept10?
+
+**james, nancy, sagar**: no
+
+**brad**: cancel the 10th then?
+
+**nancy**: sai, yes.
+
+
+**sai**: 24th then?
+
+**sagar**: I think so.
+
+**sai**: I'll be avail.
+
+**nancy**: probably
+
+**james**: yes
+
+**supreeth**: yes
+
+
+**brad**: ok, next tsc call is the 24th.
+
+**sai**: who is coming?
+
+**supreeth**: yep.
+
+**sai**: all 4 days
+
+**supreeth**: yep
+
+**sai**: is there an agenda nancy?
+
+**nancy**: I didn't do the schedule.  it is out.
+
+**nancy**: the schedule was set by organizers.
+
+**sai**: what day should we have a dinner?
+
+**sai**: wednesday night?
+
+**nancy**: let everyone know they should buy their tickets and register.
+
+
+**nancy**: you can still present a lightning talk.
+
+**james**: so there are still opportunities for talks?
+
+**nancy**: the idea is it should augment any hacking.
+
+
+**sai**: send something to the list?
+
+**nancy**: I did.  a few weeks ago. nancy I did it on IRC yesterday.
+
+**nancy**: I can send something out.
+
+
+**brad**: could someone reply to the note?
+
+**james**: sure
+
+**nancy**: sure, I'll send something out.
 
 ## 7/30/19
 Cancelled
