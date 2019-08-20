@@ -42,6 +42,9 @@ Meetings are informal.  If you have a topic, add it to the agenda, or simply att
 - RUST language
 - Replace host IPMI with PLDM & MCTP
 - Kernel address randomization, etc.
+- Add Web App security features:
+   - Delete the session when its password changes per https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
+   - Require reauthentication when accessing sensitive features per https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#require-re-authentication-for-sensitive-features
 
 ## Security end-of-release checklist
 Here are some things the community will look for as it prepares for a release.  We should send an email to the community with our thoughts on these topics:
