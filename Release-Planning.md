@@ -2,7 +2,7 @@
 
 We meet every other Monday (see agenda below), 3:00pm Central Time (currently 2000 UTC)
 
-IRC Meeting: Freenode #openbmc-meeting 
+**IRC Meeting:** Freenode #openbmc-meeting 
 
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
 
@@ -11,6 +11,10 @@ IRC Meeting: Freenode #openbmc-meeting
 #### [Old release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
 
 ## Agenda:
+### 8/26/19
+* No meeting
+
+### 8/12/19
 * Release 2.7 lessons learned
 * Release notes feedback - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/24058
 
