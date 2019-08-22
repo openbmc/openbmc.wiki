@@ -11,8 +11,6 @@ Also, feel free to use #openbmc-meeting for side discussions, but check that a w
 
 [[Continuous-Integration]]
 
-[[Weekly Community Telecon]]
-
 Building an image
 ========
 OpenBMC is based on the [Yocto](https://yoctoproject.org) project. The image recipe we use is called `obmc-phosphor-image`, so building is done as usual in Yocto by running `bitbake obmc-phosphor-image`.
