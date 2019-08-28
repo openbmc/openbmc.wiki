@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, August 28th, 2019
+**Next Meeting**: Wednesday, September 11th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -15,11 +15,44 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 8/28/19
 ### Agenda
-- Updates on Intel-specific icon changes mentioned last meeting (Intel)
-- Share research findings and updates on design layout (Intel)
+- ~~Updates on Intel-specific icon changes mentioned last meeting (Intel)~~
+- ~~Share research findings and updates on design layout (Intel)~~
 - Share research findings regarding Dumps (IBM)
 - Review Power Operations design (IBM)
 - Show firmware update (single file and double file) (IBM)
+
+### Attendees
+`Yoshie Muranaka (IBM)`
+`Jandra Aranguren (IBM)`
+`Ryan Arnell (IBM)`
+`Mira Murali (IBM)`
+`Dixsie Wolmers (IBM)`
+`Rahul Maheshwari (IBM)`
+`Derick Montague (IBM)`
+`Nicole Conser (IBM)`
+
+### Notes
+#### Dump Research
+1. Research to indicate what dumps are disruptive
+2. First user feedback session today
+3. Unclear if the work IBM is doing has value to the rest of the community
+
+#### Server Power Operations
+1. Discussed IBM specific Power Operations needed to support IBM systems with a single image of Host and BMC Firmware
+2. Discovery is ongoing to determine how users will understand which firmware image will be running
+    - How important is it to know the Firmware version that will be run on the next boot from the Power Server Operations page for single image
+
+#### Firmware Single / Double Image Upload
+1. Demo of firmware redesign to support single image and incorporate user feedback regarding confusion around the current `active` and `functional` design.
+2. Discussed how major versions will require updating both the `running` and `idle` images when `activated`
+    - Will the user be confused when the running and idle are the same versions?
+    - Will the user be confused by the boot selection if both selections are the same version?
+3. Questions surfaced about new single image Firmware reboot
+    - When rebooting from Firmware page, is it always `orderly` or will the reboot respect any settings saved on the Power Server operations page
+4. Posted changes to the mail list on 8/9/19 with links and details. No feedback from community.
+    - Single file upload prototype: https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319207132_4-8-S-1_Home
+    - Double file upload prototype: https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319212821_4-8-D-1_Home
+    - Github story: https://github.com/openbmc/phosphor-webui/issues/92
 
 ## 8/14/19
 ### Agenda
@@ -40,13 +73,6 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 `Mira Murali (IBM)`
 `Dixsie Wolmers (IBM)`
 `Rahul Maheshwari (IBM)`
-`Scoot (?)`
-`Z (?)`
-`Jagan Sukumar (?) `
-`Zelia Cholland`
-`Thiago (?)`
-`David (?)`
-`Marieely (?)`
 
 ### Notes
 * Reviewed Login - expired password
