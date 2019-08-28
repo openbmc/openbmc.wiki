@@ -20,8 +20,6 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Share research findings regarding Dumps (IBM)
 - Review Power Operations design (IBM)
 - Show firmware update (single file and double file) (IBM)
-- Navigation structure change (IBM)
-- Display warning and error icons - certificates (IBM) 
 
 ## 8/14/19
 ### Agenda
