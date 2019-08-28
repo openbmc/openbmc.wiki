@@ -38,7 +38,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 3. Unclear if the work IBM is doing has value to the rest of the community
 
 #### Server Power Operations
-1. Discussed IBM specific Power Operations needed to support IBM systems with a single image of Host and BMC Firmware
+1. Discussed IBM specific Power Operations needed to support IBM systems
 2. Discovery is ongoing to determine how users will understand which firmware image will be running
     - How important is it to know the Firmware version that will be run on the next boot from the Power Server Operations page for single image
 
