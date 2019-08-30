@@ -11,7 +11,7 @@
   
 **Meeting time(Bi-Weekly)**: 
 
-Tuesdays: 9:00 PM PST
+Tuesdays: 10:00 AM PST
 
 Microsoft Teams Meeting : 
 https://teams.microsoft.com/dl/launcher/launcher.html?url=%2f_%23%2fl%2fmeetup-join%2f19%3ameeting_MDU1NDM2Y2EtOTZkYy00ZjI5LTkzMDctMjMxZDYyNzlhNjQy%40thread.v2%2f0%3fcontext%3d%257b%2522Tid%2522%253a%252272f988bf-86f1-41af-91ab-2d7cd011db47%2522%252c%2522Oid%2522%253a%25221c29c2f7-d386-4c5a-a3bc-0ee13b48bc65%2522%257d%26CT%3d1561881545580%26OR%3dOutlook-Attachments%26CID%3dEF85B4B2-E51D-4E76-BA99-E9D515C11B06%26wdLOR%3dc016903AF-AB13-42D8-BD29-500CF87E5368%26anon%3dtrue&type=meetup-join&deeplinkId=60778dfd-7763-4cd7-aba1-f18362d3d624&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true
