@@ -8,7 +8,7 @@
 The security working group helps move toward security ideals.
 Recent topics are:
 * Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
-* Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).
+* Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).  Some repos perform cppcheck as part of the Gerrit code review process.  Details are in https://github.com/openbmc/openbmc-build-scripts.
 * Creating a security response team to privately address vulnerabilities (done).
 * Design focus: User management (for BMC user roles and authorization).
 * Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
