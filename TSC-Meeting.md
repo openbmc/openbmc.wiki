@@ -4,6 +4,8 @@ be posted here.
 ## 9/24/19
 ### Agenda
 1. brad: roll call for 10/8
+2. brad: should we have a list of "supported platforms" and if so what does it mean to be one?
+         https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y
 
 ## 8/13/19
 ### Agenda
