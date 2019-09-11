@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, September 11th, 2019
+**Next Meeting**: Wednesday, September 25th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -14,7 +14,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 922 477 725 <br>
 ## 9/11/19
 ### Agenda
-TBD
+Cancelled
 
 ## 8/28/19
 ### Agenda
