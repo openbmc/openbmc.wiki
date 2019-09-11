@@ -25,14 +25,14 @@ TBD
 - Show firmware update (single file and double file) (IBM)
 
 ### Attendees
-`Yoshie Muranaka (IBM)`
-`Jandra Aranguren (IBM)`
-`Ryan Arnell (IBM)`
-`Mira Murali (IBM)`
-`Dixsie Wolmers (IBM)`
-`Rahul Maheshwari (IBM)`
-`Derick Montague (IBM)`
-`Nicole Conser (IBM)`
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Rahul Maheshwari (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
 
 ### Notes
 #### Dump Research
@@ -70,12 +70,12 @@ TBD
 - IF THERE IS INTEL REPRESENTATION - Share research findings and updates on design layout (Intel)
 
 ### Attendees
-`Yoshie Muranaka (IBM)`
-`Jandra Aranguren (IBM)`
-`Ryan Arnell (IBM)`
-`Mira Murali (IBM)`
-`Dixsie Wolmers (IBM)`
-`Rahul Maheshwari (IBM)`
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Rahul Maheshwari (IBM)
 
 ### Notes
 * Reviewed Login - expired password
