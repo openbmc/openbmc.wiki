@@ -13,6 +13,7 @@ We meet every other Monday (see agenda below), 3:00pm Central Time (currently 20
 ## Agenda:
 ### 9/23/19
 * 2.8 Release content
+* Deprecate 2.7?
 
 ### 9/9/19
 * Sync with Yocto releases?
