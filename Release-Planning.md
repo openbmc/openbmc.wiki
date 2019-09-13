@@ -6,10 +6,6 @@ We meet every other Monday (see agenda below), 3:00pm Central Time (currently 20
 
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
 
-#### [2.7 Release content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
-
-#### [Old release content spreadsheet (deprecated)](https://docs.google.com/spreadsheets/d/1lts-YX8J_AnS2dKfhW649OQHijz-JRiJWHTDpKY62Hk/edit?usp=sharing)
-
 ## Agenda:
 ### 9/23/19
 * 2.8 Release content
