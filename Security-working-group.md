@@ -58,6 +58,7 @@ Here are some things the community will look for as it prepares for a release.  
 4. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
 
 ## Security assurance wish list
+- Follow recommendations in publications such as CSIS Secure Firmware Development Best Practices, last seen here: goo.gl/uEoAh4
 - Checklist to help developers and testers think about security.
 - Identify core security packages (and document their modes) Examples: busybox, openssl, dropbear.
 - Identify configurations that are secure by default and provide mechanism (default recipe or add-on layer that sets them).
