@@ -1,12 +1,68 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 10/8/19
+### Agenda
+1. brad: roll call for 10/22
+
 ## 9/24/19
 ### Agenda
 1. brad: roll call for 10/8
 2. brad: should we have a list of "supported platforms" and if so what does it mean to be one?
          https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y
 3. https://www.vertiv.com/en-us/products/monitoring-control--management/avocent-embedded-management-systems/
+
+Minutes
+```
+att - brad, supreeth, sagar, sai, james
+
+brad: roll call for the 8th
+sai, supreeth, james, sagar: I'm good
+
+brad: please review the release planning workgroup minutes.
+brad: any thoughts on supported platforms?
+james: I like the idea of having supported platforms.
+supreeth: if we have supported, what does it mean it is tested against?
+sagar: ongoing work on robot framework.  is that the plan?
+nancy: we are looking at running it.
+nancy: is ibm the only people using?
+james: we plan on it, just haven't gotten to it.
+sagar: we also, just haven't gotten to it.
+
+james: any format of where to publish it?
+nancy: right, and example would be good.
+brad: just send email to the list.  trying to build conversation, not concrete data(yet).
+
+brad: so sounds like need to be patient.
+sagar: will the next release be 3.0?
+brad: no I think the plan was to go to 2.8.
+
+sagar: what would the 2.8 release have?
+brad: not sure.
+
+sai: did you send your slide deck to the team.
+sagar: will do.
+
+nancy: anyone planning on attending redfish workshop.
+brad: I think Gunnar might be.
+
+nancy: Sai you aren't using redfish yet are you?
+sai: nope, not yet.
+
+nancy: found some things that aren't going to work for us.
+nancy: would be interested to see what other hyperscalers think.
+
+brad: what doesn't work?
+nancy: need to report on physical structure of the system.
+
+james: it needs to be a configuration item that can be done by a marketing person.
+nancy: they suggested using assemblies.
+
+james: have you heard of silicon 5
+james: workload on the bmc.
+james: they can work in the community.
+
+```
 
 ## 8/13/19
 ### Agenda
