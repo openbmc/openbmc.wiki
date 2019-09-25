@@ -12,6 +12,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
+
+## 9/25/19
+### Agenda
+- Firmware upgrade
+
 ## 9/11/19
 ### Agenda
 Cancelled
