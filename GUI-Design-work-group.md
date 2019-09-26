@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, September 25th, 2019
+**Next Meeting**: Wednesday, October 9th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -13,9 +13,31 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
 
+## 10/09/19
+### Agenda
+TBD
+
 ## 9/25/19
 ### Agenda
 - Firmware upgrade
+
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+
+### Notes
+- OpenBMC Firmware Design update
+  - The current design has been confusing to users during IBM user research sessions.
+  - There is a single image (BMC and Host) implementation to support IBM Systems
+  - The single image and double image upload and interface should be similar to accommodate users that have both types of systems
+  - Single image prototype - https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319207131_4-8-S-2A_TFTP_Server
+  - Double image prototype - https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319212821_4-8-D-1_Home
+
 
 ## 9/11/19
 ### Agenda
