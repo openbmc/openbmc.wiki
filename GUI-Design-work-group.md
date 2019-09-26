@@ -21,6 +21,7 @@ TBD
 ### Agenda
 - Firmware upgrade
 
+### Attendees
 - Yoshie Muranaka (IBM)
 - Jandra Aranguren (IBM)
 - Ryan Arnell (IBM)
