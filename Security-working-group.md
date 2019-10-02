@@ -14,7 +14,7 @@ Recent topics are:
 * Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
 
 ## Access information
-Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 19:00 UTC).
+Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 16:00 UTC).
 
 The video and phone access --> **NEW in July 2019** <--: 
 * Join via Web: https://ibm.webex.com/meet/joseph.reynolds1
