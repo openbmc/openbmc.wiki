@@ -21,7 +21,7 @@ The video and phone access --> **NEW in July 2019** <--:
 * Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958.  [Click here for other phone numbers](https://ibm.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=756982637&tollFree=1)
 * Visit the Webex web site for more ways to join or for an updated access code.
 
-The previous access is no longer be used.
+The previous access is no longer used.
 
 ## Agenda items and notes from previous meetings
 The agenda and meeting notes are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
@@ -29,7 +29,7 @@ The agenda and meeting notes are in [Google Docs](https://docs.google.com/docume
 Meetings are informal.  If you have a topic, add it to the agenda, or simply attend a meeting and introduce your topic there.
 
 ## Security feature wish list
-- Provide alternatives to network IPMI
+- Provide alternatives to network IPMI such as Redfish
 - Use selected SE Linux features
 - Default password - move away from the default root/0penBmc
 - Use passwordless technology
@@ -80,16 +80,19 @@ The group is interested in the following initiatives.
 - Fuzzing
 
 ### Current development work with security impact
-Moved to [wiki/Work-in-progress](https://github.com/openbmc/openbmc/wiki/Work-in-progress) with the #security tag.
+This is added to the meeting agenda on an ad-hoc basis.  (Previously the current work was tracked under [wiki/Work-in-progress](https://github.com/openbmc/openbmc/wiki/Work-in-progress) with the #security tag.  This was used only for part of 1H2019.)
 
 ### Working group Action Items
 
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
+   - Discussed here: https://lists.ozlabs.org/pipermail/openbmc/2019-September/018379.html
 - Action Item(Google): Submit fixes to make ipmi-pass optional.
 - Action Item: Look into and apply a static code analysis CI. (Under review)
 - Action Item: whitelist extra security in CI (gcc or clang).
 - Action Item: Ed volunteers to seek out whether dropbear supports SHA1 and the size difference of using openssh instead of dropbear.
-- Action item: Joseph to write bmcweb configuration guide (15163) as a starting point for a security review.
+- Action item: Joseph to write bmcweb configuration guide (15163) as a starting point for a security review.  DONE like this:
+   - Added section: https://github.com/openbmc/bmcweb/blob/master/README.md#configuration
+   - Discussed BMCWeb security here: https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
 
 ### Follow best practices from upstream projects
 - Generate list of upstream projects (including openBMC projects)
@@ -129,7 +132,7 @@ Moved to [wiki/Work-in-progress](https://github.com/openbmc/openbmc/wiki/Work-in
    - Actively participate in design and code reviews:
       + help clarify security considerations
       + help determine what testing is needed
-- Security "fit-it" week ideas:
+- Security "fix-it" week ideas:
    - write documentation
    - write regression tests
    - brainstorm vulnerabilities & penetration tests
