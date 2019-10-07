@@ -7,6 +7,9 @@ We meet every other Monday (see agenda below), 3:00pm Central Time (currently 20
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
 
 ## Agenda:
+### 10/7/19
+* Canceled
+
 ### 9/23/19
 * 2.8 Release content
 * Deprecate 2.7?
