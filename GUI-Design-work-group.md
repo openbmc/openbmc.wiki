@@ -15,7 +15,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 10/09/19
 ### Agenda
-TBD
+- Firmware upload error messaging
+- BMC Reboot messaging
+- Date and Time require reboot messaging
+- Min/Max Power Settings Design review
+- GUI Save pattern consistency review
 
 ## 9/25/19
 ### Agenda
