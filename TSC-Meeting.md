@@ -1,9 +1,60 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 10/22/19
+### Agenda
+1. brad: roll call for 11/5
+
 ## 10/8/19
 ### Agenda
 1. brad: roll call for 10/22
+
+Minutes
+```
+att - brad, supreeth, sai, sagar, nancy, james
+
+brad: roll call for 10/22
++sai, +nancy, +sagar, +brad, +supreeth, +james
+
+sai: can I add an agenda item?
+sai: how did ocp summit go?  any hard questions?
+sagar: it went pretty good.  not at much presence as bay area conferences.
+sagar: do we continue having this update for Europe?
+sai: last time there were lots of questions from audience.  any this time?
+sagar: only a couple.  not many.  awareness was good.  shows up in # of cclas.
+sai: did you post your presentation?
+sagar: neeraj has it.  will ask him to do it.
+sai: in March Brad presented, would be curious to know if it has grown.
+sagar: has not changed significantly from march.  so did not mention it.
+sagar: workgroups, release content is there.
+
+sagar: there is a security summit in the bay area?
+sai: is the OCP security one?
+sagar: any discussion on BMC at that?
+sai: mainly around platform root of trust.  the agenda is published on the ocp site.
+sagar: there is some change to the bmc for that.  mainly related to recovery.
+sagar: a/b model.  two for a/b.  one is a golden image.  small recovery image.
+
+nancy: is this docmented somewhere?
+sai: it in a cerberus document.  different for other solutions.
+nancy: I heard about security summit up in seattle two weeks ago.
+nancy: didn't seem relevant for bmc.
+
+nancy: anyone else going to the redfish workshop?  besides gunnar?
+...
+nancy: guess not.
+
+brad: what is the redfish aggregator?
+nancy: aggregrate multiple redfish services into one.
+brad: so not RDE?
+nancy: no.
+nancy: was hoping to do it the open source route.
+supreeth: is there a timeline?
+nancy: well it was voted on.  not sure what happens after that.
+
+supreeeth: Brad I may reach out on remote debug.
+brad: sounds good.
+```
 
 ## 9/24/19
 ### Agenda
