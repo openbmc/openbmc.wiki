@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, October 9th, 2019
+**Next Meeting**: Wednesday, October 23rd, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -12,6 +12,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
+## 10/23/19
+### Agenda
+TBD
 
 ## 10/09/19
 ### Agenda
@@ -20,6 +23,48 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Date and Time require reboot messaging
 - Min/Max Power Settings Design review
 - GUI Save pattern consistency review
+
+### Attendees
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+
+### Notes
+#### Firmware upload error messaging
+oBMC prototype: https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319212821_4-8-D-1_Home
+
+- Discussed how the file upload input works and what is needed to support the current design pattern
+  - It is not clear that it can be supported and more research is required
+- Experimented with different file upload design patterns to accommodate upload errors
+  - More research is required and the community can provide feedback in the prototype
+
+#### BMC Reboot Messaging
+We need a consistent way to warn users that the Settings in “Server Power Operations” are set to “cold” (if/whenever they are). User should be warned about this hidden setting whenever they click Reboot or Shut Down anywhere in the GUI (ex: when they perform a Firmware update + reboot).
+
+- Discussed early prototype that will soon be posted to the community for feedback
+
+#### ~~Date and Time require reboot messaging~~
+Did not discuss due to time constraints
+
+#### Min/Max Power Settings Design review
+Prototype: https://ibm.invisionapp.com/share/QKNZAGECYNF#/319278728_01-Min-Max
+
+- Reviewed the design and determined there are ways to improve the design
+- Changes will be made to the prototype. Hoping for the community to provide feedback there as well
+
+#### GUI Save pattern consistency review
+**Use Case**
+As a user I want a consistent save experience across all panels so that I have no doubts if something is saved or not.
+
+**Currently:**
+There is not a consistent design pattern for saving backend call changes. Some panels (ex. Local user management) have backend calls where we automatically save changes for the user, while in other panels (ex. Network settings) we require them to actively save changes with a 'save settings' button.
+
+- Jen Spatz has reviewed all the pages for consistency and created issues that the IBM Design team will work to improve. 
 
 ## 9/25/19
 ### Agenda
