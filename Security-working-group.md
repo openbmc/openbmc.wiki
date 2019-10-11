@@ -52,7 +52,8 @@ Here are some things the community will look for as it prepares for a release.  
    - https connection protocols supported
    - ssh connection protocols supported
    - http response headers presented
-   - TODO: more!  This is a sample starter list.  Perhaps in the future we can work through a security assurance guide.
+   - certificates auto-generated (such as by bmcweb, and as LDAP client)
+   - TODO: more!  Work through [network security considerations](https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md).
 2. Document changes which have security implications (bugs or features).  If the security or testing appears to be inadequate, comment on what improvements are needed.
 3. Review security-related test cases. (list?)
 4. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
