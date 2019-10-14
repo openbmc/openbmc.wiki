@@ -1,6 +1,6 @@
 ## Access Information:
 ### Regular meetings canceled
-#### Please communicate development plans [here] (https://github.com/openbmc/openbmc/wiki/Current-Release-Content)
+#### Please communicate development plans [here](https://github.com/openbmc/openbmc/wiki/Current-Release-Content)
 
 #### [Meeting minutes](https://docs.google.com/document/d/1yo9lZp56jkwDM1eXJRE8p__FqlAjq7qcdIi1W7hAD5Y/edit?usp=sharing)
 
