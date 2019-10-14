@@ -2,7 +2,7 @@ This is a summary page of the meetings that occur and the workgroups that exist 
 
 |Meeting|Time|Primary Location|
 |-------|----|--------|
-|[Release Planning](Release-Planning)|Monday on odd weeks, 20:00 UTC|https://ibm.webex.com/meet/krtaylor|
+|[Release Planning](Release-Planning)|Cancelled|N/A|
 |[TSC Meeting](TSC-Meeting)|Tuesday on odd weeks, 19:00 UTC|None|
 |[GUI Design workgroup](GUI-Design-work-group)| Wednesday on odd weeks, 12:30 UTC|https://ibm.webex.com/ibm/j.php?MTID=m49792ce33d5af28f2823638d351732f3|
 |[Infrastructure Workgroup](OpenBMC-Infrastructure-Workgroup)|Cancelled|N/A|
