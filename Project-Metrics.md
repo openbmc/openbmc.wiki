@@ -1,0 +1,1 @@
+[[/images/OpenBMC_Metrics_Jul19.png]]
