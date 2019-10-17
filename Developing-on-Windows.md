@@ -9,14 +9,14 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * VirtualBox is widely used within the OpenBMC community.
   * VirtualBox runs on Windows, Linux, Macintosh, and Solaris.
   * You can perform full bit-bake builds and SDK builds.
-  * You can run test cases using the local CI build process with docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md)
+  * You can run test cases using the local CI build process with docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md).
   * Does not work when Hyper-V is enabled, so you cannot run Hyper-V and VirtualBox at the same time.
 * Tips
   * Allocate at least 200 Gig of disk space if you want to do full bitbake and SDK builds.
-  * Allocate at least 16 Gig of RAM
+  * Allocate at least 16 Gig of RAM.
   * Allocate all of your CPUs.  The performance hit is not noticeable except during heavy builds.
   * Allocate 128 MB to Video Memory.  The default setting is quite low and sometimes causes the GUI login to hang due to lack of memory.
-  * Bitbake recommends running twice as many build tasks (threads) as you have processor cores.  For example, if you have 6 cores then 12 tasks/threads are recommended.  This can be accomplished by adding the following line to your build/conf/local.conf file:
+  * Bitbake recommends running twice as many parallel build tasks (threads) as you have processor cores.  For example, if you have 6 cores, then 12 tasks/threads are recommended.  This can be accomplished by adding the following line to your build/conf/local.conf file:
 ```
           BB_NUMBER_THREADS = "12"
 ```
