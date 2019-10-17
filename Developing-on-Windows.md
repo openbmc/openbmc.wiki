@@ -9,7 +9,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * VirtualBox is widely used within the OpenBMC community.
   * VirtualBox runs on Windows, Linux, Macintosh, and Solaris.
   * You can perform full bit-bake builds and SDK builds.
-  * You can run test cases using the local CI build process with docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md).
+  * You can run test cases using the local CI build process with Docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md).
   * Does not work when Hyper-V is enabled, so you cannot run Hyper-V and VirtualBox at the same time.
 * Tips
   * Allocate at least 200 Gig of disk space if you want to do full bitbake and SDK builds.
@@ -23,16 +23,16 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
  
 ## Docker for Windows
 * Overview
-  * Docker for Windows provides a docker environment that can run both Linux and Windows images/containers.
+  * Docker for Windows provides a Docker environment that can run both Linux and Windows images/containers.
   * You need to create a Dockerfile that is used to build your development environment image.
   * Your development environment should be based on an existing Docker image containing the Linux distribution.
-  * Once the docker image is built, you can run your development environment in a Linux container.
+  * Once the Docker image is built, you can run your development environment in a Linux container.
   * You can perform full bit-bake builds.
   * Docker for Windows uses Hyper-V, so it cannot be run at the same time as VirtualBox.
 * Tips
   * You will need to rebuild your development environment image each time you need to add or remove a software package.
   * You should store your file system data in a bind mount or volume.  That will allow your data to persist after the container stops running.  Containers themselves are not supposed to contain persistent data.
-  * It is possible to have your development environment spawn another docker container for CI build/test.  However, the method is not obvious.  You need a bind mount to the docker.sock file.
+  * It is possible to have your development environment spawn another Docker container for CI build/test.  However, the method is not obvious.  You need a bind mount to the docker.sock file.
  
 ## Hyper-V with Linux
 * Overview
