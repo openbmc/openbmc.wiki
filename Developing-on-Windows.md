@@ -10,7 +10,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * VirtualBox runs on Windows, Linux, Macintosh, and Solaris.
   * You can perform full bit-bake builds and SDK builds.
   * You can run test cases using the local CI build process with Docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md).
-  * Does not work when Hyper-V is enabled, so you cannot run Hyper-V and VirtualBox at the same time.
+  * Does not seem to work when Hyper-V is enabled, so you cannot run Hyper-V and VirtualBox at the same time.
 * Tips
   * Allocate at least 200 Gig of disk space if you want to do full bitbake and SDK builds.
   * Allocate at least 16 Gig of RAM.
@@ -28,7 +28,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * Your development environment should be based on an existing Docker image containing the Linux distribution.
   * Once the Docker image is built, you can run your development environment in a Linux container.
   * You can perform full bit-bake builds.
-  * Docker for Windows uses Hyper-V, so it cannot be run at the same time as VirtualBox.
+  * Uses Hyper-V for virtualization.
 * Tips
   * You will need to rebuild your development environment image each time you need to add or remove a software package.
   * You should store your file system data in a bind mount or volume.  That will allow your data to persist after the container stops running.  Containers themselves are not supposed to contain persistent data.
@@ -42,14 +42,13 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * You can create a new Linux virtual machine using the Hyper-V Quick Create tool.
   * Once a virtual machine is created, you can configure and run it using the Hyper-V Manager.
   * You can perform full bit-bake builds.
-  * You cannot run Hyper-V and VirtualBox at the same time.
 * Tips
   * Enhanced Session Mode provides better GUI behavior and performance.  During the Linux install/setup, make sure you choose "Require my password to login".  Otherwise enhanced session mode does not work properly.
   * You may need to modify the disk partitions/space usage.  You can do that by booting the VM using the GParted ISO.
  
 ## Windows Subsystem for Linux
 * Overview
-    * The Windows Subsystem for Linux (WSL) enables you run a Linux distribution directly in Windows without a virtual machine.
+    * The Windows Subsystem for Linux (WSL) enables you run a Linux distribution.
     * You install the distribution from the Microsoft Store.  Setup is fast and easy.
     * Unfortunately at this time (October, 2019) you cannot perform bitbake builds in WSL.  The bitbake command fails saying it is not supported in WSL.  This is apparently a known problem with OpenEmbedded on WSL.
-    * The latest version of WSL uses Hyper-V, which means you cannot run WSL and VirtualBox at the same time.
+    * The latest version of WSL uses Hyper-V.
