@@ -35,7 +35,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
 * Tips
   * You will need to rebuild your development environment image each time you need to add or remove a software package.
   * You should store your file system data in a bind mount or volume.  That will allow your data to persist after the container stops running.  Containers themselves are not supposed to contain persistent data.
-  * It is possible to have your development environment spawn another Docker container for CI build/test.  However, the method is not obvious.  You need a bind mount to the docker.sock file.
+  * It is possible to have your development environment spawn another Docker container for CI build/test.  You need a bind mount to the docker.sock file.
  
 ## Hyper-V with Linux
 * Overview
