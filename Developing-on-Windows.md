@@ -22,9 +22,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
       * `VBoxManage modifyvm "VM name" --natdnshostresolver1 on`
     * You can ssh from Windows into the Linux VM using port forwarding.
   * Bitbake recommends running twice as many parallel build tasks (threads) as you have processor cores.  For example, if you have 6 cores, then 12 tasks/threads are recommended.  This can be accomplished by adding the following line to your build/conf/local.conf file:
-```
-          BB_NUMBER_THREADS = "12"
-```
+    * `BB_NUMBER_THREADS = "12"`
  
 ## Docker for Windows
 * Overview
