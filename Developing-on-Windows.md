@@ -17,10 +17,10 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * Allocate all of your CPUs.  The performance hit is not noticeable except during heavy builds.
   * Allocate 128 MB to Video Memory.  The default setting is quite low and sometimes causes the GUI login to hang due to lack of memory.
   * If you are using the default "NAT" networking configuration:
+    * You can ssh from Windows into the Linux VM using port forwarding.
     * If you are having DNS issues, you may need to run the following Windows commands:
       * `cd "C:\Program Files\Oracle\VirtualBox"`
       * `VBoxManage modifyvm "<VM name>" --natdnshostresolver1 on`
-    * You can ssh from Windows into the Linux VM using port forwarding.
   * Bitbake recommends running twice as many parallel build tasks (threads) as you have processor cores.  For example, if you have 6 cores, then 12 tasks/threads are recommended.  This can be accomplished by adding the following line to your build/conf/local.conf file:
     * `BB_NUMBER_THREADS = "12"`
  
