@@ -14,7 +14,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 922 477 725 <br>
 ## 10/23/19
 ### Agenda
-TBD
+- Dumps: Low fidelity prototyping
+- Firmware license agreement research
+- Date and Time research
+- Change expired password progress
+- Toast notifications and upcoming alert components
 
 ## 10/09/19
 ### Agenda
