@@ -1,9 +1,55 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 11/5/19
+### Agenda
+1. brad: roll call for 11/19
+2. brad: brainstorm ideas on what it means to be running OpenBMC.
+
 ## 10/22/19
 ### Agenda
 1. brad: roll call for 11/5
+
+Minutes
+```
+att - brad, supreeth, james, nancy, sagar, sai
+
+brad: roll call nov5
+james - yes
+nancy: possibly, probably
+sagar: yes
+supreeth: yes
+sai: yes
+
+james: well, ed is leaving.  will be a big change.
+nancy: how is Intel dealing with that?
+james: have to move workload around.
+brad: he was a leader in the community.  will be missed.
+
+brad: any impromptu agenda items?
+brad: what about different stacks?  should we keep taking new code?
+supreeth: saw a demo of openbmc on proliant
+brad: is the fragmentation a problem?  bmcweb/snapfish?  webui?  hwmon/dbus-sensors?
+sagar: I asked about bmcweb vs snapfish at osfc.
+sagar: if someone wants a modular version of redfish.  would that be ok?  did not see that question.
+brad: I did not see anything either.
+supreeth: would like to hear more ideas about preventing fragmentation.
+
+brad: any ideas on easing the transition from one function implementation to another?
+nancy: what would help us make the transition is testing and code quality.
+nancy: and having unit tests.
+
+brad: what is the problem statement?
+sai: people just using openbmc and adding their own modules?
+sai: other problem intel-openbmc upstream?
+brad: IMO these are the same problem.
+nancy: so what is it to be openbmc?
+brad: yes.  that is the problem statement.
+sai: so, topic for the next time?
+james: do we no longer view openbmc as a toolkit?
+nancy: out of time.
+brad: will add to agenda for next time.
+```
 
 ## 10/8/19
 ### Agenda
