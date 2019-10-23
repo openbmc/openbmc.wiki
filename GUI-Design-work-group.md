@@ -34,6 +34,7 @@ TBD
 - Jen Spatz (IBM)
 - Derick Montague (IBM)
 - Nicole Conser (IBM)
+- Rahul Maheshwari (IBM)
 
 ### Notes
 
@@ -81,7 +82,6 @@ No conversation on this topic due to time constraints.
 - Jen Spatz (IBM)
 - Derick Montague (IBM)
 - Nicole Conser (IBM)
-- Rahul Maheshwari (IBM)
 
 ### Notes
 
