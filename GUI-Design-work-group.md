@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, October 23rd, 2019
+**Next Meeting**: Wednesday, November 6th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -20,6 +20,45 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Change expired password progress
 - Toast notifications and upcoming alert components
 - Intel Delete Certificate implementation design review
+
+### Attendees
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+
+### Notes
+
+#### Dumps: Low fidelity prototyping
+- Discussed the low-fidelity templates to share with SME's and users
+- Discussed the flow of dumps page to support multiple different types of dumps
+- Focused on the critical information needed by the user for dumps
+
+#### Firmware license agreement research
+- Questions about value to community
+- Determines ability for customer to update firmware
+- Customers rarely update their firmware unless there are problems, even if their are patch releases
+
+#### Date and Time research
+- Requires more user and secondary research
+- Trying to determine the problem being solved by having the time zone indicated on the page
+    - Keeps user from having to do the time conversion manually
+- The majority of users have the time sync'd with up to 3 NTP servers
+
+#### Change expired password progress
+- Reviewed the design implementation of the expired password UI for meeting new security legislation in California
+- Small changes needed to the overall UI, but work meets design guidelines and has been submitted to Gerrit for review
+
+#### Toast notifications and upcoming alert components
+No conversation on this topic due to time constraints.
+
+#### Intel Delete Certificate implementation design review
+- Reviewed changes to the GUI to add a delete certificate button
+- Discussed overall layout and usability and posted comments to Gerrit review
 
 ## 10/09/19
 ### Agenda
@@ -38,8 +77,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Jen Spatz (IBM)
 - Derick Montague (IBM)
 - Nicole Conser (IBM)
+- Rahul Maheshwari (IBM)
 
 ### Notes
+
 #### Firmware upload error messaging
 oBMC prototype: https://ibm.invisionapp.com/share/4XNZ0JAMJ7B#/319212821_4-8-D-1_Home
 
