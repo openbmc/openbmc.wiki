@@ -19,7 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Date and Time research
 - Change expired password progress
 - Toast notifications and upcoming alert components
-- Delete Certificate implementation
+- Intel Delete Certificate implementation design review
 
 ## 10/09/19
 ### Agenda
