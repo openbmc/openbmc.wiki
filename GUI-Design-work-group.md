@@ -12,6 +12,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
+## 11/07/19
+### Agenda
+TBD
+
 ## 10/23/19
 ### Agenda
 - Dumps: Low fidelity prototyping
