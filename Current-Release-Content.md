@@ -1,6 +1,6 @@
 # Release Content for current development cycle
 ## Release 2.8
-* Replace this text with what you are working on and provide a link to the design
+* Redfish configuration backup and restore function
 
 #### [Release 2.7 content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
 
