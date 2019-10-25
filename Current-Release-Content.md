@@ -1,6 +1,7 @@
 # Release Content for current development cycle
 ## Release 2.8
 * Redfish configuration backup and restore function
+* Network: ipv6 Support
 
 #### [Release 2.7 content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
 
