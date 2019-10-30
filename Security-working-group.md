@@ -11,7 +11,9 @@ Recent topics are:
 * Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).  Some repos perform cppcheck as part of the Gerrit code review process.  Details are in https://github.com/openbmc/openbmc-build-scripts.
 * Creating a security response team to privately address vulnerabilities (done).
 * Design focus: User management (for BMC user roles and authorization).
-* Documenting security-relevant BMC interfaces (attack surfaces) and team practices.
+* Document security-relevant BMC interfaces (attack surfaces) as part of a threat model, and team practices.
+   - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
+   - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404 (BMC threat model - in review)
 
 ## Access information
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 16:00 UTC).
