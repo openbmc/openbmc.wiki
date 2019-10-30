@@ -75,6 +75,7 @@ Here are some things the community will look for as it prepares for a release.  
 The group is interested in the following initiatives.
 
 ### Security testing
+- Prevent denial of service (DoS) attacks which can be launched by script kiddies or by accidental misconfiguration of other agents in the data center.  Example: 443 port renegotiation attack (CVE-2011-1473) - https://github.com/openbmc/openbmc/issues/3624, attacks that can be prevented by rate limiting, etc.
 - Work with the [OpenBMC test working group](https://github.com/openbmc/openbmc/wiki/Test-work-group).
 - Develop security requirements to test against
 - Scan source code for security vulnerabilities: https://www.sonarqube.org.  (The existing clang-format tool is run during CI from here: https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py#L510.)
