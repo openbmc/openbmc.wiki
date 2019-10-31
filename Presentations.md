@@ -13,4 +13,6 @@ OpenBMC Hackathon 2018-Oct [agenda](https://lists.ozlabs.org/pipermail/openbmc/2
 [OCP Regional Summit 2019](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/91663012d9de27499f6a75ff439dc59066d1f9cb.pdf)
 # TSC presentations
 
+[Open POWER EU Summit 2019](files/OCPGLO19_OpenBMC_Project_Update.pdf)
+
 [TSC Forums](files/openbmc-tsc-interaction-draft.pdf) ([source](files/openbmc-tsc-interaction-draft.odp))
