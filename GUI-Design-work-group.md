@@ -14,7 +14,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 922 477 725 <br>
 ## 11/07/19
 ### Agenda
-TBD
+Proposed: 
+- Kathy to present Intel goals for UI
+- Review the design solutions as presented in https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/26539
+- Determine steps to move forward with integration of these proposed solutions
 
 ## 10/23/19
 ### Agenda
