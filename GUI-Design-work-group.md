@@ -12,7 +12,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
-## 11/07/19
+## 11/06/19
 ### Agenda
 Proposed: 
 - Kathy to present Intel goals for UI
