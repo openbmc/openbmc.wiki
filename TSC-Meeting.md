@@ -7,6 +7,43 @@ be posted here.
 2. brad: brainstorm ideas on what it means to be running OpenBMC.
 3. sai: discuss next openbmc centric meetup/summit/hackathon.
 
+Minutes
+```
+att - brad, supreeth, nancy, sai
+
+brad: roll call nov19
+
+roll call 19 - sai yes, nancy yes, supreeth no.
+brad: will communicate over email if we have quorum next time.
+
+brad: lets talk about #2 first.
+sai: I saw intel and ibm engineers in India.  that was cool.
+sai: can intel or ibm host in india?
+sai: I chatted with local Intel manager.  He seemed interested.
+sai: if IBM also shows interest.
+sai: get the intel and ibm development teams together.
+brad: I'll ask the question.
+sai: get a point of contact.
+sai: I can connect people.
+sai: lets pick it up next time to see where we stand.
+brad: first question is when?
+sai: march onwards to mid june/july.
+brad: once it cools down.  not this year
+
+brad: regular hackathon
+sai: no idea on that at the moment.
+nancy: organizers at osfc asked if we wanted to join them in europe.
+
+brad: I really liked the format at osfc.
+sai: we could re-use that at the next one in India.
+
+brad: how'd it go thinking of what it means to be openbmc?
+sai: I have some ideas.  I should be able to build it for a platform.
+sai: I see OpenBMC as a product.
+sai: but brad you seemed to want a toolbox.
+sai: anyone should be able to build it.
+```
+
 ## 10/22/19
 ### Agenda
 1. brad: roll call for 11/5
