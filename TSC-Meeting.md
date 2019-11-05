@@ -5,6 +5,7 @@ be posted here.
 ### Agenda
 1. brad: roll call for 11/19
 2. brad: brainstorm ideas on what it means to be running OpenBMC.
+3. sai: discuss next openbmc centric meetup/summit/hackathon.
 
 ## 10/22/19
 ### Agenda
