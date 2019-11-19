@@ -12,7 +12,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
-## 11/06/19
+## 11/19/19
 ### Agenda
 - Discuss use of Carbon Design System for icons and components
 - Discuss framework update from AngularJS to Vue
