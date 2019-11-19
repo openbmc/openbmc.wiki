@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, November 6th, 2019
+**Next Meeting**: Wednesday, November 19th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -14,10 +14,46 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 922 477 725 <br>
 ## 11/06/19
 ### Agenda
-Proposed: 
+- Discuss use of Carbon Design System for icons and components
+- Discuss framework update from AngularJS to Vue
+- Discuss primary navigation changes and collaborative work between Intel and IBM
+
+## 11/06/19
+### Agenda
 - Kathy to present Intel goals for UI
 - Review the design solutions as presented in https://gerrit.openbmc-project.xyz/c/openbmc/phosphor-webui/+/26539
 - Determine steps to move forward with integration of these proposed solutions
+
+### Attendees
+- Kathy Pine (Intel)
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+
+### Notes
+#### Review of Intel goals
+- Create a modern look and feel
+  - Community members not all in agreement on the subjective nature of the design changes
+  - Will continue to collaborate to find solution that works for all community members
+- Improve overall usability
+  - Agreement that the accordion pattern for the primary navigation is an improvement
+    - Jandra and Kathy collaborating on design
+- Maximize use of screen real estate
+  - Minimize height of header
+    - Agreement in the changes to minimize height
+    - Accessibility issues need to be addressed to assure keyboard and screen readers can access the information
+
+#### Community guidelines and best practices
+- Small focused changes to keep the reviews quick as documented in the [OpenBMC Docs](https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md#organizing-commits)
+
+#### Best steps forward
+- Kathy will break down, as best possible, the reviews to meet guidelines and best practices
+- Kathy and Jandra will collaborate on the design and user experience
 
 ## 10/23/19
 ### Agenda
