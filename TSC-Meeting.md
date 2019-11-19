@@ -7,6 +7,73 @@ be posted here.
 2. brad: brainstorm ideas on what it means to be running OpenBMC.
 3. sai: discuss next openbmc centric meetup/summit/hackathon.
 4. sai: OCP Global Summit (2020/March) OpenBMC slot
+5. brad: what does it mean to be oem.
+
+## 11/19/19
+### Agenda
+1. brad: roll call for 12/3
+2. brad: brainstorm ideas on what it means to be running OpenBMC.
+3. sai: discuss next openbmc centric meetup/summit/hackathon.
+4. brad: what does it mean to be oem.
+
+Minutes
+```
+att - brad, sai, nancy, james, sagar
+
+brad: roll call dec 3
+
+brad: yes
+sai: yes
+james: yes
+nancy: yes
+sagar: yes
+
+brad: I will reach out to the others.
+
+brad: ok so #2?
+james: product vs toolbox.
+sai: definition is it should build from the repo.
+sai: toolbox keep adding tools.
+sai: might fragment.
+
+james: product vs a project?
+sai: same thing
+sagar: some tools to make sure project can be tested on multiple platforms is worth it.
+sagar: having test utilities or framework is good.
+
+james: compliance test that tests code expecting to be there.
+
+brad: customers don't care
+nancy: for me that isn't true.
+nancy: code has to be reviewed from a security perspective
+nancy: code needs to be well tested.
+brad: fair point.
+nancy: i'd be curious about fb/microsoft
+sai: I can talk a little.
+sai: we share some use cases with google.
+sai: how I look at OpenBMC
+sai: from developer perspective: when I use it, how can I add support on a new platform.
+sai: that should be common.
+sai: second use case - infrastructure - provisioning, configuration.
+sai: monitoring use case.
+sai: development: debugging tools.
+sai: all 4 should be able to use in a seamless way.
+sagar: same thing from us.  incorporating platforms.
+sagar: monitoring
+sagar: achieve that consistency.
+nancy: one of my goals is to have core of what Google uses
+nancy: here are the things you have to fill in.  meta, dts, plug it in.
+nancy: minimal intervention.
+brad: what is your target james?  something crazy like 20 minutes?
+james: platform port in 15 minutes.
+nancy: so the definition of openbmc needs to support that.
+nancy: we need automation for things to.
+
+brad: anything sai on hackathon?
+sai: is ibm interested?
+brad: I forgot to ask.  send them to sai.
+sai: hcl in india
+```
 
 ## 11/5/19
 ### Agenda
