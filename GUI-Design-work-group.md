@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, November 20th, 2019
+**Next Meeting**: Wednesday, December 4th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -12,6 +12,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
+## 12/4/19
+### Agendar
+TBD
+
 ## 11/20/19
 ### Agenda
 - Discuss use of Carbon Design System for icons and components
