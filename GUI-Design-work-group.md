@@ -51,7 +51,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 1. Add vertical space above ‘Overview’.
 2. Determine a color for the active state.
 
-**Next steps**
+**Next steps (after agreeing on Design Library)**
 * Want to discuss header next. Brief discussion occurred in the meeting regarding the styling of 'Health' and 'Power'. For IBM, these elements don't look clickable, which reflects a greater need for a consistent button/link styling that would be applied in this instance.
 * Intel believes it is not vital that 'Health' and 'Power' are obviously clickable because it is a shortcut and expects users to use the main navigation to access these pages.
 * Decided on breaking down the commits into 3. First commit the navigation, then full height, then the header.  
