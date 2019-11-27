@@ -45,7 +45,9 @@ TBD
 
 
 **Discuss framework update from AngularJS to Vue**
-* The community has not responded to emails regarding the change. IBM has started building out a prototype using Carbon components. We need to decide on a style guide before going down this path too far.
+* The community has not responded to emails regarding the change
+* Intel was in agreement with the application framework moving to Vue
+* IBM has started building out a prototype using Carbon components. We need to decide on a style guide before going down this path too far
 
 **Discuss primary navigation changes and collaborative work between Intel and IBM**
 * Intel pushed a commit yesterday with an updated navigation. This keeps the existing background color until we can create theming and resolve color downstream.
