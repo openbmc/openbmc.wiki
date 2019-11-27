@@ -9,21 +9,18 @@ The security working group helps move toward security ideals.
 Recent topics are:
 * Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
 * Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).  Some repos perform cppcheck as part of the Gerrit code review process.  Details are in https://github.com/openbmc/openbmc-build-scripts.
-* Creating a security response team to privately address vulnerabilities (done).
 * Design focus: User management (for BMC user roles and authorization).
 * Document security-relevant BMC interfaces (attack surfaces) as part of a threat model, and team practices.
    - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
    - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404 (BMC threat model - in review)
 
 ## Access information
-Meetings are held every other Wednesday at 10:00am PDT (noon CDT, currently 16:00 UTC).
+Meetings are held every other Wednesday at 10:00am PDT (noon CDT).
 
-The video and phone access --> **NEW in July 2019** <--: 
+The video and phone access: 
 * Join via Web: https://ibm.webex.com/meet/joseph.reynolds1
 * Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958.  [Click here for other phone numbers](https://ibm.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=756982637&tollFree=1)
 * Visit the Webex web site for more ways to join or for an updated access code.
-
-The previous access is no longer used.
 
 ## Agenda items and notes from previous meetings
 The agenda and meeting notes are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
@@ -34,11 +31,11 @@ Meetings are informal.  If you have a topic, add it to the agenda, or simply att
 - Provide alternatives to network IPMI such as Redfish
 - Use selected SE Linux features
 - Default password - move away from the default root/0penBmc
-- Use passwordless technology
+- Use passwordless technology (like mTLS)
+- Implement mTLS
 - Don't run processes with root authority
 - Isolate processes with technology like ARM TrustZone
-- Implement mTLS
-- Secure boot
+- Secure boot the BMC - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/26169
 - Support for Trusted Platform Management (TPM)
 - Linux Integrity Management Architecture (IMA)
 - RUST language
@@ -70,7 +67,6 @@ Here are some things the community will look for as it prepares for a release.  
 - There is strong interest in following best practices from upstream projects.  The OpenBMC Yocto/bitbake build process can generate a Bill of materials (BOM) that includes information about all packages it retrieves (such as SPDX packages).  That is the starting point for Open source license compliance.  For security work, we would havw to get security advisories and CVEs for the packages we use.
 - Write security assurance guides.  There have been multiple independent efforts to document various aspects of the security architecture, but the work is difficult, and time limited.  A basic [Network Security Considerations](https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md) is merged into the project.  A larger scope [BMC Threat Model Considerations](https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404) is in review.
 
-
 ## Ideas for Initiatives
 The group is interested in the following initiatives.
 
@@ -93,10 +89,7 @@ This is added to the meeting agenda on an ad-hoc basis.  (Previously the current
 - Action Item(Google): Submit fixes to make ipmi-pass optional.
 - Action Item: Look into and apply a static code analysis CI. (Under review)
 - Action Item: whitelist extra security in CI (gcc or clang).
-- Action Item: Ed volunteers to seek out whether dropbear supports SHA1 and the size difference of using openssh instead of dropbear.
-- Action item: Joseph to write bmcweb configuration guide (15163) as a starting point for a security review.  DONE like this:
-   - Added section: https://github.com/openbmc/bmcweb/blob/master/README.md#configuration
-   - Discussed BMCWeb security here: https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
+- Action Item: Need volunteer to check the size difference of using openssh instead of dropbear.
 
 ### Follow best practices from upstream projects
 - Generate list of upstream projects (including openBMC projects)
@@ -118,10 +111,6 @@ This is added to the meeting agenda on an ad-hoc basis.  (Previously the current
    - Identify security controls (bitbake layer, recipes, repos, /etc files)
    - Model risks: identify assets, threats, vulnerabilities
    - Document decisions
-
-### Creating a Response team
-- Fix vulnerabilities before public disclosure
-- Write OpenBMC security advisories
 
 ### Keep learning
 - Interact with other groups (OpenBMC dev plus these): OpenCompute
@@ -147,8 +136,15 @@ This is added to the meeting agenda on an ad-hoc basis.  (Previously the current
    - secure engineering
    - Wikipedia: Information_security
 - Personal development, security professional: CISSP/CSSLP
-- Identify applicable standards
-   - Linux-ish, OWASP, OS
+
+## Applicable standards
+ - TODO: Linux, OWASP, OS
+ - NIST Digital Identity Guidelines (NIST Special Publication 800-63B - https://pages.nist.gov/800-63-3/sp800-63b.html) apply to OpenBMC.  The passwords are called AAL1 "Memorized Secret".  OpenBMC also has SSH certificates and LDAP certificates to consider, and is working on mTLS (certificate based auth).
+ - https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
+ - The Common Criteria (CC) standard: https://www.commoncriteriaportal.org/cc/
+ - CA Law SB327 - https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB327 as it related to authentication to the BMC via its network connection.
+ - CSIS Secure Firmware Development Best Practices - https://www.opencompute.org/documents/csis-firmware-security-best-practices-position-paper-version-1-0-pdf
+
 
 ## Why is security important?
 
