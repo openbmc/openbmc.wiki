@@ -13,8 +13,16 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
 ## 12/4/19
-### Agendar
-TBD
+### Agenda
+Suggested topics (TBD):
+• Transition to VueJS
+• Goals & Improvements 
+  --	Style goals – can we unify to a single style preference?
+  --	Design library vs Style guide
+• (If time) 
+  --	Non-style contributions – process for logging issues
+  --	Current work in pipeline
+
 
 ## 11/20/19
 ### Agenda
