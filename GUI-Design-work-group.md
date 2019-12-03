@@ -19,7 +19,7 @@ Suggested topics (TBD):
 1. Goals & Improvements
     * Style goals: Can we unify to a single style preference?
     * Design library vs Style guide
-1. Non-style contributions: process for logging issues
+1. Process for logging issues
 1. Current work in pipeline
 
 
