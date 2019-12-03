@@ -1,6 +1,13 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 12/3/19
+### Agenda
+1. brad: roll call for 12/17
+2. brad: brainstorm ideas on what it means to be running OpenBMC.
+3. sai: discuss next openbmc centric meetup/summit/hackathon.
+4. sai: OCP Global Summit (2020/March) OpenBMC slot
+
 ## 11/5/19
 ### Agenda
 1. brad: roll call for 11/19
