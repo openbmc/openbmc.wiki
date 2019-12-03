@@ -17,7 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 Suggested topics (TBD):
 1. Transition to VueJS
 1. Goals & Improvements
-    * Finding style preference consensus
+    * Style preference consensus
     * Design library vs Style guide
 1. Process for logging issues
 1. Current work in pipeline
