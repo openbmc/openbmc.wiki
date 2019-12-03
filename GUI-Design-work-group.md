@@ -15,13 +15,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 12/4/19
 ### Agenda
 Suggested topics (TBD):
-- Transition to VueJS
-- Goals & Improvements
-   --	Style goals – can we unify to a single style preference?
-   --	Design library vs Style guide
-- (If time) 
-   --	Non-style contributions – process for logging issues
-   --	Current work in pipeline
+1. Transition to VueJS
+1. Goals & Improvements
+    * Style goals: Can we unify to a single style preference?
+    * Design library vs Style guide
+1. Non-style contributions: process for logging issues
+1. Current work in pipeline
 
 
 ## 11/20/19
