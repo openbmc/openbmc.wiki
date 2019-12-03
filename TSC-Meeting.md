@@ -1,6 +1,15 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 12/17/19
+### Agenda
+1. brad: roll call for 12/31
+2. sai: discuss next openbmc centric meetup/summit/hackathon.
+3. sai: OCP Global Summit (2020/March) OpenBMC slot
+4. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
+5. brad: what does it mean to be oem.
+6. brad: brainstorm ideas on what it means to be running OpenBMC.
+
 ## 12/3/19
 ### Agenda
 1. brad: roll call for 12/17
@@ -8,6 +17,54 @@ be posted here.
 3. sai: discuss next openbmc centric meetup/summit/hackathon.
 4. sai: OCP Global Summit (2020/March) OpenBMC slot
 5. brad: what does it mean to be oem.
+6. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
+
+Minutes
+```
+att - brad, sai, nancy, james, sagar
+
+brad: roll call for 12/17
+sai: yes
+nancy: most likely
+james: yes
+brad: yes
+sagar: yes
+
+brad: can we move topic 2 to the end?
+yes
+
+brad: this is intel/ibm hackathon?
+sai: yes
+brad: gave an overview of where this was at
+sai: deepak reached out.  I have POC for both IBM/Intel
+brad: should I leave on the agenda
+sai: yes, will give an update
+
+sai: today is the last day for a slot.
+sagar: we uploaded the prez on openbmc at amsterdam.
+sai: nancy?  james?  sagar?
+nancy: I'm happy to.  when is it due?  tomorrow?
+brad: I think gunnar had something.  will ask him to upload.
+brad: thanks Nancy.
+nancy: should we do a security topic?
+james: I'll submit an abstract for that.
+nancy: any other topics?
+sai: using pldm. this is a joint talk with mellanox and facebook.  ben is covering.
+nancy: wondering if we should talk about multiple controllers and distributed management?
+nancy: I might ask to have a talk submitted.
+nancy: do we need a topic of redfish and security.
+sai: would gunnar be willing to secure a slot at ocp for Redfish?
+brad: i'll ask.
+sai: everyone planning on coming.
+brad: I'm not.
+sai: why?
+brad: let me find out.
+
+sai: how do we see ourselves?
+brad: right.  that leads right into point #6.  do we need to charge money to take the project to the next level?
+sagar: I will ask about getting some nodes.
+
+```
 
 ## 11/19/19
 ### Agenda
