@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, December 4th, 2019
+**Next Meeting**: Wednesday, December 18th, 2019
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -12,6 +12,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
+
+## 12/18/19
+### Agenda
+1. Compare IBM and Intel mockups for Header, Footer, and Server LED
+
 ## 12/4/19
 ### Agenda
 Suggested topics (TBD):
@@ -19,8 +24,37 @@ Suggested topics (TBD):
 1. Goals & Improvements
     * Style preference consensus
     * Design library vs Style guide
-1. Process for logging issues
-1. Current work in pipeline
+1. ~~Process for logging issues~~
+1. ~~Current work in pipeline~~
+
+### Attendees
+- Kathy Pine (Intel)
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Mira Murali (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+- Rahul Maheshwari (IBM)
+- Gunnar Mills (IBM) 
+
+### Notes
+#### Transition to VueJS
+* AngularJS sunsets on 6/21 and IBM has proposed to the community mailing list on multiple occasions that we want to migrate the front-end framework from AngularJs to Vue. 
+* Kathy believes that Intel is onboard with the framework migration and is going to check with Intel team and finalize by the next workgroup meeting on 12/18
+* IBM is working on a [Vue prototype](https://github.com/gtmills/phosphor-webui-vue)
+* Gunnar is planning to send an email to the community to discuss the need for a new branch since the migration will be a complete rewrite
+
+
+#### Goals and Improvements
+* The change to Vue will allow for the workgroup to find a base design consensus that works for the community
+* The Vue rewrite will be structured to minimize the effort needed to customize the product downstream. If for some reason the Vue rewrite was not the right path forward, the phosphor-webui codebase will need to be rewritten to remove the Foundation component library and rewrite the majority of the structural layer to take advantage of the Bootstrap component library. Currently, both Bootstrap and Foundation are included in the library.
+* Jandra and Kathy are creating mockups of the Server LED page that will be used to find consensus on the differences in design of the global header and primary navigation components.
+    * Derick will try to set up a meeting prior to 12/18 due to holiday vacation schedules. If we can't meet prior to 12/18, the design consensus may have to wait for the next meeting which would be 1/15/20 due to first scheduled meeting falling on New Years day.
+* Discussed the value in a style guide for future design and development. More discussion is needed, but there is consensus that this guide will benefit any future GUI designers and developers to be able to ramp up quickly on the GUI architecture and best practices. This is a secondary effort that IBM is happy to take ownership of.
+    * We will need to determine where this documentation lives. It is possible to use VuePress and serve a living style guide using Github pages from the existing documentation repo. More conversation with the community is required prior to moving forward with this initiative. 
 
 
 ## 11/20/19
