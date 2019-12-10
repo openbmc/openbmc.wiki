@@ -31,6 +31,19 @@ Alternate VTC dialing instructions
 https://docs.google.com/spreadsheets/d/12gMMXB9r_WfWDf5wz-Z_zXsz6RNheC6p2LKp7HePAEE/edit?usp=sharing
 
 ------------------------------------------------------------------------------
+**Minutes of meeting: 12/10/19 @ 9:30 AM PST**
+
+**Areas discussed:**
+
+Change bi-weekly meeting time to 12:30 PM PST 
+
+Workgroup will propose changes to schemas include OEM matric definition ( or create new schema)
+
+Dynamic configuration of dbus sensors for telemetry collection. – Already in design 
+
+Pitor will update the timeline for implementation, Intel will contribute changes for Redfish service 
+
+
 **Minutes of meeting : 08/06/19 @ 10:00 PM IST**
 
 **Attendees:** 
