@@ -1,6 +1,20 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 1/14/20
+### Agenda
+1. brad: roll call for 1/28
+2. sai: discuss next openbmc centric meetup/summit/hackathon.
+3. sai: OCP Global Summit (2020/March) OpenBMC slot
+4. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
+5. brad: metrics discussion
+6. brad: what does it mean to be oem.
+7. brad: brainstorm ideas on what it means to be running OpenBMC.
+
+## 12/31/19
+### Agenda
+No meeting
+
 ## 12/17/19
 ### Agenda
 1. brad: roll call for 12/31
@@ -9,6 +23,124 @@ be posted here.
 4. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
 5. brad: what does it mean to be oem.
 6. brad: brainstorm ideas on what it means to be running OpenBMC.
+
+Minutes
+```
+att - brad, sai, james, sagar
+
+brad: roll call for 12/31
+sai: no
+james: no
+brad: no
+sagar: no
+
+brad: any issue canceling 31st?
+...: no
+
+brad: roll call for 1/14
+sai: yes
+james: yes
+brad: yes
+sagar: yes
+
+item #2
+sai: started email thread with ibm/intel POCs.  agenda pending, meeting with POCs in a couple weeks.
+sai: nothing else today.
+sagar: location in mind?
+sai: in bangalore.  not sure who hosting yet.  ideas moving around.  nothing concrete yet.
+
+item #3
+sai: did we secure a slot?
+sai: nancy?
+sai: james/sagar?
+sagar: submitted power capping topic.  hoping to get traction by march.
+brad: by march is what?
+sagar: kickstarting the effort in january
+sagar: march is presentation ready.
+sai: do you see this as a workgroup?
+sagar: not sure.  is it just feedback on apis.
+sai: would it only cover x86?  or also arm and power?
+sagar: definitely not x86 specific.
+sagar: we want to make it independent.
+brad: please have a look at existing work.
+brad: please announce intent on the list soon.
+sai: so far just dcmi commands.
+sagar: would like to understand how others plan to utilize.
+brad: is this implementing redfish?
+sagar: current is ipmi, but yes, want to move to redfish.
+sagar: current is what is on older non-openbmc platforms.
+sai: sagar you mentioned rack manager - is that running openbmc?
+sagar: no.  rack firmware.
+sai: when you say redfish, it is running on the bmcs in the rack?
+sai: there is ocp work being done where defining redfish rack manager  / bmc communication profile
+sagar: is there a workgroup?
+sai: part of open hardware management group - openrmc.
+
+brad: I goofed and did not submit anything.  how do I get to OCP?
+sai: nancy is going to present.  so maybe co-presenter?
+sai: if nancy can send a note to add brad (co-present) to ocp, that might help.
+brad: where to send?
+sai: there should be an alias?  is it a form?
+james: it is a form.
+sai: reach out to rajeev sharma.
+
+james: I submitted an abstract for openbmc security with joseph.
+
+sai: is anyone planning on doing a demo of openbmc?
+james: sharad is planning on it on intel platforms.
+sai: one more thing we could reach out to rajeev on.  multiple companies working together on ocp platforms.
+sai: could this be part of ocp experience lab?
+james: so if we did it on one of the facebook platforms that would work?
+james: i'll talk with sharad.  I'd like to see it on multiple platforms.
+sagar: what is this experience lab?
+sagar: is it a different workgroup?
+sai: it is showcasing ocp stuff.  outside of sponsored floorspace.
+sai: has to be approved by rajeev.
+
+item #4
+sagar: last week discussion about continuous integration
+sagar: wanted to quantify the ask
+brad: hard to say - we can always use more resources.
+brad: I would suggest getting with Andrew Geissler as the community lead on CI.
+sagar: ok, will start with Andrew.
+
+sai: patrick is looking into this.  investigating within facebook.
+sai: goal is to enable running CI end to end.
+brad: is this an internal thing or are you building out a framework that others can use?
+sai: back up - what is the problem I'm trying to solve.  I would like the test to catch issues when PRs are opened.
+sai: only way to do that is putting systems on the network/internet.
+sai: and test those changes as soon as possible.
+brad: will it be a repeatable thing for others or something custom?
+sai: no, not custom.  will create a template.
+
+brad: before the last two topics, is there anything anyone wants to add to the agenda?
+sai: metrics thing.
+sai: I wanted to take a poll.
+brad: has everyone seen it?
+sai: I think measuring is good.
+sai: the information is already there.
+sai: any other opinions.
+james: I think its great to have.
+sai: we can postpone to next week.
+brad: should we show that we have consensus?
+james: I agree, I'll have a look.
+sai: Is this something the TSC should discuss, or act as a community member?
+brad: I'm not sure I understand the diff.
+sai: when we reply as individual, it is individual view.
+james: sort of like a tsc blessing.
+sai: need to present a unified view.
+sai: two asks here.
+sai: can these topics be part of tsc discussion and have a unified view?
+sai: if we should, how do we do it?
+james: my initial reaction is yes it should be a tsc discussion.
+james: data should be accurate an unbiased.
+sai: tsc should come to some conclusion.
+james: we can vote.
+
+brad: we are out of time.
+brad: good open-ended topic.  will add to agenda for next time.
+
+```
 
 ## 12/3/19
 ### Agenda
