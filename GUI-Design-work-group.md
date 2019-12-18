@@ -15,12 +15,24 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 12/18/19
 ### Agenda
-1. Review Vue prototype
+~~1. Review Vue prototype~~
 1. Discuss IBM and Intel mockups for Header, Footer, and Server LED
+
 
 ## 12/12/19
 ### Agenda
 Intel and IBM to discuss and compare mockups for Header, Footer, and Server Led
+
+### Attendees
+- Kathy Pine (Intel)
+- Yoshie Muranaka (IBM)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM) 
 
 ### Notes
 #### IBM Mockups
