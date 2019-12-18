@@ -15,8 +15,54 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 12/18/19
 ### Agenda
-1. Compare IBM and Intel mockups for Header, Footer, and Server LED
+1. Review Vue prototype
+1. Discuss IBM and Intel mockups for Header, Footer, and Server LED
 
+## 12/12/19
+### Agenda
+Intel and IBM to discuss and compare mockups for Header, Footer, and Server Led
+
+### Notes
+#### IBM Mockups
+* [Server Overview](https://ibm.invisionapp.com/share/QANZHJKP74E#/screens/319360097)
+* [Server LED](https://ibm.invisionapp.com/share/QANZHJKP74E#/screens/319360098)
+
+#### Intel Mockups
+* [Server LED A](https://projects.invisionapp.com/share/EDV8VCJ3JX6#/screens)
+* [Server LED B](https://projects.invisionapp.com/share/X3V8VFI54UC#/screens)
+* [Server LED C](https://projects.invisionapp.com/share/9NV8VFWEQAJ#/screens)
+* [Server LED D](https://projects.invisionapp.com/share/2GV8VG0ZKWD#/screens)
+* [Server LED E](https://projects.invisionapp.com/share/57V8VG7EF6N#/screens)
+
+#### Discussion and Decisions
+1. Header layout
+    * Determined better design for all community would be full width header with primary navigation and main content below. This will allow the most flexibility for branding 
+    * Agreed on reducing the height of the header
+    * Intel added new icons to better differentiate what the icon represents on small screens
+        * IBM felt that based on agreement on full width header the icon text may not need to be hidden from the user
+        * IBM believes we need text, color, and icons that change based on state in order to provide an inclusive user experience
+1. Primary Navigation
+    * Agreed the accordion pattern for expanding and collapsing navigation will provide the best user experience
+    * Agreed that this menu should be easily expanded and collapsed at small screen sizes
+    * Agreed to using a hamburger icon that will trigger the show and hide of the navigation at smaller screen sizes
+    * Agreed to navigation text size being 16px (1rem since 16px is our root font size)
+1. Branding
+    * Agree to find neutral layout that is polished enough to use out of the box
+    * Vue is being rewritten to make theming downstream simple. Current layout would need almost as much effort as a rewrite to support theming efficiently
+    * Agree to move away from courier font family use. Bootstrap 4 has a better monospace family stack used by many projects that adds courier as one of the last options.
+1. Main Content Section
+    * Agree their needs to be some form of visual separation between the navigation and the content
+    * Intel wants to find a standard location for quick links and buttons
+        * IBM agrees but feels there one size will not fit all and needs to be based on content. Shouldn't put buttons in an area due to designation if it violates usability heuristics regarding proximity.
+    * Agree that we need a component that can be toggled on and off for setting a border boundary around some page sections. This is similar to the IBM overview page section and the Intel Server LED section. The design and when to use these boundaries is not a shared point of view between Intel and IBM. 
+1. Small screen layout
+    * IBM only has internal teams that use the GUI on devices other than laptops.
+    * Intel agreed that the effort for full mobile screen size support may not have strong return on investment
+    - [ ] Need to determine minimum screen size for breakpoints
+1. Vue Rewrite
+    * Gunnar Mills will send email to the community for feedback about using a new branch vs a new respository
+
+    
 ## 12/4/19
 ### Agenda
 Suggested topics (TBD):
