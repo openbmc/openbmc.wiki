@@ -13,10 +13,70 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
 
+## ~~1/1/20~~ 01/08/20
+### Agenda
+* Vue prototype overview
+
 ## 12/18/19
 ### Agenda
-~~1. Review Vue prototype~~
+1. ~~Review Vue prototype~~
 1. Discuss IBM and Intel mockups for Header, Footer, and Server LED
+
+### Attendees
+- Kathy Pine (Intel)
+- Yoshie Muranaka (IBM)
+- Ryan Arnell (IBM)
+- Dixsie Wolmers (IBM)
+- Jen Spatz (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM) 
+- Bruce Mitchell (Phoenix Systems)
+- Dave (?) - Did not provide intro or feedback
+- Luiz(Ext) (?) - Did not provide intro or feedback
+- Nouza Torres (?) - Did not provide intro or feedback
+
+### Notes
+#### General
+
+* Intel in agreement with Vue rewrite, but concerned about the process and the impact of their initiative to move to redfish
+    * IBM is replacing use of the REST API with Redfish in the Vue rewrite if the Redfish API has support for the BMC UI needs
+* Intel wants to continue to push changes to the AngularJS phospor-webui repo to move Redfish changes in
+    * IBM asked that the changes not be coupled with design changes and follow OpenBMC PR best practices of scoping reviews to small specific tasks
+* IBM wondering if we should model the changes in Gerrit for the navigation design since it does not represent either IBM's or Intel's suggested future look and feel
+    * Kathy will update the existing and create a new Gerrit review to model after the agreed upon design
+* Bruce from Phoenix asked about:
+    * Design for devices like phone
+        * IBM has conducted user research and found customers are only using the GUI on laptops other than some internal users
+        * Plan is to create a responsive experience since it enhances accessibility and usability for users that magnify the browser
+    * Ability for companies to brand the UI
+        * Hard to do in existing UI
+        * Vue rewrite will be easily skinned to reflect company brand
+* Did not have time to talk about Vue prototype
+    * Kathy tried to pull down the prototype, but wasn't successful
+    * Gunnar sent an email to community about prototype and that we added to a build and tested it on a server
+    * IBM has two screens and login working
+
+#### Design Conversation
+* Agree on the need for a background color on primary nav to separate content from primary navigation
+* Agree on font size to be 16px for top level primary nav links/menu expand collapse buttons
+* Agree on font size for sub-menu links to be 14px;
+    * Agreement not unanimous on the sub-menu links being smaller. Need to decide which to use for upstream. This can all be easily customized downstream.
+*  Agree on the need to collapse the entire primary navigation
+    * **No decision** on the pattern to be used.
+        * Hidden on small screen sizes and displayed using hamburger menu (IBM preference). Always displayed on screens above an agree upon breakpoint
+        * Only show icons and then use hover over sub-menus (Intel design)
+        * Allow user to expand and collapse at any time (Intel design)
+    * Intel likes the hamburger menu
+    * IBM is concerned about the ROI on the initial Intel design based on the amount of effort required to make the UI patterns compliant with accessibility guidelines, as well as making the experience easy to use for both keyboard and mouse users.
+
+### Action items
+* Determine the pattern to use for hiding or minimizing the primary navigation
+* Finalize color palette for upstream UI
+* Start focusing on smaller components since larger layout issues are agreed upon
+* Kathy to update the nav changes for the existing UI based on gerrit review comments
+* Derick to finalize notes and send info to community email list
+
 
 
 ## 12/12/19
