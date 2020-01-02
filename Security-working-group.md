@@ -27,6 +27,13 @@ The agenda and meeting notes are in [Google Docs](https://docs.google.com/docume
 
 Meetings are informal.  If you have a topic, add it to the agenda, or simply attend a meeting and introduce your topic there.
 
+## Where to find more information
+
+Most OpenBMC security work happens in the following places:
+ - The project's email and IRC venues: https://github.com/openbmc/openbmc#contact
+ - Gerrit reviews (anchored by https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md) and currently: https://gerrit.openbmc-project.xyz/)
+ - The security working group meetings
+
 ## Security feature wish list
 - Provide alternatives to network IPMI such as Redfish
 - Use selected SE Linux features
