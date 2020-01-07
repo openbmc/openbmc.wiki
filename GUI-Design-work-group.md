@@ -15,7 +15,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## ~~1/1/20~~ 01/08/20
 ### Agenda
+* GUI Design Reviews
 * Vue prototype overview
+* User Profile Low Fidelity Prototype
+* OpenBMC GUI Documentation Prototype
 
 ## 12/18/19
 ### Agenda
