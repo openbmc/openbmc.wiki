@@ -13,7 +13,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
 
-## ~~1/1/20~~ 01/08/20
+## 01/08/20
 ### Agenda
 * GUI Design Reviews
 * Vue prototype overview
