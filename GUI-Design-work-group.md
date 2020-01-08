@@ -3,7 +3,7 @@ phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
 **Every other Wednesday @ 10am Central Time**<br>
-**Next Meeting**: Wednesday, Jan 8th, 2020 **(This meeting will occur at 1PM CST -- this week only)**
+**Next Meeting**: Wednesday, Jan 22nd, 2020 @ 10:00 AM CST
 
 ## Meeting Info
 **Meeting number**: 922 477 725 <br>
@@ -15,10 +15,79 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 01/08/20
 ### Agenda
+* User Profile Low Fidelity Prototype
+* TBD
+
+## 01/08/20
+### Agenda
 * GUI Design Reviews
 * Vue prototype overview
-* User Profile Low Fidelity Prototype
 * OpenBMC GUI Documentation Prototype
+* ~~User Profile Low Fidelity Prototype~~
+
+### Attendees
+- Kathy Pine (Intel)
+- Jandra Aranguren (IBM)
+- Ryan Arnell (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM)
+- Forest Clark (Phoenix)
+- Bruce Mitchell (Phoenix)
+
+### Notes
+#### Vue Prototype Discussion
+- IBM shared Vue prototype:
+    - Tracking done through Zenhub - https://github.com/gtmills/phosphor-webui-vue
+    - IBM: Considering having prototype as a separate repo as opposed to having a separate branch of the current Angular.js repo
+    - Running with web sockets, will need to use https to login
+    - Shared current Login, Overview, Navigation, Local user management and Unauthorized page in master 
+    - Shared PR (pull request) process
+    - Demo’d Navigation, Quicklinks PR
+    - Noted improved performance 
+    - Discussed Vue standards/rules 
+- Discussed Documentation
+    - In `docs` folder within the project repo
+    - Uses VuePress, driven by markdown, runs separately, served by GitHub Pages
+    - Will contain agreed upon style changes
+    - Will be built in-sync with project; eases maintainability
+    - Intel: This (documentation) is something that Intel has wanted
+- IBM Demo’d documentation VuePress site
+- IBM Prototype is not branded, meant to be a baseline design to be customized through theming
+    - Discussed design tokens via bootstrap vue
+    - Discussed color naming via bootstrap vue
+    - Hex values for theming can easily be changed downstream
+    - Shared overrides agreed on by the community
+-  Intel: proposed using standard bootstrap colors
+    - Prototype is currently using existing project colors
+- Phoenix: Suggested including company theme colors in colors sass file
+- IBM: goal is to utilize bootstrap with less overrides. Colors can be changed from the sass file versus changes it on multiple pages/files
+    - Documentation will explain how to use theming for companies to brand their interfaces
+- Intel: likes using the color map naming (example: primary-light)
+- Intel: Would like to see a way to map text and background colors
+    - IBM: Understands this as dark/light theming; this may be something to consider after MVP
+
+#### Mockup Design Conversation
+- IBM design share: 
+    - Navigation collapsed in hamburger menu, manually collapsed by user; could be carried over to mobile if mobile design needed
+        - “X” close button to collapse the menu
+    - When all items in nav are expanded a scrollbar can be used to navigate
+    - Shared backgrounds colors for each area (white & gray)
+    - Shared spacing for containers/sections/buttons
+    - Shared active/hover/focus states on navigation
+- Intel feedback: 
+    - Thinks the hamburger works well; but should show only when the collapsed
+    - IBM agrees should be defaulted to open
+    - “X” to close is not preferred, interferes with branding/ logo next to it
+    - Is there a more intuitive way to expand/collapse nav items? 
+    - Intel/IBM agreement on nav background as gray 
+- IBM: background of hamburger menu should match background of navigation
+- Agree on “X” on hamburger is confusing
+​
+#### Action items
+- Gunnar will send follow up to email regarding Vue prototype becoming new repo for webui; push to deprecate angularjs repo
+- Determine pattern for hamburger menu and close icon for collapse/expand of the navigation
 
 ## 12/18/19
 ### Agenda
