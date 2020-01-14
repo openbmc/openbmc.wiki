@@ -1,15 +1,147 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 1/28/20
+### Agenda
+1. brad: roll call for 2/11
+2. nancy: forks of intel-ipmi-oem repo.
+3. sai: discuss next openbmc centric meetup/summit/hackathon.
+4. nancy: discuss next western meetup.
+5. sai: OCP Global Summit (2020/March) OpenBMC slot
+6. nancy: openembeded loooking for someone to present on openbmc.
+7. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
+8. brad: metrics discussion
+9. brad: what does it mean to be oem.
+10. brad: brainstorm ideas on what it means to be running OpenBMC.
+
 ## 1/14/20
 ### Agenda
 1. brad: roll call for 1/28
 2. sai: discuss next openbmc centric meetup/summit/hackathon.
 3. sai: OCP Global Summit (2020/March) OpenBMC slot
+3.5. nancy: openembeded loooking for someone to present on openbmc.
 4. brad: https://lists.ozlabs.org/pipermail/openbmc/2019-November/019604.html
 5. brad: metrics discussion
 6. brad: what does it mean to be oem.
 7. brad: brainstorm ideas on what it means to be running OpenBMC.
+8. nancy: forks of intel-ipmi-oem repo.
+
+Minutes
+```
+att - brad, supreeth, sai, nancy, james, sagar
+
+brad: roll call for 1/28
+brad: yes
+nancy: yes
+sai: yes
+supreeth: yes
+james: yes
+sagar: yes
+
+topic #2
+sai: conversations a little slow with holidays.
+sai: deepak has handed over to Arun, and Lewis from Intel to plan logistics.
+sai: about 45 people will be there, between IBM, Intel and HCL.
+supreeth: when?
+sai: the plan is come with that tommorow.
+sai: feb or march.  if that doesn't work, Q4 2020.  will confirm tomorrow.
+nancy: is this the only meetup for this year?
+sai: at least for me yes.
+james: it seemed like more of a regional one.  would be nice for a local one.
+james: I would like to see on in the west too.
+sai: besides ocp?
+james: those are a little distracted.
+sai: this has been an open topic.  usually ocp.
+nancy: or someone sponsors.
+nancy: I just want to establish that there is interest.
+brad: I think its hard to justify expense typically.  there is usually interest.
+nancy: if we had one is there interest?
+brad: IBM would probably send people.
+sai: FB would too.
+james: and intel
+supreeth: and arm.
+nancy: ok so there is interest.
+
+topic #3
+nancy: do we have a page where we list all the openbmc presentations
+james: the security presentation was rejected.
+sai: was there a reason?
+james: no.  couldn't fit it in.
+sagar: our power capping topic was rejected.  others were not related to openbmc.
+supreeth: remote debug was also rejected.  show it in an ocp workgroup, perhaps next time.
+nancy: Richards topic about Redfish aggregation was accepted.
+brad: Gunnar had a talk accepted.
+brad: is there an action for us to take?
+sai: can the tsc have a meeting with the OCP leadership?
+sai: just to see how we can collaborate together?
+nancy: perhaps.
+sai: just to see how they think we can help ocp.
+brad: I cannot attend the conf.
+james: it would probably be good to meet with the OCP folks.
+james: they probably want us more engaged with the OCP workgroups.
+james: the security workgroup didn't seem like it was getting traction.
+sai: what we can do to help them?
+sai: I will see about getting 30 minutes with them at the conference.
+sagar: I will let you know if I am going next time.
+supreeth: I was approved to travel.
+sai: the other topic was unrelated to openbmc?
+supreeth: it was server host firmware.
+sai: is it something we can be co-presenting?
+sai: I will try to get a time slot set up with them.
+supreeth: other than meeting with OCP
+sai: I just posted a link to hw management workgroup
+sai: there are a couple topics from Intel on OpenBMC
+sai: "cyclone based runbmc solution"
+sai: James could you shed some light?
+james: talk about a specific implementation we are doing for one of our products
+sai: "moving intel node manager to openbmc"
+sai: are they part of openbmc team?
+sai: openbmc seems heavyweight for that.
+
+topic #3.5
+nancy: I have a tangent topic
+nancy: rick mentioned OE looking for openbmc presenters.
+nancy: call for papers is open for openbmc (exception).
+nancy: how important is it and who might be able to send someone.
+nancy: its feb 3rd.
+nancy: they want to know how we use yocto.
+sagar: let me check.  not much notice...
+brad: I'll ask around too.
+
+topic #4
+sagar: nothing new to report here.
+sai: nothing new to report.
+sai: keep it here for now to see if any progress appears.
+
+topic #5
+brad: lets talk metrics
+james: I wrote a note.
+brad: any action I should do?
+james: I can reach out to Kurt, the goal being to gauge kurts feedback.
+brad: and you come back and share with us?
+james: sure.
+james: the goal of the metrics for me is what is the health of the project.
+james: I don't think that is what the graph showed.
+sai: so you believe we need the metrics?  or against it?
+james: I think management wants it.
+james: I like to see it.  for health and progress.
+sai: we need them, its just the ones Kurt did does not capture?
+sai: lets send the message to work together and not shut it down.
+james: the point was it could be brought up and used as a stick.
+brad: I think the distribution looks unhealthy right now.
+
+topic #8
+nancy: not much other than there are a lot of intel-ipmi-oem forks.
+brad: is there a path to upstreaming changes?
+nancy: do others see this problem?
+james: are you implementing commands that conflict with ours?
+nancy: I think so, yes.
+james: we probably need openbmc specific commands.
+james: that meet common needs.
+james: we need a group id.
+brad: we are out of time.  will put this topic early next time
+
+```
 
 ## 12/31/19
 ### Agenda
