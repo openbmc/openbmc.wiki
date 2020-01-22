@@ -58,7 +58,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Notes
 
 #### User Profile Settings 
-- Reviewed current design (still testing with users) 
+- Reviewed current design: https://ibm.invisionapp.com/share/Q6NZ13M3A5B#/screens/319377577 (still testing with users)
 - This is the last change being made within the Angular UI 
 
 #### Style Guide shared by IBM
