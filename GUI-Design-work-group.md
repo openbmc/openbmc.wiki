@@ -44,8 +44,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Yoshie Muranaka (IBM)
 - Ryan Arnell (IBM)
 - Jandra Aranguren (IBM)
-- Forest Clark (Phoenix)
-- Bruce Mitchell (Phoenix)
+- Forest Clark (Phoenix Technologies)
+- Bruce Mitchell (Phoenix Technologies)
 - Jason Bills (Intel)
 - Gunnar Mills (IBM)
 - Jhon R. (?)
@@ -120,8 +120,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Derick Montague (IBM)
 - Nicole Conser (IBM)
 - Gunnar Mills (IBM)
-- Forest Clark (Phoenix)
-- Bruce Mitchell (Phoenix)
+- Forest Clark (Phoenix Technologies)
+- Bruce Mitchell (Phoenix Technologies)
 
 ### Notes
 #### Vue Prototype Discussion
@@ -190,7 +190,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Derick Montague (IBM)
 - Nicole Conser (IBM)
 - Gunnar Mills (IBM) 
-- Bruce Mitchell (Phoenix Systems)
+- Bruce Mitchell (Phoenix Technologies)
 - Dave (?) - Did not provide intro or feedback
 - Luiz(Ext) (?) - Did not provide intro or feedback
 - Nouza Torres (?) - Did not provide intro or feedback
