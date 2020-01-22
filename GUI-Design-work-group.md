@@ -13,12 +13,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 922 477 725 <br>
 
-## 01/22/20
+## 02/22/20
 ### Agenda
-* Review proposed layout updates
-* Review Style Guide mockup (if ready)
-* WebUI Vue repo overview
-* User Profile Settings (Low Fidelity Prototype)
+* 
 
 ### Attendees
 - 
@@ -30,6 +27,69 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - 
 #### Action items
 - 
+
+## 01/22/20
+### Agenda
+* Review proposed layout updates
+* Review Style Guide mockup (if ready)
+* WebUI Vue repo overview
+* User Profile Settings (Low Fidelity Prototype)
+
+### Attendees
+- Sushil Singh (IBM)
+- Rahul Maheshwari (IBM)
+- Nicole Conser (IBM)
+- Yoshie Muranaka (IBM)
+- Ryan Arnell (IBM)
+- Jandra Aranguren (IBM)
+- Forest Clark (Phoenix)
+- Bruce Mitchell (Phoenix)
+- Jason Bills (Intel)
+- Gunnar Mills (IBM)
+- Jhon R. (?)
+- Wepes Cintro (?)
+- Kall (?)
+
+### Notes
+#### Style Guide shared by IBM
+- Color are same from original UI, naming conventions changed to match bootstrap naming
+- Typography: Font is Helvetica, minor changes from original to font sizes and color
+- Certain sytles/colors will be changed through bootstrap theming
+    - Goal is to build with minimal customization first to make themeing easier later
+- Intel: May be dropping Intel fork Kathy was working on but would like to keep some of the concepts she was working on. Intel may be moving back to current upstream repo and drop the fork
+    - Intel will be moving to Vue with IBM
+- Shared single and 2 column modal specs
+- Shared warning confirmation modal
+- Shared form field and validation specs
+- Shared checkbox, radio buttons, toggle, date range field, and upload components as implemented by the original UI
+- Shared buttons, button states and button icons
+- Updated header buttons with Intel proposed icon changes for health and power states
+    - Jason: Intel logo is tall and does not work well with new design. Is there a way to make the navigation and header customizable for larger logos?
+    - IBM: Proposes defining guidelines/recommendations for logo considerations
+- Page layout skeleton defined (page, section, content, button actions)
+- Expand/collapse side navigation, shared nav item states, and host information at the bottom of nav
+- Shared tabe with batch operation
+- Shared toast notification colors and icons
+
+#### Proposed layout updates
+- Sever LED page, Network settings pages hve been designed
+- Yoshie: concerned about the yellow warning icon in status icon. May not render well on black background
+-Jason: Is there a way to do rounded buttons?
+    - Yoshie: Yes, there is a global sass variable to trigger rounded corners
+
+#### Vue repo
+- New production repo https://github.com/openbmc/webui-vue
+- Currently migrating changes from the Vue prototype to the new repo
+- Will be building out documentation with the new repo
+- Bruce: Would like a roadmap or timeline to share with Phoenix Technologies
+    - IBM: Vue migration should tentatively reach parity with Angular.js UI by June 2020, Angular UI is the default until migration complete
+    - IBM: Moving to Redfish API moving forward
+    - IBM: OpenBmc repo in Github contains open issues
+
+#### Action items
+- Add presenting roadmap to the next workgroup meeting
+- Gunnar working on recipe for new application
+- Consider branding concerns for company logos and create logo guidelines to fit community needs to include in project documentation
 
 ## 01/08/20
 ### Agenda
