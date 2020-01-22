@@ -14,7 +14,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 922 477 725 <br>05
 ## 02/05/20
 ### Agenda
-* 
+- Discuss webui-vue roadmap/progress
+- Discuss recipe for the new Vue application
+- Discuss logo dimension guidelines (if ready)
+- Discuss updated layout mockups
 
 ### Attendees
 - 
@@ -100,6 +103,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Create logo dimension guidelines + add to project documentation 
 - Consider how to handle logos that do not meet these guidelines 
 - Consider adding “username” somewhere in UI
+
 
 ## 01/08/20
 ### Agenda
