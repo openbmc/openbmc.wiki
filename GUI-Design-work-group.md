@@ -61,7 +61,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - [https://ibm.invisionapp.com/share/QANZHJKP74E](https://ibm.invisionapp.com/share/QANZHJKP74E)
 - Colors are the same as original UI; naming conventions changed to match bootstrap naming
 - Typography: Font is Helvetica, minor changes from original to font sizes and color
-— Discussed elements of style guide that will be overrideable (via Bootstrap theming) in order to accommodate customer preferences: colors, typography, rounded buttons, rounded modals... 
+- Discussed elements of style guide that will be overrideable (via Bootstrap theming) in order to accommodate customer preferences: colors, typography, rounded buttons, rounded modals... 
 	- The goal is to build with minimal customization first, to make theming easier later
 - Discussed the vertical space taken up by page titles – open to alternative proposals as long as user can clearly establish where they are
 - Shared: 
