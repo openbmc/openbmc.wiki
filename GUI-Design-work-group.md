@@ -53,6 +53,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ### Notes
 #### Style Guide shared by IBM
+- [https://ibm.invisionapp.com/share/QANZHJKP74E](https://ibm.invisionapp.com/share/QANZHJKP74E)
 - Colors are the same colors from original UI, naming conventions changed to match bootstrap naming
 - Typography: Font is Helvetica, minor changes from original to font sizes and color
 - Certain styles/colors will be changed through bootstrap theming
