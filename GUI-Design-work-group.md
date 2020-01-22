@@ -52,11 +52,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ### Notes
 #### Style Guide shared by IBM
-- Color are same from original UI, naming conventions changed to match bootstrap naming
+- Colors are the same colors from original UI, naming conventions changed to match bootstrap naming
 - Typography: Font is Helvetica, minor changes from original to font sizes and color
-- Certain sytles/colors will be changed through bootstrap theming
-    - Goal is to build with minimal customization first to make themeing easier later
-- Intel: May be dropping Intel fork Kathy was working on but would like to keep some of the concepts she was working on. Intel may be moving back to current upstream repo and drop the fork
+- Certain styles/colors will be changed through bootstrap theming
+    - The goal is to build with minimal customization first to make theming easier later
+- Intel: Maybe dropping Intel fork Kathy was working on but would like to keep some of the concepts she was working on. Intel may be moving back to the current upstream repo and drop the fork
     - Intel will be moving to Vue with IBM
 - Shared single and 2 column modal specs
 - Shared warning confirmation modal
@@ -64,16 +64,16 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Shared checkbox, radio buttons, toggle, date range field, and upload components as implemented by the original UI
 - Shared buttons, button states and button icons
 - Updated header buttons with Intel proposed icon changes for health and power states
-    - Jason: Intel logo is tall and does not work well with new design. Is there a way to make the navigation and header customizable for larger logos?
+    - Jason: Intel logo is tall and does not work well with the new design. Is there a way to make the navigation and header customizable for larger logos?
     - IBM: Proposes defining guidelines/recommendations for logo considerations
 - Page layout skeleton defined (page, section, content, button actions)
 - Expand/collapse side navigation, shared nav item states, and host information at the bottom of nav
-- Shared tabe with batch operation
+- Shared table with batch operation
 - Shared toast notification colors and icons
 
 #### Proposed layout updates
-- Sever LED page, Network settings pages hve been designed
-- Yoshie: concerned about the yellow warning icon in status icon. May not render well on black background
+- Sever LED page, Network settings pages have been designed
+- Yoshie: concerned about the yellow warning icon in status icons. May not render well on black background
 -Jason: Is there a way to do rounded buttons?
     - Yoshie: Yes, there is a global sass variable to trigger rounded corners
 
@@ -88,7 +88,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 #### Action items
 - Add presenting roadmap to the next workgroup meeting
-- Gunnar working on recipe for new application
+- Gunnar working on a recipe for new application
 - Consider branding concerns for company logos and create logo guidelines to fit community needs to include in project documentation
 
 ## 01/08/20
