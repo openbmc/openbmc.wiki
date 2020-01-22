@@ -16,7 +16,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 01/08/20
 ### Agenda
 * User Profile Low Fidelity Prototype
-* TBD
+* Review proposed layout updates
+* Review Style Guide Mock up (if ready)
+* WebUI Vue repo overview
 
 ## 01/08/20
 ### Agenda
