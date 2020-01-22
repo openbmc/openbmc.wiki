@@ -81,7 +81,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 #### Proposed layout updates
 - Jason (Intel) asked if you can still search for keywords that are in the scrollable section in the collapsible navigation menu 
 - Yoshie: concerned about the yellow warning icon in status icons. May not render well on black background
--Jason: Is there a way to do rounded buttons?
+- Jason: Is there a way to do rounded buttons?
 	- Yoshie: Yes, there is a global sass variable to trigger rounded corners
 
 #### Vue repo
