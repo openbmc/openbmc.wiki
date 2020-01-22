@@ -2,7 +2,7 @@
 phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 
 ## When
-**Every other Wednesday @ 10am CST**<br>
+**Every other Wednesday @ 10:00 AM CST**<br>
 **Next Meeting**: Wednesday, Feb 05, 2020 @ 10:00 AM CST
 
 ## Meeting Info
