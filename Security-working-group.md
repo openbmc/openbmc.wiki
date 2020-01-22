@@ -14,7 +14,7 @@ Recent topics are:
    - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
    - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404 (BMC threat model - in review)
 
-## Access information
+## Access information (meetings)
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT).
 
 The video and phone access: 
@@ -22,10 +22,9 @@ The video and phone access:
 * Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958.  [Click here for other phone numbers](https://ibm.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=756982637&tollFree=1)
 * Visit the Webex web site for more ways to join or for an updated access code.
 
-## Agenda items and notes from previous meetings
-The agenda and meeting notes are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
+**Agenda items and notes from previous meetings** are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
 
-Meetings are informal.  If you have a topic, add it to the agenda, or simply attend a meeting and introduce your topic there.
+Meetings are informal.  If you have a topic, add it to the agenda, send an email to the list, or simply attend a meeting and introduce your topic there.
 
 ## Where to find more information
 
@@ -64,8 +63,20 @@ Here are some things the community will look for as it prepares for a release.  
 3. Review security-related test cases. (list?)
 4. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
 
+## Security assurance workflow
+We use publicly-available comprehensive security assurance schemes to prioritize work into the project.
+
+The following documents offer very broad security guidance for OpenBMC development.  We use these documents to identify security features and practices that apply to OpenBMC.  The list below is contains representative samples and is not intended as a complete list.  Including a document should not be interpreted to mean OpenBMC follows the security scheme or complies with its guidance.
+ - The [Operating System Protection Profile (OSPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=442&id=442), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
+- The [Virtualization Protection Profile (VPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=408&id=408) considers the BMC to be part of the platform management system.
+- The Cloud Security Industry Summit [CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md).
+- The Open Compute Project [OCP Security Project](https://www.opencompute.org/wiki/Security).
+- The [Center for Internet Security (CIS)](https://www.cisecurity.org/).
+
+TODO: List security items that are important to project members, prioritize cost/benefit, and file defects against the project for new functions or features, doc updates needed, etc.  But consider [how to report a security vulnerability](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md) to report security bugs.
+
 ## Security assurance wish list
-- Follow recommendations in publications such as CSIS Secure Firmware Development Best Practices, last seen here: goo.gl/uEoAh4
+- Follow recommendations in publications such as [CSIS Secure Firmware Development Best Practices]().
 - Checklist to help developers and testers think about security.
 - Identify core security packages (and document their modes) Examples: busybox, openssl, dropbear.
 - Identify configurations that are secure by default and provide mechanism (default recipe or add-on layer that sets them).
@@ -80,19 +91,17 @@ The group is interested in the following initiatives.
 ### Security testing
 - Prevent denial of service (DoS) attacks which can be launched by script kiddies or by accidental misconfiguration of other agents in the data center.  Example: 443 port renegotiation attack (CVE-2011-1473) - https://github.com/openbmc/openbmc/issues/3624, attacks that can be prevented by rate limiting, etc.
 - Work with the [OpenBMC test working group](https://github.com/openbmc/openbmc/wiki/Test-work-group).
-- Develop security requirements to test against
+- Develop security requirements to test against (see the "security assurance workflow" section above).
 - Scan source code for security vulnerabilities: https://www.sonarqube.org.  (The existing clang-format tool is run during CI from here: https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py#L510.)
 - Network penetration testing
 - Host-based penetration testing?
 - Fuzzing
 
-### Current development work with security impact
-This is added to the meeting agenda on an ad-hoc basis.  (Previously the current work was tracked under [wiki/Work-in-progress](https://github.com/openbmc/openbmc/wiki/Work-in-progress) with the #security tag.  This was used only for part of 1H2019.)
-
 ### Working group Action Items
 
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
    - Discussed here: https://lists.ozlabs.org/pipermail/openbmc/2019-September/018379.html
+   - Allow BMC admin to disable network IPMI - https://github.com/ibm-openbmc/dev/issues/612
 - Action Item(Google): Submit fixes to make ipmi-pass optional.
 - Action Item: Look into and apply a static code analysis CI. (Under review)
 - Action Item: whitelist extra security in CI (gcc or clang).
@@ -109,6 +118,9 @@ This is added to the meeting agenda on an ad-hoc basis.  (Previously the current
 
 ### Model OpenBMC security functions
 - Security models (firmware, physical access, trusted host)
+   - OpenBMC architecture: https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/27969
+   - Threat model (review): https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404
+   - Network threats: https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
 - Describe use cases (hobbyist, enterprise, scale out)
 - List security features [list]:
    - Linux logins, SSH, PAM, LDAP, ReST APIs, web interfaces, reverse proxy, key pairs and certificates for: SSH, SSL, Firewall
@@ -150,8 +162,6 @@ This is added to the meeting agenda on an ad-hoc basis.  (Previously the current
  - https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
  - The Common Criteria (CC) standard: https://www.commoncriteriaportal.org/cc/
  - CA Law SB327 - https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB327 as it related to authentication to the BMC via its network connection.
- - CSIS Secure Firmware Development Best Practices - https://www.opencompute.org/documents/csis-firmware-security-best-practices-position-paper-version-1-0-pdf
-
 
 ## Why is security important?
 
