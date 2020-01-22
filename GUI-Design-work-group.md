@@ -49,6 +49,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Jhon R. (?)
 - Wepes Cintro (?)
 - Kall (?)
+- Derick Montague (IBM)
 
 ### Notes
 #### Style Guide shared by IBM
