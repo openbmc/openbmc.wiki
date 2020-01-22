@@ -49,48 +49,57 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Wepes Cintro (?)
 - Kall (?)
 - Derick Montague (IBM)
+- Dixsie Wolmers (IBM)
 
 ### Notes
+
+#### User Profile Settings 
+- Reviewed current design (still testing with users) 
+- This is the last change being made within the Angular UI 
+
 #### Style Guide shared by IBM
 - [https://ibm.invisionapp.com/share/QANZHJKP74E](https://ibm.invisionapp.com/share/QANZHJKP74E)
-- Colors are the same colors from original UI, naming conventions changed to match bootstrap naming
+- Colors are the same as original UI; naming conventions changed to match bootstrap naming
 - Typography: Font is Helvetica, minor changes from original to font sizes and color
-- Certain styles/colors will be changed through bootstrap theming
-    - The goal is to build with minimal customization first to make theming easier later
-- Intel: Maybe dropping Intel fork Kathy was working on but would like to keep some of the concepts she was working on. Intel may be moving back to the current upstream repo and drop the fork
-    - Intel will be moving to Vue with IBM
-- Shared single and 2 column modal specs
-- Shared warning confirmation modal
-- Shared form field and validation specs
-- Shared checkbox, radio buttons, toggle, date range field, and upload components as implemented by the original UI
-- Shared buttons, button states and button icons
+— Discussed elements of style guide that will be overrideable (via Bootstrap theming) in order to accommodate customer preferences: colors, typography, rounded buttons, rounded modals... 
+	- The goal is to build with minimal customization first, to make theming easier later
+- Discussed the vertical space taken up by page titles – open to alternative proposals as long as user can clearly establish where they are
+- Shared: 
+	- single and 2 column modal specs
+	- warning confirmation modal
+	- form field and validation specs
+	- checkbox, radio buttons, toggle, date range field, and upload components as implemented by the original UI
+	- buttons, button states and button icons
+	- table with batch operation
+	- toast notification colors and icons
 - Updated header buttons with Intel proposed icon changes for health and power states
-    - Jason: Intel logo is tall and does not work well with the new design. Is there a way to make the navigation and header customizable for larger logos?
-    - IBM: Proposes defining guidelines/recommendations for logo considerations
+- Jason commented on the header length and how it doesn’t accommodate long vertical logos 
+	- IBM: Proposes defining guidelines/recommendations for maximum logo width & height
 - Page layout skeleton defined (page, section, content, button actions)
 - Expand/collapse side navigation, shared nav item states, and host information at the bottom of nav
-- Shared table with batch operation
-- Shared toast notification colors and icons
 
 #### Proposed layout updates
-- Sever LED page, Network settings pages have been designed
+- Jason (Intel) asked if you can still search for keywords that are in the scrollable section in the collapsible navigation menu 
 - Yoshie: concerned about the yellow warning icon in status icons. May not render well on black background
 -Jason: Is there a way to do rounded buttons?
-    - Yoshie: Yes, there is a global sass variable to trigger rounded corners
+	- Yoshie: Yes, there is a global sass variable to trigger rounded corners
 
 #### Vue repo
 - New production repo https://github.com/openbmc/webui-vue
 - Currently migrating changes from the Vue prototype to the new repo
 - Will be building out documentation with the new repo
-- Bruce: Would like a roadmap or timeline to share with Phoenix Technologies
-    - IBM: Vue migration should tentatively reach parity with Angular.js UI by June 2020, Angular UI is the default until migration complete
-    - IBM: Moving to Redfish API moving forward
-    - IBM: OpenBmc repo in Github contains open issues
+- Intel may be dropping the fork Kathy was working on, but would like to keep some of the concepts she was working on. 
+- Intel will move to Vue with IBM 
+- Bruce (Phoenix Technologies) asked about an Angular-to-Vue timeline. 
+	- IBM: Our goal is to reach parity with Angular by June 2020 (plus adding language translation & Redfish adoption) 
+- Companies can still use the Phosphor WebUI (default repo until June) — Phosphor will always exist 
 
 #### Action items
-- Add presenting roadmap to the next workgroup meeting
-- Gunnar working on a recipe for new application
-- Consider branding concerns for company logos and create logo guidelines to fit community needs to include in project documentation
+- Add presenting roadmap to Wiki + next workgroup meeting agenda
+- Gunnar working on a recipe for the new Vue application
+- Create logo dimension guidelines + add to project documentation 
+- Consider how to handle logos that do not meet these guidelines 
+- Consider adding “username” somewhere in UI
 
 ## 01/08/20
 ### Agenda
