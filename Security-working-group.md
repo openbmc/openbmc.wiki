@@ -64,9 +64,10 @@ Here are some things the community will look for as it prepares for a release.  
 4. Write up any other messages for the release notes.  For example, we can provide guidance to OpenBMC users that cover security practices or secure configurations, or highlight limitations which are new for the release.
 
 ## Security assurance workflow
-We use publicly-available comprehensive security assurance schemes to prioritize work into the project.
+We use publicly-available [information assurance](https://en.wikipedia.org/wiki/Information_assurance) documents 
+to help prioritize security work and ensure all areas are addressed.  We do not follow any particular approach, and instead use the documents to identify security features and practices applicable to OpenBMC.  The information here is intended to be applicable to any security assurance scheme.
 
-The following documents offer very broad security guidance for OpenBMC development.  We use these documents to identify security features and practices that apply to OpenBMC.  The list below is contains representative samples and is not intended as a complete list.  Including a document should not be interpreted to mean OpenBMC follows the security scheme or complies with its guidance.
+The list below is contains representative secure assurance documentation; it is not intended as a complete list.  Including a document should not be interpreted to mean OpenBMC follows the security scheme or complies with its guidance.
  - The [Operating System Protection Profile (OSPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=442&id=442), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
 - The [Virtualization Protection Profile (VPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=408&id=408) considers the BMC to be part of the platform management system.
 - The Cloud Security Industry Summit [CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md).
