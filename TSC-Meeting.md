@@ -1,6 +1,12 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 2/11/20
+### Agenda
+1. brad: roll call for 2/25
+2. nancy: forks of intel-ipmi-oem repo.
+3. brad: email brad sent to the TSC.
+
 ## 1/28/20
 ### Agenda
 1. brad: roll call for 2/11
@@ -13,6 +19,108 @@ be posted here.
 8. brad: metrics discussion
 9. brad: what does it mean to be oem.
 10. brad: brainstorm ideas on what it means to be running OpenBMC.
+
+Minutes
+```
+att - brad, supreeth
+
+brad: roll call for 2/11
+
+brad: yes
+nancy: yes
+sai: yes
+supreeth: yes
+james: yes
+sagar: yes
+
+Topic #2:
+Nancy: can we move to next meeting?
+brad: sure.  moved to 2/11.
+
+Topic #3:
+sai: met with ibm/intel reps.
+sai: about 45 attendees
+sai: arm?
+sagar: when is this meetup?
+sai: there is a manager from intel and ibm.  we are working out details.
+sagar: is there a timeline?
+sai: in march, not sure on the date.
+sai: 2 day event, friday and saturday.
+sai: format 1 day of presentations and 1 day of meetup - tbd
+sai: no ibm/intel reps from bangalore at the ocp summit.
+sai: I heard arm has a team in india working on OpenBMC.
+supreeth: we are asking for them to contribute to upstream.
+sai: one open item - who hosts?  intel ibm or both?
+sai: some issues with hosting at the office itself.  looking at a hotel / off site venue.
+sai: meeting tomorrow
+sai: will coordinate on the mailing list when venue and date is known.
+supreeth: is there a limit?
+sai: 50-60?  but would like to know what the maximum is.
+sagar: I'll check if someone from microsoft can travel.
+brad: everyone should be able to go.  do we agree we should favor diversity?
+<everyone>: yes
+
+Topic #4:
+brad: ibm may host
+brad: probably in Austin.
+supreeth: if in Austin arm may be interested in co-hosting.
+brad: any preference for timeframe?
+nancy: september
+james: lead time for travel budget - 1 qtr out - minimum.
+nancy: if we know the format, etc, you can get travel approval based on presentations.
+james: even leading topic.
+nancy: way to propose the hacking topics is needed.
+brad: I'd like to push for lightning talk format like day 3-4 of OSFC.
+everyone: go for it.
+nancy: how long?
+brad: previous ones have been two or three.  or two with a wind-down day.
+nancy: I like the larger room format.
+james: after you get a date, need to get registration going as early as possible.
+james: and logistics information.
+brad: nuvoton brought hardware.  was it hard to put it on the network?
+james: no.  we have guest network.
+sai: will it be live or recorded?
+nancy: osfc is recorded.
+james: possibly have to disclose that.
+brad: value in recording?
+sai: the presentations for sure.
+james: at a minimum made available.
+nancy: we don't have a place for slides?
+james: they are on google docs.
+brad: we do have a place for slides.
+brad: ok if someone reaches out?
+james: no problem
+nancy: no problem
+sai: we are following one-off event planning for openbmc specific.
+sai: or should we piggy-back on something else?
+sagar: should we go to a TLF conference?
+james: is there a cost presenting at ELC?
+nancy: Redfish was at ELC last year?
+nancy: they often have side-events.
+nancy: open source summit was where the redfish event was.
+nancy: they had events on the side.  redfish workshop was one of them.
+supreeth: side events are only open to dmtf forum members
+sai: I will check on cost for OpenBMC associated with TLF events (OSS or ELC).
+
+Topic: #5:
+sai: openbmc slot is secured.  Nancy has prez.
+sai: other topic - can we have F2F with OCP.
+sai: I talked to Bill/Rajiv - they want to understand the goal of the F2F.
+sai: They would like to meet earlier.
+nancy: f2f is easier at OCP.
+james: when
+sai: anytime in the next 4 weeks.
+james: sgtm.
+sai: what kind of collaboration between OpenBMC and OCP?
+supreeth: we were interested in hw standardization.
+supreeth: arm, x86, power have their own interfaces.
+supreeth: ocp is coming up with a spec wrt the hw interfaces
+supreeth: how can we contribute to that part.
+sai: is that redfish?  or something else?
+supreeth: runbmc.  SEI. SCM.
+sai: lets continue next time.
+
+```
 
 ## 1/14/20
 ### Agenda
