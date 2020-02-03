@@ -7,12 +7,12 @@ Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
 **Next Meeting**: Wednesday, Feb 05, 2020 @ 10:00 AM CST
 
 ## Meeting Info
-**Meeting number**: 922 477 725 <br>
-**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=ma668120f8b481aa631801a669078d463 <br>
+**Meeting number**: 928 897 665 <br>
+**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=me2fd646c628fb114daf346ef18401f1d <br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
-**Access code**: 922 477 725 <br>05
+**Access code**: 928 897 665<br>
 ## 02/05/20
 ### Agenda
 - Discuss webui-vue roadmap/progress
