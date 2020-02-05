@@ -13,6 +13,22 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
+
+## 02/19/20
+### Agenda
+-
+
+### Attendees
+-
+
+### Notes
+#### Topic
+-
+#### Topic
+-
+#### Action items
+-
+
 ## 02/05/20
 ### Agenda
 - Discuss webui-vue roadmap/progress
@@ -21,15 +37,40 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Discuss updated layout mockups
 
 ### Attendees
-- 
+- Derick Montague (IBM)
+- Gunnar Mills (IBM)
+- Bruce Mitchell (Phoenix)
+- Rahul Maheshwari (IBM)
+- Ryan Arnell (IBM)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
+- Jason Bills (Intel)
+- Jonathon/Timothy
 
 ### Notes
 #### Topic
-- 
-#### Topic
-- 
+-
+
+#### Layout
+- Menu will be updated and put in alphabetical order versus by usage priority
+- Kathy (Intel) had implemented graphics/graphs on the overview page that is available to share
+  - IBM: has not seen the proposed graphs before
+  - Intel: demo'd graph designs
+- IBM: will be working on mobile/ small screen layout design
+- Quicklinks redesigned based on Intel's proposal, IBM will share during next workgroup
+
+
+#### Logo
+- Need to determine ideal logo dimension size
+- Exploring logo placement options: navigation or header
+- If the logo is in the navigation, would it be an issue if logos are hidden when the navigation is collapsed?
+  - Intel: would like logo shown all the time and would likely opt for the header placement than have it potentially hidden in the navigation
+
+#### Updates
+- Phoenix: SSL changes will be coming up soon, may require UI updates for certificates
+
 #### Action items
-- 
+- Next meeting: IBM will share progress on Vue repo and branding guideline recommendations
 
 ## 01/22/20
 ### Agenda
