@@ -6,6 +6,7 @@ be posted here.
 1. brad: roll call for 2/25
 2. nancy: forks of intel-ipmi-oem repo.
 3. brad: email brad sent to the TSC.
+4. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
 
 ## 1/28/20
 ### Agenda
