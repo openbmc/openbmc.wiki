@@ -14,55 +14,53 @@ Conference ID: 33945974
 ## Minutes 2/10/2020
 Attendees - Intel (Sumanth, Raja Sekar, Wiktor, Mansi, Arun, Richard, Iwona, Smriti). IBM (Deepak, Andrew)
 1. Socket based / D-Bus approach. Plans? Looking for Component communications, not only for BMC to Host (BIOS)
-Andrew: Currently exploring socket based approach. Currently alerting mechanism is not there. Socket based event based mechanism (2 types). Currently will be delayed. Ok to go ahead with D-Bus model approach (which provides a way to switch to Socket based approach).
+Andrew: Currently exploring socket based approach. Alerting mechanism is not there like D-Bus. 2 types based mechanism is explored (Netlink for eventing). Will be delayed due to other priority. Ok to go ahead with D-Bus model approach (which provides a way to switch to Socket based approach).
 2. Lib Core MCTP --> C / C++  (If socket based logic, then C code is not needed right?) --> 
-Andrew: Still want libcoreMCTP in C for purpose of re-use. Ok to approach daemon in c++, with libcoremctp C.
-Richard: Daemon being C++ & libcoreMCTP in C should be ok to start as many code can be reused.
+Andrew: Still want libMCTP in C for purpose of re-use. Ok to approach daemon in c++, with libmctp in C.
+Richard: Daemon being C++ & libMCTP in C should be ok to start as many code can be reused.
 Deepak: libpldm responder implemented in c, for the same reason.
 3. What about smbus / PCIe (can we maintain C++)
 Andrew: Preference is to have single library to include libMCTP & binding.
+Richard: We can maintain separate binding library, will revisit the +/- and then come back (Should be ok to have single
+library to include mctp, binding, control commands).
 Deepak: What about long term?
 Richard & Andrew: long term kernel based approach.
 
-## Agenda 2/10/2020
-### MCTP Related
-1. Socket based / D-Bus approach.  Plans ?  Looking for Component communications, not only for BMC to Host (BIOS)
-2. Lib Core MCTP --> C / C++  (If socket based logic, then C code is not needed right?) 
-   What about smbus / PCIe  ( can we maintain in C++?)"
 #### Feature based support
 1. Bus owner / Device End point model ? 
-Andrew: Root bus owner, bus owner & device endpoint all are needed. 
+Andrew: Root bus owner, bus owner & device endpoint all are needed (Other than D.E, not immediate).
 Richard: Smbus B.O is needed, and PCIe will be D.E (Iwona confirmed).
 2. Discover of devices in MCTP ?
 Andrew: want to support, not immediately.
-Richard: From Intel we will be implementing this in first place.
+Richard: From Intel we will be implementing this in first place as our SMBus binding needs the same.
 3. Dynamic EID / Static / Both ?
 Andrew: Not in near future. 
-richard: 
-4. Single / Multiple Network (Top most Bus owner needed?)
+Richard: SMBus binding, requires Dynamic EID allocation for the discovered devices.
+4. Single Network (Top most Bus owner needed?)
 Andrew: Top most bus owner needed.
-Richard: Not in immediate future.
-
+Richard: Not in immediate future, Will be going ahead with Bus owner, with statically allocated EID Pool.
 5. Routing / Bridging support
 Andrew: General plans, not immediate
 Richard: Not immediate
-
 6. Rate query / limit support ? 
 Andrew: having some performance issues, hence looking in to this to do BTU increased size.
 Richard: Not immediate
-
 #### LibMCTP
 1. Planning to support multiple message support (Interleaving)? (Code seems to support)
 Andrew: Yes. 
 2. Device endpoint --> Planning to support ERROR_NOT_READY / ERROR_INVALID_DATA for unsupported types 
-Andrew: Won't dropping won't be enough
-Richard:  
+Andrew: Won't dropping won't be enough, 
+Richard: will double check, thought we should return error.
 3. Timeout --> Currently it is not handled ? Planning ? 
-Andrew: 
-Richard: 
+Andrew: yes, we need to support.
+Richard: We needed this feature, as we are implementing SMBus as B.O.
 #### Control Commands
 1. No commands currently implemented. Needed ? We want to implement all Bus owner discovery etc.
-Andrew: libMCTP owning, spec, including control & binding.
+Andrew: Yes, need to plan.
+Richard: We need this, we can start on this then. 
 
-Any other opens
-
+Regarding Maintainership:
+Richard: We will start contributing towards the daemon, SMBUS & PCIe VDM binding along with control commands. Need to add as reviewers in your contributions as well. Need to have one intel Maintainer
+Andrew: Iwona is already in reviewer list, Richard can add himself as well. Once contribution started, we can add more
+maintainers
+Richard: That would be fine. Maintainers, can make sure, that it is ok by working together and bringing resolution to things which are not in agreement.
