@@ -1,4 +1,7 @@
 # Changelog
+Update and farewell 2020-02-10.  I am deleting this wiki; see reasons below.  For me personally, I am getting what 
+I need from the security working group wiki https://github.com/openbmc/openbmc/wiki/Security-working-group (Joseph)
+
 This experimental changelog was started part way through OpenBMC 2.7 development.  However, it was perhaps misguided.  We'll continue through the 2.7 release, then discontinue use.  The preferred practice is to create content in github issues and label them appropriately (such as https://github.com/openbmc/openbmc/labels/Release2.7).  Let's try that exercise for the 2.7 release.
 
 This shows noteworthy changes that were merged into the project for each [OpenBMC release](https://github.com/openbmc/openbmc/wiki/Releases).  For example, new functions and end-user impacts (differences someone using the external interfaces of an OpenBMC-based system would notice).  This is not intended to be a complete list.
