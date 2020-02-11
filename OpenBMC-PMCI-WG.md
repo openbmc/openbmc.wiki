@@ -1,8 +1,5 @@
 OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications in OpenBMC
 
-## Agenda 2/17/20
-Please add agenda here
-
 ## Meeting Information:
 Weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30), starting 10 Feb 2020
 
@@ -14,8 +11,12 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+## Agenda 2/17/20
+Please add agenda here
+
 ## Minutes 2/10/2020
 Attendees - Intel (Sumanth, Raja Sekar, Wiktor, Mansi, Arun, Richard, Iwona, Smriti). IBM (Deepak, Andrew)
+```
 1. Socket based / D-Bus approach. Plans? Looking for Component communications, not only for BMC to Host (BIOS)
 Andrew: Currently exploring socket based approach. Alerting mechanism is not there like D-Bus. 2 types based mechanism is explored (Netlink for eventing). Will be delayed due to other priority. Ok to go ahead with D-Bus model approach (which provides a way to switch to Socket based approach).
 2. Lib Core MCTP --> C / C++  (If socket based logic, then C code is not needed right?) --> 
@@ -28,8 +29,9 @@ Richard: We can maintain separate binding library, will revisit the +/- and then
 library to include mctp, binding, control commands).
 Deepak: What about long term?
 Richard & Andrew: long term kernel based approach.
-
+```
 #### Feature based support
+```
 1. Bus owner / Device End point model ? 
 Andrew: Root bus owner, bus owner & device endpoint all are needed (Other than D.E, not immediate).
 Richard: Smbus B.O is needed, and PCIe will be D.E (Iwona confirmed).
@@ -48,7 +50,9 @@ Richard: Not immediate
 6. Rate query / limit support ? 
 Andrew: having some performance issues, hence looking in to this to do BTU increased size.
 Richard: Not immediate
+```
 #### LibMCTP
+```
 1. Planning to support multiple message support (Interleaving)? (Code seems to support)
 Andrew: Yes. 
 2. Device endpoint --> Planning to support ERROR_NOT_READY / ERROR_INVALID_DATA for unsupported types 
@@ -61,9 +65,11 @@ Richard: We needed this feature, as we are implementing SMBus as B.O.
 1. No commands currently implemented. Needed ? We want to implement all Bus owner discovery etc.
 Andrew: Yes, need to plan.
 Richard: We need this, we can start on this then. 
-
-Regarding Maintainership:
+```
+#### Regarding Maintainership:
+```
 Richard: We will start contributing towards the daemon, SMBUS & PCIe VDM binding along with control commands. Need to add as reviewers in your contributions as well. Need to have one intel Maintainer
 Andrew: Iwona is already in reviewer list, Richard can add himself as well. Once contribution started, we can add more
 maintainers
 Richard: That would be fine. Maintainers, can make sure, that it is ok by working together and bringing resolution to things which are not in agreement.
+```
