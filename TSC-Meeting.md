@@ -1,6 +1,14 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 2/25/20
+### Agenda
+1. brad: roll call for 3/10
+2. brad: email brad sent to the TSC.
+3. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
+4. nancy: BMC security requirements & OCP
+5. nancy: forks of intel-ipmi-oem repo
+
 ## 2/11/20
 ### Agenda
 1. brad: roll call for 2/25
@@ -8,7 +16,69 @@ be posted here.
 3. brad: email brad sent to the TSC.
 4. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
 5. nancy: BMC security requirements & OCP
-5. nancy: forks of intel-ipmi-oem repo
+6. nancy: forks of intel-ipmi-oem repo
+
+```
+att - brad, supreeth, sai, james, nancy
+
+brad: roll call for 2/25
+
+brad: yes
+nancy: yes
+sai: yes
+supreeth: yes
+james: yes
+
+Topic #3
+brad: what is the pulse of the questions being asked here?
+james: in my court to answer, wanted to touch base at Intel.
+sai: there are so many forks of openbmc out there?  why is the Intel fork any different?
+brad: it isn't so much a fork.  where should the contributions go?  there isn't anywhere to contribute?
+supreeth: with openbmc, we don't have multiple reference platforms.  should we have one?
+james: not sure how that solves the problems.  still going to have differences between power arm and x86.
+supreeth: is it correct there is no x86 that can build upstream?
+sai: if you just talk about build - tiogapass will build.
+brad: is the problem that we don't have an x86 reference system?
+brad: james you will respond to Bruce at some point?
+james: yeah, and I have some notes to share with team.
+brad: I'll send a note with a pointer to the discussion about how anyone can do a code review.
+sai: about accepting patches from outside intel.
+sai: would like to know more?
+james: it was a one-off configuration change.
+sai: which company?
+james: an individual.
+sai: when other companies look, it may not send the right message.
+james: the description indicates this.
+sai: do you anticipate more PRs?
+james: no.
+
+Topic #2
+nancy: I can address the comments, but tying it into ocp/redfish I need help with.
+nancy: worried about it getting booted.
+brad: my read on this is that OCP doesn't really want OpenBMC there?
+supreeth: if under hw-management, we can highlight dmtf, tailored to ocp platforms.
+supreeth: could point to pldm, mctp implementations, based on specification.
+nancy: I can give you edit access to that.  do you want to co-present?
+supreeth: no, but I'll be there and can answer questions.
+nancy: Kurt is going to help out with the release planning slide, etc.
+
+Topic #5
+nancy: some folks want to publish BMC security requirements.
+nancy: many are firmware oriented.
+nancy: it should go through openbmc security working group.
+nancy: is that ok?
+james: not sure what we are agreeing to?
+nancy: is it ok for google, fb, microsoft goes to ocp to present firmware security requirements?
+james: the openbmc security workgroup should define this.
+sai: bmc security at hw level has to go through ocp.
+sai: openbmc as an implementation of firmware - that should go in openbmc.
+supreeth: what if ocp comes up with list of openbmc security requirements?
+supreeth: openbmc security workgroup has a different path?  would we accept the patch?
+nancy: I would expect collaboration between ocp and security WG to occur and sort it out.
+
+Topic #4
+brad: introduction of the problem, will discuss next time.
+```
 
 ## 1/28/20
 ### Agenda
@@ -25,7 +95,7 @@ be posted here.
 
 Minutes
 ```
-att - brad, supreeth
+att - brad, supreeth, james, nancy, sai, sagar
 
 brad: roll call for 2/11
 
