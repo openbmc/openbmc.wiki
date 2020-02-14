@@ -9,7 +9,7 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
   * VirtualBox is widely used within the OpenBMC community.
   * VirtualBox runs on Windows, Linux, Macintosh, and Solaris.
   * You can perform full bit-bake builds and SDK builds.
-  * You can run test cases using the local CI build process with Docker (https://github.com/openbmc/docs/blob/master/local-ci-build.md).
+  * You can run test cases using the local CI build process with Docker (https://github.com/openbmc/docs/blob/master/testing/local-ci-build.md).
   * Does not seem to work when Hyper-V is enabled, so you cannot run Hyper-V and VirtualBox at the same time.
 * Tips
   * Allocate at least 200 Gig of disk space if you want to do full bitbake and SDK builds.
