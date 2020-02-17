@@ -14,6 +14,7 @@ Conference ID: 33945974
 ## Agenda 2/17/20
 1. Repo for MCTP Daemon or shall we use libmctp folder (planning to rename libmctp to mctp / separate repo)?
 2. MCTP design review
+3. Deepak: Quick sync-up on BIOS attributes.
 
 
 ## Minutes 2/10/2020
