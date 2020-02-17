@@ -11,11 +11,42 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 2/17/20
-1. Repo for MCTP Daemon or shall we use libmctp folder (planning to rename libmctp to mctp / separate repo)?
-2. MCTP design review
-3. Deepak: Quick sync-up on BIOS attributes.
+## Agenda 2/24/20
+1. MCTP design document & Interfaces - Discussions.
+2. PLDM daemon logic - write-up discussion.
 
+
+## Minutes 2/17/2020
+```
+Attendees: Intel (Sumanth, Raja Sekar, Richard, Iwona, Surya). IBM (Deepak, Andrew, Tom & Pavithra)
+1. Repo for MCTP Daemon or shall we use libmctp folder (planning to rename libmctp to mctp / separate repo)?
+Andrew: libmctp is designed to maintain for both host & BMC libmctp purpose.
+Richard: Can we maintain both MCTP daemon & library now in libmctp repo, and later change?
+Andrew: Let's start with different repo for the MCTP daemon (separate from libmctp), and revisit (if any requirement changes).
+Richard: Ok.
+Deepak: Already there is too many repo, do we really need one?
+Andrew: Code base is not same (as libmctp will be used by host & BMC). So it's better to maintain separate one (which will have OpenBMC specific interfaces).
+Andrew, Richard & Deepak: Separate repo for MCTP daemon (OpenBMC related interface exposure)
+Note: Will maintain binding in libmctp repo (PCIe vdm & SMBus binding).
+
+2. MCTP design review --> https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/28424/ (Please review offline, and
+we can discuss it on next week call based on need).
+Deepak: question regarding host f/w support, whether looking in re-using the MCTP/PLDM code re-use in Host F/W.
+Richard: UEFI F/W will have it's own implementation of MCTP / PLDM, as it's having it's own standard way of writing, and there are many people who will be using it. Hence don't expect OpenBMC libMCTP to be re-used directly in UEFI F/W.
+
+3. PLDM (Multiple application).
+Richard: Earlier design shows Instance ID assignment as separate daemon (and multiple daemons for sub-functions), which uses library. Any reason for the same. How about maintaining PLDM sub-function in single daemon itself
+Deepak: We want to avoid D-Bus calls, hence using libpldm directly in the application & using D-Bus API for instance ID assignment.
+Richard: How about device discovery notification etc, how it can be processed, Also, how errors are handled, what if the one application which got instance id x crashes, & how instance id x+1 is allotted. What about out of packet error handling.
+Deepak: Timeout happens when response is not recevied. Both sync & async calls track the response based on the instance id. Related to the single daemon usage, as long as it can handle the application, it should be fine. Let us know the proposal.
+Richard: We will further discuss this in next week call, with small write-up.
+
+4. Deepak: Quick sync-up on BIOS attributes. Can we discuss about it in this meeting, or only PMCI
+Richard: This meeting is to specifically discuss about PMCI & Redfish eventing, but don't mind to discuss different topics at the end, if it helps. (Andrew, Iwona, sumanth & everybody else in agreement).
+Deepak: Have few questions related to BIOS attributes, sent a mail
+Surya: Will respond with answers to your question. Please review the design document in place
+Deepak: Going through it, hope to complete in by this weekend.
+```
 
 ## Minutes 2/10/2020
 Attendees - Intel (Sumanth, Raja Sekar, Wiktor, Mansi, Arun, Richard, Iwona, Smriti). IBM (Deepak, Andrew)
