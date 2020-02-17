@@ -12,7 +12,9 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 ## Agenda 2/17/20
-Please add agenda here
+1. Repo for MCTP Daemon or shall we use libmctp folder (planning to rename libmctp to mctp / separate repo)?
+2. MCTP design review
+
 
 ## Minutes 2/10/2020
 Attendees - Intel (Sumanth, Raja Sekar, Wiktor, Mansi, Arun, Richard, Iwona, Smriti). IBM (Deepak, Andrew)
