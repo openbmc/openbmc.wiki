@@ -15,6 +15,8 @@ Conference ID: 33945974
 1. MCTP design document & Interfaces - Discussions.
 2. PLDM daemon logic - write-up discussion.
 
+## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
+
 
 ## Minutes 2/17/2020
 ```
