@@ -28,7 +28,7 @@ Richard: Can we maintain both MCTP daemon & library now in libmctp repo, and lat
 Andrew: Let's start with different repo for the MCTP daemon (separate from libmctp), and revisit (if any requirement changes).
 Richard: Ok.
 Deepak: Already there is too many repo, do we really need one?
-Andrew: Code base is not same (as libmctp will be used by host & BMC). So it's better to maintain separate one (which will have OpenBMC specific interfaces).
+Andrew: Code base is not same (as libmctp will be used by non-BMC devices like host fw). So it's better to maintain separate one for the daemon (which will have OpenBMC specific interfaces).
 Andrew, Richard & Deepak: Separate repo for MCTP daemon (OpenBMC related interface exposure)
 Note: Will maintain binding in libmctp repo (PCIe vdm & SMBus binding).
 
