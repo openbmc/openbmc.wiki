@@ -16,15 +16,17 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 02/19/20
 ### Agenda
--
+- Small screen navigation demo
+- Documentation progress and opportunities for reviews
+- Q & A
 
 ### Attendees
 -
 
 ### Notes
-#### Topic
+#### Small screen navigation demo
 -
-#### Topic
+#### Documentation demo
 -
 #### Action items
 -
@@ -48,9 +50,6 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Jonathon/Timothy
 
 ### Notes
-#### Topic
--
-
 #### Layout
 - Menu will be updated and put in alphabetical order versus by usage priority
 - Kathy (Intel) had implemented graphics/graphs on the overview page that is available to share
@@ -58,7 +57,6 @@ Hosted by Derick Montague (derick.montague@ibm.com)
   - Intel: demo'd graph designs
 - IBM: will be working on mobile/ small screen layout design
 - Quicklinks redesigned based on Intel's proposal, IBM will share during next workgroup
-
 
 #### Logo
 - Need to determine ideal logo dimension size
