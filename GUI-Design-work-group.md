@@ -14,6 +14,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 03/04/20
+### Agenda
+- Discuss roadmap progress
+- Review Date and Time
+- Review Local User management
+
+
 ## 02/19/20
 ### Agenda
 - Small screen navigation demo
@@ -38,7 +45,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
   - This is a shortcoming of the application trying to support accessibility and usability with the hamburger menu that is not nested within the nav element that contains the list of links.
   - Screen reader access is supported by the navigation pattern since it is only hidden visually
 
-#### Documentation demo
+#### Documentation Demo
 - Good progress made and will be helpful to the community
 
 #### Date and Time Review
@@ -46,8 +53,15 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Does IBM have a strong use case for manual or can they use RTC as well?
 - If supporting both manual and RTC, need a way to offer either manual or RTC based on configuration to minimize maintenance. We don't want to support multiple pages if it is not necessary.
 
+#### Translation
+- Discussed the translation process and if there were any concerns with the direction
+
+#### Q & A
+- IBM asked if there were any developers that previously contributed to the WebUI that would be interested in contributing to the Vue efforts.
+
 #### Action items
 - Determine date and time use cases and update design accordingly
+- Add items that community can work on in webui-vue repo
 
 ## 02/05/20
 ### Agenda
