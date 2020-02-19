@@ -4,7 +4,7 @@ Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: February 19, 2020
+**Next Meeting**: March 4, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -22,15 +22,32 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Q & A
 
 ### Attendees
--
+- Jason Bills (Intel)
+- Edgar (Phoenix)
+- Jason Trans (?)
+- Derick Montague (IBM)
+- Ryan Arnell (IBM)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
 
 ### Notes
 #### Small screen navigation demo
--
+- Intel happy with direction of the navigation
+- Questions about keyboard users and conversation in Gerrit review
+  - Keyboard users can escape tabbing into empty navigation using the skip link button
+  - This is a shortcoming of the application trying to support accessibility and usability with the hamburger menu that is not nested within the nav element that contains the list of links.
+  - Screen reader access is supported by the navigation pattern since it is only hidden visually
+
 #### Documentation demo
--
+- Good progress made and will be helpful to the community
+
+#### Date and Time Review
+- Intel systems do not offer manual, they only offer NTP or RTC
+- Does IBM have a strong use case for manual or can they use RTC as well?
+- If supporting both manual and RTC, need a way to offer either manual or RTC based on configuration to minimize maintenance. We don't want to support multiple pages if it is not necessary.
+
 #### Action items
--
+- Determine date and time use cases and update design accordingly
 
 ## 02/05/20
 ### Agenda
