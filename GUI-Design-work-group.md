@@ -18,6 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Small screen navigation demo
 - Documentation progress and opportunities for reviews
+- Date and Time Settings review
 - Q & A
 
 ### Attendees
