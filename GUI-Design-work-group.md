@@ -4,7 +4,7 @@ Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: Wednesday, Feb 19, 2020
+**Next Meeting**: February 19, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
