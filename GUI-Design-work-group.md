@@ -1,6 +1,8 @@
 ## OpenBMC Web UI related work
-AngularJS: phosphor-webui repo: https://github.com/openbmc/phosphor-webui
-Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
+
+- AngularJS: phosphor-webui repo: https://github.com/openbmc/phosphor-webui
+
+- Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
