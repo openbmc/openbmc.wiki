@@ -12,7 +12,7 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 ## Agenda 2/24/20
-1. IPMB & MCTP Over SMBus - co-working together
+1. IPMB & MCTP Over SMBus - co-working together (How about IPMI over KCS & PLDM Over KCS - co-working)
 2. MCTP design document & Interfaces - Discussions.
 3. PLDM daemon logic - write-up discussion.
 4. Few people in pacific time wants to join PMCI WG. Need to see convenient time or monthly once shall we rotate time convenient to US.
