@@ -19,6 +19,27 @@ Conference ID: 33945974
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
+## Minutes 2/24/2020
+Attendees: Intel(Sumanth, Rajasekhar, Arun, Richard, Iwona), IBM (Andrew)
+1. IPMB & MCTP Over SMBus - co-working together (How about IPMI over KCS & MCTP Over KCS - co-working)
+Andrew: Not reached the IPMB problem, but interested in your solution
+For KCS using BT interface and for MCTP binding, using regular KCS (so not facing the problem yet).
+
+2. MCTP design document & Interfaces - Discussions.
+Richard: related to socket based approach, our ultimate goal is coming to socket, but not yet, as there is no standard way of device discovery in socket based approach. We will come to socket based approach, after a year or so.
+Andrew: Is there any prototype for the proposed design & the D-Bus interface. If there is any, exposing the same
+will get better. 
+Richard: Sumanth has uploaded the design document which has picture which will give overview of the D-Bus interface
+Andrew: Didn't had a look at the diagram, will look at it, probably it answers some of the questions.
+Sumanth: Overview of the MCTP design & the D-Bus interface. Will upload the state diagram also.
+Deepak: Won't D-Bus interface causes delay the transaction. Have you checked the timeout
+Richard: Yes, D-Bus will cause some delay, but at the same time, we are running instance for physical medium, and hence multiple daemon will be able to transact in parallel, if medium supports it (which will not be possible, in direct library based approach). Planning to use fd, for larger payload to save time as well. In theory there shouldn't be major difference, as we will save time in other places. We have not done a testing of PLDM timing measurement at this point of time.
+Iwona: Wrapper based query.
+Deepak: What about demux-daemon? Planning to consider demux-daemon with the wrapper for the socket & the D-Bus type.
+Richard: At this point of time planning to keep separate.
+3. PLDM daemon logic - write-up discussion
+4. Few people in pacific time wants to join PMCI WG. Need to see convenient time or monthly once shall we rotate time convenient to US.
+
 
 ## Minutes 2/17/2020
 ```
