@@ -11,11 +11,8 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 2/24/20
-1. IPMB & MCTP Over SMBus - co-working together (How about IPMI over KCS & PLDM Over KCS - co-working)
-2. MCTP design document & Interfaces - Discussions.
-3. PLDM daemon logic - write-up discussion.
-4. Few people in pacific time wants to join PMCI WG. Need to see convenient time or monthly once shall we rotate time convenient to US.
+## Agenda 3/2/20
+PLDM daemon logic - write-up discussion
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
@@ -34,11 +31,22 @@ Andrew: Didn't had a look at the diagram, will look at it, probably it answers s
 Sumanth: Overview of the MCTP design & the D-Bus interface. Will upload the state diagram also.
 Deepak: Won't D-Bus interface causes delay the transaction. Have you checked the timeout
 Richard: Yes, D-Bus will cause some delay, but at the same time, we are running instance for physical medium, and hence multiple daemon will be able to transact in parallel, if medium supports it (which will not be possible, in direct library based approach). Planning to use fd, for larger payload to save time as well. In theory there shouldn't be major difference, as we will save time in other places. We have not done a testing of PLDM timing measurement at this point of time.
-Iwona: Wrapper based query.
+Iwona: Wrapper based query, so that application can work on both D-Bus & socket based approach.
 Deepak: What about demux-daemon? Planning to consider demux-daemon with the wrapper for the socket & the D-Bus type.
-Richard: At this point of time planning to keep separate.
+Richard: At this point of time planning to keep separate the MCTP daemon & the demux-daemon, but need to have wrapper based library.
+
 3. PLDM daemon logic - write-up discussion
+<shifted to next week> as ran out of time.
+
 4. Few people in pacific time wants to join PMCI WG. Need to see convenient time or monthly once shall we rotate time convenient to US.
+Richard: Please check and let me know the worst timing you can support. As few people in U.S are interested, we can host at-least monthly 1 meeting in US timing. 
+Deepak: Planning to support Redfish schema for BIOS configuration
+Richard: Yes, that's the plan
+Deepak: Design document doesn't cover on the same. Can you also publish the work items, and if possible timing, so that
+collaboration can be achieved. 
+Richard: Will request surya to update the document. Yes, we need to do that, so that no two people do the same work.
+May need a mechanism to do that? Do we used anything for this in the past.
+Deepak: Kurt was using google docs or something, will check and revert on the same. 
 
 
 ## Minutes 2/17/2020
