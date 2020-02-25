@@ -21,6 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Discuss roadmap progress
 - Review Date and Time
 - Review Local User management
+- Reference Id table column name in Event Logs
 
 
 ## 02/19/20
