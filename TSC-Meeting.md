@@ -1,6 +1,13 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 3/10/20
+### Agenda
+1. brad: roll call for 3/10
+2. brad: email brad sent to the TSC.
+3. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
+4. sai: Bangalore meet-up update.
+
 ## 2/25/20
 ### Agenda
 1. brad: roll call for 3/10
@@ -9,6 +16,72 @@ be posted here.
 4. nancy: BMC security requirements & OCP
 5. nancy: forks of intel-ipmi-oem repo
 6. nancy: OCP OpenBMC Project Status presentation rejected
+7. sai: Bangalore meet-up update.
+
+```
+att - brad, supreeth, sai, james, nancy, sagar
+
+brad: roll call for 3/10
+
+brad: yes
+nancy: yes
+sai: yes
+supreeth: yes
+james: yes
+sagar: yes
+
+Topic #2
+james: we want everything going upstream.
+james: intel repo is supposed to be updated and not broken.
+james: the one time was a one off thing.
+sai: the intel-bmc was active until jan 7.  what happened?
+james: just busy.  things needed to be filtered.
+
+Topic #3
+brad: this seems like it needs oversight?
+brad: send the TSC a link to where the openbmc oem interfaces are define.
+
+Topic #4
+sai: is this hw or firmware?
+nancy: this is specifically firmware.
+sai: if it is software - go through security workgroup.
+nancy: will put it on the SW topic list.
+brad: should I remove?
+nancy: yep.
+sai: quick q - these meetings are open for anyone right?
+nancy: yes.
+nancy: <gave an overview of the openbmc security workgroup working model>
+
+Topic #5
+nancy: remove until later.
+
+Topic #6
+nancy: just fyi.
+supreeth: why?
+nancy: "unrelated content"
+sai: they want to tie in ocp.
+supreeth: should be some representation anyway.
+nancy: richard, gunnar presenting.
+sai: can the content be included on the other presentations.
+sai: maybe as background and context.
+brad: will ask Gunnar if he is willing.
+
+Topic #7
+sai: found a conf room.
+sai: dates are april 2-3.
+sai: next steps - how to send to the list, topics, logistics.
+sagar: more like a hackathon?
+sai: no - cannot bring hardware.
+sai: more like presentations and meetups.
+sagar: in bangalore?
+sai: yes.
+sai: next time will have more information.
+sagar: any registry fee?
+sai: no.
+sai: since it is free, want to limit to openbmc project members only.
+brad: maybe have exceptions.
+
+```
 
 ## 2/11/20
 ### Agenda
