@@ -8,6 +8,7 @@ be posted here.
 3. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
 4. nancy: BMC security requirements & OCP
 5. nancy: forks of intel-ipmi-oem repo
+6. nancy: OCP OpenBMC Project Status presentation rejected
 
 ## 2/11/20
 ### Agenda
