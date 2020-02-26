@@ -12,8 +12,8 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 ## Agenda 3/2/20
-Testing methodologies used
-PLDM daemon logic - write-up discussion
+1. Testing methodologies used
+2. PLDM daemon logic - write-up discussion
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
