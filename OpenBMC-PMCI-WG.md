@@ -18,6 +18,7 @@ Conference ID: 33945974
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
 ## Minutes 2/24/2020
+```
 Attendees: Intel(Sumanth, Rajasekhar, Arun, Richard, Iwona), IBM (Andrew)
 1. IPMB & MCTP Over SMBus - co-working together (How about IPMI over KCS & MCTP Over KCS - co-working)
 Andrew: Not reached the IPMB problem, but interested in your solution
@@ -37,7 +38,7 @@ Deepak: What about demux-daemon? Planning to consider demux-daemon with the wrap
 Richard: At this point of time planning to keep separate the MCTP daemon & the demux-daemon, but need to have wrapper based library.
 
 3. PLDM daemon logic - write-up discussion
-<shifted to next week> as ran out of time.
+(topic shifted to next week as we ran out of time.)
 
 4. Few people in pacific time wants to join PMCI WG. Need to see convenient time or monthly once shall we rotate time convenient to US.
 Richard: Please check and let me know the worst timing you can support. As few people in U.S are interested, we can host at-least monthly 1 meeting in US timing. 
@@ -48,7 +49,7 @@ collaboration can be achieved.
 Richard: Will request surya to update the document. Yes, we need to do that, so that no two people do the same work.
 May need a mechanism to do that? Do we used anything for this in the past.
 Deepak: Kurt was using google docs or something, will check and revert on the same. 
-
+```
 
 ## Minutes 2/17/2020
 ```
