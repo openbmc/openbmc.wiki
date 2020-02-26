@@ -19,7 +19,7 @@ Conference ID: 33945974
 
 ## Minutes 2/24/2020
 ```
-Attendees: Intel(Sumanth, Rajasekhar, Arun, Richard, Iwona), IBM (Andrew)
+Attendees: Intel(Sumanth, Rajasekhar, Arun, Richard, Iwona), IBM (Andrew, Deepak, Tom)
 1. IPMB & MCTP Over SMBus - co-working together (How about IPMI over KCS & MCTP Over KCS - co-working)
 Andrew: Not reached the IPMB problem, but interested in your solution
 For KCS using BT interface and for MCTP binding, using regular KCS (so not facing the problem yet).
