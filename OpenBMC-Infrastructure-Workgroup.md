@@ -354,8 +354,8 @@ NUMA node0 CPU(s):     0-15
 Flags:                 fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm invpcid_single pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat arch_capabilities
 
 ```
-**ITRenew:** 1 Compute Node, Used for bitbake and per-repository CI
-builder3
+**ITRenew:** 2 Compute Nodes, Used for bitbake and per-repository CI
+builder3 and builder5
 ```
 Architecture:          x86_64
 CPU op-mode(s):        32-bit, 64-bit
