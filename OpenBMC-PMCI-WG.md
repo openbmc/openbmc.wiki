@@ -36,7 +36,6 @@ requester & responder functionality. E.g. to test both Set EID requester & respo
 Deepak: Should be doable & i think better to do. Need to check with Andrew too (AR: To discuss in next week meeting). 
 Sumanth: How to do the testing for the medium specific functionlaity. 
 
-
 2. PLDM daemon logic - sensor discussion
 Deepak: Lot of other OpenBMC User level application, to query the PLDM daemon (say redfish to interact with PLDM daemon).
 Richard: 1. Sensor --> 
