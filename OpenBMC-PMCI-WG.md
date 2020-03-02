@@ -34,23 +34,30 @@ Deepak: As of today we don't test the PLDM / MCTP requester functionality, as th
 Richard: What do you think about introducing the virtual medium and using 2 instances so that we can test both the
 requester & responder functionality. E.g. to test both Set EID requester & responder. 
 Deepak: Should be doable & i think better to do. Need to check with Andrew too (AR: To discuss in next week meeting). 
-Sumanth: How to do the testing for the medium specific functionlaity. 
+Sumanth: How to do the testing for the medium specific functionality ? Whether IBM has any methods. Whether it will be acceptable if we do in one board and assume other is also fine?
+Richard: At this point of time, there is no conflict with the medium specific code, but frankly we need to figure out
+the medium specific testing or run some CI to make sure things are not getting broken.
+Deepak: Need to figure that one out.
 
 2. PLDM daemon logic - sensor discussion
 Deepak: Lot of other OpenBMC User level application, to query the PLDM daemon (say redfish to interact with PLDM daemon).
-Richard: 1. Sensor --> 
+Richard: Today redfish, doesn't query based on hard-coded service name, instead it just queries on all services which exposes the Sensor.Value interface, hence if we implement pldm based sensor, redfish should be fine.
 3 options
-1. PLDM daemon 
-2. PLDM sensor daemon (separate)
-3. HWMon / PSUSensor or other sensor (which will query from PLDM daemon).  (Richard: 
-Deepak: How about fan control alogithm? 
-Sumanth: What about effectors? Whether PLDM daemon expose the set effector interface or some other daemon for redfish to set / get the effector value. 
-Deepak: 
+1. PLDM daemon (i.e. PLDM daemon itself, will expose a sensor service, under which all PLDM discovered sensors will be exposed).
+2. PLDM sensor daemon (i.e. instead of PLDM daemon itself, expose a separate daemon - Not finding much advantage when compared with #1 but we can assume that it is outside the PLDM, but will cause delay due to one extra hop).
+3. HWMon / PSUSensor or other sensor (which will query from PLDM daemon).  (Problem with this option is all the existing
+sensor code must be updated to handle the pldm based sensors, but it doesn't have any extra functionality for the temperature based sensor alone. (i.e. all sensors can be differentiated as threshold / non-threshold sensor types).
+Deepak: How about fan control alogithm in option 1 & 2.
+Richard: Need to check the fan control algorithm, but should be simple to change to use service discovery instead of hard-coding the service type.
+Sumanth: What about effectors? Whether PLDM daemon expose the set/get effector interface or some other daemon for redfish to set / get the effector value. 
+Deepak: We want pldm to handle the mapping with redfish OpenBMC request to effector request. (i.e. Say Redfish want to power on the host, and if it is pldm effector, then pldm, must see the property update to RequestedHostTransition and accordingly update the needed effector).
+Richard: Is that approach scalable. Why don't we rely on the separate daemon itself, today x86-power-control handles that
+property, and accordingly, triggers the same using GPIO / i2c or whatever is required. Why can't it handle the effector set to the pldm?
+Deepak: We are looking at json mapping, so it should be scalable in nature
+Richard: Need to look at the reference code / example code for better understanding
+Deepak: refer the example section in pldm repo.
 
-Will continue discussion further.
-
-
-
+Will continue discussion further on next meeting.
 ```
 
 ## Minutes 2/24/2020
