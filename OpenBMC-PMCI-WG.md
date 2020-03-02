@@ -17,6 +17,42 @@ Conference ID: 33945974
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
+## Minutes 3/2/20
+```
+Attendees: Intel(Smiti, Sumanth, Mansi, Arun, Richard, Iwona, Surya), IBM (Deepak, Tom, Zahed)
+Richard: Testing methodologies used (Unit test & review tested case)
+Deepak: pldm tool can be executed 
+pldm is requester. 
+This tool will execute the parameter option requested, execute and get the response to the targeted responder.
+pldm tool also uses libpldm for the encoding / decoding (So that we don't need to write a separate code for forming the packet, as it comes from libpldm).
+Working with PMCI to form a common MCTP / PLDM tool to test. As of no tool for MCTP. 
+Sumanth: Do we have a way to test the BMC Requester functionality? Because PLDM tool act like PLDM requester and tests the 
+BMC Responder functionality, Any plan / Work to do the reverse.
+Deepak: As of now, we don't have a tool to test the BMC requester functionality. 
+Richard: Any plans to have a virtual medium, so that we can run both the requester & responder instance. Any plans
+Deepak: As of today we don't test the PLDM / MCTP requester functionality, as the tool act like requester
+Richard: What do you think about introducing the virtual medium and using 2 instances so that we can test both the
+requester & responder functionality. E.g. to test both Set EID requester & responder. 
+Deepak: Should be doable & i think better to do. Need to check with Andrew too (AR: To discuss in next week meeting). 
+Sumanth: How to do the testing for the medium specific functionlaity. 
+
+
+2. PLDM daemon logic - sensor discussion
+Deepak: Lot of other OpenBMC User level application, to query the PLDM daemon (say redfish to interact with PLDM daemon).
+Richard: 1. Sensor --> 
+3 options
+1. PLDM daemon 
+2. PLDM sensor daemon (separate)
+3. HWMon / PSUSensor or other sensor (which will query from PLDM daemon).  (Richard: 
+Deepak: How about fan control alogithm? 
+Sumanth: What about effectors? Whether PLDM daemon expose the set effector interface or some other daemon for redfish to set / get the effector value. 
+Deepak: 
+
+Will continue discussion further.
+
+
+
+```
 
 ## Minutes 2/24/2020
 ```
