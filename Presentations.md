@@ -14,6 +14,8 @@ OpenBMC Hackathon 2018-Oct [agenda](https://lists.ozlabs.org/pipermail/openbmc/2
 
 [OpenBMC Update at OpenPOWER EU Summit 2019](https://static.sched.com/hosted_files/opeu19/6f/OP%20EU%20SUMMIT%202019%20OpenBMC%20Update.pdf) [source](files/OpenPOWER-EU-SUMMIT_2019-OPENBMC-UPDATE.pptx)
 
+[OCP 2020 Redfish and OpenBMC](files/OCP-2020-Redfish-and-OpenBMC.pdf) [source](files/OCP-2020-Redfish-and-OpenBMC.pptx)
+
 # TSC presentations
 
 [TSC Forums](files/openbmc-tsc-interaction-draft.pdf) ([source](files/openbmc-tsc-interaction-draft.odp))
