@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: March 4, 2020
+**Next Meeting**: March 18, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -16,6 +16,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 03/18/20
+### Agenda
+- Discuss roadmap progress
+- Inspect and adapt design review in Github process
+- TBD <Add your item here>
+
 ## 03/04/20
 ### Agenda
 - Discuss roadmap progress
@@ -24,6 +30,69 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Review Local User management
 - Reference Id table column name in Event Logs
 
+### Attendees
+- Jason Bills (Intel)
+- Gunnar Mills (IBM)
+- Bruce Mitchell (Phoenix)
+- Rahul Maheshwari (IBM)
+- Sushil Singh (IBM)
+- Ryan Arnell (IBM)
+- Yoshie Muranaka (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Road Map
+- Reviewed IBM's WIP ZenHub board for their current sprint
+  - Translation progress
+  - Feature toggle to provide support for more upstream development to support different systems
+  - Date and Time research and design
+  - Local user management implementation progress
+  - Reboot BMC implementation
+  - Power server operations is WIP
+  - Overview page using Redfish API to display data
+
+#### Design story progress and feedback tracking
+- Determined that we will continue the pattern for tracking design reviews in a Github story in the `webui-vue` branch
+  - Github story will contain link to Invision prototype
+  - Comments are best captured in Github, but can be created in Invision as well. Designer will add comments to Github story as needed
+  - Design evolution and final design should be screen captured and added to the Github story where it can be preserved
+  - IBM design team will begin this process which will be evaluated for improvements in future workgroup meetings 
+
+#### Color Palette
+- IBM has proposed a refined color palette based on the Bootstrap frameworks Theming guidelines (https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29965)
+- Reviewed the colors and an overview of how they can be easily updated downstream for branding purposes
+- Slightly more extensive color palette to improve the theming of components
+- Full documentation is partially completed explaining customization and the theming process
+- Workgroup was happy with the proposal
+
+#### Event Logs and the Reference Code column
+IBM needs a table column that contains a code the users and customer support can use to troubleshoot issues. The column name was previously based on an IBM proprietary naming. Through user testing the IBM OpenBMC design squad has updated the column title to `Reference Id`.
+
+- Will not be needed for Intel systems currently
+- Intel systems need ID (currently can be toggled off in Intel GUI), status, and description
+- Intel does not use the `Systems Log` page that is upstream.
+- Phoenix expressed the need for a solution for improving the experience on small screens and make it easier to view the most important information. All workgroup members agreed this was description.
+- New Event Log design with filter menu had not been seen by the current Workgroup members. IBM will create a Github story and send more requests for feedback to the community.
+- Phoenix suggested not needed a redundant column displayed in the table during filtering, e.g. hide severity column if filter is based on a severity value
+  - Determined this may be a future enhancement following priority work in process
+- Need to write the GUI to have a dynamic event log table that only displays a column if present in the JSON response
+  - Another option might be some type of page flag that can be set either globally or in a single file component
+
+#### Language Translation
+- Intel and Phoenix noted that languages should be displayed in the native language, e.g. Spanish should be Español
+- IBM asked for for feedback on or a use case for the user being able to change the language after login since currently the user makes their language preference on the login screen.
+  - Pros for and against. IBM will conduct more research to determine if there is a need and the best pattern for enabling if needed.
+
+#### Date and Time Design
+- Phoenix discussed a "sync to ntp" use case there during setup the system is connected to the internet in order for the admin to connect to an NTP server to set the Host RTC and then disconnect from the internet
+  - Intel noted that they ask admins to update the time in the BIOS to set the Host RTC.
+  - Possible future enhancement
+- Design for Date and Time will allow flexibility for different functionality, e.g IBM systems allow for NTP or manual time entry, while Intel systems offer NTP or RTC only.
+  - Need a toggle or flag to allow for both options to live upstream.
+
+#### 
 
 ## 02/19/20
 ### Agenda
