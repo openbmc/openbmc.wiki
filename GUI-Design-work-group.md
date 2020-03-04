@@ -19,6 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 03/04/20
 ### Agenda
 - Discuss roadmap progress
+- Review Color palette
 - Review Date and Time
 - Review Local User management
 - Reference Id table column name in Event Logs
