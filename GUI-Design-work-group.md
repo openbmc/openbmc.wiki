@@ -20,6 +20,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Discuss roadmap progress
 - Inspect and adapt design review in Github process
+- Toggle feature progress
+- Documentation progress
 - TBD <Add your item here>
 
 ## 03/04/20
@@ -92,7 +94,11 @@ IBM needs a table column that contains a code the users and customer support can
 - Design for Date and Time will allow flexibility for different functionality, e.g IBM systems allow for NTP or manual time entry, while Intel systems offer NTP or RTC only.
   - Need a toggle or flag to allow for both options to live upstream.
 
-#### 
+#### Action Items
+- Start adding design review stories to Github
+  - Update event logs prototype and send to community
+  - Date and Time
+  - Color palette with alert and toast components
 
 ## 02/19/20
 ### Agenda
