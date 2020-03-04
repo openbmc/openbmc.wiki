@@ -99,6 +99,7 @@ IBM needs a table column that contains a code the users and customer support can
   - Update event logs prototype and send to community
   - Date and Time
   - Color palette with alert and toast components
+- Update language menu options to display in native language
 
 ## 02/19/20
 ### Agenda
