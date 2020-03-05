@@ -14,6 +14,7 @@ Conference ID: 33945974
 ## Agenda 3/9/20
 1. Testing methodologies used - Continuation from last week
 2. PLDM sensor & Effector - Continuation from last week.
+3. PLDM FRU - probing and system inventory
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
