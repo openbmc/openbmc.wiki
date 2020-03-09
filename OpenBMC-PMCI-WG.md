@@ -11,12 +11,53 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 3/9/20
-1. Testing methodologies used - Continuation from last week
-2. PLDM sensor & Effector - Continuation from last week.
-3. PLDM FRU - probing and system inventory
+## Agenda 3/16/20
+
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
+
+## Minutes 3/9/20
+```
+Attendees: Intel(Smiti, Sumanth, Mansi, Arun, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew)
+1. Testing methodologies used - Continuation from last week
+Andrew: What we are testing
+Richard: anything in core-mctp / medium mctp. As of now 
+Andrew: dummy binding or
+Andrew: Adding unit test for bindings, to do code coverage (with hooks). I can point to existing changes done and we can
+have a look at it. Improvement on separation between core code & binding point of it (70% of code coverage done for libmctp (lpc)). D-Bus level testing should be treated as end to end test case verification.
+Sumanth: Clarifications - Say adding control command, set EID, how to do the validation test.
+Andrew: will point to existing testing infrastructure written. 
+https://github.com/openbmc/libmctp/blob/master/tests/test_serial.c
+
+2. PLDM sensor & Effector - Continuation from last week.
+Options: 
+1. PLDM daemon (i.e. PLDM daemon itself, will expose a sensor service, under which all PLDM discovered sensors will be exposed) --> From Intel we are aligning towards this one.
+2. PLDM sensor daemon (i.e. instead of PLDM daemon itself, expose a separate daemon - Not finding much advantage when compared with #1 but we can assume that it is outside the PLDM, but will cause delay due to one extra hop).
+3. HWMon / PSUSensor or other sensor (which will query from PLDM daemon).  (Problem with this option is all the existing
+sensor code must be updated to handle the pldm based sensors, but it doesn't have any extra functionality for the temperature based sensor alone. (i.e. all sensors can be differentiated as threshold / non-threshold sensor types).
+Richard & Deepak: Let's discuss this one again in next week (with pros & cons, after which send it out to community audience for feedback).
+
+Deepak: Does intel require PLDM as responder? What about async events? Any plans to handle it?
+Sumanth: not at this point of time.
+
+3. PLDM FRU - probing and system inventory
+Sumanth: After discovering PLDM Devices, we need to add PLDM fru to the system inventory? Any use case Deepak?
+Deepak: We are doing this one today(Not for connected devices). Exposing the EEPROM of the Host firmware. Host firmware will read the EEPROM, and send it to BMC using PLDM. currently it is using phosphor-inventory manager, but for long term
+solution will be switching to Entity manager.
+Richard: still we will depend on #2 problem. 
+Deepak: For Fru information, PLDM daemon can't be done, as Host will do the same using in-band IPMI. i.e. There are systems which will be exposing Host FRU using IPMI FRU & some classes systems using PLDM Fru. Inventory manager will depend on the same.
+Richard: xyz.openbmc_project.FruDevice (IPMI command, FruRead will read from 
+Deepak: Host is powered on once (End user like to see full query even after BMC reboot). We depend on file configuration,
+Entity-manager --> Entity( Motherboard), 
+Deepak: IPMI FRU transfer / PLDM FRU transfer. EEPROM FRU is stored in OpenPower VPD (Currently Host firmware is doing the translation and converting it to IPMI FRU / PLDM FRU).
+Deepak: DSP2048 (EntityAssociation PDR) --> 
+
+Deepak: Inventory manager and Entity - manager flows are different. IBM not yet moved to Entity-manager. Will check how long it will take to move. Entity manager to know the presence of Host. 
+
+Richard: Please review MCTP design document.
+Surya: BIOS config - OOB design document updated please review.
+
+```
 
 ## Minutes 3/2/20
 ```
