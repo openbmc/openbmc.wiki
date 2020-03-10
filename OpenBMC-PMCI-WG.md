@@ -12,7 +12,7 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 ## Agenda 3/16/20
-
+1. PLDM sensor, Effector & FRU daemon - Continuation from last week.
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
@@ -46,7 +46,8 @@ Deepak: We are doing this one today(Not for connected devices). Exposing the EEP
 solution will be switching to Entity manager.
 Richard: still we will depend on #2 problem. 
 Deepak: For Fru information, PLDM daemon can't be done, as Host will do the same using in-band IPMI. i.e. There are systems which will be exposing Host FRU using IPMI FRU & some classes systems using PLDM Fru. Inventory manager will depend on the same.
-Richard: xyz.openbmc_project.FruDevice (IPMI command, FruRead will read from 
+Richard: xyz.openbmc_project.FruDevice service (under entity-manager repo), will expose all the FRU information. Even IPMI ReadFRU / WriteFRU command depends on the same. Entity Manager probes this FRU device and exposes the inventory accordingly. Plan is to have xyz.openbmc_project.PLDM.FruDevice under PLDM Daemon which will expose the PLDM FRU, and need
+to make sure entity manager can probe both & expose the inventory. Currently Entity manager exposes
 Deepak: Host is powered on once (End user like to see full query even after BMC reboot). We depend on file configuration,
 Entity-manager --> Entity( Motherboard), 
 Deepak: IPMI FRU transfer / PLDM FRU transfer. EEPROM FRU is stored in OpenPower VPD (Currently Host firmware is doing the translation and converting it to IPMI FRU / PLDM FRU).
