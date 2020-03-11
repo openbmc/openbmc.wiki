@@ -1,12 +1,15 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
-## 3/10/20
+## 3/24/20
 ### Agenda
-1. brad: roll call for 3/10
+1. brad: roll call for 4/7
 2. brad: email brad sent to the TSC.
 3. brad: https://lists.ozlabs.org/pipermail/openbmc/2020-January/020365.html
 4. sai: Bangalore meet-up update.
+
+## 3/10/20
+Canceled
 
 ## 2/25/20
 ### Agenda
