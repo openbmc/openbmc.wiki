@@ -11,8 +11,10 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 3/16/20
+## Agenda 3/23/20
 1. PLDM sensor, Effector & FRU daemon - Continuation from last week.
+
+## Meeting on 3/16/20 is cancelled.
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
