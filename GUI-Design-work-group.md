@@ -18,11 +18,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 03/18/20
 ### Agenda
-- Discuss roadmap progress
-- Inspect and adapt design review in Github process
-- Toggle feature progress
+
+- Discuss Vue rewrite progress
+- Inspect and adapt design review process in Github
 - Documentation progress
-- TBD <Add your item here>
 
 ## 03/04/20
 ### Agenda
