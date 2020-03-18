@@ -1,12 +1,11 @@
 ## OpenBMC Web UI related work
 
 - AngularJS: phosphor-webui repo: https://github.com/openbmc/phosphor-webui
-
 - Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: March 18, 2020
+**Next Meeting**: April 1, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -16,13 +15,73 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 04/01/20
+### Agenda
+- Vue rewrite progress
+- TBD
+
 ## 03/18/20
 ### Agenda
-
 - Discuss Vue rewrite progress
 - Inspect and adapt design review process in Github
 - Hardware status and sensors discussion
 - Documentation progress
+
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Forrest Clark (Phoenix)
+- Ryan Arnell (IBM)
+- Yoshie Muranaka (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Discuss Vue rewrite progress
+In Progress
+- Responsive header - Design
+- Research on consistent save patterns on forms - Design
+- Sensors - Development
+- Hardware Inventory - Design
+- Network settings - Development
+
+Complete
+- Reboot BMC
+- Power Server Operations
+- Showing language in dropdown in native language
+
+#### Inspect and adapt design review process in Github
+- Date and time review in openbmc/webui-vue repo
+- Using Github Projects to track Design changes for the community to review
+- Will be adding a Project for `Help Needed` and adding stories that need work
+
+#### Hardware status and sensors discussion
+- Ryan Arnell looking for Use Case examples and discussing sensors and their relation to HW Inventory (FRUs)
+- Phoenix
+    - Connecting sensors to FRU is extremely helpful
+    - Would be interested in live status for making adjustments. Would be valuable for prepping systems to be delivered to the data center
+- Intel
+    - Redfish provides us APIs for inventory with sensor status. Displaying them would be useful for troubleshooting.
+    - Redfish has Health Roll Up where item has a status. Yoshie (IBM) noticed some inconsistencies that she was trying to work through 
+- Can view Intel's Redfish implementations in their [phoshphor-webui public repo](https://github.com/Intel-BMC/phosphor-webui)
+
+#### Documentation progress
+- Alerts, Buttons, Toasts and Components overview done and in code review
+- Theme customization is WIP and getting close to completion
+- Intel and Phoenix were agreed it looked good and will be helpful
+
+#### Miscellaneous
+- Intel has new UI team member in Bangalore focused on phosphor-webui bugs
+- IBM needs help with KVM and SoL work that has been set to a lower priority for June release
+- IBM will not be able to do the work for setting RTC in the Date and Time settings. Design supports downstream changes, but they are currently focused on Manual and NTP.
+
+### Action Items
+- IBM to add more design stories to webui-vue for community feedback
+    - Responsive header
+    - Consistent save patterns
+    - Event logs redesign
 
 ## 03/04/20
 ### Agenda
