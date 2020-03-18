@@ -21,6 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 - Discuss Vue rewrite progress
 - Inspect and adapt design review process in Github
+- Hardware status and sensors discussion
 - Documentation progress
 
 ## 03/04/20
