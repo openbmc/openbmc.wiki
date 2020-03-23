@@ -21,6 +21,46 @@ Conference ID: 33945974
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
+## Minutes 3/23/20
+```
+Attendees: Intel(Smiti, Sumanth, Wiktor, Mansi, Arun, Rashmi, Kuuiying, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
+
+1. Handling control commands in libmctp (continuation of [this review](https://gerrit.openbmc-project.xyz/c/openbmc/libmctp/+/30330))
+Andrew: Wiktor proposal is good enough, we can ratify some API flow, but in high level, have no issues
+Richard: Which option you are ok for (there are 3 proposals in Wiktor's mail). I have even made some comment in the review. Basically want to make sure control commands are handled by the libary layer itself, and accordingly notified to binding / daemon as per the need. e.g for Get EID request, control layer can itself can handle the same, there is no need to forward the command to upper layers, whereas for Set EID request it needs to be notified to binding / daemon.
+Basically want to have common helper for control commands, so that De-mux / D-Bus daemon can make use of the same code.
+Andrew & Wiktor --> that should be ok
+Wiktor --> Having a handler for each control command would be messy.
+Richard --> No need to have handlers for every control command, but instead it will be one handler for all control commands, and accordingly, we will get it processed (i.e. common will be in core, binding specific will be in that handler, and anything to be notified to the upper layer will be in that level handler). 
+Sumanth: What about request packet transmitted, how it will be handled. Say the response of the same must be received by the daemon
+Andrew: Yes, the response packet of the control commands must be forward to the daemon, and should not be handled by this handlers
+Richard: we should not treat the response as control commands, and must follow the same approach as we received packet other than control commands.
+
+2. MCTP Design document -->
+Andrew: Not gone through the design & the interfaces
+Richard: Please review, and add your comments, will try to address. Trying to merge the same as it is there for some time.
+
+3. PLDM sensor, Effector & FRU daemon - Continuation from last week
+Deepak: Not overly opposed to your earlier proposal. Reg sensors / Effectors ? not able to write fru exchange for the
+host write up.
+Richard: I am also pending on the write-up for this design, will try to update the same this week. 
+Deepak: Regarding the movement of entity-manager ? Not real soon, but will take some time.
+Richard: Then are you fine with configuration file management, till it is moved to entity-manager.
+Deepak: FRU Write up we can discuss on next week.
+
+BIOS Configuration:
+Deepak: Design document itself - made some comments
+Surya: Addressed / replied the comments. Main reason for handling the OOB BIOS Configuration in OOB-Daemon is to have common approach between Redfish / PLDM etc.
+Deepak: Specific to IBM systems, BMC notifying Host firmware about BIOS attribute change. Typically BIOS pick up the change in next boot? 
+Surya: we support both immediate / delayed stuff. When there is update, it will notify the PLDM etc, so that it can be informed to the Host firmware
+
+SIO-Mailbox / Scratch Pad:
+Richard: Whether IBM uses any LPC mailbox / scratch pad register in the SIO Complex. Any plans to implement a daemon, so that these register values can be advertised as properties?
+Andrew: We used earlier, but dropped due to security issue. You can check the kernel code, and try to up-stream?
+Richard: We don't plan to use the same for any communication of secret information, but like a progress indicator etc. Planning to write a common daemon for mail box, scratch pad and eSPI reset (eSPI is not applicable to others), so checking the same.
+ 
+```
+
 ## Minutes 3/9/20
 ```
 Attendees: Intel(Smiti, Sumanth, Mansi, Arun, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew)
