@@ -23,7 +23,7 @@ Conference ID: 33945974
 
 ## Minutes 3/23/20
 ```
-Attendees: Intel(Smiti, Sumanth, Wiktor, Mansi, Arun, Rashmi, Kuuiying, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
+Attendees: Intel(Smiti, Sumanth, Wiktor, Mansi, Arun, Rashmi, Kuiying, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
 
 1. Handling control commands in libmctp (continuation of [this review](https://gerrit.openbmc-project.xyz/c/openbmc/libmctp/+/30330))
 Andrew: Wiktor proposal is good enough, we can ratify some API flow, but in high level, have no issues
