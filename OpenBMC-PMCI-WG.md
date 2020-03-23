@@ -15,6 +15,7 @@ Conference ID: 33945974
 
 1. PLDM sensor, Effector & FRU daemon - Continuation from last week.
 2. Handling control commands in libmctp (continuation of [this review](https://gerrit.openbmc-project.xyz/c/openbmc/libmctp/+/30330))
+3. Remote BIOS Configuration design
 
 ## Meeting on 3/16/20 is cancelled.
 
