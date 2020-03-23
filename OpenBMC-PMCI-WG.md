@@ -11,13 +11,13 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 3/23/20
+## Agenda 3/30/20
 
-1. Handling control commands in libmctp (continuation of [this review](https://gerrit.openbmc-project.xyz/c/openbmc/libmctp/+/30330))
-2. Remote BIOS Configuration design
-3. PLDM sensor, Effector & FRU daemon - Continuation from last week.
-
-## Meeting on 3/16/20 is cancelled.
+1. MCTP Design document -- clarification /discussion if any
+2. D-Bus interfaces
+3. FRU Write up discussion - Deepak
+4. PLDM sensor, effector & FRU Daemon - continuation from last week.
+5. Remote BIOS Configuration design
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
@@ -60,6 +60,7 @@ Andrew: We used earlier, but dropped due to security issue. You can check the ke
 Richard: We don't plan to use the same for any communication of secret information, but like a progress indicator etc. Planning to write a common daemon for mail box, scratch pad and eSPI reset (eSPI is not applicable to others), so checking the same.
  
 ```
+## Meeting on 3/16/20 is cancelled.
 
 ## Minutes 3/9/20
 ```
