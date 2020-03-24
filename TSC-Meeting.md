@@ -4,7 +4,10 @@ be posted here.
 ## 4/7/20
 ### Agenda
 1. brad: roll call for 4/21
-
+2. brad: email brad sent to the TSC.
+3. sai: virtual OCP summit
+4. brad: 2-3 minutes each - what are you doing
+5. brad: 2-3 minutes each - what are your biggest pain points right now?
 
 ## 3/24/20
 ### Agenda
@@ -12,6 +15,46 @@ be posted here.
 2. brad: roll call for 4/7
 3. brad: email brad sent to the TSC.
 4. sai: Bangalore meet-up update.
+5. brad: virtual OCP?
+
+```
+att - brad, samer, sai, james, nancy, sagar
+
+brad: roll call for 4/7
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+james: yes
+sagar: yes
+
+Topic #3
+brad: this seems like its getting worse.
+james: I responded, but not to the list.  will copy the list.
+brad: thoughts from others?
+brad: am I the only one with a concern here?
+nancy: not concerned yet, but confusion around what the point of the fork is.
+brad: should I leave this on the agenda?
+nancy, sai: yes a followup would be good.
+
+Topic #4
+sai: everything was booked, but being postponed indefinitely due to CV.
+brad: will remove until Sai says to put it back on?
+sai: yes.
+
+Topic #5
+brad: still happening?
+samer: yep in May.
+
+Topic #6
+brad: can we all bring a list of what we are working on next time?
+brad: to generate some discussion?
+
+sai: also, lets discuss pain points.
+brad: sounds good.
+
+```
 
 ## 3/10/20
 Canceled
