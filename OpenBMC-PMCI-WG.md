@@ -21,7 +21,8 @@ Conference ID: 33945974
 
 ## Minutes 3/30/20
 ```
-Attendees: Intel(Smriti, Sumanth, przemyslaw, Rajasekhar, Mansi, Arun, Surya, Richard, karol, Iwona ), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
+Attendees: Intel(Smriti, Sumanth, Przemyslaw, Rajasekhar, Mansi, Arun, Surya, Richard, Karol, Iwona )
+ IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
 
 1. MCTP Design document -- clarification /discussion if any
 Richard: Updated the statement, to represent entity-manager as an option, similar to configuration file read. 
