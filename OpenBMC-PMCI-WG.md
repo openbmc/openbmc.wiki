@@ -21,6 +21,48 @@ Conference ID: 33945974
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
+## Minutes 3/30/20
+```
+Attendees: Intel(Smriti, Sumanth, przemyslaw, Rajasekhar, Mansi, Arun, Surya, Richard, karol, Iwona ), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
+
+1. MCTP Design document -- clarification /discussion if any
+Richard: Updated the statement, to represent entity-manager as an option, similar to configuration file read. 
+Andrew: That sounds ok.
+Richard: Diagrams, also updated by sumanth, please go through and let us any further comments. Plan is to convert the
+diagram as ASCII flow sooner or later.
+Andrew: will review it.
+Richard: Showed initiate libmctp- usage (design flow diagram). Not yet done, but will try to do it tomorrow. Idea here
+is to understand the design & make people ready for reviewing the code.
+
+2. D-Bus interfaces
+Reg Base.interface.yaml
+Richard: Regarding MCTP.Base.interface.yaml. Agree to your comment regarding Base, we can rename it to a better one. But don't want to put it as MCTP.interface.yaml (which will convey as full MCTP interface which is not what this is covering). This is covering only the base methods which will be used in both EndPoint or BusOwner base objects.
+Andrew: Can try to see a better name.
+Reg Device paths
+After discussion, final way to represent is
+EndPoint devices will be represented as 
+/xyz/openbmc_project/mctp/device/uuid/<xyz>   --> this one will represent the device information and in interface will
+list the supported eids?
+/xyz/openbmc_project/mctp/device/eid/<xyz>  --> Each endpoint will represent this object & provide information. UUID
+will be represented as a property under this object. Doesn't require EID as a property, as it is already there in the
+path.
+
+Above is true even for bridge devices, but bridge devices will provide properties to identiy that it is a bridge device and behind which bridge device. so that it can be constructed. Even devices behind the bridge will represent the
+interface to indicate that it is behind a bridge using properties.
+It has been decided not to represent the bridge in the path or expose the supported devices behind the bridge under it's path, as when we have deep bridges (bridge behind bridge), the path construction will become tricky
+Also, we need to define new interface for bridge devices discovered, which will expose the routing informations like EID's behind the bridge etc.
+3. FRU Write up discussion - Deepak
+Deepak: showed draft diagram of the PLDM FRU notification to the inventory manager
+1. once event is received from the Host PLDM, it will read the PLDM Fru, and expose the D-Bus object in their Phosphor-inventory-manager
+Richard: We are also thinking in the same angle, but we want to expose the FRU itself as a object, which Entity-manager
+can probe and expose inventory objects as per the need.
+
+4. PLDM sensor, effector & FRU Daemon - continuation from last week.
+Moving to next week due to time
+5. Remote BIOS Configuration design
+Moving to next week due to time
+```
+
 ## Minutes 3/23/20
 ```
 Attendees: Intel(Smiti, Sumanth, Wiktor, Mansi, Arun, Rashmi, Kuiying, Richard, Iwona, Rajasekhar), IBM (Deepak, Andrew, Tom, Zahed, Pavithra)
