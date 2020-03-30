@@ -11,13 +11,11 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 3/30/20
+## Agenda 4/6/20
 
-1. MCTP Design document -- clarification /discussion if any
-2. D-Bus interfaces
-3. FRU Write up discussion - Deepak
-4. PLDM sensor, effector & FRU Daemon - continuation from last week.
-5. Remote BIOS Configuration design
+* PLDM sensor, effector & FRU Daemon - continuation from last week.
+* FRU Write up discussion - Deepak
+* Remote BIOS Configuration design
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
