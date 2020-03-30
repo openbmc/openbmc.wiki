@@ -38,7 +38,14 @@ is to understand the design & make people ready for reviewing the code.
 Reg Base.interface.yaml
 Richard: Regarding MCTP.Base.interface.yaml. Agree to your comment regarding Base, we can rename it to a better one. But don't want to put it as MCTP.interface.yaml (which will convey as full MCTP interface which is not what this is covering). This is covering only the base methods which will be used in both EndPoint or BusOwner base objects.
 Andrew: Can try to see a better name.
+
 Reg Device paths
+Richard - Device object path name. 
+Need to address 3 types of cases:
+1. Endpoints
+2. Devices with multiple endpoints
+3. Bridges
+
 After discussion, final way to represent is
 EndPoint devices will be represented as 
 /xyz/openbmc_project/mctp/device/uuid/<xyz>   --> this one will represent the device information and in interface will
