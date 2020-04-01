@@ -18,7 +18,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 04/01/20
 ### Agenda
 - Vue rewrite progress
-- TBD
+- Design Reviews
+- Help Wanted stories in webui-vue repo
 
 ## 03/18/20
 ### Agenda
