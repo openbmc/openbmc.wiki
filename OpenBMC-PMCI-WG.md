@@ -13,6 +13,9 @@ Conference ID: 33945974
 
 ## Agenda 4/6/20
 
+* Design (usage of D-Bus) - Discussion with Jeremy
+* D-Bus any other clarifications
+* control commands - revisit 
 * PLDM sensor, effector & FRU Daemon - continuation from last week.
 * FRU Write up discussion - Deepak
 * Remote BIOS Configuration design
