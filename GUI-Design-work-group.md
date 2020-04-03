@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: April 1, 2020
+**Next Meeting**: April 15, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,11 +15,59 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 04/15/20
+### Agenda
+- Feature toggle
+- Unit testing
+- Hardware Inventory
+- Security Panel (enabling/disabling BMC protocols)
+- TBD...
+
 ## 04/01/20
 ### Agenda
 - Vue rewrite progress
 - Design Reviews
 - Help Wanted stories in webui-vue repo
+
+### Attendees
+- Jason Bills (Intel)
+- Robert (External)
+- Bruce Mitchell (Phoenix)
+- Forrest Clark (Phoenix)
+- Ryan Arnell (IBM)
+- Yoshie Muranaka (IBM)
+- Parishrut Bhatia (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Sushil Singh (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Help Wanted stories
+There is a [project for Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
+- KVM IP
+- Virtual Media
+
+#### Design Reviews
+There is a project for design review stories
+- Date and Time Settings
+- Hardware Status
+- Security Settings
+
+#### Vue Development Progress
+**Completed**
+- Reboot BMC
+- Server Power Operations
+- Sensors
+- Local User management (Manual unlock feature)
+
+**WIP**
+- Certificate Management
+- Manage Power Cap
+- Server LED
+- Feature toggle
+
 
 ## 03/18/20
 ### Agenda
