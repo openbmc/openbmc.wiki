@@ -50,7 +50,7 @@ There is a [project for Help Wanted stories](https://github.com/openbmc/webui-vu
 - Virtual Media
 
 #### Design Reviews
-There is a project for design review stories
+There is a [project for design review stories](https://github.com/openbmc/webui-vue/projects/1)
 - Date and Time Settings
 - Hardware Status
 - Security Settings
