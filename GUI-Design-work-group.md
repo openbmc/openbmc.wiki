@@ -46,7 +46,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Notes
 #### Help Wanted stories
 There is a [project for Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
-- KVM IP
+- IP KVM
 - Virtual Media
 
 #### Design Reviews
