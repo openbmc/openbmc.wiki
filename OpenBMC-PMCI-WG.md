@@ -30,11 +30,18 @@ Attendees: Intel(Smriti, Sumanth, Przemyslaw, Rajasekhar, Mansi, Arun, Surya, Ri
 Major discussions happened between Jeremy, Andrew, Richard & Sumanth. Capturing the highlights
 Jeremy: Expressed concerns over not using the socket based approach, and highlighted that it may end up never aligning with socket based approach. Expressed interest in identifying the gaps and correcting the same, so that socket based
 approach will be single solution in the community.
-Richard: Current socket based solution doesn't offer notification mechanism for device property change / devices discovered etc. Hence D-Bus based logic need to be used for that. For MCTP tx/rs current socket differentiates things by sending struct (to identify eid etc), but our requirements needs changes to the code, as we will have multiple networks under bmc and single network across bmc. Also, we want to run single instance for each physical binding medium, and don't want to run one daemon for all physical medium. Also, we want all upper application to discover the underlying MCTP daemon dynamically etc. Hence to start with we will be doing tx/rx in D-Bus itself, we will come back later, as our first is to make the upper layer development a possible one. 
+
+Richard: Current socket based solution doesn't offer notification mechanism for device property change / devices discovered etc. Hence D-Bus based logic need to be used for that. For MCTP tx/rx current socket differentiates things by sending struct (to identify eid etc), but our requirements needs changes to the code, as we will have multiple networks under bmc and single network across bmc. Also, we want to run single instance for each physical binding medium, and don't want to run one daemon for all physical medium. Also, we want all upper application to discover the underlying MCTP daemon dynamically etc. Hence to start with we will be doing tx/rx in D-Bus itself, we will come back later, as our first is to make the upper layer development a possible one. 
 Note: Our ultimate goal is to align with proper socket based approach (so that kernel can be supported) along with notification support.
+
 All: Discussion happened over why can't we use D-Bus based stuff, for notifications and socket based solution
 for TX/RX. Andrew / Jeremy was ok to add Network ID along with EID, to know the differentiation, etc, and having named socket, so that multiple instance can co-exit.
+
 Richard & Sumanth: Still don't want to make all those changes, as we still need to think well and align with the socket based approach. Any immediate solution to socket based approach, will hamper our upper layer development. Reiterated that we want to come to socket based approach as we expect it will half the time (in theory), as it is will be peer to peer. But don't want to start as we have certain things which require changes to the existing socket based approach, so we will revisit and align with the socket developement in few months.
+
+Sumanth: Demux daemon doesn't provide the capability to be bus owner on a particular network and be an endpoint in another network.
+Jeremy: Create a control command daemon to connect to the demux daemon and handle.
+
 Jeremy: Don't want the code to be uploaded in the utils folder for the libmctp, as it will show 2 possible solution.
 Richard: We can maintain in our repo and will be available through https://github.com/Intel-BMC/openbmc
 
