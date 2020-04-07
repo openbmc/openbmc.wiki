@@ -1,6 +1,12 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 4/21/20
+### Agenda
+1. brad: roll call for 5/5
+2. brad: 2-3 minutes each - what are your biggest pain points right now?
+
+
 ## 4/7/20
 ### Agenda
 1. brad: roll call for 4/21
@@ -8,6 +14,105 @@ be posted here.
 3. sai: virtual OCP summit
 4. brad: 2-3 minutes each - what are you doing
 5. brad: 2-3 minutes each - what are your biggest pain points right now?
+
+```
+att - brad, samer, sai, james, nancy, sagar
+
+brad: roll call for 4/7
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+james: yes
+sagar: yes
+
+Topic: 2
+brad: any followup?
+sai: it doesn't seem like anyone on the ml has any questions.
+sai: to me this means james response is clear.
+brad: anyone else?
+brad: I'm going to remove from agenda?
+
+Topic: 3
+sai: interactive with videos - will be kept on ocp website for 1yr.
+sai: James, Nancy - are you planning to send videos?
+nancy: Richard is.
+samer: I have sessions being recorded this week.  not sure what to expect.
+brad: can I remove?
+sai: yes, no new news likely.
+
+Topic: 4
+sai: I can go first.
+sai: fb is using fb openbmc.
+sai: two things we are trying to do.
+sai: evaluating LF openbmc on 2s server.
+sai: almost close to getting done.
+sai: porting those features that we care about on those.
+sai: 2nd effort is multi-node.  started on that.
+sai: starting with sol - doing features 1x1
+sai: soon - continuous integration.
+sai: how can we add more capacity to CI infrastructure.
+
+james: we are trying to get a release out for a reference product.
+james: getting security issues mitigated.
+james: we can't release known vulnerabilities
+james: we were working mtls - getting caught up on that
+
+nancy: our team is bigger - we have 15 people.
+nancy: can focus on more things.
+nancy: testing and - this doesn't impact openbmc
+nancy: working on tools - how we rebase on upstream
+nancy: bringing in the robot test framework.
+nancy: we have a large test plan identified - will be sharing robot tests for those when ready
+nancy: trying to figure out where we will be integrating redfish in our system.
+nancy: work for bmcweb that will be starting off this week or next.
+nancy: higher level integration work happening.  Hoping to share some of that with the community.
+nancy: in the background, working on the aggregator.
+nancy: integrating bmcs in a lot more servers and in various add-ons.
+nancy: we have a hardware based test simulator that you can hook up the bmc to.
+nancy: we are thinking about open sourcing this.
+james: is that integrated with robot?
+nancy: not right now.  maybe later.
+james: I ran across a google hw test framework.
+
+samer: starting with bmc.
+samer: server advisory council.  industry wg for arm ecosystem.  silicon, fw, cloud, os vendors.
+samer: within this council, define the standards for arm servers.
+samer: main standards have been hw and fw interfaces.
+samer: just released sbmr 1.0 - reqs for building a compliant server with a bmc, and how it interacts with the processor, (MCP)
+samer: this standards design leverages dmtf standards heavily.
+samer: this story of standardization next to move beyond arm parters and enable in OpenBMC.
+samer: remote debug/jtag host using openocd.  submitted an rfc to openbmc.
+samer: we really want OpenBMC to enable development.
+
+sai: who will be your primary partner?  to implement this?
+samer: if you look at the silicon providers - ampere, marvel.  they showed OpenBMC as one of the pieces they will be pushing upstream.
+samer: but we work with anyone interested in building arm servers or deploying.
+sai: so the silicon vendors will be developing the code?
+samer: we'll be collaborating with them.
+samer: the message arm has is we encourage the adoption of openbmc and the adoption of open source components.
+sai: was wondering what the endstate would be - big blob?  or silicon vendors working upstream?
+samer: hard to speak on behalf of silicon partners.
+sai: so you won't be providing any code into the OpenBMC project?
+samer: we may provide some sample code.
+sai: does sbmr mention openbmc?
+samer: yes.
+
+sagar: we have deployed openbmc in our storage platforms.
+sagar: this deployment was done before LF project was formed.
+sagar: starting from early this year, we have started poc/limited deployment for LF openbmc.
+sagar: those are to be compute in addition to just storage.
+sagar: we are relying on our vendors and partners.
+sagar: phase 2 - telemetry
+sagar: phase 3 - boot time optimization, which mctp stack to use.
+sagar: this is when our contribution should start rolling in.
+sagar: not many changes needed to be pushed back.
+sagar: our next gen platforms intend to use LF openbmc - this is the message to our providers.
+
+brad: working on filling out the redfish implementation
+brad: also working on enabling our management appliance via REST/Redfish.
+```
 
 ## 3/24/20
 ### Agenda
