@@ -11,7 +11,7 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 4/13/20
+## Agenda 4/20/20
 
 * D-Bus any other clarifications
 * control commands - revisit 
@@ -33,6 +33,15 @@ Richard: In that case can we have flag to control the Tx / Rx (from socket / D-B
 Andrew: Need to think about it, as allowing it will cause others to make use of that from community point of it.
 Richard: With flag, it will be easier to co-exist. Let us know.
 Andrew: Will think & get back.
+Sumanth: In a hypothetical scenario when we use demux-daemon, how do we introduce "Bus Owner" and "End Point" roles to the bindings ? 
+Andrew: You can have a separate daemon which handles all the control commands and subscribes to the demux-daemon. However this cannot handle and binding specific data for the control commands. In that case, you can modify demux-daemon to handle all the control commands.
+Sumanth: We would need to modify a lot to the demux-daemon to cater for the discovery mechanisms. When BMC acts as a Bus Owner, it would have to go ahead and discover other end points on the bus and this discovery mechanism varies according to the bus, and the role: For example: How a PCIe device discovers other endpoints is totally different from how a SMBus device would do. Similarly, how BMC as PCIe bus owner would discover other endpoints (Endpoint Discovery control commands) is different from how BMC as PCIe endpoint would discover other endpoints(Get Routing Table update). And discovered endpoints need to have corresponding objects on D-Bus
+Andrew: As discussed earlier, this will be part of out of band notification, we can have demux-daemon having the corresponding objects
+Sumanth: Having just out of band notification might not work out for us, there needs be a flow defined for how the discovery will happen and represent on the discovered devices on D-Bus. The background for this discussion is that most of our upper layer applications like PLDM etc are going to be Requesters by nature. The applications do not have prior knowledge of what EndPoints are available on the bus and what are their supported MCTP Message Types. So the MCTP layer should provide a way for the upper layers to query about the endpoints available and their MCTP capability(the MCTP capability of the device needs to be found out by sending Get Supported MCTP Types control message). The control commands, thus should not be viewed as standalone commands but we would need a flow of using these control commands to present meaningful information to the upper layers in the PMCI stack.
+Andrew: Why don't you summarize this discussion and send it out on the community mail? That can be more productive.
+Sumanth: Alright.
+
+Deepak and Surya: Had a quick sync on PLDM BIOS Configuration related topics (2-3 minutes). 
 
 * control commands - revisit 
 Richard: Earlier based on our discussion we decided to handle the control commands through core-mctp, but there commands, which requires some binding specific information. Now, the question is do we need control_rx and regular rx, instead if we change the regular rx (to accept parm of control message or not), then with helper function alone in core mctp lib, rest can be handled in the daemon itself? (Anyway, current code just call the control_rx, so we can remove the same).
