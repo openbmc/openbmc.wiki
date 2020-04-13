@@ -21,6 +21,30 @@ Conference ID: 33945974
 
 ## Offline questions (Place holder to get answer, when you will not be able to join PMCI WG. Will try to sync in IRC, mail, separate call with you, and try to get answers to you). 
 
+## Minutes 4/13/20
+```
+Attendees: Intel(Sumanth, Rajasekhar, Mansi, Arun, Surya, Richard)
+ IBM (Andrew, Tom, Deepak, Pavithra, Zaheed)
+
+* D-Bus any other clarifications
+Discussions continued, mainly in understanding whether any other approach is considered apart from socket. Also, for notification what will be the plan for current scenario & kernel scenario. Also, asked about any state flow / design document available for the kernel based scenario or current scenario with notification support?.
+Andrew: In Kernel case, plan is to use NET_LINK, and for current, plan is to use D-Bus.
+Richard: In that case can we have flag to control the Tx / Rx (from socket / D-Bus based approach), so that development for others can co-exist. This also will reduce down-stream patch related stuff etc, as flag can be turned off in default.
+Andrew: Need to think about it, as allowing it will cause others to make use of that from community point of it.
+Richard: With flag, it will be easier to co-exist. Let us know.
+Andrew: Will think & get back.
+
+* control commands - revisit 
+Richard: Earlier based on our discussion we decided to handle the control commands through core-mctp, but there commands, which requires some binding specific information. Now, the question is do we need control_rx and regular rx, instead if we change the regular rx (to accept parm of control message or not), then with helper function alone in core mctp lib, rest can be handled in the daemon itself? (Anyway, current code just call the control_rx, so we can remove the same).
+Andrew: Can you add the comment in the review, need to think and get back to that.
+
+* PLDM sensor, effector & FRU Daemon - continuation from last week.
+* FRU Write up discussion - Deepak
+* Remote BIOS Configuration design
+
+
+```
+
 ## Minutes 4/6/20
 ```
 Attendees: Intel(Smriti, Sumanth, Przemyslaw, Rajasekhar, Mansi, Arun, Surya, Richard, Iwona, Wiktor )
