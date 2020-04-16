@@ -11,6 +11,54 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+## MCTP Socket Interfaces
+```
+Here are few questions for socket based implementation – 
+
+
+	
+Bus Owner / Bridging / Endpoint roles:
+
+
+The current demux-daemon supports only static EIDs. How do we extend ‘Bus Owner”, ‘Endpoint’ and ‘Bridging Device’ concepts to demux-daemon? Also, when the sockets move to Kernel, what would be the way for a user to configure a certain physical binding in “Bus Owner” mode and another binding in “Endpoint” mode ? We will have cases where BMC will be Bus Owner on a certain bus and Endpoint on another bus simultaneously.
+
+ 
+
+
+	
+Multiple MCTP Daemon instantiations:
+
+
+The rate of transmission and reception of MCTP messages will be limited by the underlying physical binding. Having one instance of MCTP transport interface per physical port would speed up the TX and RX. How can this be achieved in demux daemon? And how would this be addressed in Kernel based sockets ? How can a user specify the physical bindings he/she is going to need and instances for the same ?
+
+ 
+
+
+	
+Support for upper layer protocols:
+
+
+In Intel’s usecases, most of the upper layer protocols like PLDM/Intel Vendor Defined Messaging Type/SPDM etc. are going to be “Requesters” i.e. they are going to send out request packets to a connected device on the platform (ex: Add-In Cards) using MCTP. These protocols will not have prior knowledge about the EIDs and thus need a way to query the existing EIDs and the message types supported by the EIDs from the MCTP layer in order to start their communication. The D-Bus proposal handles this by creating D-Bus objects for the EIDs. How would we achieve the same in demux daemon ? How would Kernel based sockets handle this ?
+
+ 
+
+
+	
+Discovery of MCTP capable devices:
+
+
+We would need to modify a lot to the demux-daemon to cater for the discovery mechanisms. When BMC acts as a Bus Owner, it would have to go ahead and discover other end points on the bus and this discovery mechanism varies according to the bus, and the role: For example: How a PCIe device discovers other endpoints is totally different from how a SMBus device would do. Similarly, how BMC as PCIe bus owner would discover other endpoints (Endpoint Discovery control commands) is different from how BMC as PCIe endpoint would discover other endpoints(Get Routing Table update). And discovered endpoints need to have a representation (ex: D-Bus objects) so that upper layer protocols can discover them. How would this be handled in demux daemon/Kernel approach ?
+
+ 
+
+
+	
+Control commands:
+
+
+Most control commands couple tightly with the binding and mctp layer itself; for example, when Set EID is used by the BMC to allocate EID to another device, it needs to use Special EID 0 + physical address of the device. Get EID command needs to return binding specific information as a part of its response. Get UUID command needs to return same UUID across all physical bindings. And so on. Thus how would control commands be handled in demux daemon? How would it look like when Kernel based sockets are introduced ?
+```
+
 ## Agenda 4/20/20
 
 * D-Bus any other clarifications
