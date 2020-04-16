@@ -50,12 +50,27 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Workgroup members all liked the direction 
     - Gerrit review: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
 - Q & A
+
     Q: How to use this feature with Yocto?
+
     A: Not full clear, but seems there are opportunities that can be researched and discussed further at a later date
+
     Q: Do these all the UI pages and .env files live upstream
+
     A: If they do, it will help clarify different needs and create transparency needed to collaborate more efficiently. 
 - Goal
     - Moving towards Redfish and minimizing the need for too many differences in order to benefit all BMC users regardless of Platform
+
+### Unit Testing
+- Quick overview of Unit Testing in application navigation and application header components
+- Testing documentation being written to clarify unit testing best practices
+
+#### Reviewed the Design Research Project
+- https://github.com/openbmc/webui-vue/projects/1
+- Discussed the need to find a way for non-IBM users to be able to participate in the research
+- Briefly discussed Hardware inventory redesign using Redfish
+- Briefly reviewed Security settings design progress
+
 
 ## 04/01/20
 ### Agenda
