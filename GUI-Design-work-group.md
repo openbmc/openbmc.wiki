@@ -51,13 +51,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
     - Gerrit review: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
 - Q & A
 
-    Q: How to use this feature with Yocto?
+    ##### How to use this feature with Yocto?
+    Not fully clear, but seems there are opportunities that can be researched and discussed further at a later date
 
-    A: Not full clear, but seems there are opportunities that can be researched and discussed further at a later date
-
-    Q: Do these all the UI pages and .env files live upstream
-
-    A: If they do, it will help clarify different needs and create transparency needed to collaborate more efficiently. 
+    ##### Do these all the UI pages and .env files live upstream
+    If they do, it will help clarify different needs and create transparency needed to collaborate more efficiently. 
 - Goal
     - Moving towards Redfish and minimizing the need for too many differences in order to benefit all BMC users regardless of Platform
 
