@@ -15,17 +15,13 @@ Conference ID: 33945974
 ```
 Here are few questions for socket based implementation – 
 
-
-	
 Bus Owner / Bridging / Endpoint roles:
+The current demux-daemon supports only static EIDs. How do we extend ‘Bus Owner”, ‘Endpoint’ and ‘Bridging Device’
+concepts to demux-daemon? Also, when the sockets move to Kernel,
+what would be the way for a user to configure a certain physical binding in “Bus Owner”
+mode and another binding in “Endpoint” mode ? We will have cases where BMC will
+be Bus Owner on a certain bus and Endpoint on another bus simultaneously.
 
-
-The current demux-daemon supports only static EIDs. How do we extend ‘Bus Owner”, ‘Endpoint’ and ‘Bridging Device’ concepts to demux-daemon? Also, when the sockets move to Kernel, what would be the way for a user to configure a certain physical binding in “Bus Owner” mode and another binding in “Endpoint” mode ? We will have cases where BMC will be Bus Owner on a certain bus and Endpoint on another bus simultaneously.
-
- 
-
-
-	
 Multiple MCTP Daemon instantiations:
 
 
