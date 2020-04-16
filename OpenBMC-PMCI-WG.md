@@ -16,11 +16,11 @@ Conference ID: 33945974
 Here are few questions for socket based implementation – 
 
 Bus Owner / Bridging / Endpoint roles:
-The current demux-daemon supports only static EIDs. How do we extend ‘Bus Owner”, ‘Endpoint’ and
-‘Bridging Device’ concepts to demux-daemon? Also, when the sockets move to Kernel,
-what would be the way for a user to configure a certain physical binding in “Bus Owner”
-mode and another binding in “Endpoint” mode ? We will have cases where BMC will
-be Bus Owner on a certain bus and Endpoint on another bus simultaneously.
+The current demux-daemon supports only static EIDs. How do we extend ‘Bus Owner”,
+‘Endpoint’ and ‘Bridging Device’ concepts to demux-daemon? Also, when the sockets
+move to Kernel, what would be the way for a user to configure a certain physical
+binding in “Bus Owner” mode and another binding in “Endpoint” mode ? We will have cases
+where BMC will be Bus Owner on a certain bus and Endpoint on another bus simultaneously.
 
 Multiple MCTP Daemon instantiations:
 
@@ -33,7 +33,8 @@ he/she is going to need and instances for the same ?
 	
 Support for upper layer protocols:
 In Intel’s usecases, most of the upper layer protocols like PLDM/Intel Vendor
-Defined Messaging Type/SPDM etc. are going to be “Requesters” i.e. they are going to send out request packets to a connected device on the platform (ex: Add-In Cards)
+Defined Messaging Type/SPDM etc. are going to be “Requesters” i.e. they are going
+to send out request packets to a connected device on the platform (ex: Add-In Cards)
 using MCTP. These protocols will not have prior knowledge about
 the EIDs and thus need a way to query the existing EIDs and the
 message types supported by the EIDs from the MCTP layer in order
