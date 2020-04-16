@@ -71,6 +71,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Briefly discussed Hardware inventory redesign using Redfish
 - Briefly reviewed Security settings design progress
 
+### Questions about skillsets needed to contribute to the Web UI rewrite
+- HTML, SCSS/CSS, JavaScript, Vue
+- Anyone that wants to contribute is invited to look at the [Help Wanted project](https://github.com/openbmc/webui-vue/projects/2)
+
 
 ## 04/01/20
 ### Agenda
