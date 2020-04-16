@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: April 15, 2020
+**Next Meeting**: April 29, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,13 +15,47 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 04/29/20
+### Agenda
+- Demo of working Web UI progress
+- Discuss how to conduct research with Web UI with anonymity to include users of more than IBM systems
+- Hardware Inventory Design
+- Security Panel
+
 ## 04/15/20
 ### Agenda
 - Feature toggle
 - Unit testing
-- Hardware Inventory
+- ~~Hardware Inventory~~
 - Security Panel (enabling/disabling BMC protocols)
-- TBD...
+
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Forrest Clark (Phoenix)
+- Edgar Chacon (External)
+- Jason Tran (External)
+- Joseph Reynolds (IBM)
+- Yoshie Muranaka (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Sushil Singh (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Feature Toggle
+- Demo and overview of toggling features that are only needed for specific organizations
+- Workgroup members all liked the direction 
+    - Gerrit review: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
+- Q & A
+    Q: How to use this feature with Yocto?
+    A: Not full clear, but seems there are opportunities that can be researched and discussed further at a later date
+    Q: Do these all the UI pages and .env files live upstream
+    A: If they do, it will help clarify different needs and create transparency needed to collaborate more efficiently. 
+- Goal
+    - Moving towards Redfish and minimizing the need for too many differences in order to benefit all BMC users regardless of Platform
 
 ## 04/01/20
 ### Agenda
