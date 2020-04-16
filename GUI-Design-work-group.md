@@ -54,7 +54,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
     ##### How to use this feature with Yocto?
     Not fully clear, but seems there are opportunities that can be researched and discussed further at a later date
 
-    ##### Do these all the UI pages and .env files live upstream
+    ##### Should the UI pages and .env files live upstream
     If they do, it will help clarify different needs and create transparency needed to collaborate more efficiently. 
 - Goal
     - Moving towards Redfish and minimizing the need for too many differences in order to benefit all BMC users regardless of Platform
