@@ -67,6 +67,8 @@ sockets are introduced ?
 
 ## Agenda 4/20/20
 
+###Meeting postponed to next week slot
+
 * D-Bus any other clarifications
 * control commands - revisit 
 * PLDM sensor, effector & FRU Daemon - continuation from last week.
