@@ -1,10 +1,121 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 5/5/20
+### Agenda
+1. brad: roll call for 5/19
+2. brad: pain points - vote on the top 5
+3. samer: in-band redfish proposal
+
 ## 4/21/20
 ### Agenda
 1. brad: roll call for 5/5
-2. brad: 2-3 minutes each - what are your biggest pain points right now?
+2. nancy: interns
+3. brad: 2-3 minutes each - what are your biggest pain points right now?
+
+```
+att - brad, samer, sai, james, nancy, sagar
+
+brad: roll call for 5/5
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+james: yes
+sagar: yes
+
+topic #2
+nancy: interns.  we want to focus on just the OSS project.  thoughts?
+nancy: thought it would be nice if other interns wanted to collaborate.
+sai: how do we cover this - they have to sign the cla?
+nancy: yes.
+sai: no offices.  so open source that makes good sense.
+sai: what kind of projects can they do?
+brad: gardening.
+brad: I will carry the ask back to ibm.
+nancy: let me know!
+
+topic #3
+brad: lets dive in.
+sai: disclaimer - these are observations in last 18months.
+sai: anyone can solve these.  just bringing up for everyone else.
+sai: don't take as a complaint -just looking for common ground.
+sai: 4 areas
+sai: 1 - finding people and ramping them up.
+sai: when I try to hire - I can find bmc people, but not c++, linux.
+sai: once I find someone, ramping up is 3mo to 6mo to contribute
+sai: what lacks is the documentation.  arch document that says how to get started.
+sai: a feature - how to implement it.
+sai: 2 - software stack and arch
+sai: when someone comes and joins and looks at the arch, they find a toolbox and not a complete stack.
+sai: when to implement a feature, there are multiple ways of doing.
+sai: the dependencies aren't clear.
+sai: once I pick one way, I'm forced to pick the similar way for other things.
+sai: 3 - process
+sai: some of the code review - how long it takes?  how can we improve it.
+sai: need pings, need offline emails.  find a quicker way of doing it.
+sai: some of the design disucssions happen in code review, in gerrit.
+sai: functional testing.  only witherspoon gets e2e testing.
+sai: changes for other platoforms we aren't able to catch.
+sai: 4 - reference platform
+sai: today, we see power based platform as reference platform.
+sai: but we don't have x86, which we use.
+sai: we don't have any good reference platform we can use
+sai: is there a way we can experiment with qemu?
+
+james: pain points are more specific to what features they are working on.
+james: our priorities are different than ibms priorities.  like mctp.
+james: a common theme to feedback was code review velocity.
+james: we need to get more reviewers involved.
+james: reference platform.  that has my attention.
+james: ramping up is always a problem we've had too.  3/6 months to be useful.  yocto is a learning curve.
+
+sagar: a lot of similar concerns.
+sagar: finding resource that is good in bmc and high level languages is hard.
+sagar: consistency in interfaces and implementation.
+sagar: consistency in interfaces takes high priority.
+sagar: that sets the timeline to how efficiently we can...
+sagar: this is a not a openbmc specific observation.
+sagar: also looking at qemu, and reference.
+
+samer: echo the reference platform and qemu concern.
+samer: even though there are multiple layers and ports
+samer: having something completely open on both sides would help.
+samer: something like qemu has been raised - doing a system with uefi and openbmc.
+samer: finding experienced openbmc resources is hard.
+samer: yocto - measured boot, verified boot, having these would be important.
+samer: requirements around the bmc with sbmr.
+samer: we like to have validation.
+
+nancy: echo the reference platform.  that would be really useful.
+nancy: testing is a big thing - qemu.  how can we test without hardware?
+nancy: code reviews.  another issue - for some its not a problem, for others its a problem.
+nancy: some maintainers are great, others not.
+nancy: for the most part we get good responses on the mailing list.
+nancy: sometimes I see questions go unanswered.
+nancy: not a pain point but a problem - how do we know the health of the bmc?
+nancy: run out of a memory?  i2c bus fried?  core dump?
+nancy: yocto is a pain point.  its hard to track down where an issue is.
+nancy: documentation is lacking.
+nancy: the problem with documentation is keeping it up to date.  it can be tricky.
+
+brad: a lack of consistency in process, style and implementation
+
+brad: is it our job to solve all these problems?
+sai: main point was to raise awareness.
+sai: haven't thought about how to solve.
+sai: next step common pain points.
+
+brad: should we make a list?
+james: in the process of doing that, we might not be able to solve?
+sai: if yocto is the problem, we find something else or how to make it easier?
+nancy: any yocto experts?
+
+sai: each can have a rank order list of 5 items.
+brad: homework for next time, look these over and list the top 5, in rank order.
+nancy: are we trying to kill ipmi?
+```
 
 
 ## 4/7/20
@@ -18,7 +129,7 @@ be posted here.
 ```
 att - brad, samer, sai, james, nancy, sagar
 
-brad: roll call for 4/7
+brad: roll call for 4/21
 
 brad: yes
 nancy: yes
