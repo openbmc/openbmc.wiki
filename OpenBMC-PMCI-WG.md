@@ -13,7 +13,6 @@ Conference ID: 33945974
 
 ## Agenda 4/27/20
 
-## Meeting postponed to next week slot
 
 * Remote BIOS Configuration design
 * PLDM sensor, effector & FRU Daemon 
