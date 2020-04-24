@@ -11,6 +11,13 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+## Agenda 4/27/20
+
+## Meeting postponed to next week slot
+
+* Remote BIOS Configuration design
+* PLDM sensor, effector & FRU Daemon 
+
 ## MCTP Socket Interfaces
 ```
 Here are few questions for socket based implementation – 
