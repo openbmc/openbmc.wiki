@@ -13,13 +13,13 @@ Conference ID: 33945974
 
 ## Agenda 4/27/20
 
-Pending commit discussion (5 -10 min)
+### Pending commit discussion (5 -10 min)
 * MCTP D-Bus commit - Any questions
 * MCTP Control commands handler - 
-Any opens in MCTP.
-
+* Any opens in MCTP.
+### OOB (15 - 20 min)
 * Remote BIOS Configuration design
-
+### PLDM
 * PLDM sensor, effector & FRU Daemon 
 
 
