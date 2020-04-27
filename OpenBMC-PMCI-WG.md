@@ -23,6 +23,51 @@ Conference ID: 33945974
 * PLDM sensor, effector & FRU Daemon 
 
 
+## Minutes 4/27/20
+```
+Attendees: Intel(Sumanth, Arun, Mansi, Surya, Richard, Przemyslaw, Rajasekhar)
+ IBM (Andrew, Tom, Deepak, Zaheed, Pavithra)
+
+### Pending commit discussion (5 -10 min)
+* MCTP D-Bus commit - Any questions
+Richard: updated (removed send method & receive signal related D-Bus and submitted the patch). This must be in common
+what we agree earlier.
+Andrew: Will review it.
+* MCTP Control commands handler
+Richard: How about extending rx_handler (available today), and use that as single entry point (i..e handle the control commands, and regular message in rx_handler() iteself, extend with another argument for rx_handler() which will identify the same)?
+Andrew: Will check the comment in the review and come back.
+* Any opens in MCTP.
+Richard: Gone through the mail with Sumanth & you, overall Netlink seems to a solution. But will wait for your documentation
+Andrew: Sumanth, any further questions on the response
+Sumanth: Still need clarification, but will wait for the documentation for better productivity.
+
+Richard: Andrew, we are ok with control commands added in libcoremctp as helper function right? so whoever needs
+can use the same to handle it. Will request to push a sample one, and let us know your feedback
+Andrew: Sure, will review the same, but on high level look OK to me.
+
+### OOB (15 - 20 min)
+* Remote BIOS Configuration design
+Surya, Deepak & Richard: Discussion happened on Patrick & Richards comment.
+Few things agreed
+1. Make sure RBC Daemon is independent of interface specific data & interface specific validation. It must handle general
+BIOS Config & it's validation
+2. RBC daemon D-Bus interface (esp the data types), must be defined. Need to make sure, it provides interface to view
+difference in version, update configuration from BIOS, get / set user updated values etc.
+3. Discussed about the fd usage instead of sending the whole data through D-Bus (decision was to first define regular D-Bus interface, and if there is too much delay, then it can be converted as fd).
+4. Surya & Deepak will work on defining the new D-Bus API.
+
+### PLDM
+* PLDM sensor, effector & FRU Daemon 
+Richard & Deepak: General discussion.
+
+Richard: How to segregate regular messages with MCTP on a physical interface or as of today the physical interface is used only for MCTP Purpose?
+Deepak: We are handling only one type as of now. Need to check with Andrew
+Richard: Topic moved to next week
+
+
+```
+
+
 ## MCTP Socket Interfaces
 ```
 Here are few questions for socket based implementation – 
