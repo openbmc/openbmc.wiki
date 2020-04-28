@@ -19,8 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Demo of working Web UI progress
 - Discuss how to conduct research with Web UI with anonymity to include users of more than IBM systems
-- Hardware Inventory Design
-- Security Panel
+- Event Logs 
 
 ## 04/15/20
 ### Agenda
