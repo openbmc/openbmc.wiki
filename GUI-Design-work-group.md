@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: April 29, 2020
+**Next Meeting**: May 13, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,11 +15,53 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 05/13/20
+### Agenda
+- Demo of working Web UI progress
+- TBD Design Reviews...
+
 ## 04/29/20
 ### Agenda
 - Demo of working Web UI progress
 - Discuss how to conduct Web UI research with non-IBM systems users
 - Event Logs 
+
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Forrest Clark (Phoenix)
+- Edgar Chacon (External)
+- Phillip Poten (External)
+- Nicole Conser (IBM)
+- Ryan Arnell (IBM)
+- Rahul Maheshwari (IBM)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Demo Web UI Progress 
+- Demo of completed UI pages merged to master
+- Reviewed Gerrit WIP list
+
+#### How to conduct research with non-IBM users
+- Determining the importance of user anonymity
+    - IBM requires user to complete form that protects the user and IBM proprietary work.
+    - Users are protected under GDPR from sharing any information outside of the design team
+- Determined that users should advocate to be included rather than being recruited
+    - Concerns around announcements of non-public engagements
+    - Could provide form that allow users to sign up
+    - Should add contribution info to the contribute.md file in openbmc/webui-vue repository
+- Anyone can leave comments on Github or Invision prototypes linked from Github issues
+    - Github has issue templates for logging bugs, feature enhancements, and design reviews
+- Need to protect customer info to avoid any customer poaching
+    - Github might not be the best place for customers to provide UI feedback
+
+#### Event Logs review
+- Ryan showed the design for Event Logs using Redfish
+- Discussed need to design and code for potential data not being sent with the API response based on permission level of the signed in user
+    - Intel only using `Event` log type and not showing any granular data
+
 
 ## 04/15/20
 ### Agenda
