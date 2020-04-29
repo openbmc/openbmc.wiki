@@ -1,6 +1,8 @@
 # Release Content for current development cycle
 ## Release 2.8
-* Redfish configuration backup and restore function
+* Redfish support for: full certificate management, complete LDAP management, full sensor support, event service schema, task schema
+* Move to Redfish Specification 1.9.0
+* Redfish support for 2019.4 Schemas 
 * Network: ipv6 Support
 
 #### [Release 2.7 content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
