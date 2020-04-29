@@ -18,7 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 04/29/20
 ### Agenda
 - Demo of working Web UI progress
-- Discuss how to conduct research with Web UI with anonymity to include users of more than IBM systems
+- Discuss how to conduct Web UI research with non-IBM systems users
 - Event Logs 
 
 ## 04/15/20
