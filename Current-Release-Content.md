@@ -1,8 +1,10 @@
 # Release Content for current development cycle
 ## Release 2.8
+* Yocto refresh to "Dunfell" version 3.1
 * Redfish support for: full certificate management, complete LDAP management, full sensor support, event service schema, task schema
 * Move to Redfish Specification 1.9.0
-* Redfish support for 2019.4 Schemas 
+* Redfish support for 2019.4 Schemas
+* GUI enhancements: LDAP, certificate management 
 * Network: ipv6 Support
 
 #### [Release 2.7 content issues](https://github.com/openbmc/openbmc/labels/Release2.7)
