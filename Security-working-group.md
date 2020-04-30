@@ -98,6 +98,12 @@ The group is interested in the following initiatives.
 - Host-based penetration testing?
 - Fuzzing
 
+### Using dynamic security scan tools
+Community members use dynamic security scan tools that require a private licensed and the output of which is copyrighted so it cannot be shared with the OpenBMC community.  Examples of these tools include Nessus, HCL AppScan and ASoC,and tools from Synopsys: https://www.synopsys.com/software-integrity/security-testing.html  and Snyk: https://snyk.io/product/.
+The usage pattern is for the downstream development team to run the scan tool and interpret the results, then push fixes back into the project, following [how-to-report-a-security-vulnerability](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md) as needed.
+
+Perhaps more ideally, we would use a scan tool that we could publish results for the community. 
+
 ### Working group Action Items
 
 - 11919 - ipmi password implementation: stoltz@: requests it be optional (not compiled in) and path to deprecation
