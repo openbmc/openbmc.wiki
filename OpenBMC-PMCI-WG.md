@@ -11,20 +11,56 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 5/4/20
+## Agenda 5/11/20
+
+* PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion.
+
+## Minutes 5/4/20
+```
+Attendees: Intel(Sumanth, Arun, Mansi, Surya, Richard, Przemyslaw, Rajasekhar)
+ IBM (Andrew, Tom, Deepak, Zaheed, Pavithra)
 
 ### Pending commit discussion (5 -10 min)
 * MCTP D-Bus commit - Any questions
+Andrew: will try to review this week(was busy with other items)
 * MCTP Control commands handler - 
+Andrew: will try to review this week(was busy with other items)
 * Clang-format of lib-mctp?
+Richard: Arun submitted clang-format patch. It would be better if it can be merged and getting it removed from clang-ignore files.
+Andrew: Don't want to do it in now, which is why it was added in clang-ignore.
+Richard: We are planning to update lot of existing files, and it will be a problem for us when it happens in few weeks.
+We need to do the clang-format now, or else need to wait for more time say 6 to 8 weeks? 
+Andrew: Ok to wait for the same.
+Richard: Then we will abandon the patch.
+of existing files, and hence better 
 * D-Bus daemon co-exist ?
+Richard: Earlier we asked this question, are we ok in exposing D-Bus based transmit & receive of MCTP packets along with socket based approach. In this way, we will be able to push our changes in up-stream without any major issues.
+Andrew: Need to understand the same on case by case basis. Based on the review only will be able to make the call.
+Richard: But are we ok in allowing D-Bus based Tx/rx to exist together in that repo? 
+Andrew: Don't want to expose the same, as people may start using that. Also, it will distrupt/delay the plan for kernel based solution (socket).
+Richard: We will maintain it in downstream itself then (which still can be accessed using https://github.com/Intel-BMC/openbmc).
 * Any other opens in MCTP.
+Andrew: Any questions on the socket based response mail.
+Richrad & Sumanth: We still have queries, but better to track the same in the kernel based design document, rather than in the discussion as that will give better understanding etc.
+Andrew: Will try to push the same in few weeks. Discussed with Jeremy, and we will add Network id too along with the EID.
+Sumanth: What about Msg Tag, need to add that one also as it is required in response packet
+Richard: Do we need Msg Tag in response. i.e. Do we need to track other Message types as request & Response other than MCTP Control commands. Basically, PLDM can exist without MCTP too, in that MsgTag is not needed in the response and we don't track anything in PLDM with Msg Tag (Only source address is used, in case of MCTP, it will be EID).
+Andrew & Sumanth: It's better to track the same. Andrew planning to expose the same as well. 
+
+### PDR interfaces review
+Sumanth: What's the purpose of exposing the PDR D-Bus interface. Trying to understand the usage.
+Deepak: Even I am not clear, asked Pavithra to update the same, we can discuss the same in the review.
+
+PLDM question: 
+Deepak & Richard: Discussed about how FruDevice and the inventory are exposed. In general.
+Entity-manager will expose the inventory objects, but will probe the FruDevice (In this case, it will be probing both IPMI Fru & PLDM Fru). Plan is to use the Entity-manager itself to expose the inventory. Entity-manager will expose the devices based on the path, so we will be able to determine who owns what (through path name & association).
+Deepak: Ok.
+
 ### OOB (15 min)
 * Remote BIOS Configuration design
-### PDR interfaces review
-### PLDM (Moving to 5/11/20
-* PLDM sensor, effector & FRU Daemon - Moving to (5/11/20 - Due to delay in pushing in document form).
-### Any other opens
+Deepak, Surya: Discussed about the removal of GetAll/SetAllBaseAttributes. Deepak suggested to use D-Bus properties (regular) Get & Set property, and expose the baseAttribute as single property?
+Surya: Will update the document and send it out.
+```
 
 ## Minutes 4/27/20
 ```
