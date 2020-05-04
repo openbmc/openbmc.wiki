@@ -45,7 +45,7 @@ Richrad & Sumanth: We still have queries, but better to track the same in the ke
 Andrew: Will try to push the same in few weeks. Discussed with Jeremy, and we will add Network id too along with the EID.
 Sumanth: What about Msg Tag, need to add that one also as it is required in response packet
 Richard: Do we need Msg Tag in response. i.e. Do we need to track other Message types as request & Response other than MCTP Control commands. Basically, PLDM can exist without MCTP too, in that MsgTag is not needed in the response and we don't track anything in PLDM with Msg Tag (Only source address is used, in case of MCTP, it will be EID).
-Andrew & Sumanth: It's better to track the same. Andrew planning to expose the same as well. 
+Andrew & Sumanth: It's better to track the same. Andrew planning to expose TagOwner+messageTag fields.
 
 ### PDR interfaces review
 Sumanth: What's the purpose of exposing the PDR D-Bus interface. Trying to understand the usage.
