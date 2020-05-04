@@ -11,17 +11,19 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 4/27/20
+## Agenda 5/4/20
 
 ### Pending commit discussion (5 -10 min)
 * MCTP D-Bus commit - Any questions
 * MCTP Control commands handler - 
-* Any opens in MCTP.
-### OOB (15 - 20 min)
+* Clang-format of lib-mctp?
+* D-Bus daemon co-exist ?
+* Any other opens in MCTP.
+### OOB (15 min)
 * Remote BIOS Configuration design
-### PLDM
-* PLDM sensor, effector & FRU Daemon 
-
+### PLDM (Moving to 5/11/20
+* PLDM sensor, effector & FRU Daemon - Moving to (5/11/20 - Due to delay in pushing in document form).
+### Any other opens
 
 ## Minutes 4/27/20
 ```
