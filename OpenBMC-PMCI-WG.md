@@ -21,9 +21,9 @@ Conference ID: 33945974
 * Any other opens in MCTP.
 ### OOB (15 min)
 * Remote BIOS Configuration design
+### PDR interfaces review
 ### PLDM (Moving to 5/11/20
 * PLDM sensor, effector & FRU Daemon - Moving to (5/11/20 - Due to delay in pushing in document form).
-### PDR interfaces review
 ### Any other opens
 
 ## Minutes 4/27/20
