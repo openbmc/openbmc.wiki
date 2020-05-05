@@ -7,6 +7,7 @@ be posted here.
 2. brad: Roll in Jame's feedback on the list from #2 last week
 3. brad: disucss the brainstorm solutions.
 4. samer: in-band redfish proposal
+5. brad: moving from Gerrit to Github
 
 ## 5/5/20
 ### Agenda
