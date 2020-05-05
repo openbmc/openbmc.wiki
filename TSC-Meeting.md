@@ -1,11 +1,67 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 5/19/20
+### Agenda
+1. brad: roll call for 6/2
+2. brad: Roll in Jame's feedback on the list from #2 last week
+3. brad: disucss the brainstorm solutions.
+4. samer: in-band redfish proposal
+
 ## 5/5/20
 ### Agenda
 1. brad: roll call for 5/19
 2. brad: pain points - vote on the top 5
 3. samer: in-band redfish proposal
+
+```
+att - brad, samer, sai, nancy, sagar
+
+brad: roll call for 5/5
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+sagar: yes
+
+topic #2
+
+sai:
+ 1 - long ramp up period, 3-6 months to productivity (upstream)
+ 2 - not having a working x86 reference platform for faster adoption of stack
+ 3 - not having a unified software stack or a toolbox (lock-in)
+
+sagar:
+ 1 - consistency in interfaces and implementation
+ 2 - not having a working reference platform for microsoft vendor arches (faster adoption of stack)
+ 3 - long ramp up perioud, 3-6 months to productivity
+
+samer:
+ 1 - having a development system 
+ 2 - sensor and fan yaml files 
+
+nancy:
+ 1 - public hardware or full system simulation
+ 2 - an x86 reference platform
+
+brad:
+ 1 - missing developer documentation
+ 2 - better transparency - less code/design "dumps", more open collaboration
+ 3 - lack of peer review (esp design and interfaces)
+ 4 - lack of consensus and standards for contribution requirements
+
+brad: should we try to consolidate down to one list?
+sai: we can take first crack, and then do it again when James is here.
+
+ 1 - long ramp up period, 3-6 months to productivity (upstream)
+ 2 - x86 reference platform
+ 3 - not having a unified software stack or a toolbox (lock-in)
+
+sai: are these the top 3?
+sai: we can take a stab at possible solutions?
+brad: as homework, brainstorm ideas for next time.
+```
 
 ## 4/21/20
 ### Agenda
