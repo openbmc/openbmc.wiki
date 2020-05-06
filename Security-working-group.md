@@ -33,6 +33,14 @@ Most OpenBMC security work happens in the following places:
  - Gerrit reviews (anchored by https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md) and currently: https://gerrit.openbmc-project.xyz/)
  - The security working group meetings
 
+Threat models are available here:
+ - Network security considerations - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
+
+Threat models and related docs are in review here: 
+ - Threat model considerations - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404
+ - OpenBMC security analysis - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/11164
+ - Architecture interface overview - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/27969
+
 ## Security feature wish list
 - Provide alternatives to network IPMI such as Redfish
 - Use selected SE Linux features
