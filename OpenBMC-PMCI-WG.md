@@ -13,6 +13,7 @@ Conference ID: 33945974
 
 
 ## Agenda 5/11/20
+### Meeting timing - To add US folks (once a month?)
 ### MCTP - 15 minutes
 * MCTP Null endpoint handling, Binding private data
 ### PLDM - 30 minutes
