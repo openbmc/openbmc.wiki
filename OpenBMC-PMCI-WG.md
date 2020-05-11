@@ -12,13 +12,40 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 
-## Agenda 5/11/20
-### Meeting timing - To add US folks (once a month?)
-### MCTP - 15 minutes
-* MCTP Null endpoint handling, Binding private data
-### PLDM - 30 minutes
-* PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion.
+## Agenda 5/18/20
+* Opens
+* PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 
+
+## Minutes 5/11/20
+```
+Attendees: Intel(Sumanth, Arun, Mansi, Richard, wiktor, Przemyslaw, Rajasekhar)
+ IBM (Andrew, Deepak )
+1. Meeting timing - To add US folks (once a month?)
+Going to be difficult to accommodate everyone. 
+Andrew: Early morning (Friday - Australian time 6 AM is the earliest one can acoomodate).
+Bangalore:  (6 to 10:30)
+Poland: (Early morning 6 AM to 10 PM).
+Next step: Send out mail to know the interest & acceptable time slot.
+2. MCTP - D-Bus interface review
+Richard, Andrew & sumanth - Discussed about the pending review comments and next steps.
+3. MCTP Null endpoint handling, Binding private data
+Richard, Andrew, Przemyslaw & Sumanth: Will be difficult to handle multiple devices with EID 0, Andrew suggested to use
+provisioned EID. Clarified that, will not work for multiple devices with EID0, and esp, when it goes for reset with dynamic address change. Also, it will be problematic to handle devices behind mux (in case of SMBus). Hence some kind of unique tracking id is required, and if that is to be used then better to use the binding private data, which can offer
+solution to other stuff (say in case of devices behind mux, PLDM can request during firmware update not to starve the device behind particular mux to give priority etc.)
+Next Steps: Send mail to community, with cases and start a discussion on the feedback.
+3. PLDM PDR interface
+Richard & Sumanth: Provided feedback. Looks ok to have PDR interface for effecter in D-Bus, but need to understand what we are planning to return (better to capture what bytes of the PDR record, whether whole Table 89 / Table 90 of the DSP248). Also, what about entity instance, if instance is not specified then multiple table 89 is needed. Also, are we planning to return common header, if not can we assume record handle is not needed?
+4. OOB BIOS Config --> Overal D-Bus interface looks good (need to address nit comments).
+5. PLDM FRU. 
+Deepak: Earlier discussion seems ok, ok to align with the same logic. Want to expose the FRU in the PLDM daemon and entity manager to expose the inventory.
+Richard: That's the way currently it is used by regular FruDevice, Our plan is to extend the same to PLDM.FruDevice as well.
+Deepak: Can we expose empty inventory object (i.e. Without any content there) without anything in exposes
+Richard: That should be possible, we can expose the decorator.Asset alone as well. 
+
+PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion - Postponed to next week, due to time limit. Will be taken as first topic in next week agenda.
+
+```
 ## Minutes 5/4/20
 ```
 Attendees: Intel(Sumanth, Arun, Mansi, Surya, Richard, Przemyslaw, Rajasekhar)
