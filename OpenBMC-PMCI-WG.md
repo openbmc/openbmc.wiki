@@ -11,8 +11,11 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 5/11/20
 
+## Agenda 5/11/20
+### MCTP - 15 minutes
+* MCTP Null endpoint handling, Binding private data
+### PLDM - 30 minutes
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion.
 
 ## Minutes 5/4/20
