@@ -19,6 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Demo of working Web UI progress
 - IBM FPA Overview
+- Event Logs design review
 
 ## 04/29/20
 ### Agenda
