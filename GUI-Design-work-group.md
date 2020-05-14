@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: May 13, 2020
+**Next Meeting**: May 27, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,11 +15,62 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 05/27/20
+### Agenda
+- Demo of working Web UI progress
+- TBD Design reviews
+
+
 ## 05/13/20
 ### Agenda
 - Demo of working Web UI progress
 - IBM FPA Overview
 - Event Logs design review
+
+### Attendees
+- Jason Bills (Intel)
+- Forrest Clark (Phoenix)
+- Edgar Chacon (External)
+- Nicole Conser (IBM)
+- Ryan Arnell (IBM)
+- Rahul Maheshwari (IBM)
+- Joseph Reynolds (IBM)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
+- Ben Bacon (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Vue Web UI Progress
+- Overview of work completed in last sprint
+- Overview of work in review
+- Demo of UI loading progress indicator
+    - Intel found it to be intuitive and in support
+
+#### IBM FPA Share
+- Nicole shared the FPA and asked for emails from anyone that wants to review the FPA
+- Reviewed the two How to Contribute files, OpenBMC Docs and WebUI Vue
+    - Will share email address to reach out to IBM team for anyone that wants to participate in the OpenBMC Design research
+    - The information will be added to the webui-vue contrib file
+    - Will add information in the OpenBMC Docs contrib file that links webui-vue repo
+
+#### Event logs design review
+- Ryan shared the current progress of event logs to better understand the needs of the community
+- Intel will not have any values for the Reference column
+- IBM trying to understand if logs could all live together
+    - Intel suggested they are proposing a PostCode logging service spec to include BIOS messages  
+    - Some logs are not event logs and would need to be separated
+- Audit logs and Security Audit logs were discussed between IBM and Intel
+    - Both agree these should be two different log services in Redfish
+    - IBM following up with the community and in Security workshop (Joseph Reynolds)
+
+#### Target delivery goal of Vue rewrite
+- Intel asked if the date, June 2020, listed in the Vue repo is still accurate
+    - There could be some slippage, but it will be close with the exception of IP KVM and Virtual media which are scheduled for July
+    - Since the goal is to use only the Redfish API, there may be delay based on outstanding Redfish spec proposals and implementation
+- Intel is adding developers that could possibly contribute to the GUI in the future
 
 ## 04/29/20
 ### Agenda
