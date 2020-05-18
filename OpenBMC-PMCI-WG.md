@@ -16,7 +16,7 @@ Conference ID: 33945974
 ## Agenda 5/25/20
 * Opens
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
-* <Deepak>: Sync up on BIOS app
+* Sync up on BIOS app (added by Deepak)
 
 
 ## Minutes 5/11/20
