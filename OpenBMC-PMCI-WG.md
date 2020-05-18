@@ -11,8 +11,9 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+## Meeting on 5/18/2020 is cancelled, please add any agenda below for next week.
 
-## Agenda 5/18/20
+## Agenda 5/25/20
 * Opens
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 
