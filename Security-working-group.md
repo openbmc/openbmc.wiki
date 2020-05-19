@@ -73,7 +73,7 @@ Here are some things the community will look for as it prepares for a release.  
 
 ## Security assurance workflow
 We use publicly-available [information assurance](https://en.wikipedia.org/wiki/Information_assurance) documents 
-to help prioritize security work and ensure all areas are addressed.  We do not follow any particular approach, and instead use the documents to identify security features and practices applicable to OpenBMC.  The information here is intended to be applicable to any security assurance scheme.
+to help prioritize security work and ensure all areas are addressed.  The project does not follow any particular approach, and instead uses these documents to identify security features and practices applicable to OpenBMC.  The information here is intended to be applicable to any security assurance scheme.
 
 The list below is contains representative secure assurance documentation; it is not intended as a complete list.  Including a document should not be interpreted to mean OpenBMC follows the security scheme or complies with its guidance.
  - The [OpenBMC workflow][] impacts security.
@@ -182,6 +182,9 @@ Perhaps more ideally, we would use a scan tool that we could publish results for
  - Open Web Application Security Project ([OWASP][]).
  - [Redfish security][] (part of DSP0266).
  - NIST Digital Identity Guidelines (NIST Special Publication 800-63B - https://pages.nist.gov/800-63-3/sp800-63b.html) apply to OpenBMC.  The passwords are called AAL1 "Memorized Secret".  OpenBMC also has SSH certificates and LDAP certificates to consider, and is working on mTLS (certificate based auth).
+ - NIST Special Publication (SP) 800-193 "Platform Firmware Resiliency Guidelines"
+https://doi.org/10.6028/NIST.SP.800-193
+Which discusses the BMC's role in platform security.
  - https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
  - The Common Criteria (CC) standard: https://www.commoncriteriaportal.org/cc/
  - CA Law SB327 - https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB327 as it related to authentication to the BMC via its network connection.
