@@ -1,6 +1,13 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 6/2/20
+### Agenda
+1. brad: roll call for 6/16
+2. brad: disucss the brainstorm solutions - cont.
+3. samer: in-band redfish proposal
+4. brad: moving from Gerrit to Github
+
 ## 5/19/20
 ### Agenda
 1. brad: roll call for 6/2
@@ -8,6 +15,72 @@ be posted here.
 3. brad: disucss the brainstorm solutions.
 4. samer: in-band redfish proposal
 5. brad: moving from Gerrit to Github
+
+```
+att - brad, samer, sai, nancy, sagar, james
+
+brad: roll call for 6/2
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+sagar: yes
+james: yes
+
+topic #2
+
+brad: for reference, the top 3 from last week
+ 1 - long ramp up period, 3-6 months to productivity (upstream)
+ 2 - x86 reference platform
+ 3 - not having a unified software stack or a toolbox (lock-in)
+ 4 - peer review
+
+james: our top 3 pain points
+james: pretty aligned with 1 & 2.
+james: a third for Intel would be peer review velocity.
+
+topic #3
+brad: what exactly does #1 mean?
+james: ramp up for yocto and modern c++ is a big one.
+brad: a general lack of documentation?
+nancy: agreed.
+james: coherency of the documentation?
+brad: a lack of high level design documentation.
+brad: ok so how do we fix these?
+<brad> gave an overview of the existing documentation process
+james: I've also heard that designs have not gotten the attention they should have.
+brad: I don't like how we do design reviews in Gerrit.
+james: I don't like it either.
+james: I would prefer a document to edit.
+nancy: I don't like the gerrit method either.
+nancy: not a fan of email either.
+nancy: its hard to keep everyone focused.
+samer: I have seen google docs work well in OCP.
+brad: is a google account required?
+brad: should we be focusing on design tooling?  will that fix it?
+...: probably not
+nancy: ok - so what is everyone doing today?
+james: there are local resources of expertise.
+james: could we add a pointer to the yocto community resources on the yocto-development page?
+brad: yes!
+james: adding links for videos?
+brad: definitely
+brad: sai, nancy - are we hitting the problem?
+sai: what is the higher level architecture?
+sai: that is missing.
+sai: can we have some howto documents?
+sai: or a blog.
+sai: a series of videos for openbmc.  virtual summit type of thing.
+nancy: do you have internal documentation?
+nancy: we have an ipmi code lab.
+sai: this is exactly what I need.
+brad: its hard to get people to think about separation of concerns.
+sai: do we have enough speakers in our community to create a learning series?
+nancy: I might have more success with videos if there is a deadline where it has to be presented.
+sai: we could have a virtual meetup/summit in september.  this is when things would be presented.
+sai: another wish list - when new people ask questions, for them to ramp up, the response will be very important.
+```
 
 ## 5/5/20
 ### Agenda
@@ -18,7 +91,7 @@ be posted here.
 ```
 att - brad, samer, sai, nancy, sagar
 
-brad: roll call for 5/5
+brad: roll call for 5/19
 
 brad: yes
 nancy: yes
@@ -27,6 +100,7 @@ samer: yes
 sagar: yes
 
 topic #2
+
 
 sai:
  1 - long ramp up period, 3-6 months to productivity (upstream)
