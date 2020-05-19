@@ -76,11 +76,14 @@ We use publicly-available [information assurance](https://en.wikipedia.org/wiki/
 to help prioritize security work and ensure all areas are addressed.  We do not follow any particular approach, and instead use the documents to identify security features and practices applicable to OpenBMC.  The information here is intended to be applicable to any security assurance scheme.
 
 The list below is contains representative secure assurance documentation; it is not intended as a complete list.  Including a document should not be interpreted to mean OpenBMC follows the security scheme or complies with its guidance.
+ - The [OpenBMC workflow][] impacts security.
  - The [Operating System Protection Profile (OSPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=442&id=442), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
 - The [Virtualization Protection Profile (VPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=408&id=408) considers the BMC to be part of the platform management system.
 - The Cloud Security Industry Summit [CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md).
 - The Open Compute Project [OCP Security Project](https://www.opencompute.org/wiki/Security).
 - The [Center for Internet Security (CIS)](https://www.cisecurity.org/).
+
+[OpenBMC workflow]: https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md
 
 TODO: List security items that are important to project members, prioritize cost/benefit, and file defects against the project for new functions or features, doc updates needed, etc.  But consider [how to report a security vulnerability](https://github.com/openbmc/docs/blob/master/security/how-to-report-a-security-vulnerability.md) to report security bugs.
 
@@ -130,6 +133,9 @@ Perhaps more ideally, we would use a scan tool that we could publish results for
 - Document OpenBMC decisions that led to custom security configurations
 - Actively monitor for updates (versions, advisories)
 - Create report for [OpenBMC releases](https://github.com/openbmc/openbmc/wiki/Release-Planning).
+- [Yocto security][] efforts flow directly into the OpenBMC project.
+
+[Yocto security]: https://wiki.yoctoproject.org/wiki/Security
 
 ### Model OpenBMC security functions
 - Security models (firmware, physical access, trusted host)
@@ -172,11 +178,17 @@ Perhaps more ideally, we would use a scan tool that we could publish results for
 - Personal development, security professional: CISSP/CSSLP
 
 ## Applicable standards
- - TODO: Linux, OWASP, OS
+ - TODO: Linux, OS
+ - Open Web Application Security Project ([OWASP][]).
+ - [Redfish security][] (part of DSP0266).
  - NIST Digital Identity Guidelines (NIST Special Publication 800-63B - https://pages.nist.gov/800-63-3/sp800-63b.html) apply to OpenBMC.  The passwords are called AAL1 "Memorized Secret".  OpenBMC also has SSH certificates and LDAP certificates to consider, and is working on mTLS (certificate based auth).
  - https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
  - The Common Criteria (CC) standard: https://www.commoncriteriaportal.org/cc/
  - CA Law SB327 - https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB327 as it related to authentication to the BMC via its network connection.
+
+
+[OWASP]: https://www.owasp.org/
+[Redfish security]: https://www.dmtf.org/standards/redfish
 
 ## Why is security important?
 
