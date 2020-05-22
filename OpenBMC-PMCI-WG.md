@@ -11,14 +11,15 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Meeting on 5/18/2020 is cancelled, please add any agenda below for next week.
+## Meeting on 5/25/2020 is cancelled due to BDC Holiday, please add any agenda below for next week.
 
-## Agenda 5/25/20
+## Agenda 6/1/20
 * Opens
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 * Sync up on BIOS app
 * Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
 
+## Meeting on 5/18/2020 was cancelled
 ## Minutes 5/11/20
 ```
 Attendees: Intel(Sumanth, Arun, Mansi, Richard, wiktor, Przemyslaw, Rajasekhar)
