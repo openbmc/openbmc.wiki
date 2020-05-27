@@ -18,7 +18,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 05/27/20
 ### Agenda
 - Demo of working Web UI progress
-- TBD Design reviews
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 
 
 ## 05/13/20
