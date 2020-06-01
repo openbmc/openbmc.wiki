@@ -13,11 +13,29 @@ Conference ID: 33945974
 
 ## Minutes 6/1/20
 ```
+Attendees: Intel(Sumanth, Arun, Mansi, Rajashekar, Iwona, Smriti, Richard)
+IBM(Andrew)
+
+EID 0 related discussion - Richard to send out mail today.
+Also to send an invite to US folks.
+
+Richard - Security related: should we handle EID-physical address verification?
+Andrew - Specification says security is out of scope.
+Richard - SPDM offers security. But bridging related might need security discussion.
+Andrew - Recommendation is if you have different security requirements put them in different networks
+Richard - How do we handle malicious behaviour? ex: spoofing of Bus Owner
+Andrew - We can have Intel security or IBM security/or a common security policy. But this will not belong in libmctp
+Richard - Are you looking at any security in your stack ?
+Andrew - Check of EIDs in case of bridging is considered but not extensive check
+
+Andrew - Merged Wiktor's code. Merged only transport related handling capability. 
+
 ## Agenda 6/1/20
 * Opens
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 * Sync up on BIOS app
 * Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
+
 * MCTP: Handling EID 0 (peer to peer communication using physical addressing mode)
 ```
 ## Meeting on 5/25/2020 is cancelled due to BDC Holiday, please add any agenda below for next week.
