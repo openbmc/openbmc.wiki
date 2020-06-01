@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: May 27, 2020
+**Next Meeting**: June 10, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -20,6 +20,34 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Demo of working Web UI progress
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
+## Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Edgar Chacon (External)
+- Nicole Conser (IBM)
+- Rahul Maheshwari (IBM)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
+- Ben Bacon (IBM)
+- Derick Montague (IBM)
+
+## Notes
+### Vue Progress Demo
+- Reviewed the theme documentation and how to customize (Brief overview of the section in docs)
+- Reviewed features currently in Gerrit waiting on review
+- Discussed adding CI for code formatting (merged to master on 6/1/20)
+- Reviewed the contributor.md file that contains the information on how to contact IBM to be part of user research sessions
+
+### Discussion for the Contribution guidelines from the BMC Docs repo and each of the two UI repos, phospohor-webui (AngularJS) and webui-vue.
+- Need to add documentation the openbmc/docs repo that separates the two and links to content that is repo specific rather than documenting in the openbmc/docs repo - https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md#javascript
+- In the development section of openbmc/docs, we agreed that we need links to each of the UI repos that define the guidelines for development (https://github.com/openbmc/docs/blob/master/development/web-ui.md)
+
+### Help Wanted
+- Reviewed the stories in the [Help Wanted project](https://github.com/openbmc/webui-vue/projects/2)
+
+### Design Review
+- Reviewed the stories in the [Design Review project](https://github.com/openbmc/webui-vue/projects/1)
 
 
 ## 05/13/20
