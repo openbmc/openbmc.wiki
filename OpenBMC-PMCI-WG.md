@@ -18,6 +18,7 @@ Conference ID: 33945974
 * PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 * Sync up on BIOS app
 * Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
+* MCTP: Handling EID 0 (peer to peer communication using physical addressing mode)
 ```
 ## Meeting on 5/25/2020 is cancelled due to BDC Holiday, please add any agenda below for next week.
 
