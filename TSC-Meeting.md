@@ -1,12 +1,89 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 6/16/20
+### Agenda
+1. brad: roll call for 6/30
+2. brad: discuss the brainstorm solutions - cont.
+3. samer: in-band redfish proposal
+4. brad: moving from Gerrit to Github
+
 ## 6/2/20
 ### Agenda
 1. brad: roll call for 6/16
-2. brad: disucss the brainstorm solutions - cont.
+2. brad: discuss the brainstorm solutions - cont.
 3. samer: in-band redfish proposal
 4. brad: moving from Gerrit to Github
+
+```
+att - brad, samer, sai, sagar, james, nancy
+
+brad: roll call for 6/16
+
+brad: yes
+nancy: yes
+sai: yes
+samer: yes
+sagar: yes
+james: yes
+
+topic #2
+
+brad: for reference, the top 3 from last week
+ 1 - long ramp up period, 3-6 months to productivity (upstream)
+ 2 - x86 reference platform
+ 3 - not having a unified software stack or a toolbox (lock-in)
+ 4 - peer review
+ 
+sai: proposal was for learning phase.
+sai: it was said having a deadline would help motivate teachers.
+sai: we can have a summit to have a deadline for videos.
+nancy: deadline for individual speakers?
+sai: good idea, less overhead.  just need a willing speaker.
+sai: we could have weekly series?
+nancy: every other week?
+sai: each speaker is a week - find 5 people - 5 week session.
+sai: what do others think?
+james: I can put a call out.  Will probably get one or two.
+nancy: if something can get put on the mailing list, I can forward it.
+james: its worth trying.  success will be measured by how many attend.
+nancy: the timezone will be the hardest.
+nancy: if its a recorded video, it could be watched afterwards.
+james: can we measure how many views?
+nancy: youtube has a lot of metrics?
+james: is this a youtube thing?
+nancy: lots of things we can use.  don't want to restrict.
+sagar: a live platform, so questions get answered too.
+sagar: maybe two sessions, one for each hemisphere?
+sai: same talk twice?
+sagar: should the other time zone hear the recording?
+nancy: it depends on who is available to give a talk.
+nancy: I think pre-recorded videos will help?
+sai: do we think this will help?
+brad: i'm not sure.  I don't learn well from videos.
+sai: more complex thoughts can be learned well through video learning.
+james: is a goal to be interactive?
+nancy: what was the goal again?  enable people to learn quickly?
+sai: with it live, it gives a chance to ask questions, but the goal is not only interactive.
+sai: it should cover both needs.  not just a recorded Q&A.
+sai: otherwise we won't cover the main content.
+brad: so step 1 of addressing #1 would be a live information exchange.
+brad: who will send the note with the call for topics?
+sai: I can do that.
+nancy: for more interactive - what about office hours?
+sai: is it add hoc or recurring?
+brad: would I just start up my webex and wait for people to join?
+nancy: it depends.  if it is high volume, you can have sign-ups.
+nancy: its a way to get interactive help
+brad: are we working around IRC?
+james: well there are two issues - onboarding and recurring.   we are talking about on-boarding.  IRC help is better suited for after you've onboarded for after you've onboarded for after you've onboarded for after you've onboarded.
+sai: noob office hour?  you can dial in and ask questions.
+brad: i like this idea.
+sai: we can try it out this way and see how the engagement is going to be.
+sai: what about metrics on an individual basis?
+sai: do we want to highlight its for noobs or to highlight that its the maintainers?
+brad: lets chat with our maintainers and see what they are willing to do for noobs.
+```
 
 ## 5/19/20
 ### Agenda
