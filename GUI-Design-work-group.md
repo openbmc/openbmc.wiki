@@ -15,6 +15,14 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 06/10/20
+### Agenda
+- Demo of working Web UI progress and WIP
+    - Review GUI Automation Test Hooks
+    - Review Contributions documentation progress
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
 ## 05/27/20
 ### Agenda
 - Demo of working Web UI progress
