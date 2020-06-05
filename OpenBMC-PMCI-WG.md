@@ -11,6 +11,14 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 6/8/20
+Opens
+MCTP - Control commands - Physical address - Null Endpoint ID handling.
+PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
+Sync up on BIOS app
+Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
+
+
 ## Minutes 6/1/20
 ```
 Attendees: Intel(Sumanth, Arun, Mansi, Rajashekar, Iwona, Smriti, Richard)
