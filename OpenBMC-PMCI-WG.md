@@ -20,6 +20,10 @@ Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
 
 ## Minutes 6/8/20
 ```
+
+Attendees: Intel(Sumanth, Arun, Mansi, Przemek, Sandino, Smriti, Richard)
+IBM - Deepak, Tom, Pavithra
+
 No MCTP Topics today.
 PLDM FRU openbmc-doc review:
 Richard - We are okay with the proposed design
