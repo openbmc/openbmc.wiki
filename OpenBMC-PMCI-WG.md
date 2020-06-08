@@ -18,6 +18,27 @@ PLDM sensor, effector & FRU Daemon - PLDM single daemon discussion
 Sync up on BIOS app
 Any feedback/questions on PLDM FRU D-Bus interfaces/design doc update?
 
+## Minutes 6/8/20
+```
+No MCTP Topics today.
+PLDM FRU openbmc-doc review:
+Richard - We are okay with the proposed design
+Deepak - Host firmware exposes capabilities but relying on eventing to capture FRU info. 
+Richard - Will BMC listen to event receiver ? 
+Deepak - Would check with host firmware and get back whether capabilities are advertised. Will push an update about PDR exchange flow. Would apply for Host-BMC communication. Flow might be based on bidirectional PLDM eventing for data exchange.  Envisioning BMC as primary PDR Repo. 
+Richard - Will you load from Entity manager (host inventory configurations)? 
+Deepak - Host firmware sends it to us. Might not be scalable, will be implementation choice. 
+Richard - Entity manager can advertise sensors like TMP sensor which can be monitored by hwmon. But for PLDM, we can have PDRs downloaded from connected device and sensor can be exposed over d-bus which can  be picked by bmcweb. 
+Deepak - BMC needs to set or get some values from host firmware and most cases don't need external exposure. Need entity manager to represent some objects like LEDs.
+Richard - Then might not need Entity Manager
+Deepak - EM will be required for building actual inventory, for PLDM sensors there will be accurate information in PDRs. Example - something like core info will not be part of PDRs thus will need EM and will rely on EM
+Sumanth - we will need mix of both : EM to expose the inventory which is not covered by PDRs (Ex: Fan co-efficient)
+Deepak - IBM will start writing code for PLDM FRU table. Probably we can have common code for getting the 
+
+```
+
+
+
 
 ## Minutes 6/1/20
 ```
