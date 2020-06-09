@@ -37,7 +37,23 @@ Deepak - BMC needs to set or get some values from host firmware and most cases d
 Richard - Then might not need Entity Manager
 Deepak - EM will be required for building actual inventory, for PLDM sensors there will be accurate information in PDRs. Example - something like core info will not be part of PDRs thus will need EM and will rely on EM
 Sumanth - we will need mix of both : EM to expose the inventory which is not covered by PDRs (Ex: Fan co-efficient)
-Deepak - IBM will start writing code for PLDM FRU table. Probably we can have common code for getting the 
+Deepak - IBM will start writing code for PLDM FRU table. Probably we can have common code for the PLDM command flow (Get FRU table metadata and FRU table record) -  trigger points for collection of FRU may vary.
+Richard - We plan to trigger the collection of FRU initially based on the capabilities advertised by the PLDM device; only in certain cases like FRU PDR update/ FRU table update, we can receive an event and retrigger FRU info collection
+Sumanth - Agree
+Deepak - I will have to check with Host firmware team regarding what they plan to expose as PLDM capabilities. 
+
+Richard - I have couple of open points: 1) Regarding MCTP Message Tag usage : When we are responders we need to preserve the MCTP message tag sent out by the requester and respond back with the same message tag. 
+2) PLDM being an application layer protocol can support multiple transport layers - PLDM over MCTP & PLDM over NC-SI. So in the long run we will have to abstract transport specific references inside application layer (example EID references). Okay to have PLDMD in a current state until we have a working solution.
+Deepak - Yeah, currently we don't have NC-SI requirement but we can consider that for the long run
+Richard - Another open regarding effecters - I don't see Redfish schema which support effecters in a straight forward fashion - we might have to use OEM action to initate effecters
+Deepak - Effecter.value may not be standardized in the sense there are few effecters like LEDs which might be reusing phosphor-led interface
+Richard - Are you planning to expose all effecters on Redfish ?
+Deepak - Not all but some. 
+Richard - Also, I see few issues in Redfish schemas to represent sensors; Thermal / power schema is straight forward however current related schema is related only to PDBs and is not applicable for sensors. 
+Sumanth - Also what about the security ? The specification does not explicitly call out who gets to set effecter value. Probably we can assume only administrator role gets to set the value in Redfish
+Richard - I will take an AR for the same
+
+Surya and Deepak - discussed about RBC daemon design.
 
 ```
 
