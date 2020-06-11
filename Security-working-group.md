@@ -142,6 +142,7 @@ Perhaps more ideally, we would use a scan tool that we could publish results for
    - OpenBMC architecture: https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/27969
    - Threat model (review): https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404
    - Network threats: https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
+   - Build an OpenBMC threat model on top of the RunBMC spec (https://dropbox.tech/infrastructure/runbmc-ocp-hardware-spec-solves-data-center-bmc-pain-points) as discussed in the security working group minutes on 2020-06-10.
 - Describe use cases (hobbyist, enterprise, scale out)
 - List security features [list]:
    - Linux logins, SSH, PAM, LDAP, ReST APIs, web interfaces, reverse proxy, key pairs and certificates for: SSH, SSL, Firewall
