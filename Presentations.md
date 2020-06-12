@@ -2,7 +2,7 @@
 
 [OpenBMC Community Best Practices Series](https://www.youtube.com/channel/UCR_NnpGvxWvwEESYDbyD46A) ([slides](http://www.kurttaylor.com/blog/2018/10/openbmc-community-best-practices-series/))
 
-## Getting Started
+## OpenBMC Education
 
 [Learning Series](https://docs.google.com/spreadsheets/d/1RRO5cgutKE7zRPcjcFjrNn-GI5AYoW0FivEZJe_EyWs/edit#gid=0)
 
