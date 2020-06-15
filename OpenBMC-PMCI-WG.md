@@ -15,6 +15,14 @@ Agenda 6/15/20  (Note: Meeting will start 45 minutes late this week. 3:45 PM IST
 Opens
 MCTP - Control commands - Physical address - Null Endpoint ID handling.
 
+Richard - can you please explain provisional EID?
+Andrew - Avoid exposing physical addressing to libmctp consumers. These are specific to binding; thus we can avoid exposing it as a transport param. Provisional EIDs can provide local mapping to the devices that do not have EIDs assigned and once network is up and running we might not need it. There might be race conditions, need to think through. Mux in i2c binding can cause problems, but I think this needs to be handled by physical binding.
+Richard - Using SetEID, we need to capture physical address to track the bus owner. 
+
+Opens/Future agenda:
+1) PLDM Firmware updates
+
+
 ## Minutes 6/8/20
 ```
 
