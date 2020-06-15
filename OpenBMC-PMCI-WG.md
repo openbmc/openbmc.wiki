@@ -24,6 +24,9 @@ Richard - Using SetEID, we need to capture physical address to track the bus own
 
 Opens/Future agenda:
 1) PLDM Firmware updates
+2) Sumanth - How would we handle PLDM firmware updates for devices sitting behind an i2c-mux ? BMC would have to keep the mux communication channel open since PLDM firmware update is a pull model; i.e. device behind a mux needs to pull firmare update data. BMC needs to put the device into firmware update mode first and then device will start pulling the firmware update data. There is a need for PLDM to know about the physical mode the device is operating under.
+Richard and Andrew - this needs to be beyond the mctp packet. Let's write down a detailed flow of how that is going to happen and then handle this.
+
 ```
 
 ## Minutes 6/8/20
