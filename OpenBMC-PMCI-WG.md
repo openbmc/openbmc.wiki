@@ -12,6 +12,9 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 Agenda 6/15/20  (Note: Meeting will start 45 minutes late this week. 3:45 PM IST).
+
+Minutes 6/15
+```
 Opens
 MCTP - Control commands - Physical address - Null Endpoint ID handling.
 
@@ -21,7 +24,7 @@ Richard - Using SetEID, we need to capture physical address to track the bus own
 
 Opens/Future agenda:
 1) PLDM Firmware updates
-
+```
 
 ## Minutes 6/8/20
 ```
