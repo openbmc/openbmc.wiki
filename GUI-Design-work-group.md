@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: June 10, 2020
+**Next Meeting**: June 24, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,6 +15,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 06/24/20
+### Agenda
+- Demo of working Web UI progress and WIP
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
 ## 06/10/20
 ### Agenda
 - Demo of working Web UI progress and WIP
@@ -22,6 +28,38 @@ Hosted by Derick Montague (derick.montague@ibm.com)
     - Review Contributions documentation progress
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
+## Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Edgar Chacon (External)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Rahul Maheshwari (IBM)
+- Yoshie Muranaka (IBM)
+- Ben Bacon (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Vue Rewrite Progress
+- Gerrit reviews in progress
+    - Pulled down stories and demoed local build
+        - Profile page
+        - Hardware Inventory
+        - Network Settings
+        - Responsive site header and how responsive design provides an accessible interface when browser zoom feature is used
+#### Discussed need for IP Address and Hostname in header or navigation
+- AngularJS application has host name and IP in header which is problematic since there could be multiple depending on the possibility of multiple interfaces
+- Discussed what value having this information globally provides to the user
+- Agreement in group that having this info on the overview page and the network settings page is meets the users needs
+#### Discussed AngularJS timestamp associated with refresh button in header
+- Agreement that the date does not provide enough value to the user to change the current design to find a way to include it
+- Refresh action is fast and group agreed that the date and time stamp is not a critical piece of information
+#### Help Wanted and Design Review projects
+- Discussed that there will be possible changes coming to improve consistency and experience for form layout and interaction patterns
+- No new stories in either section
+
 
 ## 05/27/20
 ### Agenda
