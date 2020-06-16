@@ -1,12 +1,67 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 6/30/20
+### Agenda
+1. brad: roll call for 7/14
+
 ## 6/16/20
 ### Agenda
 1. brad: roll call for 6/30
 2. brad: discuss the brainstorm solutions - cont.
 3. samer: in-band redfish proposal
 4. brad: moving from Gerrit to Github
+
+```
+att - brad, samer, sai, sagar, james, nancy
+
+brad: roll call for 6/30
+
+brad: yes
+nancy: no
+sai: yes
+samer: yes
+sagar: yes
+james: yes
+
+topic 2:
+sai: I see two volunteers at this time.
+sai: a couple more people reached out but not quite ready.
+sai: so we have about 4ish people.
+brad: is that enough
+sai: we probably need two more to kick off a six week series.
+sai: I have a couple contacts from india/intel would like to try.
+james: I'll try to encourage to participate.
+sai: I put a deadline in 2 weeks.  let me know if more time is needed.
+sai: If we get up to six, I'll start to facilitate logistics.
+
+brad: for office hours I was not able to talk with IBM maintainers yet.
+brad: Will do that for next time.
+nancy: I talked with William/Benjamin - they liked the idea.
+james: will include this in my reach out.
+
+sai: any other ideas for addressing pain point #1 (time to productivity)
+sai: everyone has internal ramp up notes.
+sai: how to share notes?
+brad: most of our notes are not really shareable.
+
+brad: x86 reference platform?  do we want to discuss
+james: we think what we have in upstream is sufficient.
+james: trying to find out what gaps are missing.
+sai: is there continuous integration?
+sai: is there testing off all the features?
+james: a big problem is with the kernel patches.
+sagar: the path is to use the kernel patches from intel-bmc?
+sagar: if a new feature is to be tested on a ref platform, for the ref platform, using LF + intel-bmc kernel patches?
+james: yes.
+james: one proposal is to have an x86-specific kernel recipe
+james: will poke at revisiting the openbmc kernel development process.
+sai: another thing about a reference is being able to believe in it.
+sai: so CI.  do the x86 features always work?
+brad: well we don't have good testing infrastructure or process.
+sai: ok so we have a number of sub-bullets.
+sai: maybe the scope is a bit bigger than x86 - kernel, ci -we'll need to look for solutions in each space.
+```
 
 ## 6/2/20
 ### Agenda
