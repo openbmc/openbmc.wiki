@@ -11,6 +11,17 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+
+Agenda 6/22/20  
+
+1) MCTP Physical medium specific information
+
+Minutes 6/15
+```
+Opens
+
+```
+
 Agenda 6/15/20  (Note: Meeting will start 45 minutes late this week. 3:45 PM IST).
 
 Minutes 6/15
