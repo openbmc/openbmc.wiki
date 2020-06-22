@@ -16,7 +16,7 @@ Agenda 6/22/20
 
 1) MCTP Physical medium specific information
 
-Minutes 6/15
+Minutes 6/22
 ```
 Opens
 
