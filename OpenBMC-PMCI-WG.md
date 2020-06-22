@@ -18,8 +18,26 @@ Agenda 6/22/20
 
 Minutes 6/22
 ```
-Opens
+Opens - Deepak:Next PLDM item ? Richard: Redfish exposure flows need to be discussed, will send a document for review
+BIOS update - +1'd. 
 
+Andrew - Provisional EID discussion:
+1) Andrew has pushed routing table related patches. You can register callbacks if route table updates. When we receive set EID, we can capture bus owner's details on route table (binding can update route table). If a relevant application is interested in knowing routing table update, it can register a callback. POC patches on general routing table in progress, needs feedback. 
+Richard - we can have a look at that one. Related to provisional EID - are we using uint8_t ?
+Andrew - we have couple of options without doing that, POC in progress.
+
+> No PLDM topics
+
+Richard: Redfish exposure of PLDM device : /redfish/v1/system/<add-in-card> 
+Association with mother board can be done using "conaitned by"
+
+Deepak: I don;t think there will be ever PLDM representation on Redfish schemas
+
+Richard: We want to expose sensors say thermal sensors etc
+Deepak - Redfish user need not be aware of PLDM. (Andrew agreed). 
+
+Next week agenda - Redfish representation of PLDM data
+Review of routing table
 ```
 
 Agenda 6/15/20  (Note: Meeting will start 45 minutes late this week. 3:45 PM IST).
