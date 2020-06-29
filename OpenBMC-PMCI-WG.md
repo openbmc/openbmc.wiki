@@ -11,6 +11,22 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agena 6/29/20
+Redfish representation of PLDM data
+Review of routing table
+
+Minutes 6/29
+```
+Opens:
+
+Review of routing table:
+1) Multiple instances support
+2) Routing in case of multiple instances
+
+
+Redfish representation of PLDM data
+
+```
 
 Agenda 6/22/20  
 
