@@ -17,14 +17,15 @@ Review of routing table
 
 Minutes 6/29
 ```
-Opens:
+Opens: RBC design doc was merged. If Surya can address nitpicks on dbus interfaces and repo creation.
 
 Review of routing table:
-1) Multiple instances support
+1) Multiple instances support : There might be a 3rd party process running the bridging. There can be bridge daemons update each other using notifications. 
 2) Routing in case of multiple instances
+Route table notification patch might glue things together. 
+Might make a tagged release - to notify users of routing infra
 
-
-Redfish representation of PLDM data
+Redfish representation of PLDM data: Might want to bring up the specifics and discuss next week
 
 ```
 
