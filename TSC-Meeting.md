@@ -1,9 +1,100 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 7/14/20
+### Agenda
+1. brad: roll call for 7/28
+2. brad: follow up on maintainer office hours logistics (Nancy?)
+3. james: x86 reference design plan update
+4. samer: in-band redfish proposal
+
 ## 6/30/20
 ### Agenda
-1. brad: roll call for 7/14
+1. sai: mailing list question - anyone selling commercial openbmc?
+2. brad: roll call for 7/14
+3. brad: discuss the brainstorm solutions - cont.
+4. samer: in-band redfish proposal
+5. brad: moving from Gerrit to Github
+
+```
+att - brad, sagar, sai, james, 
+
+topic 1:
+sai: I know a major university setting up a bare metal cloud looking at OpenBMC because of a bad experience with a vendor.
+sai: not looking to create OCP-like system - just want to buy it.
+sai: looking for 2 or 3 companies supporting commercial offerings.
+
+topic 2:
+brad: roll call for 7/14
+
+brad: yes
+sai: yes
+sagar: yes
+james: yes
+
+topic 3:
+sai:  2 ideas:
+sai: maintainers office hours
+sai: video learning series
+brad: were there any more signups?
+sai: there are 11 people signed up.
+sai: logistics thursdays 10am est/ist
+sai: six people signed up.  2 sessions a week.
+sai: mid-july to september
+sai: ibm, intel, fb signups
+sai: I'll ping others periodically.
+sai: should finalize logistics by next call, then socialize on the mailing list
+sai: maintainers - patrick will do office hours
+brad: maintainers just need to be there?
+brad: what are the next steps?
+sai: reach out to all maintainers?
+sai: monthly, bimonthly, quarterly?
+sai: someone here can present as an option.
+sai: then advertise on the mailing list.
+brad: how do we delegate this?
+james: maybe to a lead maintainer?
+brad: how about Nancy or Samer since they aren't here?
+brad: is there urgency here?
+sai: not today, but it is our #1 pain point, so good to pursue.
+brad: ok, lets revisit next time.
+
+brad: where to next?
+sai: last time we went to reference platform.
+sai: looking for James guidance.
+james: looking at kernel patches solution.
+james: for reference boards we are working with partners.
+james: there is wolfpass, just need to get upstreamed.
+sai: there are a few things - to recap:
+sai: all the features for x86 will be tested per-patch basis
+sai: so upstream code, built, tested, validated.
+james: we are working on it.
+brad: should we break the problem up?
+brad: that way others might be able to help?
+james: yep, there might be some potential in newcomers to the project.
+james: trying to get an assement on what is needed and get a plan.
+sai: is this goal we can achieve in a year?
+james: I hope so but its hard to say.
+brad: consider making the plan available.  it might get some takers.
+sai: next steps for pain point #2?
+sai: keep it on the agenda?
+james: by next time we meet I'm hoping for high level assesment.
+sagar: we can decide what tested and validated means.
+brad: start with the basics.  boot.
+james: crawl before walking.
+sagar: does the robot framework have these kind of stages?
+brad: no
+sagar: will have a look to see if that is a possible enhancement.
+brad: let me know if an introduction is helpful.
+brad: so I'll leave this on pending an update from James.
+
+sai: we can start fresh on pain point #3 next time.
+
+brad: maintaining gerrit is a pain.  can we get rid of it?
+sai: has this been discussed on the mailing list?
+brad: good call - I will do that.
+sai: can you list out the pros/cons, add context, historical motivation?
+brad: will bring this back to the agenda once the discussion has been had on the ML.
+```
 
 ## 6/16/20
 ### Agenda
