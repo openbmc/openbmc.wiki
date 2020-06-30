@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: June 24, 2020
+**Next Meeting**: July 8, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -14,6 +14,35 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
+
+## 07/08/20
+### Agenda
+- Demo of working Web UI progress and WIP
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
+## 06/24/20
+### Agenda
+- Demo of working Web UI progress and WIP
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Jacob Yundt (Digital Ocean)
+- Jeremy Griffith (Digital Ocean)
+- Matt Glatt (Digital Ocean)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+- 3 first time attendees from Digital Ocean
+- Demo of the UI
+- Demo of documentation
+- Intel contributions to Vue Web UI
+    - New team member contributing to the GUI with code review in progress
+    - Discussed Intel working on KVM IP and the process
 
 ## 06/24/20
 ### Agenda
