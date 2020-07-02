@@ -1,5 +1,5 @@
 ## Jenkins
-OpenBMC project has a [Jenkins Instance](https:_openpower.xyz) for continuous integration.
+OpenBMC project has a [Jenkins Instance](https://jenkins.openbmc.org/) for continuous integration.
 
 ### Build and configuration
 The machine uses the [official Jenkins image](https:_jenkins-ci.org/content/official-jenkins-lts-docker-image) running in a docker container.
