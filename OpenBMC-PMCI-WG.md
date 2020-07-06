@@ -12,6 +12,7 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 Agenda 7/29/20
+
 Attendees: Intel(Sumanth, Mansi, Rajashekar, Iwona, Smriti, Richard)
 IBM - Deepak, Tom, Andrew
 
