@@ -53,6 +53,7 @@ Note that a `obmcutil poweron` will power on the chassis and start the host. The
 `obmcutil state` also provides some more detailed boot progress. They can be found in the following:
     - BootProgress        : xyz.openbmc_project.State.Boot.Progress.ProgressStages.Unspecified
     - OperatingSystemState: xyz.openbmc_project.State.OperatingSystem.Status.OSStatus.Inactive
+
 [BootProgress](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/Boot/Progress.interface.yaml) and [OperatingSystemState](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/OperatingSystem/Status.interface.yaml) provide more details on what information is provided in these as the system boots.
 
 
