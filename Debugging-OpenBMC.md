@@ -198,14 +198,62 @@ The kernel [i2c-tools](https://git.kernel.org/pub/scm/utils/i2c-tools/i2c-tools.
 
 ## Using an SDK
 
+See first two tutorials out in openbmc [docs](https://github.com/openbmc/docs/tree/master/development)
+
 ## Using devtool modify
+
+In a bitbake environment, run the following:
+`devtool modify <recipe>`
+This will extract the source to your local bitbake directory. You can then update the source as needed and do the normal bitbake process to create an image with your changes in it.
 
 ## Applying a Patch Using Overlay Filesystem
 
+If your filesystem is not writeable, then use an overlay to be able to copy in applications or libraries for testing on your system.
+
+```
+# patch needed in /usr
+mkdir -p /tmp/persist/usr
+mkdir -p /tmp/persist/work/usr
+mount -t overlay -o lowerdir=/usr,upperdir=/tmp/persist/usr,workdir=/tmp/persist/work/usr overlay /usr
+
+# patch needed in /lib
+mkdir -p /tmp/persist/lib
+mkdir -p /tmp/persist/work/lib
+mount -t overlay -o lowerdir=/lib,upperdir=/tmp/persist/lib,workdir=/tmp/persist/work/lib overlay /lib
+
+# patch needed in /etc
+mkdir -p /tmp/persist/etc
+mkdir -p /tmp/persist/work/etc
+mount -t overlay -o lowerdir=/etc,upperdir=/tmp/persist/etc,workdir=/tmp/persist/work/etc overlay /etc
+```
 
 # Miscellaneous
 
 ## Programming MAC Addresses
 
+On some systems, the MAC address is located in VPD. A system specific service will usually read this MAC address out of VPD and place within the phosphor-inventory objects. phosphor-networkd will then read the MAC from phosphor-inventory and use it to program the networking device. `/etc/systemd/network/` will contain the network device files with information on how they are configured and what their MAC addresses are.
+
 ## Enabling Application Debug
-- Generic mechanism vs. special applications (i.e. pldm and debug file)
+- All applications debug logs
+```
+sed -i 's/info/debug/' /lib/systemd/journald.conf.d/journald-maxlevel-policy.conf
+systemctl restart systemd-journald.service
+```
+
+- PLDM
+```
+sed -i 's/0/1/' /etc/default/pldmd
+systemctl restart pldmd.service
+```
+
+- General
+Here are some common services and how to enable their debug
+```
+sed -i 's/mboxd/mboxd -vv/' /lib/systemd/system/mboxd.service
+sed -i 's/btbridged/btbridged --vv/' /lib/systemd/system/org.openbmc.HostIpmi.service
+sed -i 's/ipmid/ipmid -d 0xff/'  /lib/systemd/system/phosphor-ipmi-host.service
+systemctl daemon-reload
+systemctl restart mboxd.service
+systemctl restart org.openbmc.HostIpmi.service
+systemctl restart phosphor-ipmi-host.service
+```
