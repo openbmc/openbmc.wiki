@@ -27,6 +27,35 @@ It provides basic functionality such as:
 - `obmcutil deletelogs`: Delete all event logs
 - `obmcutil --help` : List all supported commands
 
+### OpenBMC State Control
+
+- BMC Ready:
+The BMC has started all services and is ready for system power on commands when `obmcutil state` shows the following for the BMC state:
+```
+CurrentBMCState     : xyz.openbmc_project.State.BMC.BMCState.Ready
+```
+- Chassis Power On:
+Turn power on to the chassis and verify it is on (via obmcutil state):
+```
+obmcutil chassison
+...
+CurrentPowerState   : xyz.openbmc_project.State.Chassis.PowerState.On
+```
+- Host Start:
+Start the host and verify it is running (via obmcutil state)
+```
+obmcutil poweron
+...
+CurrentHostState    : xyz.openbmc_project.State.Host.HostState.Running
+```
+Note that a `obmcutil poweron` will power on the chassis and start the host. The `obmcutil chassison` is really just a debug command for situations where the user only wants chassis power on.
+- Other Host Progress Data:
+`obmcutil state` also provides some more detailed boot progress. They can be found in the following:
+    - BootProgress        : xyz.openbmc_project.State.Boot.Progress.ProgressStages.Unspecified
+    - OperatingSystemState: xyz.openbmc_project.State.OperatingSystem.Status.OSStatus.Inactive
+[BootProgress](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/Boot/Progress.interface.yaml) and [OperatingSystemState](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/OperatingSystem/Status.interface.yaml) provide more details on what information is provided in these as the system boots.
+
+
 ## journalctl
 
 BMC software uses the systemd-journald for logging debug data. [journalctl](https://www.freedesktop.org/software/systemd/man/journalctl.html) is used to access this data. There are a variety of parameters this tool can take, here are a few of the most useful for OpenBMC:
