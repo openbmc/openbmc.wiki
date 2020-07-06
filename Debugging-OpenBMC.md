@@ -9,7 +9,6 @@ OpenBMC has a variety of interfaces and debug tools available. Some are industry
 - [Debugging](#debugging)
 - [Tools](#tools)
   * [obmcutil](#obmcutil)
-    + [OpenBMC State Control](#openbmc-state-control)
   * [journalctl](#journalctl)
   * [systemctl](#systemctl)
   * [busctl](#busctl)
