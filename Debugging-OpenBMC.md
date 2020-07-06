@@ -1,5 +1,32 @@
 OpenBMC has a variety of interfaces and debug tools available. Some are industry tools and others are home grown. This wiki page is here to provide an overview of these tools and provide people pointers on where to look further.
 
+###### Table of Contents
+- [Accessing OpenBMC](#accessing-openbmc)
+  * [ssh](#ssh)
+  * [Redfish](#redfish)
+  * [Web Interface](#web-interface)
+- [Updating OpenBMC](#updating-openbmc)
+- [Debugging](#debugging)
+- [Tools](#tools)
+  * [obmcutil](#obmcutil)
+    + [OpenBMC State Control](#openbmc-state-control)
+  * [journalctl](#journalctl)
+  * [systemctl](#systemctl)
+  * [busctl](#busctl)
+  * [redfishtool](#redfishtool)
+  * [ipmitool](#ipmitool)
+  * [dreport](#dreport)
+  * [gpio](#gpio)
+  * [i2c](#i2c)
+  * [vpd](#vpd)
+- [Patching](#patching)
+  * [Using an SDK](#using-an-sdk)
+  * [Using devtool modify](#using-devtool-modify)
+  * [Applying a Patch Using Overlay Filesystem](#applying-a-patch-using-overlay-filesystem)
+- [Miscellaneous](#miscellaneous)
+  * [Programming MAC Addresses](#programming-mac-addresses)
+  * [Enabling Application Debug](#enabling-application-debug)
+
 # Accessing OpenBMC
 
 ## ssh
@@ -113,19 +140,56 @@ OpenBMC uses [systemd](https://www.freedesktop.org/wiki/Software/systemd/) to ma
 OpenBMC uses [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/) for all IPC. [`busctl`](https://www.freedesktop.org/software/systemd/man/busctl.html) is a command line tool for interacting with D-Bus.
 - `busctl tree xyz.openbmc_project.Settings`: List all BMC settings
 - `busctl introspect xyz.openbmc_project.Settings /xyz/openbmc_project/control/host0/auto_reboot` Dump information associated with auto_reboot setting
-- `busctl get-property xyz.openbmc_project.Settings /xyz/openbmc_project/control/host0/auto_reboot xyz.openbmc_project.Control.Boot.RebootPolicy AutoReboot`: Read the AutoReboot setting  
+- `busctl get-property xyz.openbmc_project.Settings /xyz/openbmc_project/control/host0/auto_reboot xyz.openbmc_project.Control.Boot.RebootPolicy AutoReboot`: Read the AutoReboot setting
 
-## dbus-monitor
+### Capturing pcap files
+At times, a view of D-Bus transactions is needed to debug a thorny issue. In these cases, the capture command can be used to have busctl monitor and log every D-Bus transaction within your system.
+- `busctl capture > /tmp/dbus_capture.pcap`: Start capturing a pcap file of all D-Bus transactions. Kill the process once testing is complete and copy off the /tmp/dbus_capture.pcap file to your PC.
+
+This dbus_capture.pcap file can then be loaded into an application like wireshark. Complex queries can then be put into wireshark to zero in on the service(s) you are interested in. You may need to run a `busctl -j --list` to find the well known name of your service(s) of interest. Then you would put something like this into the query function of wireshark:
+```
+dbus.value.str == ":1.5" || dbus.value.str == ":1.432" || dbus.value.str == "xyz.openbmc_project.Hiomapd"
+```
 
 ## redfishtool
 
+[redfishtool.py](https://github.com/DMTF/Redfishtool) is a command line tool that can be utilized to interact with OpenBMC's Redfish API's. It is run from your PC and requires python3 be installed.
+
+https://github.com/DMTF/Redfishtool#example-usage has a variety of examples so no need to copy/paste them to here.
+
 ## ipmitool
+
+OpenBMC continues to support IPMI, although in general it encourages users to move to the more secure and feature rich Redfish API's. [ipmitool](https://github.com/ipmitool/ipmitool) is the tool to utilize when interacting with an OpenBMC system. Here are a few examples. Note the use of Cipher Suite 17 is required on OpenBMC systems:
+- ipmitool -C 17 -I lanplus -U root -H <bmc ip> -P <bmc password> chassis power status
+- ipmitool -C 17 -I lanplus -U root -H <bmc ip> -P <bmc password> chassis power on
+- ipmitool -C 17 -I lanplus -U root -H <bmc ip> -P <bmc password> sdr elist full
 
 ## dreport
 
+dreport is a OpenBMC command line tool with plugin architecture for collecting a debug tar files for a variety of configurable error conditions. When an error has occurred, it's always good practice to first generate a dreport and save it off in case the failure data wraps out of the system moves out of the error state.
+- dreport -v: Generate a default debug tar in the default location
+- dreport -d /tmp/ -v: Generate a default debug tar in the /tmp/ directory
+
 ## gpio
 
+OpenBMC utilizes a mix of the legacy sysfs GPIO subsystem and the new char based GPIO subsystem. The new char based GPIO subsystem has a set of tools called [libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/about/). 
+
+### New Character Based GPIO Tools
+- `gpioinfo`: List all GPIO's known to the char based implementation
+- `gpiofind <gpio name>`: Return GPIO chip and line information for input GPIO
+- `gpioget <chip> <line>`: Get the value of the input GPIO
+
+### Legacy sysfs GPIO Tools
+In general, the sysfs interface is used to look at these GPIO's. `/sys/class/gpio/` is where this occurs. 
+
 ## i2c
+
+The kernel [i2c-tools](https://git.kernel.org/pub/scm/utils/i2c-tools/i2c-tools.git/about/) package is used within OpenBMC. It provides a suite of tools. See each --help for required parameters.
+- `i2cdetect`: Detect i2c devices on input bus
+- `i2cdump`: Dump a chunk of data from an i2c device
+- `i2cget`: Get a specific chunk of data from an i2c device
+- `i2cset`: Set a specific chunk of data to an i2c device
+- `i2ctransfer`: Transfer a large chunk of data to an i2c device
 
 ## vpd
 
