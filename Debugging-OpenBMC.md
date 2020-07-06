@@ -23,6 +23,18 @@ Here are the recommended ways to update your BMC flash image:
 - Utilize the web ui: `https://<bmc ip>` and then Configuration->Firmware
 - Utilize Redfish API via curl commands (See Redfish section above and link to doc). Look for "Firmware Update" section
 
+# Debugging
+
+Here are some common steps when debugging issues on OpenBMC
+
+- `dreport -d /tmp/ -v`: Generate a debug tar with relevant debug information
+- `systemctl list-units --failed`: Look for any failed services files
+- `systemctl status <failed unit>`: Look at details of failed units (if any)
+- `obmcutil listlogs`: Look for any log entries
+- `obmcutil showlog <entry>`: Look at details of entries from listlogs
+- `journalctl`: Look through journal for fails
+    - `journalctl | grep state-manager`: Look for key power on/off events to get a rough time frame for failures to then zero in on the larger journal for the issue
+
 # Tools
 
 ## obmcutil
