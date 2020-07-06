@@ -11,7 +11,27 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agena 6/29/20
+Agenda 7/29/20
+Attendees: Intel(Sumanth, Mansi, Rajashekar, Iwona, Smriti, Richard)
+IBM - Deepak, Tom, Andrew
+
+MCTP Routing Table
+
+Minutes 7/06/20
+```
+Opens - a) Meeting minutes needs to be reviewed
+b) If more folks are interested capturing meeting minutes will be important. Volunteers can capture MM and publish in community mail (round robin). 
+Deepak - needs to be the first agenda; can review and if approved can be published to the mailing list.
+
+MCTP Routing Table:
+Andrew - Problem we are trying to solve is how NULL EIDs are to be handled. 
+
+Richard - Binding will send physical address details to the core. Is that right ?
+Andrew - yes
+
+```
+
+Agenda 6/29/20
 Redfish representation of PLDM data
 Review of routing table
 
