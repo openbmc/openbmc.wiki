@@ -12,6 +12,17 @@ Redfish API's are also available. See this [doc](https://github.com/openbmc/docs
 ## Web Interface
 Most OpenBMC systems have a web interface available: `https://<bmc ip>`
 
+# Updating OpenBMC
+
+There are a variety of ways to update an OpenBMC system. Some systems may only support a subset. Here are the advanced user options which we wont go into much detail up here:
+- Physically remove BMC flash chip and dediprog it
+- Use uboot to network copy in an image and write it or to setup a netboot
+- Use bmc command line tools like pflash or dd
+
+Here are the recommended ways to update your BMC flash image:
+- Utilize the web ui: `https://<bmc ip>` and then Configuration->Firmware
+- Utilize Redfish API via curl commands (See Redfish section above and link to doc). Look for "Firmware Update" section
+
 # Tools
 
 ## obmcutil
@@ -34,6 +45,7 @@ The BMC has started all services and is ready for system power on commands when 
 ```
 CurrentBMCState     : xyz.openbmc_project.State.BMC.BMCState.Ready
 ```
+
 - Chassis Power On:
 Turn power on to the chassis and verify it is on (via obmcutil state):
 ```
@@ -41,6 +53,7 @@ obmcutil chassison
 ...
 CurrentPowerState   : xyz.openbmc_project.State.Chassis.PowerState.On
 ```
+
 - Host Start:
 Start the host and verify it is running (via obmcutil state)
 ```
@@ -49,6 +62,7 @@ obmcutil poweron
 CurrentHostState    : xyz.openbmc_project.State.Host.HostState.Running
 ```
 Note that a `obmcutil poweron` will power on the chassis and start the host. The `obmcutil chassison` is really just a debug command for situations where the user only wants chassis power on.
+
 - Other Host Progress Data:
 `obmcutil state` also provides some more detailed boot progress. They can be found in the following:
     - BootProgress        : xyz.openbmc_project.State.Boot.Progress.ProgressStages.Unspecified
@@ -56,6 +70,8 @@ Note that a `obmcutil poweron` will power on the chassis and start the host. The
 
 [BootProgress](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/Boot/Progress.interface.yaml) and [OperatingSystemState](https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/State/OperatingSystem/Status.interface.yaml) provide more details on what information is provided in these as the system boots.
 
+- Rebooting the BMC:
+`reboot`
 
 ## journalctl
 
