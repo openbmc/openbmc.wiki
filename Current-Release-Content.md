@@ -1,4 +1,8 @@
 # Release Content for current development cycle
+
+## Release 2.9
+* Yocto refresh to "Gatesgarth" 3.2
+
 ## Release 2.8
 * Yocto refresh to "Dunfell" version 3.1
 * Redfish support for: full certificate management, complete LDAP management, full sensor support, event service schema, task schema
