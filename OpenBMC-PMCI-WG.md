@@ -25,10 +25,22 @@ b) If more folks are interested capturing meeting minutes will be important. Vol
 Deepak - needs to be the first agenda; can review and if approved can be published to the mailing list.
 
 MCTP Routing Table:
-Andrew - Problem we are trying to solve is how NULL EIDs are to be handled. 
 
-Richard - Binding will send physical address details to the core. Is that right ?
-Andrew - yes
+Richard - Andrew can you explain the proposal so that we understand the routing table and provisional EID series correctly and then we can discuss.
+
+Andrew - The problem we are trying to solve here is when NULL EIDs are used.  One approach is we can have seperate set of APIs to handle route of packets before EID assignment and after EID assignment. But it would be nicer to have a single unified api. Provisional EIDs provide that option. For NULL EIDs we can assign a provisional EID and mark it as provisional in the route table. The question is whether this approach works well for all cases of interest - but it turns out that there can be a race condition for directly using the provisional EIDs. So the solution for that is we represent provisional EIDs/real EIDs to upper layer, but for TX and RX of packets, we pass the physical address information to binding TX/RX handlers.
+
+Richard - If I understand this right, we are passing physical address parameters between the core and binding, correct?
+Andrew - Yes
+Richard - Then why don't we extend provisional EID to 4 bytes and make sure that we capture physical address details there? 
+Andrew - but we don't know how many bytes of physical address would be required. So the provisional EID will be internal to the device and will have flags in the upper bits to represent whether the EID is provisional or not. TX handler would need the physical address information to pump the packet on the wire. The route table will provide the necessary information for handling provisional EIDs - when we receive packet destined to provisional EID, we switch it to NULL EID destination. 
+Richard - I have a different opinion - instead of putting efforts in mapping provisional EIDs to physcial address and making sure that they get removed from route table when real EID is allocated, we can simply extend provisional EID bytes to hold physical address information. In case EIDs goes for an update how would applications know about the same ?
+Andrew - In the 4th set of patch series I have introduced notification for route table update; on addition/removal of a route the registered callback function will be called. Applications should not bother about physical address thus provisional EID should be sufficient enough. When applications are sending packets through libmctp, core will get the packet first, and using the routing table, the right route for the packet is applied. The bus/binding framecallback will fetch the physical address information and give it to the core. Core will use the bus_tx to transmit the packet out on the wire.
+
+Richard - I will capture this discussion on mail thread and we can discuss pros and cons of the provisional EID (2 byte) versus full physical address+EID (4 bytes/8 bytes) approach. 
+  
+Sumanth: How would PLDM Event receiver know the source EID if we are using provisional EIDs?
+Richard / Andrew : Few of the things cannot be addressed before setting up a MCTP network. 
 
 ```
 
