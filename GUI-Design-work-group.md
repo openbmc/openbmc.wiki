@@ -21,6 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Determine where image files such as logos should be stored, e.g. repo upstream, repo downstream, meta data layer
 - Demo of working Web UI progress and WIP
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+    - Virtual Media is In Progress: https://github.com/openbmc/webui-vue/issues/7
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 
 ## 06/24/20
