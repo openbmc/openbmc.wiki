@@ -53,5 +53,6 @@ If you want to set up the OpenBMC development environment on a Windows laptop, t
 * Overview
     * The Windows Subsystem for Linux (WSL) enables you run a Linux distribution.
     * You install the distribution from the Microsoft Store.  Setup is fast and easy.
-    * Unfortunately at this time (October, 2019) you cannot perform bitbake builds in WSL.  The bitbake command fails saying it is not supported in WSL.  This is apparently a known problem with OpenEmbedded on WSL.
+    * WSLv2 can support Yocto Project Development: https://www.yoctoproject.org/docs/3.1.1/dev-manual/dev-manual.html#setting-up-to-use-wsl
+    * Unfortunately prior versions of WSL cannon perform bitbake builds.
     * The latest version of WSL uses Hyper-V.
