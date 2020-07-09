@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: July 8, 2020
+**Next Meeting**: July 22, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,14 +15,52 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 07/22/20
+### Agenda
+- Progress custom theming upstream
+- Progress on adding logos upstream
+- Demo of working Web UI progress and WIP
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
 ## 07/08/20
 ### Agenda
 - How to create upstream theming options
 - Determine where image files such as logos should be stored, e.g. repo upstream, repo downstream, meta data layer
-- Demo of working Web UI progress and WIP
+- ~~Demo of working Web UI progress and WIP~~
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
     - Virtual Media is In Progress: https://github.com/openbmc/webui-vue/issues/7
-- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+- ~~[Design Review items](https://github.com/openbmc/webui-vue/projects/1)~~
+
+### Attendees
+- Jason Bills (Intel)
+- Lukasz Kepinski (Intel)
+- Mateusz Gapski (Intel)
+- Bruce Mitchell (Phoenix)
+- Yoshie Muranaka (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### How to support logos upstream
+- Mateusz has started the process upstream in this [Gerrit review](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/34094)
+- Decisions on upstream support documented in the [Gerrit review](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/34094) and below:
+    - There will be two logos. One for login and one for the header
+    - A common naming convention is used that will be determined in the Gerrit review.
+    - Logos will be added to the organization's Meta Data layer
+    - A company name variable will be added to the .env file and used as the alt attribute value on the log img elements
+
+#### How to support theme customization upstream
+- Yoshie is working on a theming proposal in a future Gerrit commit
+- The theme will be determined by passing witch .env file to use in the organization's Meta Data layer
+
+#### Virtual Media and KVM over IP GUI work
+- Intel is starting work on these features upstream in the webui-vue repository
 
 ## 06/24/20
 ### Agenda
