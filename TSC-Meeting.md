@@ -1,12 +1,91 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+## 8/25/20
+### Agenda
+1. brad: roll call for 9/8
+2. james: x86 reference design plan update
+
+## 8/11/20
+### Agenda
+1. brad: roll call for 8/25
+2. brad: next steps for use of master, slave, others - cont
+3. brad: discuss the brainstorm solutions - cont.
+4. samer: in-band redfish proposal - in the spec now?
+
+## 7/28/20
+### No meeting
+
 ## 7/14/20
 ### Agenda
-1. brad: roll call for 7/28
-2. brad: follow up on maintainer office hours logistics (Nancy?)
-3. james: x86 reference design plan update
-4. samer: in-band redfish proposal
+1. brad: roll call for 7/28?
+2. brad: roll call for 8/11?
+3. brad: next steps for use of master, slave, others
+4. brad: follow up on maintainer office hours logistics (Nancy?)
+5. james: x86 reference design plan update
+6. samer: in-band redfish proposal
+
+```
+att - brad, samer, sai, james, nancy
+
+topic 1:
+brad: canceling 7/28
+
+topic 2:
+brad: roll call for 8/11
+
+brad:  yes
+sai:   yes
+sagar: ?
+james: yes
+nancy: yes
+samer: yes
+
+topic 3:
+brad: do I need to give any background?
+...: no
+nancy: what is git/gh going to do?
+samer: heard about a redirect.
+james: would like to get rid of use of these words.
+samer: usage in the project itself, and usage in gh itself is another issue?
+nancy: where do these pop up?
+james: i2c, multinode chassis, etc.
+nancy: what should we use?
+brad: hoping to leverage the work of other projects
+brad: openbmc isn't special - we may not have any unique terms?
+brad: do we need to let the community know we are working on it?
+nancy: Linus approved something.
+samer: maybe we take homework what our companies or other projects are doing.
+nancy: has there been any discusson on the ML
+brad: what is the scope of our action?  an email with mandatory replacements?
+brad: incorporate into code of conduct?
+...:yes
+brad: get in front of it with a pointer to CoC?
+...:yes
+nancy: what about existing code?
+james: if you touch it, change it.
+samer: in some places proactive approaches are occurring.
+nancy: file a bug?
+brad: or submit a patch.
+brad: how big is a module?  a cpp file?
+samer: it isn't a blanket search replace.  master key for example.
+samer: lets do more research before making assertions.
+
+topic 4:
+brad: Nancy?
+Nancy: yes.  I'll totally do that.
+brad: I polled my team, some volunteers.
+nancy: is it a requirement or volunteer?
+brad: good question.
+nancy: how many at a time?
+brad: for noobs - so not everyone
+
+topic 5:
+james: doing some work internally.  upstream a kernel recipe that points at intel-bmc.
+james: working to get resources to upstream.
+sai: for reference - building an image?
+james: this is something being worked on too.
+```
 
 ## 6/30/20
 ### Agenda
