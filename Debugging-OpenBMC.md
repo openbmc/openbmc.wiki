@@ -257,3 +257,17 @@ systemctl restart mboxd.service
 systemctl restart org.openbmc.HostIpmi.service
 systemctl restart phosphor-ipmi-host.service
 ```
+
+- Core File Debug
+This section needs some more polishing but here are some rough notes. The basic idea is to take a core file from a BMC and then parse it using an SDK. The latest SDK's can be found [here](https://jenkins.openbmc.org/job/latest-master-sdk/). Here is an example of how to debug a phosphor-state-manger core:
+```
+Generate a core by issuing a "kill -3 <process id>"
+
+arm-openbmc-linux-gnueabi-gdb ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/bin/phosphor-bmc-state-manager ./obmcdump_1_1580415546/core.phosphor-bmc-st.0.23cc9c74092140c5ba6fce21c66add28.324.1580415542000000000000
+
+set solib-search-path ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/lib/
+set solib-search-path ./sysroots/arm1176jzs-openbmc-linux-gnueabi/lib/
+
+directory ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/src/debug/phosphor-state-manager/1.0+gitAUTOINC+4640d48e99-r1/git/
+```
+Then just utilize standard gdb commands like "bt, frame <frame num>, list".
