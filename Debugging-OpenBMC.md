@@ -168,7 +168,7 @@ OpenBMC continues to support IPMI, although in general it encourages users to mo
 
 dreport is a OpenBMC command line tool with plugin architecture for collecting a debug tar files for a variety of configurable error conditions. When an error has occurred, it's always good practice to first generate a dreport and save it off in case the failure data wraps out of the system moves out of the error state.
 - dreport -v: Generate a default debug tar in the default location
-- dreport -d /tmp/ -v: Generate a default debug tar in the /tmp/ directory
+- dreport -d /tmp -v: Generate a default debug tar in the /tmp/ directory
 
 ## gpio
 
