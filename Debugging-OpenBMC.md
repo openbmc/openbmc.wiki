@@ -68,7 +68,8 @@ Here are some common steps when debugging issues on OpenBMC
 obmcutil is located in the phosphor-state-manager [repo](https://github.com/openbmc/phosphor-state-manager/blob/master/obmcutil).
 It provides basic functionality such as:
 - `obmcutil state`: Query the state of the system
-- `obmcutil poweron` : Power on the system
+- `obmcutil chassison`: Power on just the chassis, do not start the host
+- `obmcutil poweron` : Power on the chassis and start the host
 - `obmcutil poweroff`: Power off the system
 - `obmcutil recoveryoff`: Turn off all automated BMC recovery (like auto reboot on boot failures)
 - `obmcutil listlogs`: List all OpenBMC event logs
