@@ -25,6 +25,7 @@ OpenBMC has a variety of interfaces and debug tools available. Some are industry
 - [Miscellaneous](#miscellaneous)
   * [Programming MAC Addresses](#programming-mac-addresses)
   * [Enabling Application Debug](#enabling-application-debug)
+  * [Core File Debug](#core-file-debug)
 
 # Accessing OpenBMC
 
