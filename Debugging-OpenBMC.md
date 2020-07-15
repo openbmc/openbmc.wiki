@@ -259,7 +259,7 @@ systemctl restart org.openbmc.HostIpmi.service
 systemctl restart phosphor-ipmi-host.service
 ```
 
-- Core File Debug
+## Core File Debug
 This section needs some more polishing but here are some rough notes. The basic idea is to take a core file from a BMC and then parse it using an SDK. The latest SDK's can be found [here](https://jenkins.openbmc.org/job/latest-master-sdk/). Here is an example of how to debug a phosphor-state-manger core:
 ```
 Generate a core by issuing a "kill -3 <process id>"
