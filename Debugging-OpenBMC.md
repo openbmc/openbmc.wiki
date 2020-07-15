@@ -53,7 +53,7 @@ Here are the recommended ways to update your BMC flash image:
 
 Here are some common steps when debugging issues on OpenBMC
 
-- `dreport -d /tmp/ -v`: Generate a debug tar with relevant debug information
+- `dreport -d /tmp -v`: Generate a debug tar with relevant debug information in /tmp/obmcdump_*.tar.xz
 - `systemctl list-units --failed`: Look for any failed services files
 - `systemctl status <failed unit>`: Look at details of failed units (if any)
 - `obmcutil listlogs`: Look for any log entries
