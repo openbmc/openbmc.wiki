@@ -39,6 +39,10 @@ Redfish API's are also available. See this [doc](https://github.com/openbmc/docs
 ## Web Interface
 Most OpenBMC systems have a web interface available: `https://<bmc ip>`
 
+## Host Console
+The host console is mapped to port 2200 of the BMC so to get to the host console:
+`ssh root@<bmc ip> -p 2200`
+
 # Updating OpenBMC
 
 There are a variety of ways to update an OpenBMC system. Some systems may only support a subset. Here are the advanced user options which we wont go into much detail up here:
