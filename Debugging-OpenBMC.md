@@ -136,6 +136,10 @@ OpenBMC uses [systemd](https://www.freedesktop.org/wiki/Software/systemd/) to ma
 - `systemctl stop <unit>`: Stop an application
 - `systemctl daemon-reload`: Restart systemd to pick up any changes you've made locally to systemd files
 
+The majority of OpenBMC specific systemd service and target files can be found in `/lib/systemd/system/`. Utilize the overlay filesystem (described below) if /lib is not a read-write filesystem and patching is needed. Be sure to run the `systemctl daemon-reload` command after changing any systemd service or target files.
+
+Documentation on OpenBMC's use of systemd can be found [here](https://github.com/openbmc/docs/blob/master/architecture/openbmc-systemd.md)
+
 ## busctl
 
 OpenBMC uses [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/) for all IPC. [`busctl`](https://www.freedesktop.org/software/systemd/man/busctl.html) is a command line tool for interacting with D-Bus.
