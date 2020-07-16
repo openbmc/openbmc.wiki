@@ -5,6 +5,7 @@ OpenBMC has a variety of interfaces and debug tools available. Some are industry
   * [ssh](#ssh)
   * [Redfish](#redfish)
   * [Web Interface](#web-interface)
+  * [Host Console](#host-console)
 - [Updating OpenBMC](#updating-openbmc)
 - [Debugging](#debugging)
 - [Tools](#tools)
