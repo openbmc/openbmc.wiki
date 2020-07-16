@@ -35,6 +35,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Attendees
 - Jason Bills (Intel)
 - Lukasz Kepinski (Intel)
+- Angieskza Orlowska (Intel)
 - Mateusz Gapski (Intel)
 - Bruce Mitchell (Phoenix)
 - Yoshie Muranaka (IBM)
