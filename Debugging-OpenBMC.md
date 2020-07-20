@@ -190,7 +190,11 @@ OpenBMC utilizes a mix of the legacy sysfs GPIO subsystem and the new char based
 - `gpioget <chip> <line>`: Get the value of the input GPIO
 
 ### Legacy sysfs GPIO Tools
-In general, the sysfs interface is used to look at these GPIO's. `/sys/class/gpio/` is where this occurs. 
+In general, the sysfs interface is used to look at these GPIO's. `/sys/class/gpio/` is where this occurs.
+
+The sysfs interface is clunky - all GPIOs attached to the platform are mapped into a single number-space, where each gpiochip is assigned a `base` value and lines on that chip are contiguously numbered from `base` upwards. In general users of the sysfs interface will need to explicitly discover the base address associated with the gpiochip in question before deriving the absolute index of the GPIO they wish to access.
+
+More documentation on the sysfs interface can be found in [the kernel's administration guide](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/admin-guide/gpio/sysfs.rst?h=v5.7) 
 
 ## i2c
 
