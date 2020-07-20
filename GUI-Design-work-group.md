@@ -18,7 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 07/22/20
 ### Agenda
 - Progress custom theming upstream
-- Progress on adding logos upstream
+- [Progress on adding logos upstream](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/34094)
 - Demo of working Web UI progress and WIP
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
