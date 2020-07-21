@@ -17,7 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 07/22/20
 ### Agenda
-- Review KVM
+- [Review KVM](https://github.com/openbmc/webui-vue/issues/6#issuecomment-662129447)
 - Progress custom theming upstream
 - [Progress on adding logos upstream](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/34094)
 - Demo of working Web UI progress and WIP
