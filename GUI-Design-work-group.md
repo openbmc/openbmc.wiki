@@ -17,12 +17,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 07/22/20
 ### Agenda
-- [Review KVM](https://github.com/openbmc/webui-vue/issues/6#issuecomment-662129447)
+- [Review KVM and SOL pages](https://github.com/openbmc/webui-vue/issues/6#issuecomment-662129447)
 - Progress custom theming upstream
+- [Review new issues with questions](https://github.com/openbmc/webui-vue/issues?q=is%3Aissue+is%3Aopen+label%3Aquestion+)
 - [Progress on adding logos upstream](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/34094)
-- Demo of working Web UI progress and WIP
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+- Demo of working Web UI progress and WIP
 
 ## 07/08/20
 ### Agenda
