@@ -11,20 +11,26 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agenda 7/20/20
-* Routing
-* Provisional EID
+Agenda 7/27/20
+* PLDM
+* Communicate delay in Remote BIOS Configuration up-stream
 
 Minutes 7/20/20
 Attendees: Intel(Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
 IBM - Deepak, Andrew
 Dell - Bala & Dharma.
-Routing --> 
-1. Clarification of Local, Downstrea, Upstream  and ENDPOINT
-2. Provisional EID discussion and impact on upper Applications.
+```
+1. Andrew & Richard: Discussed about the Endpoint types in the review. Richard & Andrew discussed about it, esp the LOCAL Endpoint types. As per the specification LOCAL refers to the Endpoint devices in the bus, which are not bridges. Andrew explained that ENDPOINT type was introduced to store and handle EID's of the BMC device for each port. 
+Discussion still continued about the routing, esp about routing table management and response to the Resolve Endpoint ID & Get Routing Table entries. 
+2. Provisional EID code (Andrew - under review) is discussed. Richard, asked about the management of the same, and when the provisional EID will be assigned and deleted back. 
+Andrew mentioned that assignment happens when a packet with Source EID will be received or when we send with destination EID Null, and will be deleted when EID's are properly assigned. 
+Richard mentioned that even after EID assignment, we need to handle the NULL EID, as even for properly assigned EID, we need to query the same using
+GetEndpointID with Null EID, as we will not know, whether the device got reset and came back with static EID or with Null EID. In this way, the device will respond. It looks like we are going in a direction where alternate EID (along with the main EID management) for this provisional. Is it really require to add this much, or shall we just handle Null EID with private binding, which can be used to differentiate the device. 
+We also need to make sure how the upper application (Like PLDM ) etc, will handle the same (Specification doesn't specify the same, but anyway with provisonal EID, it needs to check the flag with provisional EID concept). 
+Note: Discussion on the same needs to be performed, perhaps with wider audience in the mail group as well. It is not yet resolved and documenting of pros & Cons will benefit. 
 
-
-
+Next meeting plan is to discuss about the PLDM only. 
+```
 Attendees: Intel(Sumanth, Mansi, Rajashekar, Iwona, Smriti, Richard)
 IBM - Deepak, Tom, Andrew
 
