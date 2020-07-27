@@ -11,7 +11,12 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Attendees: Intel(Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
+IBM - Deepak, Tom, Andrew
+Dell - Dharma.
+
 Agenda 7/27/20
+
 * PLDM
 * Communicate delay in Remote BIOS Configuration up-stream
 
@@ -21,8 +26,33 @@ Minutes 7/27/20
 Richard: Agree with Andrew LOCAL type usage in the review, and corrected the review comments accordingly. This closes last week AR.
 Richard & Andrew: Will discuss proivisional EID next week or in mail with pros & cons.
 
+Richard - I see responder stack is present. Is requester available ?
+Deepak - Don't have major use case for PLDM Requester. Code is being re-organised since Host-BMC usecase is one of its kind. It is moved so that if someone doesn't care about it, they can skip it. 
+You can find requester usecases under Host-BMC directory. 
+Richard - Do you plan to maintain multiple applications ?
+Deepak - I'm not restrictive but there will be certain application on BMC which might not be hosted by pldmd. 
+Richard - Do you mean user applications getting Instance IDs from pldmd and using demux to send out? or applications will ask pldmd to send the pldm message out ? and how are we going to protect sending out multiple messages to same TID ?
+Deepak - Multiple termini can be used to implement the same.
+Richard - Do you have plans to separate transport from pldmd ? (Ex: Sockets are used today, but tomorrow if have to support pldm over ncsi moving the transport to a wrapper might be advantageous). Wrapper will provide tx/rx apis.
+Deepak - Do you plan to push a design / patch ?
+Andrew - It will be useful to send a patch and send a documentation so that everyone knows whats going around.
+Richard - Yes, we can do both.
+Richard - Message Tags/TO is not used in pldmd. 
+Sumanth/Andrew - this needs to be exposed by mctp layer, it is not there today but it needs to.
+Richard - Do you plan to handle cards as well?
+Deepak- Don't have it in plan for short term. 
+Deepak - FRU is mostly from Host perspective. 
+Sumanth - Intel would need FRU with BMC as requester, would look into contribution. 
+Richard - What is status on PLDM File I/O ? 
+Deepak - Planning to write specification after ballot. Usecase: To transfer opaque data. 
+Sumanth - Does anyone plan to use PLDM FWU ?
+Deepak/Dharma - This is long term plan.
+Richard - Do you have performance related issues ?
+Deepak - Not much with newer interfaces. PMCI can solve without application layers being affected since we can add newer physical bindings
+Andrew - current version of lpc supports 8k tranfers. Current limitations comes from socket, you wouldn't be able to dump MBs of data on the socket.
 
-
+Open - 1. Surya's update: Not able to push because of other priorities. Deepak can start pushing. 
+2. US accessible timezones -  Richard to look into convenient times.
 
 ```
 
