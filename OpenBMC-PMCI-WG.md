@@ -15,6 +15,17 @@ Agenda 7/27/20
 * PLDM
 * Communicate delay in Remote BIOS Configuration up-stream
 
+Minutes 7/27/20
+
+```
+Richard: Agree with Andrew LOCAL type usage in the review, and corrected the review comments accordingly. This closes last week AR.
+Richard & Andrew: Will discuss proivisional EID next week or in mail with pros & cons.
+
+
+
+
+```
+
 Minutes 7/20/20
 Attendees: Intel(Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
 IBM - Deepak, Andrew
