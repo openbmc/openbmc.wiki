@@ -15,6 +15,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 08/05/20
+### Agenda
+- Bringing "System Name" back to the GUI header
+- Revisit process for sharing progress on GUI designs with community members
+- ?
+
 ## 07/22/20
 ### Agenda
 - [Review KVM and SOL pages](https://github.com/openbmc/webui-vue/issues/6#issuecomment-662129447)
