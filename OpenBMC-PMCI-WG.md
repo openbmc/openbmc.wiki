@@ -11,17 +11,37 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 8/10/20
+*
+
+Minutes 2/3/20
 Attendees: Intel(Arun, Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
 IBM - Deepak, Tom, Andrew
 Dell - Dharma.
-Agenda 8/3/20
-
 
 ```
 Richard - How are we tracking Instance ID?
-Tom - TID is used to tack the instance ID.
+Tom - EID is used to tack the instance ID
+For BMC as requester, PLDM Daemon exposes Instance ID interface to generate Instance ID.
+Richard - How many TID per EID. 
+Tom - One, so we are really relying on EID.
 
+Sumanth: How requester application tracks the instance ID? 
+Tom: It directly interacts with the MCTP-Daemon and all application will wakes up, checks the packet and if matches proceeds further, else will wait for the packet again. 
+Richard: How many PLDM application is planning to be maintained
+Tom: Want to limit the application. Looking for PLDM daemon to monitor the D-Bus and accordingly update.
+Want to march towards this, so that each application doesn't need to know, and can be concentrated by the PLDM Daemon.
 
+Sumanth - Described the very high level flow for PLDM Requester flow. 
+1. Abstraction required to hide the transport layer (Say PLDM message forwarded throug MCTP or NC-SI).
+2. Mapper layer --> Responsible for converting TID to corresponding Unique address (EID / NC-SI address TBD).
+3. Register handler for the PLDM types. This will call accordingly, based on the discovered devices
+Tom: How / where you will track requester sequence of commands or when to call (say after PDR read etc.)
+Sumanth: Basically, M&C will do first query based on the supported types, version etc., then after reading PDR etc, will call corresponding types flow (Which might have implemented the flow for other sub-types).
+Richard: e.g. For FRU flow, once PLDM device is discovered, the M & C will do first query with PDR etc, and once it finds, device support PLDM Fru, it will call the FRU flow handler (along with the PDR), Fru flow handler will issue multiple commands in sequence and once FRU is available, will expose the FRU object (as per the D-Bus interface already merge). Entity manager can probe the same and accordingly expose other inventory items. 
+Tom: what about the sensor flow for Eventing. Planning to implement only event based sensor. 
+Richard: Need to support both, as PLDM device implementation can take any approach.
+Richard: Have you envisioned how to expose the sensor in Redfish (Note: Some sensor's can't be exposed and effecters support not available in Redfish or not even needed to be exposed in redfish).
 
 ```
 
