@@ -11,11 +11,26 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Attendees: Intel(Arun, Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
+IBM - Deepak, Tom, Andrew
+Dell - Dharma.
+Agenda 8/3/20
+
+
+```
+Richard - How are we tracking Instance ID?
+Tom - TID is used to tack the instance ID.
+
+
+
+```
+
+Minutes 7/27/20
+
 Attendees: Intel(Sumanth, Smriti, Rajashekar, Iwona, Mansi, Richard)
 IBM - Deepak, Tom, Andrew
 Dell - Dharma.
 
-Agenda 7/27/20
 
 * PLDM
 * Communicate delay in Remote BIOS Configuration up-stream
