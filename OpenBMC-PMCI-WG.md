@@ -37,7 +37,7 @@ Sumanth - Described the very high level flow for PLDM Requester flow.
 2. Mapper layer --> Responsible for converting TID to corresponding Unique address (EID / NC-SI address TBD).
 3. Register handler for the PLDM types. This will call accordingly, based on the discovered devices
 Tom: How / where you will track requester sequence of commands or when to call (say after PDR read etc.)
-Sumanth: Basically, M&C will do first query based on the supported types, version etc., then after reading PDR etc, will call corresponding types flow (Which might have implemented the flow for other sub-types).
+Sumanth: Basically, base layer will do first query based on the supported types, version etc., then after reading PDR etc, will call corresponding types handler(Which might have implemented the flow for other sub-types).
 Richard: e.g. For FRU flow, once PLDM device is discovered, the M & C will do first query with PDR etc, and once it finds, device support PLDM Fru, it will call the FRU flow handler (along with the PDR), Fru flow handler will issue multiple commands in sequence and once FRU is available, will expose the FRU object (as per the D-Bus interface already merge). Entity manager can probe the same and accordingly expose other inventory items. 
 Tom: what about the sensor flow for Eventing. Planning to implement only event based sensor. 
 Richard: Need to support both, as PLDM device implementation can take any approach.
