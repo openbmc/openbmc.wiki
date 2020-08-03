@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: July 22, 2020
+**Next Meeting**: August 5, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -17,9 +17,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 08/05/20
 ### Agenda
-- Bringing "System Name" back to the GUI header
+- Bringing "System Name" back to the GUI header - System name vs Host name
 - Revisit process for sharing progress on GUI designs with community members
-- ?
+- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+- Demo of working Web UI progress
 
 ## 07/22/20
 ### Agenda
@@ -30,6 +32,32 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 - Demo of working Web UI progress and WIP
+
+### Attendees
+- Jason Bills (Intel)
+- Lukasz Kepinski (Intel)
+- Angieskza Orlowska (Intel)
+- Mateusz Gapski (Intel)
+- Bruce Mitchell (Phoenix)
+- Yoshie Muranaka (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Review KVM and SOL pages
+- Spent most of meeting discussing consistency within the UI
+- Determined navigation naming convention for consoles
+- Determined layout expectations that provide the best user experience and consistency
+- Two stories were created based on the group's consensus
+    - KVM: https://github.com/openbmc/webui-vue/issues/24
+    - SOL: https://github.com/openbmc/webui-vue/issues/25
+
+
 
 ## 07/08/20
 ### Agenda
