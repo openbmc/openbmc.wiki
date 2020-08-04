@@ -19,6 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Bringing "System Name" back to the GUI header - System name vs Host name
 - Revisit process for sharing progress on GUI designs with community members
+- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
 - [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 - Demo of working Web UI progress
