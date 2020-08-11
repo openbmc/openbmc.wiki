@@ -1,18 +1,80 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
-## 8/25/20
-### Agenda
-1. brad: roll call for 9/8
-2. james: x86 reference design plan update
+### Attendance
+| Date            | Brad | Samer | Sai | James | Nancy | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---   | ---   |
+| Tue Aug 11 2020 | y    | y     | y   | y     | y     | y     |
+| Tue Aug 25 2020 |      |       |     |       |       |       |
 
-## 8/11/20
-### Agenda
-1. brad: roll call for 8/25
-2. brad: next steps for use of master, slave, others - cont
-3. brad: discuss the brainstorm solutions - cont.
-4. samer: in-band redfish proposal - in the spec now?
+### Next meeting roll call
+| Date            | Brad | Samer | Sai | James | Nancy | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---   | ---   |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
 
+## ****Active Topics****
+
+### Pain point: unified software stack or a toolbox (lock-in)
+---
+#### 8/25/20
+
+---
+### Pain point: peer review
+---
+#### 8/25/20
+
+---
+### x86 reference design update
+---
+#### 8/11/20
+Got a resource to work on build and test hooked into jenkins.
+
+#### 8/25/20
+
+---
+### Executive order for tik-tok.  Does it impact us?
+---
+#### 8/11/20
+* September 15th deadline for US buyer.
+* Do we need a policy?  What should be our action?
+* Bytedance is TLF member.
+* Reach out to TLF for guidance.
+* **Sagar** to reach out to TLF/Mike Dolan.
+* We have a maintainer from bytedance.
+* Hoping for similar guidance from TLF we got for Huawei.
+
+---
+### Next steps for use of master, slave, others
+---
+#### 8/11/20
+**Brad** to draft the guidance and will come back to TSC for review before
+sending to the list.
+
+---
+### Office hours
+---
+#### 8/11/20
+* Once a month to start with.  Can increase/reduce based on success.
+* **Nancy** to send out an email with office hours logistics to anyone
+  experienced, esp maintainers.
+
+---
+### Video learning series
+---
+#### 8/11/20
+* **Everyone** need this evangelized on your teams.
+
+## ****Completed Topics****
+
+* in-band redfish proposal - in the spec now?
+   * 8/11/20
+      * Feedback window was closed.
+      * In process for publication.  End of August?
+      * https://www.dmtf.org/sites/default/files/standards/documents/DSP-IS0013_0.9a.zip
+      * https://www.dmtf.org/sites/default/files/Redfish_Local_Host_Authentication_Security_Options_WIP.pdf
+      * Can mark this item as completed
+
+## ****Old Minutes****
 ## 7/28/20
 ### No meeting
 
