@@ -63,8 +63,6 @@ Add the user controlled system name to the page header and page title
 ##### Resolution
 1. Send email to community on kickoff
 1. Share either PDF or screenshots for major iterations in Github with link to InVision
-    - Invision link may not persist which is why we are sharing changes in GitHub
-    - Some companies may not use Invision and would like to keep the same process for all design contributions
 1. Send email to community on final design
 
 #### Discussion
@@ -73,7 +71,9 @@ Add the user controlled system name to the page header and page title
 - Reasons GitHub is the best solution
     - Can subscribe to GitHub issues which is hard to follow with Invision comments (Yoshie)
     - History remains in GitHub for anyone to look back to understand the design decisions
-    - Although the commenting works great for designers, it is not the best experience for the community. IBM will continue to use Invision commenting for internal feedback on the mockups, which will be captured in design changes that will be added to the GitHub story.
+    - Invision link may not persist which is why we are sharing changes in GitHub
+    - Some companies may not use Invision and would like to keep the same process for all design contributions
+- Although the commenting works great for designers, it is not the best experience for the community. IBM will continue to use Invision commenting for internal feedback on the mockups, which will be captured in design changes that will be added to the GitHub story.
 
 ##### Action Items
 1. Document the process in the contributing section of the repo (IBM)
