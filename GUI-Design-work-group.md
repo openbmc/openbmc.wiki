@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: August 5, 2020
+**Next Meeting**: August 19, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -15,15 +15,68 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 8/19/20
+## Agenda
+- TBD
+
 ## 08/05/20
 ### Agenda
 - Bringing "System Name" back to the GUI header - System name vs Host name
 - Revisit process for sharing progress on GUI designs with community members
-- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
-- Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
-- [Help wanted items](https://github.com/openbmc/webui-vue/projects/2)
-- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
-- Demo of working Web UI progress
+- ~~Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18~~
+- ~~Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12~~
+- ~~[Help wanted items](https://github.com/openbmc/webui-vue/projects/2)~~
+- ~~[Design Review items](https://github.com/openbmc/webui-vue/projects/1)~~
+- ~~Demo of working Web UI progress~~
+
+### Attendees
+- Jason Bills (Intel)
+- Lukasz Kepinski (Intel)
+- Mateusz Gapski (Intel)
+- Bruce Mitchell (Phoenix)
+- Yoshie Muranaka (IBM)
+- Dixsie Wolmers (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Rahul Maheshwari (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### System Name in Header
+##### Resolution
+Add the user controlled system name to the page header and page title
+
+##### Discussion
+- This is a user created name for the system and is different from interface host name
+- Lukeasz felt it was reasonable to add it to the header and suggested having it appear in the tab (Add to page title)
+- Discussed if it needed to be added to the login page
+    - Unclear that value that adds
+- Current GUI (AngularJS has an IP Address
+    - Bruce requested no IP address as it becomes confusing for users when we have multiple interfaces and multiple IP addresses per interface
+
+##### Action Items
+1. IBM to design and review with users and reshare with the community in a future workgroup
+
+#### Process for sharing designs with the community
+##### Resolution
+1. Send email to community on kickoff
+1. Share either PDF or screenshots for major iterations in Github with link to InVision
+    - Invision link may not persist which is why we are sharing changes in GitHub
+    - Some companies may not use Invision and would like to keep the same process for all design contributions
+1. Send email to community on final design
+
+#### Discussion
+- Sent email to community, did anyone notice it
+    - Bruce: Yes, but not my focus
+- Reasons GitHub is the best solution
+    - Can subscribe to GitHub issues which is hard to follow with Invision comments (Yoshie)
+    - History remains in GitHub for anyone to look back to understand the design decisions
+    - Although the commenting works great for designers, it is not the best experience for the community. IBM will continue to use Invision commenting for internal feedback on the mockups, which will be captured in design changes that will be added to the GitHub story.
+
+##### Action Items
+1. Document the process in the contributing section of the repo (IBM)
 
 ## 07/22/20
 ### Agenda
