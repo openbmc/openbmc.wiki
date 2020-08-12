@@ -18,7 +18,11 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 8/19/20
 ## Agenda
 - Use utility classes
-- TBD
+- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
+- Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
+- Help wanted items
+- Design Review items
+- Demo of working Web UI progress
 
 ## 08/05/20
 ### Agenda
