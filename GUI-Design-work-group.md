@@ -17,6 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 8/19/20
 ## Agenda
+- Use utility classes
 - TBD
 
 ## 08/05/20
