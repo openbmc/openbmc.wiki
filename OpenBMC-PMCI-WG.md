@@ -45,10 +45,10 @@ Richard - Yes. Like redfish, PLDMD will just act as an agent to pass the image t
 Pavan - Does the PLDMD can directly send the packet to the target device?
 Sumanth - No, there should be something like MCTP protocol to send the packet through physical interface.
 Richard - PLDMD is responsible to construct the PLDM specific packet and pass it to the lower layer protocol like MCTP.
-Richard - How much you are into OpenBmc from DELL perspective?
+Richard - How much you are into OpenBmc from Dell perspective?
 Pavan - I am responsible for PLDM, and DELL is in the adapting stage on OpenBMC.
-Richard - What is the implementation stage of PLDM monitoring and control from DELL?
-Pavan- It is already done.
+Richard - Where does Dell stand with PLDM Monitoring and Control implementation?
+Pavan- We implemented M&C for Dell proprietary BMC.
 ```
 Agenda 8/10/20
 No Meeting - Cancelled
