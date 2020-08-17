@@ -14,6 +14,42 @@ Conference ID: 33945974
 Agenda 8/17/20
 * PLDM FWU requester flow - Detailed
 
+## Minutes 8/17/20
+Attendees: Intel (Arun, Sumanth, Rajashekar, Iwona, Mansi, Richard)
+IBM (Deepak, Tom, Andrew)
+Dell (Dharma, Pavan)
+
+```
+Sumanth - Any immediate requirement for the PLDM FWU from IBM?
+Deepak- No plans to support in the immediate future.
+
+Sumanth : Explaining PLDM Firmware Updates high level design.
+1) Interface proposal
+PLDMD to have objects with  FWU specific interface. 
+Ex: /xyz/openbmc_project/pldm/<tid>/fwu
+      Interface 1: xyz.openbmc_project.pldm.fwu.deviceIdentifiers
+      Interface 2: xyz.openbmc_project.pldm.fwu.firmwareParameters
+2) Reference implementation proposals
+
+Deepak - Are the properties explained coming from the target devices?
+Sumanth - yes, it will be exposed after executing the PLDM FWU inventory commands.
+Deepak - Do we use the existing redfish interface to give the input image?
+Sumanth - yes, we use the existing redfish interface and upload it to tmp folder. PLDMD will pick the file and proceed.
+Deepak - Does the spec expect some check before the firmware update?
+Sumanth - Target device need to do the verification check for the image.
+Richard - Apart from the transferring of the image the verification should be done by the target device.
+Tom- How PLDMD knows the target device?
+Sumanth - The header will have the info to identify the target device.
+Tom- Is PLDMD is just an agent to pass the image?
+Richard - Yes. Like redfish, PLDMD will just act as an agent to pass the image to the target device.
+Pavan - Does the PLDMD can directly send the packet to the target device?
+Sumanth - No, there should be something like MCTP protocol to send the packet through physical interface.
+Richard - PLDMD is responsible to construct the PLDM specific packet and pass it to the lower layer protocol like MCTP.
+Richard - How much you are into OpenBmc from DELL perspective?
+Pavan - I am responsible for PLDM, and DELL is in the adapting stage on OpenBMC.
+Richard - What is the implementation stage of PLDM monitoring and control from DELL?
+Pavan- It is already done.
+```
 Agenda 8/10/20
 No Meeting - Cancelled
 
