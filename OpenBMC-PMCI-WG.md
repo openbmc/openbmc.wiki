@@ -12,7 +12,7 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 Agenda 8/17/20
-* PLDM FRU requester flow - Detailed
+* PLDM FWU requester flow - Detailed
 
 Agenda 8/10/20
 No Meeting - Cancelled
