@@ -17,6 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 8/19/20
 ## Agenda
+- Changes to BMC Web Login and continued work on phosphor-webui
 - Use utility classes
 - Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
 - Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
