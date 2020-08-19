@@ -25,6 +25,14 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Design Review items
 - Demo of working Web UI progress
 
+## Notes
+_Addressing concerns brought up by Ed Tanous in regards to new webui-vue repo:_
+- Work in progress to move away from lazy loading routes, we can bundle js into fewer, larger chunks. This also saves us ~180kb
+- Intel's plan is to move to Vue–assumed phosphor-webui would be deprecated after Vue reached feature parity
+- Gunnar will scan through phosphor-webui commits and make a list of deficiencies (especially those related to security)
+- All agreed that a consolidated effort (total rewrite) was the better option over a piecemeal approach that would have also caused a larger footprint
+- Gunnar will send out a community email to see if anyone has issues with deprecating phosphor-webui
+
 ## 08/05/20
 ### Agenda
 - Bringing "System Name" back to the GUI header - System name vs Host name
