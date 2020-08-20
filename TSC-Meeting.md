@@ -23,6 +23,8 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 
+### Nancy: Virtual OSFC.  Should plan to have an OpenBMC presence?  Good option for this year's OpenBMC Hackathon.
+---
 ### Pain point: unified software stack or a toolbox (lock-in)
 ---
 #### 8/25/20
