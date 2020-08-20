@@ -2,7 +2,8 @@ The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
 ### Instructions
-Add new topics to the top of the list, directly underneath [Active Topics](#active-topics):
+Add new topics to the top of the list, directly underneath
+[Active Topics](#active-topics):
 
 ```
 ### Brad: This is my topic
