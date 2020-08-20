@@ -1,6 +1,14 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
 
+### Instructions
+Add new topics to the top of the list, directly underneath Active Topics:
+
+```
+### Brad: This is my topic
+---
+```
+
 ### Attendance
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
 | ---             | ---  | ---   | --- | ---   | ---   | ---   |
