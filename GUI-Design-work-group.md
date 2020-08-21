@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: August 19, 2020
+**Next Meeting**: September 2, 2020
 
 ## Meeting Info
 **Meeting number**: 928 897 665 <br>
@@ -16,11 +16,16 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **Access code**: 928 897 665<br>
 
 ## 9/2/20
-## Agenda
-- TBD
+### Agenda
+- Use utility classes
+- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
+- Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
+- Help wanted items
+- Design Review items
+- Demo of working Web UI progress
 
 ## 8/19/20
-## Agenda
+### Agenda
 - Changes to BMC Web Login and continued work on phosphor-webui
 - ~~Use utility classes~~
 - ~~Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18~~
@@ -29,7 +34,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - ~~Design Review items~~
 - ~~Demo of working Web UI progress~~
 
-## Notes
+### Notes
 _Addressing concerns brought up by Ed Tanous in regards to new webui-vue repo:_
 - Work in progress to move away from lazy loading routes, we can bundle js into fewer, larger chunks. This also saves us ~180kb
 - Intel's plan is to move to Vue–assumed phosphor-webui would be deprecated after Vue reached feature parity
