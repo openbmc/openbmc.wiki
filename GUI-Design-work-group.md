@@ -34,6 +34,18 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - ~~Design Review items~~
 - ~~Demo of working Web UI progress~~
 
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Kiran Kumar
+- Yoshie Muranaka (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Rahul Maheshwari (IBM)
+- Gunnar Mills (IBM)
+- Derick Montague (IBM)
+
 ### Notes
 _Addressing concerns brought up by Ed Tanous in regards to new webui-vue repo:_
 - Work in progress to move away from lazy loading routes, we can bundle js into fewer, larger chunks. This also saves us ~180kb
