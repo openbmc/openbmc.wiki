@@ -15,15 +15,19 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: 928 897 665<br>
 
+## 9/2/20
+## Agenda
+- TBD
+
 ## 8/19/20
 ## Agenda
 - Changes to BMC Web Login and continued work on phosphor-webui
-- Use utility classes
-- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
-- Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
-- Help wanted items
-- Design Review items
-- Demo of working Web UI progress
+- ~~Use utility classes~~
+- ~~Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18~~
+- ~~Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12~~
+- ~~Help wanted items~~
+- ~~Design Review items~~
+- ~~Demo of working Web UI progress~~
 
 ## Notes
 _Addressing concerns brought up by Ed Tanous in regards to new webui-vue repo:_
