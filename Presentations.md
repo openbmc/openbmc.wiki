@@ -2,16 +2,13 @@
 
 [OpenBMC Community Best Practices Series](https://www.youtube.com/channel/UCR_NnpGvxWvwEESYDbyD46A) ([slides](http://www.kurttaylor.com/blog/2018/10/openbmc-community-best-practices-series/))
 
-## OpenBMC Learning Series
+# OpenBMC Learning Series(2020)
 
-[Learning Series Logistics Document](https://docs.google.com/spreadsheets/d/1RRO5cgutKE7zRPcjcFjrNn-GI5AYoW0FivEZJe_EyWs/edit#gid=0)
-[Youtube Channel] (https://www.youtube.com/channel/UC7uaW4PyzmougoMPgh7taOw)
+[Logistics](https://docs.google.com/spreadsheets/d/1RRO5cgutKE7zRPcjcFjrNn-GI5AYoW0FivEZJe_EyWs/edit#gid=0)
 
-Session#1:
-Title: User Management
-Date: 8/20@10AM PDT
-[Video Recording] (https://www.youtube.com/watch?v=19s-JwLBhTY)
-[Slides](https://drive.google.com/file/d/1aFXaZbYNkALgzmH9MYEn1-97oZAW8rqM/view?usp=sharing)
+[Youtube Channel](https://www.youtube.com/channel/UC7uaW4PyzmougoMPgh7taOw)
+
+Session#1: [User Management](https://www.youtube.com/watch?v=19s-JwLBhTY) ([Slides](https://drive.google.com/file/d/1aFXaZbYNkALgzmH9MYEn1-97oZAW8rqM/view?usp=sharing))
 
 
 # Talks about OpenBMC
