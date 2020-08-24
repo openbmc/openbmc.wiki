@@ -13,6 +13,16 @@ Conference ID: 33945974
 
 Agenda 8/24/20
 * Day limited for OOB Remote BIOS configuration - discussion (Surya & Deepak).
+## Minutes 8/24/20
+Attendees: Intel ()
+IBM()
+Dell ()
+```
+Open topics -
+
+Agenda topics -
+1) BIOS Config manager
+```
 
 
 ## Minutes 8/17/20
