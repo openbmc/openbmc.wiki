@@ -14,14 +14,26 @@ Conference ID: 33945974
 Agenda 8/24/20
 * Day limited for OOB Remote BIOS configuration - discussion (Surya & Deepak).
 ## Minutes 8/24/20
-Attendees: Intel ()
-IBM()
-Dell ()
+Attendees: Intel (Smriti, Sumanth, Mansi, Arun, Surya, Iwona, Rajashekar, Kuiying)
+IBM(Tom, Deepak)
+Dell (Pavan)
 ```
 Open topics -
+1) Rajashekar - rc values reuse PLDM_SUCCESS codes, might be confusing 
+Deepak - yeah, I agree
+Sumanth - Yeah we can propose different set of return codes.
 
 Agenda topics -
 1) BIOS Config manager
+Kuiying - phosphor settingsd is used to handle persistent data.
+Deepak - We can merge the current code, it is a good start. Next series can be on the persistent data. For the CI, Andrew Giessler can be POC.
+From IBM, we are looking at Redfish stuff - there is a patch but needs update. 
+Kuiying - Can look into Redfish next week.
+Deepak - Concerns in phosphor-settingsd : there would be duplication of data on dbus since both RBC and phosphor-settingsd would host them.
+Proposal is to handle RBC to handle its own persistent data. (libcereal)
+Surya - next steps - Initial patch can be merged, IBM can look into persistent data handling, and Kuiying can look into bmcweb
+Deepak and Tom - Agree
+
 ```
 
 
