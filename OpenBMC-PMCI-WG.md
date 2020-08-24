@@ -11,8 +11,9 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agenda 8/17/20
-* PLDM FWU requester flow - Detailed
+Agenda 8/24/20
+* Day limited for OOB Remote BIOS configuration - discussion (Surya & Deepak).
+
 
 ## Minutes 8/17/20
 Attendees: Intel (Arun, Sumanth, Rajashekar, Iwona, Mansi, Richard)
