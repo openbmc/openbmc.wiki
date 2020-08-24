@@ -19,7 +19,7 @@ IBM(Tom, Deepak)
 Dell (Pavan)
 ```
 Open topics -
-1) Rajashekar - rc values reuse PLDM_SUCCESS codes, might be confusing 
+1) Rajashekar - rc values reuse PLDM_SUCCESS codes, might be confusing (https://github.com/openbmc/pldm/blob/master/libpldm/base.c#L184)
 Deepak - yeah, I agree
 Sumanth - Yeah we can propose different set of return codes.
 
