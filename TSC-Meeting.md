@@ -25,6 +25,20 @@ Add new topics to the top of the list, directly underneath
 
 ### Nancy: Virtual OSFC.  Should plan to have an OpenBMC presence?  Good option for this year's OpenBMC Hackathon.
 ---
+### Brad: Removing groups, non committers from Github org?
+---
+* No point other than branding.
+* Caveat - committers would own issues.
+* Can we have a different way to showcase contributors and users?
+
+---
+### Brad: Moving off of Gerrit
+---
+* Can use TLF CLA tooling with GitHub.
+* Maint burden.
+* Put to a maintainer vote?  66%?
+
+---
 ### Pain point: unified software stack or a toolbox (lock-in)
 ---
 #### 8/25/20
