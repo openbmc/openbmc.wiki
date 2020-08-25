@@ -14,22 +14,39 @@ Add new topics to the top of the list, directly underneath
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
 | ---             | ---  | ---   | --- | ---   | ---   | ---   |
 | Tue Aug 11 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Aug 25 2020 |      |       |     |       |       |       |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
+| Tue Sep  8 2020 |      |       |     |       |       |       |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
 | ---             | ---  | ---   | --- | ---   | ---   | ---   |
 | Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
+| Tue Sep  8 2020 | y    | y     | y   | y     | y     | y     |
+| Tue Sep 22 2020 |      |       |     |       |       |       |
 
 ## ****Active Topics****
 
-### Nancy: Virtual OSFC.  Should plan to have an OpenBMC presence?  Good option for this year's OpenBMC Hackathon.
+### Nancy: Virtual OSFC
+---
+* Should plan to have an OpenBMC presence?
+* Good option for this year's OpenBMC Hackathon.
+#### Tue Aug 25 2020
+* 1st week of December.
+* Talk submissions close October 1st.
+* This is more of a conf than a hackathon.
+* FB is sponsoring.  We should attend.
+* next steps: Announce on mailing list, call for OpenBMC topics.
+* **everyone** think about topics that are important for all of OpenBMC to suggest to our teams.
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
 * No point other than branding.
 * Caveat - committers would own issues.
 * Can we have a different way to showcase contributors and users?
+#### Tue Aug 25 2020
+* General consensus is removing the groups would help with confusion.
+* Need to preserve a mechanism for showcasing involvement.
 
 ---
 ### Brad: Moving off of Gerrit
@@ -37,11 +54,31 @@ Add new topics to the top of the list, directly underneath
 * Can use TLF CLA tooling with GitHub.
 * Maint burden.
 * Put to a maintainer vote?  66%?
+#### Tue Aug 25 2020
+* Do all of our maintainers know how to maintain a github project?
+* Do we need an education session?
+* **brad** provide the education before a vote.
+* **brad** double check there aren't any CI impacts.
+* all at once or staged/grouped?
+* do a trial run with a handful of volunteers.
+* revisit the actual voting rules.
 
 ---
 ### Pain point: unified software stack or a toolbox (lock-in)
 ---
-#### 8/25/20
+#### Tue Aug 25 2020
+* Jeremy's note outlines some of the problems.
+  * interfaces not compliant
+  * tightly coupled repositories
+  * out of tree projects - things not available upstream
+
+* possible solutions
+  * documentation of interactions between components.
+  * maintainer enforcement
+  * interface compatibility review
+  * any tooling to help maintainers enforce
+  * design/arch review board/forum.
+  * get the design into the open?
 
 ---
 ### Pain point: peer review
