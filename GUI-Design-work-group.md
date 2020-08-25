@@ -17,7 +17,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 9/2/20
 ### Agenda
-- Use utility classes
+- [FormFile component redesign](https://github.com/openbmc/webui-vue/issues/31)
+- How to use utility classes discussion
 - Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
 - Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
 - Help wanted items
