@@ -10,6 +10,8 @@
 
 Session#1: [User Management](https://www.youtube.com/watch?v=19s-JwLBhTY) ([Slides](https://drive.google.com/file/d/1aFXaZbYNkALgzmH9MYEn1-97oZAW8rqM/view?usp=sharing))
 
+Session#2: [Adding a New Machine](https://www.youtube.com/watch?v=Cjj71ESJMoI) ([Slides](https://docs.google.com/presentation/d/1qg_qqpVoIQr9-9Fsrw-XntUck5UOJk8H9vO7ZhcDgdc/edit?usp=sharing))
+
 
 # Talks about OpenBMC
 
