@@ -207,6 +207,8 @@ The kernel [i2c-tools](https://git.kernel.org/pub/scm/utils/i2c-tools/i2c-tools.
 
 ## vpd
 
+## Browser network logs
+Use your browser's network monitor to see the HTTP operations between the browser and the BMC.  For example, bring the web application to the point of failure, start the network monitor (e.g., https://developer.mozilla.org/en-US/docs/Tools/Network_Monitor), reproduce the error using the web application, and inspect the log entries. 
 
 # Patching
 
