@@ -11,6 +11,48 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 8/31/20
+* PLDM FRU
+
+## Minutes 8/31/20
+Attendees: Intel (Smriti, Sumanth, Mansi, Iwona, Richard)
+IBM(Deepak, Andrew)
+Dell (Dharma)
+```
+Open topics -
+1) 
+
+Agenda topics -
+1) PLDM FRU
+Mansi presented on high level PLDM Flow. Proposal is this -
+/xyz/openbmc_project/pldm
+|_/xyz/openbmc_project/pldm/<tid>
+  |_/xyz/openbmc_project/pldm/<tid>/fru
+     |_/xyz/openbmc_project/pldm/<tid>/fru/<fru-record-id>
+         - IBM proposed PLDM FRU interface
+         - Entity association interface
+         - Set FRU interface
+
+During discovery phase terminus IDs are represented as object paths and FRU record set identifiers will be used on the object path to represent each PLDM FRU record set in the FRU table.
+These objects are going to expose the IBM proposed PLDM FRU interface, and the entity interface which associates Entity ID/Container ID with the FRU Record Set (obtained from FRU Record Set PDR).
+
+Richard - We are also having other possible options to represent these information. We could also have Entity information in the object path itself. We are evaluating pros/cons of each of these methods.
+
+Deepak - Can you send this one as design document update and we can review them?
+
+Richard - yes.
+
+Sumanth - Set FRU today has provided option only to rewrite the entire table even for a simple FRU field change. Is that something which needs to be addressed in the spec?
+
+Deepak - How is it handled in IPMI ?
+
+Richard - In IPMI it finally translates to I2C commands, we can set only certain sections of EEPROM using offsets.
+
+Deepak - I suppose these questions can be posed to PMCI group and find out whether this was intentional.
+
+
+```
+
 Agenda 8/24/20
 * Day limited for OOB Remote BIOS configuration - discussion (Surya & Deepak).
 ## Minutes 8/24/20
