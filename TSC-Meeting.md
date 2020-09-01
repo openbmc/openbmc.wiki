@@ -26,6 +26,10 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 
+### Brad: OpenBMC foundation proposal from Kurt Taylor,IBM
+---
+* 15 minutes for Kurt
+
 ### Nancy: Virtual OSFC
 ---
 * Should plan to have an OpenBMC presence?
