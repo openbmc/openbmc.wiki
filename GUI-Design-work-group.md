@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: September 2, 2020
+**Next Meeting**: September 16, 2020
 
 ## Meeting Info
 **Meeting number**: 928 923 589 <br>
@@ -24,6 +24,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Help wanted items
 - Design Review items
 - Demo of working Web UI progress
+
+### Attendees
+Wip
+
+### Notes
+WIP
 
 ## 8/19/20
 ### Agenda
