@@ -9,11 +9,11 @@
 
 ## Meeting Info
 **Meeting number**: 928 923 589 <br>
-**Meeting Link**: https://ibm.webex.com/meet/derick.montague <br>
+**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=mb32023c0565f58a68178eae19e785092 <br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
-**Access code**: 928 897 665<br>
+**Access code**: 145 297 1406<br>
 
 ## 9/2/20
 ### Agenda
