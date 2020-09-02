@@ -8,8 +8,8 @@
 **Next Meeting**: September 2, 2020
 
 ## Meeting Info
-**Meeting number**: 928 897 665 <br>
-**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=me2fd646c628fb114daf346ef18401f1d <br>
+**Meeting number**: 928 923 589 <br>
+**Meeting Link**: https://ibm.webex.com/meet/derick.montague <br>
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
