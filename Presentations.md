@@ -12,7 +12,7 @@ Session#1: [User Management](https://www.youtube.com/watch?v=19s-JwLBhTY) ([Slid
 
 Session#2: [Adding a New Machine](https://www.youtube.com/watch?v=Cjj71ESJMoI) ([Slides](https://docs.google.com/presentation/d/1qg_qqpVoIQr9-9Fsrw-XntUck5UOJk8H9vO7ZhcDgdc/edit?usp=sharing))
 
-Session#2: sdbusplus and phosphor-dbus ([Slides](https://drive.google.com/file/d/1w2YJqCHabNbXeru9ImoY2gcoKNW4bgi-/view?usp=sharing))
+Session#2: [sdbusplus & phosphor-dbus-interfaces](https://www.youtube.com/watch?v=_mTDckZYAwo) ([Slides](https://drive.google.com/file/d/1w2YJqCHabNbXeru9ImoY2gcoKNW4bgi-/view?usp=sharing))
 
 
 
