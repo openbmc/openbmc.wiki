@@ -11,7 +11,7 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-* Meeting on 9/7/20 is cancelled
+## Meeting on 9/7/20 is cancelled
 
 Agenda 9/14/20
 * PLDM FRU
