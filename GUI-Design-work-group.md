@@ -15,22 +15,37 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
 
-## 9/2/20
+## 9/16/20
 ### Agenda
-- [FormFile component redesign](https://github.com/openbmc/webui-vue/issues/31)
-- How to use utility classes discussion
-- Discuss Server LED layout - https://github.com/openbmc/webui-vue/issues/18
-- Discuss button styles on Local user management page -https://github.com/openbmc/webui-vue/issues/12
 - Help wanted items
 - Design Review items
-- Demo of working Web UI progress
+- TBD
+
+## 9/2/20
+### Agenda
+- Support for deprecating AngularJS
+- Moving login page to BMC Web
 
 ### Attendees
-Wip
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Andrey Kartashev
+- Yoshie Muranaka (IBM)
+- Priyanka Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Gunnar Mills (IBM)
+- Derick Montague (IBM)
 
 ### Notes
-WIP
+#### Support for deprecating AngularJS
+- Intel and Phoenix planning to use webui-vue and will show public support for deprecating AngularJS
+- Need to create deprecation timeline with all needed work to meet parity with AngularJS GUI
 
+#### Moving login to BMC Web
+- Security is important
+- How can we support theming, language translation, and security
+- Intel and Phoenix will discuss their needs and opinions in the [Gerrit review](https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/35457)
 ## 8/19/20
 ### Agenda
 - Changes to BMC Web Login and continued work on phosphor-webui
