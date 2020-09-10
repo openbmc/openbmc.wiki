@@ -16,6 +16,7 @@ Session#3: [sdbusplus & phosphor-dbus-interfaces](https://www.youtube.com/watch?
 
 Session#4: Remote BIOS Configuration ([Slides](https://drive.google.com/file/d/1Vu4GeP4jGARElgl5h4beZT1MOf1HTSf8/view?usp=sharing))
 
+Session#5: Entity Manager ([Slides](https://drive.google.com/file/d/1ndMYUgPImujSsVWvW2Myts7c3YDZfaVJ/view?usp=sharing))
 
 
 # Talks about OpenBMC
