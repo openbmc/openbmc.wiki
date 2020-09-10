@@ -17,7 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 9/16/20
 ### Agenda
-- Review KVM and SOL responsive layout and compare for consistency
+- KVM and SOL layout consistency review
 - Discuss parity with and the deprecation of phosphor-webui
 - Help wanted items
 - Design Review items
