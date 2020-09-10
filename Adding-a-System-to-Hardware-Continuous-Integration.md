@@ -8,6 +8,10 @@ At a high level, this is implemented by the following steps:
 
 HW CI does not prevent the merging of code (i.e. no actual score on gerrit) but the pass/fail message on the review can be used as guidance by the maintainer who merges the changes.
 
+### Special Note on Systems Not a Part of Upstream CI
+
+You can also use the process defined in this wiki for adding your own system to CI. For example, you trigger off of the appropriate meta-* change your system is interested in, and then build and test it within your process.
+
 ## Example Implementation
 
 #### Create a github userid for your automation work
