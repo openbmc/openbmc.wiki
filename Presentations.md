@@ -14,7 +14,7 @@ Session#2: [Adding a New Machine](https://www.youtube.com/watch?v=Cjj71ESJMoI) (
 
 Session#3: [sdbusplus & phosphor-dbus-interfaces](https://www.youtube.com/watch?v=_mTDckZYAwo) ([Slides](https://drive.google.com/file/d/1w2YJqCHabNbXeru9ImoY2gcoKNW4bgi-/view?usp=sharing))
 
-Session#4: [Remote BIOS Configuration](https://www.youtube.com/watch?v=0h7r6ky_HZE) ([Slides](https://drive.google.com/file/d/1Vu4GeP4jGARElgl5h4beZT1MOf1HTSf8/view?usp=sharing))
+Session#4: [Remote BIOS Configuration](https://www.youtube.com/watch?v=YhNDfES5mDY) ([Slides](https://drive.google.com/file/d/1Vu4GeP4jGARElgl5h4beZT1MOf1HTSf8/view?usp=sharing))
 
 Session#5: [Entity Manager](https://www.youtube.com/watch?v=avDr3FQiIMw) ([Slides](https://drive.google.com/file/d/1ndMYUgPImujSsVWvW2Myts7c3YDZfaVJ/view?usp=sharing))
 
