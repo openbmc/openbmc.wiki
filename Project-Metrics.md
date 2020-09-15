@@ -1,6 +1,16 @@
 # OpenBMC Project Metrics
 There are many ways to contribute to the project. Code commits alone are not a good indicator of the value a group or individual adds. Use this data carefully, as it may not be a true representation of project contribution.
+
+This data was gathered from Gerrit using developers listed there in the CI_Approved groups, per company.
+
+Autobumps are filtered in these reports, although more filtering around openbmc/openbmc bumps are TBD.
+
 ## Reports
+* [August 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Aug20)
+* [July 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/July20)
+* [June 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/June20)
+* [May 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/May20)
+* [April 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/April20)
 * [March 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Mar20)
 * [February 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Feb20)
 * [January 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Jan20)
