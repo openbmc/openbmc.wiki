@@ -1,7 +1,7 @@
 # OpenBMC Project Metrics
 There are many ways to contribute to the project. Code commits alone are not a good indicator of the value a group or individual adds. Use this data carefully, as it may not be a true representation of project contribution.
 
-This data was gathered from Gerrit using developers listed there in the CI_Approved groups, per company.
+This data was gathered from Gerrit using developers listed there in the CI-Approved groups, per company.
 
 Autobumps are filtered in these reports, although more filtering around openbmc/openbmc bumps are TBD.
 
