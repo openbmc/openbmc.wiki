@@ -18,6 +18,7 @@ Session#4: [Remote BIOS Configuration](https://www.youtube.com/watch?v=YhNDfES5m
 
 Session#5: [Entity Manager](https://www.youtube.com/watch?v=avDr3FQiIMw) ([Slides](https://drive.google.com/file/d/1ndMYUgPImujSsVWvW2Myts7c3YDZfaVJ/view?usp=sharing))
 
+Session#6: [QEMU for OpenBMC](https://www.youtube.com/watch?v=pXYuvGspbjc) ([Slides])
 
 # Talks about OpenBMC
 
