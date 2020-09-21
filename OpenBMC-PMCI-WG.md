@@ -11,11 +11,33 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agenda 9/21/20
-* PLDM FRU
-
 ## Minutes 9/21/20
+Attendees: Intel (Smriti, Sumanth, Rajasekhar, Mansi, Arun, Richard)
+IBM (Tom, Andrew)
+Dell (Dharma)
 
+```
+Agenda topics - PLDM FRU
+Richard- Explain PLDM FRU design
+Entity manager uses the objects exposed by PLDM FRU to read FRU and expose the same on D-Bus.
+Entity manager provides 2 options to expose the FRU info.
+Option 1 - Expose the static info in the JSON file such as number of PCIe slots etc.(Implementation already present)
+Option 2 - Expose FRU information as per the PDR exposed by the PLDM daemon(e.g. Expose FRU information behind a PLDM device).
+
+PLDM Platform M&C will expose the sensor information to D-Bus and redfish will expose the same.
+But there are limitations in exposing the effectors of a PLDM device through redfish.
+Open - Richard to check details on exposing the sensors through RDE or using D-Bus and redfish.
+
+Rajashekar - Firmware Update basic design discussion
+Tom- How the image is transferred from BMC web to PLDM?
+Rajashekar - phosphor-software-manager will identify the PLDM firmware package using image header info and indicate it to the PLDM daemon
+Tom- How to identify the target device?
+Rajashekar - Inventory component info will be exposed to d-bus as part of the firmware update init.
+Tom- How it is different from the FRU?
+Richard - PLDM device can have multiple sub devices and can have component images for each. This will be exposed as results of FWU Inventory commands.
+TOM- How to identify the target device if there are multiple PLDM devices?
+Raja- Redfish exposes the target path and using which redfish can identify the particular PLDM device to update. Else by default all the devices will be updated.
+````.
 
 ## Meeting on 9/14/20 is cancelled
 
