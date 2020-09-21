@@ -22,7 +22,7 @@ Richard- Explain PLDM FRU design
 Entity manager uses the objects exposed by PLDM FRU to read FRU and expose the same on D-Bus.
 Entity manager provides 2 options to expose the FRU info.
 Option 1 - Expose the static info in the JSON file such as number of PCIe slots etc.(Implementation already present)
-Option 2 - Expose FRU information as per the PDR exposed by the PLDM daemon(e.g. Expose FRU information behind a PLDM device).
+Option 2 - Expose information as per PDR exposed by PLDM daemon (e.g. Expose sensors of a PLDM device)
 
 PLDM Platform M&C will expose the sensor information to D-Bus and redfish will expose the same.
 But there are limitations in exposing the effectors of a PLDM device through redfish.
