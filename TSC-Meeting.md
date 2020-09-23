@@ -16,19 +16,32 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 11 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Sep  8 2020 |      |       |     |       |       |       |
+| Tue Sep 22 2020 | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
 | ---             | ---  | ---   | --- | ---   | ---   | ---   |
 | Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Sep  8 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Sep 22 2020 |      |       |     |       |       |       |
+| Tue Oct 06 2020 | y    | n     | y   | ?     | y     | ?     |
 
 ## ****Active Topics****
 
 ### Brad: OpenBMC foundation proposal from Kurt Taylor,IBM
 ---
 * 15 minutes for Kurt
+#### Tue Sep 22 2020
+* current infrastructure at the whim of company budgets, schedules.
+* poorly equiped to handle disaster, maint
+* member funded infrastructure proposal
+* openbmc foundation
+* board of directors, distinct from TSC
+* looking for a green light to take investigation to the next step
+
+* feedback from the tsc
+  * provide a clearer problem statement motivating the proposal?
+  * quantify the problem - specific infrastructure cost burden
+  * what are the defining responsibilites of the board.
 
 ### Nancy: Virtual OSFC
 ---
