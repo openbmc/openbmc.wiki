@@ -20,6 +20,10 @@ Session#5: [Entity Manager](https://www.youtube.com/watch?v=avDr3FQiIMw) ([Slide
 
 Session#6: [QEMU for OpenBMC](https://www.youtube.com/watch?v=pXYuvGspbjc) ([Slides](https://drive.google.com/file/d/1oWSaiSA1gtDELCNkgGMLBYR_iUV37n3t/view?usp=sharing))
 
+Session#7: [PLDM Stack on OpenBMC](https://www.youtube.com/watch?v=G15czO8bF_4) ([Slides](https://drive.google.com/file/d/1uUipUpqHi2_c38_TtkWiCixIAaZZUAfj/view?usp=sharing))
+
+
+
 # Talks about OpenBMC
 
 [A Practical Guide to Automated Testing](files/2018-05-26_automated-testing.pdf) ([with notes](files/2018-05-26_automated-testing_notes.pdf))
