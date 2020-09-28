@@ -11,6 +11,18 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+## Minutes 9/28/20
+Attendees: Intel (Smriti, Rajasekhar, Mansi, Arun, Richard, Iwona)
+IBM (Tom, Andrew, Deepak)
+
+```
+Opens topics -
+Rajasekhar - Is there any reference for PLDM Firmware update linux driver mentioned in OpenBMC learning series? 
+Deepak - https://www.kernel.org/doc/html/latest/driver-api/pldmfw/index.html 
+https://www.phoronix.com/scan.php?page=news_item&px=Intel-PLDM-Firmware-Update-ICE 
+
+Short meeting, as all members was busy on their work item. So, given back their time.
+```
 ## Minutes 9/21/20
 Attendees: Intel (Smriti, Sumanth, Rajasekhar, Mansi, Arun, Richard)
 IBM (Tom, Andrew)
