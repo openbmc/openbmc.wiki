@@ -11,6 +11,9 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 10/5/20
+* PLDM design discussion - Richard
+
 ## Minutes 9/28/20
 Attendees: Intel (Smriti, Rajasekhar, Mansi, Arun, Richard, Iwona)
 IBM (Tom, Andrew, Deepak)
