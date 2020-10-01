@@ -25,6 +25,12 @@ Session#7: [PLDM Stack on OpenBMC](https://www.youtube.com/watch?v=AvW0ENBbkPg) 
 Session#8: [Testing Automation](https://www.youtube.com/watch?v=e4IjF5WQc0Y
 ) ([Slides](https://drive.google.com/file/d/17OPyiEdRFDuv5p5yhz45M6KeFAb7HH8u/view?usp=sharing))
 
+Session#9: [Redfish on OpenBMC](https://www.youtube.com/watch?v=KZ3Hcq7OAm8
+) ([Slides](https://drive.google.com/file/d/1heqDCeEyc0S5dmjN22JV34gatWQkv2lr/view?usp=sharing
+))
+
+
+
 # Talks about OpenBMC
 
 [A Practical Guide to Automated Testing](files/2018-05-26_automated-testing.pdf) ([with notes](files/2018-05-26_automated-testing_notes.pdf))
