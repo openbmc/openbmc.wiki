@@ -22,6 +22,8 @@ Session#6: [QEMU for OpenBMC](https://www.youtube.com/watch?v=pXYuvGspbjc) ([Sli
 
 Session#7: [PLDM Stack on OpenBMC](https://www.youtube.com/watch?v=AvW0ENBbkPg) ([Slides](https://drive.google.com/file/d/1P14GJs0PcVhsZYuMgrwm4jzxJcFHcK46/view?usp=sharing))
 
+Session#8: [Testing Automation](https://www.youtube.com/watch?v=e4IjF5WQc0Y
+)
 
 # Talks about OpenBMC
 
