@@ -30,7 +30,7 @@ Richard - It is up to the design where the card has an EPROM or not(If there are
 Deepak - How is the i2c connected to the add in card?
 Richard - The i2c is connected to PCIe slot and from there to the add on card hardware. i2c is a part of the PCIe slot standard.
 Tom- How the sensor is linked to slot?
-Richard- Association is the one which tell the to which particular slot the sensor is associated to.
+Richard- Association is the one which tell to which particular slot the sensor is associated to.
 Deepak - If RDE come into picture there are some part of the PLDM which gets replaced?
 Richard- RDE cannot expose all the information required. Also some information can be exposed through RDE and PLDM. We need more discussion of that in DMTF before finalizing.
 Deepak - What is the upstream planning on MCTP?
