@@ -11,9 +11,36 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agenda 10/5/20
-* PLDM design discussion - Richard
+## Minutes 10/5/20
+Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona)
+IBM (Tom, Deepak)
 
+```
+Richard - First level PLDM design discussion (https://gerrit.openbmc-project.xyz/#/c/openbmc/docs/+/37058/)
+Tom - Is PLDM device manager is the one tracking addition of new device?
+Richard - yes. Adding new device will create new endpoint device which will trigger the PLDM. Currently it is only based on EID and later will add support to other protocols like NC-SI also.
+Deepak - What kind of information does entity-manager expose?
+Richard - entity-manager exposes saying that PCIe slot can support MCTP. Entity-manager depends on fru-device to expose the fru.
+Deepak- Which layer is responsible for presence of MCTP device?
+Richard - MCTP layer will do the discovery over i2c probing and identify the presence of device. If present MCTP device will be exposed on D-Bus.
+Tom - How MCTP daemon will filter the entity manager exposed devices if one PCIe slot is not populated?
+Richard - entity manager say the a device is supported in PCIe slot 'x' but MCTP will identify if device is actually present or not.
+Deepak - Where are the EPROM of the connected cards?
+Richard - It is up to the design where the card has an EPROM or not(If there are IPMI FRU format and PLDM based FRU then it is a conflict of interest).
+Deepak - How is the i2c connected to the add in card?
+Richard - The i2c is connected to PCIe slot and from there to the add on card hardware. i2c is a part of the PCIe slot standard.
+Tom- How the sensor is linked to slot?
+Richard- Association is the one which tell the to which particular slot the sensor is associated to.
+Deepak - If RDE come into picture there are some part of the PLDM which gets replaced?
+Richard- RDE cannot expose all the information required. Also some information can be exposed through RDE and PLDM. We need more discussion of that in DMTF before finalizing.
+Deepak - What is the upstream planning on MCTP?
+Richard - From October will start upstreaming but may get delayed by a month due to internal priorities.
+Sumanth - PLDM is not specifying how PLDM FRU needs to be created on the baseboard. How we need to represent it?  
+Richard - For IPMI the FRU is as part of a file system. In similar way we can have PLDM FRU.
+Sumanth - what if there is only EPROM and no M&C support then how the FRU will be read? 
+Richard - We are trying to move away from EPROM. With PMCI and SPDM we will be able to have secure communication between platform devices.
+the recommendation is EPROM should come below PLDM or an endpoint, so that only that corresponding endpoint can access that EPROM.
+```
 ## Minutes 9/28/20
 Attendees: Intel (Smriti, Rajasekhar, Mansi, Arun, Richard, Iwona)
 IBM (Tom, Andrew, Deepak)
