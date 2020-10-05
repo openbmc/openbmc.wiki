@@ -27,7 +27,6 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 
-### Kurt: comeback/status October 19th
 ### Brad: OpenBMC foundation proposal from Kurt Taylor,IBM
 ---
 * 15 minutes for Kurt
@@ -43,6 +42,7 @@ Add new topics to the top of the list, directly underneath
   * provide a clearer problem statement motivating the proposal?
   * quantify the problem - specific infrastructure cost burden
   * what are the defining responsibilites of the board.
+### Kurt: comeback/status October 19th
 
 ### Nancy: Virtual OSFC
 ---
