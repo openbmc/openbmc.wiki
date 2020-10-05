@@ -21,7 +21,7 @@ Tom - Is PLDM device manager is the one tracking addition of new device?
 Richard - yes. Adding new device will create new endpoint device which will trigger the PLDM. Currently it is only based on EID and later will add support to other protocols like NC-SI also.
 Deepak - What kind of information does entity-manager expose?
 Richard - entity-manager exposes saying that a PCIe slot can support MCTP. Entity-manager depends on fru-device to expose the fru.
-Deepak- Which layer is responsible for presence of MCTP device?
+Deepak- Which layer is responsible for detecting presence of MCTP device?
 Richard - MCTP layer will do the discovery over i2c probing and identify the presence of device. If present MCTP device will be exposed on D-Bus.
 Tom - How MCTP daemon will filter the entity manager exposed devices if one PCIe slot is not populated?
 Richard - entity manager say the a device is supported in PCIe slot 'x' but MCTP will identify if device is actually present or not.
