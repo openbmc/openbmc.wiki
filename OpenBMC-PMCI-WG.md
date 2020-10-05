@@ -38,8 +38,7 @@ Richard - From October will start upstreaming but may get delayed by a month due
 Sumanth - PLDM is not specifying how PLDM FRU needs to be created on the baseboard. How we need to represent it?  
 Richard - For IPMI the FRU is as part of a file system. In similar way we can have PLDM FRU.
 Sumanth - what if there is only EPROM and no M&C support then how the FRU will be read? 
-Richard - We are trying to move away from EPROM. With PMCI and SPDM we will be able to have secure communication between platform devices.
-the recommendation is EPROM should come below PLDM or an endpoint, so that only that corresponding endpoint can access that EPROM.
+Richard - We are trying to move away from EPROM. With PMCI and SPDM we will be able to have secure communication between platform devices. The recommendation is EPROM should come below PLDM or an endpoint, so that only that corresponding endpoint can access that EPROM.
 ```
 ## Minutes 9/28/20
 Attendees: Intel (Smriti, Rajasekhar, Mansi, Arun, Richard, Iwona)
