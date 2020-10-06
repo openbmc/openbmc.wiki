@@ -17,6 +17,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Sep  8 2020 |      |       |     |       |       |       |
 | Tue Sep 22 2020 | y    | n     | y   | y     | y     | y     |
+| Tue Oct 06 2020 | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -24,8 +25,16 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Sep  8 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Oct 06 2020 | y    | n     | y   | ?     | y     | ?     |
+| Tue Oct 20 2020 | y    | ?     | y   | y     | y     | y     |
 
 ## ****Active Topics****
+
+### Brad: New repositories
+---
+#### Tue Oct 20 2020
+* maintainers vote on it?
+* TSC defines the vision to give to a list of people.
+  * *Brad* to draft
 
 ### Brad: OpenBMC foundation proposal from Kurt Taylor,IBM
 ---
@@ -42,7 +51,7 @@ Add new topics to the top of the list, directly underneath
   * provide a clearer problem statement motivating the proposal?
   * quantify the problem - specific infrastructure cost burden
   * what are the defining responsibilites of the board.
-### Kurt: comeback/status October 19th
+### Kurt: comeback/status October 20th
 
 ### Nancy: Virtual OSFC
 ---
@@ -55,7 +64,8 @@ Add new topics to the top of the list, directly underneath
 * FB is sponsoring.  We should attend.
 * next steps: Announce on mailing list, call for OpenBMC topics.
 * **everyone** think about topics that are important for all of OpenBMC to suggest to our teams.
-
+#### Tue Oct 06 2020
+* **everyone** deadline extended to the 14th
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
