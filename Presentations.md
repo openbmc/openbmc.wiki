@@ -29,6 +29,7 @@ Session#9: [Redfish on OpenBMC](https://www.youtube.com/watch?v=KZ3Hcq7OAm8
 ) ([Slides](https://drive.google.com/file/d/1heqDCeEyc0S5dmjN22JV34gatWQkv2lr/view?usp=sharing
 ))
 
+Session#10: [VUE based GUI Development](https://www.youtube.com/watch?v=KpYQNTv_sYA) ([Slides](https://drive.google.com/file/d/1lr-DbFZ0qyw_RuSoenMuPlNIdd45XdOh/view?usp=sharing))
 
 
 # Talks about OpenBMC
