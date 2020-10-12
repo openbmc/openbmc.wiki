@@ -11,6 +11,32 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 10/19/20
+* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device.
+* Sumanth - PLDM state sensors and effectors design flow.
+
+## Minutes 10/12/20
+Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar)
+IBM (Tom, Andrew)
+
+```
+Tom - Explained thoughts about exposing host FRU and LED information out of band through PLDM daemon and bmcweb.
+Sumanth- Who creates the D-Bus objects entry, entity-manager or pldmd?
+Tom- pldm daemon create the objects to expose using bmcweb.
+Sumanth - How are you plan to tie the inventory to LED?
+Tom - Planning to use association interface to associate FRU and entity on D-Bus.
+Richard - Explained current association interfaces in the OpenBMC and the constraints to represent PLM specific info using association(No direct way in OpenBMC currently to represent PLDM sensors/effectors through associations).
+
+Open - How to identify the exposed sensor/effector is related to a specific PLDM device on redfish? Considering the use case of setting an effector value through redfish.
+Tom& Richard - Continue the discussion next week with more details.
+
+Sumanth - PLDM M&C design discussion
+Tom - What are PLDM command table?
+Sumanth - The base spec defines a command to identify which are the PLDM type specific commands supported by a PLDM device. Those information will be passed in command table to PLDM type specific init.
+Tom- Did you consider using eventing instead of polling the sensor for value?
+Richard/Sumanth - yes. Technically it is possible but we had some physical interface constraints to implement the same(say a mux in between BMC and an add in card)
+```
+
 ## Minutes 10/5/20
 Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona)
 IBM (Tom, Deepak)
