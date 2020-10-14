@@ -28,10 +28,19 @@ Cancelled
 - Discuss parity with and the deprecation of phosphor-webui
 - Help wanted items
 - Design Review items
-- TBD
 
 ### Attendees
-TBD
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Andrey Kartashev
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Parishrut Pillai (IBM)
+- Nicole Conser (IBM)
+- Ben Bacon (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
 
 ### Notes
 TBD
