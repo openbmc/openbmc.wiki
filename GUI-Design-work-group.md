@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: September 16, 2020
+**Next Meeting**: October 14, 2020
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -15,6 +15,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
 
+10/16/20
+### Agenda
+- TBD
+
+## 10/4/20
+Cancelled
+
 ## 9/16/20
 ### Agenda
 - KVM and SOL layout consistency review
@@ -22,6 +29,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Help wanted items
 - Design Review items
 - TBD
+
+### Attendees
+TBD
+
+### Notes
+TBD
 
 ## 9/2/20
 ### Agenda
