@@ -20,7 +20,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Using Travis CI to build docs to GitHub pages
 - CSP update
 - BMC Web Login page
-- TBD
+- [DBus Performance Profiling](https://github.com/openbmc/webui-vue/issues/41)
 
 ## 9/29/20
 Cancelled
