@@ -21,6 +21,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - CSP update
 - BMC Web Login page
 - [DBus Performance Profiling](https://github.com/openbmc/webui-vue/issues/41)
+- [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
 
 ## 9/29/20
 Cancelled
