@@ -48,6 +48,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Derick Montague (IBM)
 
 ### Notes
+#### Open BMC Learning Series
+- Dixsie presented on [getting started with webui-vue](https://github.com/openbmc/openbmc/wiki/Presentations)
 #### Build and publish documentation to GitHub pages
 ##### Discussion Topics
 - Discussed using Travis CI
@@ -78,6 +80,14 @@ A development tool created by Sui Chen and Pasha that uses a DBus PCAP file to h
     - No, the process will end up using Redfish
 - Can this be done without having to alter the Redfish spec to save development effort?
     - Yes, Jason Bills suggested using the PCAP file with the Redfish log service
+    - Gunnar posted the API info
+    `https://redfish.dmtf.org/schemas/v1/LogService.v1_2_0.json`
+    ```
+        "#LogService.CollectDiagnosticData": {
+            "$ref": "#/definitions/CollectDiagnosticData"
+         },
+    ```
+
 - Are any visualization libraries needed?
     - Currently none are being use
     - If should not matter if any are used since it will not be deployed as part of production and should not impact our bundle size
