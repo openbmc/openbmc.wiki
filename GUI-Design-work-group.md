@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: October 14, 2020
+**Next Meeting**: October 28, 2020
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,6 +14,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
+
+## 10/28/20
+### Agenda
+- [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+- TBD
+
 
 ## 10/16/20
 ### Agenda
@@ -41,7 +48,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Derick Montague (IBM)
 
 ### Notes
-#### Build and publish documenation to GitHub pages
+#### Build and publish documentation to GitHub pages
 ##### Discussion Topics
 - Discussed using Travis CI
     - Travis CI requires account sign up
@@ -57,7 +64,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 #### BMC Web Login status
 - webui-vue will use the flags suggested in the [Move login state machine to BMC web](https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/35457)
 - Upstream build will remain as it is without a separate login bundle for now
-    - Will look into the possiblity of consolidation in the future
+    - Will look into the possibility of consolidation in the future
     - Do not want to lose the ability to theme and translate the page using the vue-i18n plugin
     - The security implications of this decision will be discussed in a future [OpenBMC Security Workgroup meeting](https://github.com/openbmc/openbmc/wiki/Security-working-group)
 
