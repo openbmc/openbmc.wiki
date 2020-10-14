@@ -15,7 +15,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
 
-10/16/20
+## 10/16/20
 ### Agenda
 - Using Travis CI to build docs to GitHub pages
 - CSP update
