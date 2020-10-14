@@ -23,6 +23,69 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - [DBus Performance Profiling](https://github.com/openbmc/webui-vue/issues/41)
 - [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
 
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Sui Chen
+- Pasha
+- Anginieszka Orlowska
+- Lukasz Kepinski
+- Maciej
+- Michal Szopiriski
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Parishrut Pillai (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Build and publish documenation to GitHub pages
+##### Discussion Topics
+- Discussed using Travis CI
+    - Travis CI requires account sign up
+- Jason Bills suggested using GitHub CI and events
+##### Outcome
+- Research and try and use GitHub CI
+
+#### Content Security Policy (CSP) update
+- Vue build using Vue CLI uses runtime-only for production which is CSP compliant 
+- Possible that the issue is in Bootstrap or Bootstrap-vue
+- Still a WIP
+
+#### BMC Web Login status
+- webui-vue will use the flags suggested in the [Move login state machine to BMC web](https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/35457)
+- Upstream build will remain as it is without a separate login bundle for now
+    - Will look into the possiblity of consolidation in the future
+    - Do not want to lose the ability to theme and translate the page using the vue-i18n plugin
+    - The security implications of this decision will be discussed in a future [OpenBMC Security Workgroup meeting](https://github.com/openbmc/openbmc/wiki/Security-working-group)
+
+
+#### DBus Performance Profiling
+A development tool created by Sui Chen and Pasha that uses a DBus PCAP file to help troubleshoot performance issues. Sui built a prototype using Electron. It is modeled after Chrome Performance profiling developer tools. The use case is that it would be used by BMC developers during the development process
+#### Discussion points
+- Can the profiler be included for local development only since it would not be needed in production?
+    - Need to create this as a Single File Component (SFC) and find a way to include if for the development build only
+- Are there any security issues?
+    - No, the process will end up using Redfish
+- Can this be done without having to alter the Redfish spec to save development effort?
+    - Yes, Jason Bills suggested using the PCAP file with the Redfish log service
+- Are any visualization libraries needed?
+    - Currently none are being use
+    - If should not matter if any are used since it will not be deployed as part of production and should not impact our bundle size
+- Can IBM Design team help in any way with the efforts?
+    - Yes, IBM will provide guidance through Gerrit reviews
+#### Outcome
+- Pasha and Sui will reach out to the community using the email group
+- Pasha and Sui will be the primary developers
+- IBM Design team will provide feedback, but does not have the bandwidth to own design for this tool
+
+#### Help Wanted stories
+- Maciej working on [next URL forward](https://github.com/openbmc/webui-vue/issues/28) and [DHCP Network Settings](https://github.com/openbmc/webui-vue/issues/36)
+- Yoshie working on [Mutual TLS](https://github.com/openbmc/webui-vue/issues/300)(under review) and [Firmware two file upload](https://github.com/openbmc/webui-vue/issues/9)(under review)
+- Derick working on [Content Security Policy errors](https://github.com/openbmc/webui-vue/issues/32)
+- [CSRF Allow List](https://github.com/openbmc/webui-vue/issues/29) is the last remaining phosphor-webui story currently identified
 ## 9/29/20
 Cancelled
 
