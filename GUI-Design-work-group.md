@@ -17,6 +17,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 10/16/20
 ### Agenda
+- Using Travis CI to build docs to GitHub pages
+- CSP update
+- BMC Web Login page
 - TBD
 
 ## 9/29/20
