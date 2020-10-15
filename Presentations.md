@@ -32,6 +32,9 @@ Session#9: [Redfish on OpenBMC](https://www.youtube.com/watch?v=KZ3Hcq7OAm8
 Session#10: [VUE based GUI Development](https://www.youtube.com/watch?v=KpYQNTv_sYA) ([Slides](https://drive.google.com/file/d/1lr-DbFZ0qyw_RuSoenMuPlNIdd45XdOh/view?usp=sharing))
 
 
+Session#11: [Redfish Event Service](https://www.youtube.com/watch?v=_8ZnMVcMnbs) ([Slides](https://drive.google.com/file/d/1SbubGkXLeRWdgHBu_vmcBYMOX0mqrjNx/view?usp=sharing))
+
+
 # Talks about OpenBMC
 
 [A Practical Guide to Automated Testing](files/2018-05-26_automated-testing.pdf) ([with notes](files/2018-05-26_automated-testing_notes.pdf))
