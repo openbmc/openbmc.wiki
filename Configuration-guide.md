@@ -1,13 +1,15 @@
 # Configuration guide
-
 Purpose: This lists BMC configuration items, provides guidance, and shows how to configure each item.
+
+This relates directly to https://github.com/openbmc/docs/blob/master/architecture/user-management.md#deployment---out-of-factory and to what the BMC admin does with a newly-deployed system.  The reader is assumed to be familiar with concepts and terminology in https://github.com/openbmc/docs/blob/master/architecture/user-management.md, and specifically, privilege roles and group roles.
+
 There are two sections:
 1. The Build Configuration section lists items that are configured at build time.
 2. The Admin Configuration section lists items that are configured by a BMC administrator.
 
-This relates directly to https://github.com/openbmc/docs/blob/master/architecture/user-management.md#deployment---out-of-factory and to what the BMC admin does with a newly-deployed system.  The reader is assumed to be familiar with concepts and terminology in https://github.com/openbmc/docs/blob/master/architecture/user-management.md, and specifically, privilege roles and group roles.
-
 ## Build Configuration
+
+This shows configuration items for a [system integrator](https://en.wikipedia.org/wiki/Systems_integrator) to consider when building a BMC firmware image.
 
 ### Predefined accounts.
 This specifies which accounts are pre-created (if any) such as root and admin.  This also includes account properties including role (aka privilege role), initial password, and access privileges (aka group roles).
@@ -17,8 +19,9 @@ See also "sudo access".
 See Yocto extrausers to create built-in users [6].  This creates new built-in users, set their initial password, privilege role, and group roles.  However, if the users have "ipmi" access, additional work is needed to set IPMI's copy of the password.
 [6]: https://github.com/openbmc/openbmc/blob/master/meta-phosphor/conf/distro/include/phosphor-defaults.inc 
 [3]: https://github.com/openbmc/pam-ipmi/
+How to compute the password hash: https://lists.ozlabs.org/pipermail/openbmc/2020-August/022645.html
 
-Understand and handle the initial IPMI passwords.  [Initial IPMI passwords]: https://lists.ozlabs.org/pipermail/openbmc/2020-April/021246.html
+Understand and handle the initial IPMI passwords. https://lists.ozlabs.org/pipermail/openbmc/2020-April/021246.html
 
 The phosphor-user-manager ENABLE_ROOT_USER_MGMT configuration option controls if the root account participates in OpenBMC user management per https://github.com/openbmc/phosphor-user-manager/blob/master/configure.ac.
 
@@ -31,8 +34,10 @@ This specifies which interfaces a newly-created local account is allowed to acce
 Contrast with the Redfish role-to-privilege mapping.
 Currently: New users get all access privileges.  However, see https://github.com/openbmc/openbmc/issues/3643.
 
-### Which interfaces are present, and which are enabled by default.
+### Which interfaces are present and enabled.
+You can configure which BMC interfaces are present in the firmware image.
 Includes: Redfish, network IPMI, host IPMI, BMC serial console, SSH, etc.
+You can control if each interface is enabled by default.
 See https://github.com/openbmc/docs/blob/master/architecture/interface-overview.md
 
 ### Network IPMI service.
@@ -62,19 +67,20 @@ This shows topics for a BMC administrator to perform.
 The BMC defaults to DHCP and can be discovered via Avahi mDNS.
 
 Genesis boot. Give guidance to the BMC administrator for the following:
-    + How to access the BMC (which interfaces are available).
-    + Logging in and setting a password.
-    + Configure IP.
-    + Add users or configure LDAP.
-    + Replace BMCWeb HTTPS site certificate.
-    + Disable unneeded interfaces
+- How to access the BMC (which interfaces are available).
+- Logging in and setting a password.
+- Configure IP.
+- Add users or configure LDAP.
+- Replace BMCWeb HTTPS site certificate.
+- Disable unneeded interfaces
 
 ### Secure the default admin account
 Change the admin password.
+See https://github.com/openbmc/docs/blob/master/REDFISH-cheatsheet.md
+(but choose a better password).
 
 ### BMC user interfaces
-Understand which interfaces te BMC offers {Redfish, network IPMI, host IPMI, BMC serial console, SSH, etc.} and how the admin can enable and disable them, and how they can authorize specific users to each interface.
-
+Understand which interfaces the BMC offers {Redfish, network IPMI, host IPMI, BMC serial console, SSH, etc.} and how the admin can enable and disable them, and how they can authorize specific users to each interface.
 
 ### BMCWeb
 An administrator can configure the BMC by using REST APIs as follows:
@@ -83,7 +89,7 @@ An administrator can configure the BMC by using REST APIs as follows:
     - LDAP
     - AccountLockoutDuration
     - AccountLockoutThreshold
-- redfish/v1/SessionService properties:
+- /redfish/v1/SessionService properties:
     - SessionTimeout
 
 ### Network setup
@@ -94,12 +100,45 @@ Replace the self-signed HTTPS site identity certificate with one signed by a cer
 Is this URI /xyz/openbmc_project/certs/server/https?
 https://github.com/openbmc/phosphor-dbus-interfaces/tree/master/xyz/openbmc_project/Certs
 
-### Additional tasks
+### Additional admin tasks
  - Ongoing operations:
     + Viewing Audit and log files.
     + Firmware update.
-    + Ensure debug is turned off.
+    + Ensure debug is turned off. https://lists.ozlabs.org/pipermail/openbmc/2020-February/020478.html
     + Understand privacy issues.
  - Decommissioning
-    + Removing accounts.
-    + Removing secrets.  Sanitize or destroy media.
+    + Remove accounts (HTTPS: DELETE /redfish/v1/AccountService/{someaccount}).
+    + Remove secrets.  Sanitize or destroy media.
+
+### Privacy considerations
+The BMC admin must understand privacy considerations.
+
+Privacy is discussed in review comments in https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/32911 per the comment "has anyone done a reasonable look into storing ip addresses and security law? https://www.jdsupra.com/legalnews/privacy-faqs-is-an-ip-address-75159/"?
+
+Here is some additional detail:
+
+How do consumer privacy laws apply to a BMC? Some provisions (such as "don't sell my information") apply to a larger system (like a consumer website) and would not impose any requirements on the BMC. Other provisions (such as "reasonable security" and "forget me") may apply to the BMC. There may be value in reviewing these laws.
+
+What are the issues with storing personal data on a BMC?
+
+What personal data does a BMC process?
+- Client IP addresses and usernames may be considered personal information.
+- Password data (including hashed or encrypted passwords) may also be considered personal information.
+- The BMC is intended to process dumps (like core dumps, service event log (SEL) entries, and similar) whose content may not be known and may contain personal data.
+
+Is this a correct understanding of laws, regulations, guidelines, and best practices?
+- You should have a good reason to collect personal information.
+- You must inform the user what personal information is collected, how it is used, and require them to opt-in.
+- You must give the user a way to delete their personal information.
+
+Here is a list of specific personal data items the BMC processes:
+- The BMC already handles username and passwords, and stores usernames, hashed and encrypted passwords, and IP addresses in various logs and files.
+- Usernames and password data (hashed or encrypted) are needed to authenticate the user. Per accepted practice, users are not explicitly informed that their username and password are stored.
+- Facts about client network access (including username, IP address, and a timestamp) are logged to meet security audit requirements.
+- The BMC's HTTPS/web server has data about active sessions. These session objects store the username. Per https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/32911, the IP address used to originate a network session is also stored in the session.
+- BMC dump data is specific to the kind of host system the BMC is dedicated to serve. Accounting for personal data in those dumps ought to be scoped to that system.
+
+Additional privacy-related BMC functions:
+- The BMC does not have self-serve account creation. The BMC administrator (creating local accounts or configuring the BMC to use an LDAP server) ought to be responsible for educating the users about how the BMC uses their personal data and getting their consent. BMC access is typically given as part of a job role.
+- The username and password are deleted when the account is removed, but information about them may remain in the BMCs logs.
+- The BMC factory reset function clears all personal data from the BMC. However, it may not do it in a cryptographically secure way as in as in [NIST Guidelines for Media Sanitization](https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final).
