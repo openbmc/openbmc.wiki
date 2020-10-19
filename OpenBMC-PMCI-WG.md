@@ -12,9 +12,35 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
 Agenda 10/19/20
-* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device.
-* Sumanth - PLDM state sensors and effectors design flow.
+* Cancel 10/26/2020 meeting. We will meet on 11/2/2020
+* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
+* Sumanth - PLDM state sensors and effectors design flow. --> Moved to 11/2/2020
+* Arun - TID & Discovery Init flow.
 
+## Minutes 10/19/20
+Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar, Mansi)
+IBM (Deepak, Tom)
+
+```
+Deepak: Host FW need to drive some LED's. BMC can't directly control (exposed as effecters in Host)
+Host FW will turn on LED and inform through the PLDM event. BMC must expose the same to the user (including events / Alert).
+
+Arun: Initial flow for BMC as PLDM Subsytem flow (PLDM requester) which will go and discover other PLDM devices & how TID's will be assigned is discussed. 
+Arun: Will depend on GetTerminusUID (based on the M & C support & GetTerminusUID support) command will be used and setTid will issue same TID if possible.
+Deepak: What if the SetTID command is not supported
+Arun & Richard: SetTID is mandatory if M&C type is supported (Basically needed when Event logic is supported), but if SetTID is not supported, then plan is to assign a VirtualTID(unique number, as we need to maintain the path with Tid) and expose the objects with that path (Say PLDM Fru device, FRU informaiton will exposed with that TID, which doesn't support SetTid). 
+Rajasekhar: What if SetTID is supported and it returns error during set. 
+Arun & Richard: Needs to treat that as error, and don't consider that as a device, as long as the error in unknown (Say it can return unsupported command - meaning, SetTID must not be issued, but any other error, we need to bail).
+Tom: Purpose of SetEventLogRecevier command
+Arun: Used to set the event receiver information details to the Terminus, so that it can use it for sending PlatformEventMessage.
+
+Sumanth: Regarding the events based on state sensor. Does IBM already support Numeric sensor polling or changing the sensor value based on Event logging. 
+
+Tom: Earlier there were mentioned about a problem for Event message, how that will be handled. 
+Sumanth: for devices behind Mux, it can't send the message as MUX can't be switched by Add-in-card device
+Richard: Adding to that, in that case of event, BMC will do PollforPlatformEventMessage instead of receiving the event message in async form.
+
+``
 ## Minutes 10/12/20
 Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar)
 IBM (Tom, Andrew)
