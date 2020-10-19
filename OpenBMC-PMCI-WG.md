@@ -11,11 +11,12 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-Agenda 10/19/20
-* Cancel 10/26/2020 meeting. We will meet on 11/2/2020
+## Meeting on 10/26/2020 is cancelled due to holiday. Next meeting will be on 11/2/2020
+
+Agenda 11/2/2020
+
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
 * Sumanth - PLDM state sensors and effectors design flow. --> Moved to 11/2/2020
-* Arun - TID & Discovery Init flow.
 
 ## Minutes 10/19/20
 Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar, Mansi)
