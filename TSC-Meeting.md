@@ -18,6 +18,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep  8 2020 |      |       |     |       |       |       |
 | Tue Sep 22 2020 | y    | n     | y   | y     | y     | y     |
 | Tue Oct 06 2020 | y    | n     | y   | y     | y     | y     |
+| Tue Oct 20 2020 | y    | y     | n   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -26,32 +27,45 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep  8 2020 | y    | y     | y   | y     | y     | y     |
 | Tue Oct 06 2020 | y    | n     | y   | ?     | y     | ?     |
 | Tue Oct 20 2020 | y    | ?     | y   | y     | y     | y     |
+| Tue Nov  3 2020 | y    | n     | ?   | y     | y     | y     |
 
 ## ****Active Topics****
 
+### Brad: TSC forum
+---
+* do more work over email.
+* but email can be missed.
+#### Tue Oct 20 2020
+* would prefer private correspondance
+
 ### Brad: New repositories
 ---
-#### Tue Oct 20 2020
+#### Tue Oct 06 2020
 * maintainers vote on it?
 * TSC defines the vision to give to a list of people.
   * *Brad* to draft
 
-### Brad: OpenBMC foundation proposal from Kurt Taylor,IBM
+#### Tue Oct 20 2020
+* **Brad** still needs to do this.
+
+### Brad: OpenBMC foundation proposal from Kurt Taylor, IBM
 ---
 * 15 minutes for Kurt
 #### Tue Sep 22 2020
-* current infrastructure at the whim of company budgets, schedules.
-* poorly equiped to handle disaster, maint
-* member funded infrastructure proposal
-* openbmc foundation
-* board of directors, distinct from TSC
-* looking for a green light to take investigation to the next step
+- current infrastructure at the whim of company budgets, schedules.
+- poorly equiped to handle disaster, maint
+- member funded infrastructure proposal
+- openbmc foundation
+- board of directors, distinct from TSC
+- looking for a green light to take investigation to the next step
 
 * feedback from the tsc
   * provide a clearer problem statement motivating the proposal?
   * quantify the problem - specific infrastructure cost burden
   * what are the defining responsibilites of the board.
-### Kurt: comeback/status October 20th
+* **Kurt**: comeback/status October 20th
+#### Oct 20 2020
+- Kurt not ready with a comeback yet.
 
 ### Nancy: Virtual OSFC
 ---
@@ -66,6 +80,11 @@ Add new topics to the top of the list, directly underneath
 * **everyone** think about topics that are important for all of OpenBMC to suggest to our teams.
 #### Tue Oct 06 2020
 * **everyone** deadline extended to the 14th
+
+#### Tue Oct 20 2020
+* no update this week.
+* remove from the topic list for now.
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -75,6 +94,8 @@ Add new topics to the top of the list, directly underneath
 #### Tue Aug 25 2020
 * General consensus is removing the groups would help with confusion.
 * Need to preserve a mechanism for showcasing involvement.
+#### Tue Oct 20 2020
+* no update
 
 ---
 ### Brad: Moving off of Gerrit
@@ -90,6 +111,9 @@ Add new topics to the top of the list, directly underneath
 * all at once or staged/grouped?
 * do a trial run with a handful of volunteers.
 * revisit the actual voting rules.
+
+#### Tue Oct 20 2020
+* no education prepared
 
 ---
 ### Pain point: unified software stack or a toolbox (lock-in)
@@ -108,10 +132,15 @@ Add new topics to the top of the list, directly underneath
   * design/arch review board/forum.
   * get the design into the open?
 
+#### Tue Oct 20 2020
+* Need Sai to make progress here.
+
 ---
 ### Pain point: peer review
 ---
-#### 8/25/20
+#### Tue Oct 20 2020
+* is it getting better or worse?
+* it is getting better in places.  more involvement.
 
 ---
 ### x86 reference design update
@@ -119,7 +148,8 @@ Add new topics to the top of the list, directly underneath
 #### 8/11/20
 Got a resource to work on build and test hooked into jenkins.
 
-#### 8/25/20
+#### Tue Oct 20 2020
+Nothing new to report
 
 ---
 ### Executive order for tik-tok.  Does it impact us?
@@ -133,12 +163,19 @@ Got a resource to work on build and test hooked into jenkins.
 * We have a maintainer from bytedance.
 * Hoping for similar guidance from TLF we got for Huawei.
 
+#### Tue Oct 20 2020
+* reply from Mike was "dont worry about it"
+* remove from the agenda
+
 ---
 ### Next steps for use of master, slave, others
 ---
 #### 8/11/20
 **Brad** to draft the guidance and will come back to TSC for review before
 sending to the list.
+
+#### Tue Oct 20 2020
+* No progress.
 
 ---
 ### Office hours
@@ -148,11 +185,19 @@ sending to the list.
 * **Nancy** to send out an email with office hours logistics to anyone
   experienced, esp maintainers.
 
+#### Tue Oct 20 2020
+* Got reponses.  Hoping to start in November.
+* **Nancy** will get a schedule together.
+
 ---
 ### Video learning series
 ---
 #### 8/11/20
 * **Everyone** need this evangelized on your teams.
+
+#### Tue Oct 20 2020
+* going well.
+* Can probably remove, but wait for Sai.
 
 ## ****Completed Topics****
 
