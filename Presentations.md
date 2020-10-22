@@ -34,6 +34,7 @@ Session#10: [VUE based GUI Development](https://www.youtube.com/watch?v=KpYQNTv_
 
 Session#11: [Redfish Event Service](https://www.youtube.com/watch?v=_8ZnMVcMnbs) ([Slides](https://drive.google.com/file/d/1SbubGkXLeRWdgHBu_vmcBYMOX0mqrjNx/view?usp=sharing))
 
+Session#12: [IPMI Subsystem](https://www.youtube.com/watch?v=tAiua7CJ9es) ([Slides](https://drive.google.com/file/d/1bxV8H7nFuhnX3mZX89wEEG6iXFLDm0GD/view?usp=sharing))
 
 # Talks about OpenBMC
 
