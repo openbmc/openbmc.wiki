@@ -224,9 +224,9 @@ This gives information about OpenBMC security topics and shows they relate to va
 Some security guides span multiple topics:
  - Protection profiles:
     - There is no BMC protection profile either approved or in draft.  The following may apply to BMCs:
-    - The Operating System Protection Profile (OSPP), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
-    - The Virtualization Protection Profile (VPP) considers the BMC to be part of the platform management system.
- - The Cloud Security Industry Summit CSIS Secure Firmware Development Best Practices. links to development practices such as the NIST 800 series and applies them to firmware development.  It addresses diverse areas including vulnerability tracking, digital signature topics, development practices, and details recommendations for BMCs. 
+    - The [Operating System Protection Profile (OSPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=442&id=442), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
+    - The [Virtualization Protection Profile (VPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=408&id=408) considers the BMC to be part of the platform management system.
+ - The [Cloud Security Industry Summit CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md). links to development practices such as the NIST 800 series and applies them to firmware development.  It addresses diverse areas including vulnerability tracking, digital signature topics, development practices, and details recommendations for BMCs. 
 
 The topics are (WIP - placeholders):
 ### Education and awareness
@@ -235,9 +235,9 @@ todo
 ### Threat model
 Here is a small subset of a BMC threat model showing where various schemes apply:
  - Network interfaces
-    - HTTPS - Ref: OWASP
+    - HTTPS - Ref: [OWASP](https://www.owasp.org/)
        - Redfish / REST
-       - WebUI - Ref: vue security page
+       - WebUI - Ref: [vue security page](https://vuejs.org/v2/guide/security.html)
        - SNMP
     - Digital certificates
     - RAKP/RMCP+ / IPMI - Ref: IPMI security considerations
