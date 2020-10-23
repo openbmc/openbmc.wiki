@@ -217,3 +217,20 @@ This section is to help motivate OpenBMC developers to focus on security topics.
    + https://www.scmagazine.com/linux-vulnerability-could-lead-to-ddos-attacks/article/786713/?utm_source=newsletter&utm_medium=email&utm_campaign=SCUS_Newswire_20180808&email_hash=6a4f091acbf900ed5e5a5085d3bdc9cf&hmSubId=i3iOegqpF241
 - Why we care about coding style and code reviews:
    + http://users.csc.calpoly.edu/~jdalbey/SWE/Papers/att_collapse.html
+
+## (WIP) Security Topics
+This gives information about OpenBMC security topics and shows they relate to various security schemes.  The topics are adapted from publicly available high-level schemes like [Microsoft Security Engineering](https://www.microsoft.com/en-us/securityengineering), [Common Criteria](https://www.commoncriteriaportal.org/cc/), and [IBM Secure Engineering](ibm.com/redbooks) [and here](https://www.ibm.com/trust/security-spbd).
+
+The topics are (WIP - placeholders):
+### Education and awareness
+### Threat model
+### Code scans
+### Security tests (includes dynamic scans and penetration testing)
+### Vulnerability management and incident response
+### Development process (include planning, designs, reviews, secure coding)
+### Documentation (includes specs, architecture, designs, code, and
+configuration)
+### Incident response
+### Guidance documentation (for downstream projects and for BMC admins)
+### Supply chain (includes source code from Yocto and projects built
+into the image) 
