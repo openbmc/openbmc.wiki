@@ -219,18 +219,73 @@ This section is to help motivate OpenBMC developers to focus on security topics.
    + http://users.csc.calpoly.edu/~jdalbey/SWE/Papers/att_collapse.html
 
 ## (WIP) Security Topics
-This gives information about OpenBMC security topics and shows they relate to various security schemes.  The topics are adapted from publicly available high-level schemes like [Microsoft Security Engineering](https://www.microsoft.com/en-us/securityengineering), [Common Criteria](https://www.commoncriteriaportal.org/cc/), and [IBM Secure Engineering](ibm.com/redbooks) [and here](https://www.ibm.com/trust/security-spbd).
+This gives information about OpenBMC security topics and shows they relate to various security schemes.  The topics are adapted from publicly available high-level schemes like [Microsoft Security Engineering](https://www.microsoft.com/en-us/securityengineering), [Common Criteria](https://www.commoncriteriaportal.org/cc/), and [IBM Secure Engineering](https://ibm.com/redbooks) and [here](https://www.ibm.com/trust/security-spbd).
+
+Some security guides span multiple topics:
+ - Protection profiles:
+    - There is no BMC protection profile either approved or in draft.  The following may apply to BMCs:
+    - The Operating System Protection Profile (OSPP), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
+    - The Virtualization Protection Profile (VPP) considers the BMC to be part of the platform management system.
+ - The Cloud Security Industry Summit CSIS Secure Firmware Development Best Practices. links to development practices such as the NIST 800 series and applies them to firmware development.  It addresses diverse areas including vulnerability tracking, digital signature topics, development practices, and details recommendations for BMCs. 
 
 The topics are (WIP - placeholders):
 ### Education and awareness
+todo
+
 ### Threat model
+Here is a small subset of a BMC threat model showing where various schemes apply:
+ - Network interfaces
+    - HTTPS - Ref: OWASP
+       - Redfish / REST
+       - WebUI - Ref: vue security page
+       - SNMP
+    - Digital certificates
+    - RAKP/RMCP+ / IPMI - Ref: IPMI security considerations
+ - BMC card interfaces - Ref: BMC manufacturer guides
 ### Code scans
-### Security tests (includes dynamic scans and penetration testing)
+todo
+### Security tests
+todo
+#### Function and regression test
+todo
+#### Dynamic scans
+todo
+#### Penetration testing
+todo
+
 ### Vulnerability management and incident response
-### Development process (include planning, designs, reviews, secure coding)
-### Documentation (includes specs, architecture, designs, code, and
-configuration)
+todo
+### Development process
+This includes planning, designs, reviews, secure coding.
+### Documentation
+These describe where to find information about specifications, architecture, designs, code, and configuration.
+#### Audit logs
+todo
+#### Communication paths
+todo
+#### Cryptographic support
+todo
+#### User data protection
+todo
+#### Authentication
+todo
+#### Security Management
+todo
+#### Privacy
+todo
+#### Protection of the BMC
+todo
+#### Resource Utilization
+todo
+#### BMC access, Trusted paths 
+todo
+
 ### Incident response
+todo
 ### Guidance documentation (for downstream projects and for BMC admins)
-### Supply chain (includes source code from Yocto and projects built
-into the image) 
+todo
+### Supply chain
+This includes source code from Yocto and projects built into the image.
+### These topics are excluded:
+- Threat assessment - varies between use cases
+- Supply chain (physical) - not applicable 
