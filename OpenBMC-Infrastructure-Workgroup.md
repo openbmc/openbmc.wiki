@@ -267,34 +267,6 @@ Additional Action Items:
 
 
 ## Current Infrastructure
-**Rackspace:** 1 Compute Node, Running openpower.xyz, used to build openpower images
-```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                16
-On-line CPU(s) list:   0-15
-Thread(s) per core:    1
-Core(s) per socket:    1
-Socket(s):             16
-NUMA node(s):          1
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 62
-Model name:            Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
-Stepping:              4
-CPU MHz:               2800.038
-BogoMIPS:              5600.08
-Hypervisor vendor:     Xen
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              25600K
-
-MemTotal:       30848656 kB
-```
-
 **Google:** 2 Compute Nodes, Used for bitbake and per-repository CI
 
 builder1
