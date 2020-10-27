@@ -17,6 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 10/28/20
 ### Agenda
+- [Mutual TLS](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/36918)
 - [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 - TBD
