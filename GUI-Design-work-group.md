@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: October 28, 2020
+**Next Meeting**: November 11, 2020
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -21,8 +21,78 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Do we need to version the GUI?
 - [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
-- TBD
+- Concerns with different FW Update requirements
+- Review DBus Profiler Prototype
 
+### Attendees
+- Jason Bills (Intel)
+- Bruce Mitchell (Phoenix)
+- Ed Tanous
+- Sui Chen
+- Pasha
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Parishrut Pillai (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Mutual TLS
+- Determined not to revert untested code merged to support mTLS
+- Jason B will reach out to Intel team that is using the webui-vue GUI and ask them to test if it is still needed
+
+---
+
+#### Do we need to version the GUI?
+- Group sees some value
+- Prefer that the releases be aligned with BMC Web
+    - Currently at v2.8.0
+- Derick not sure that starting GUI at v2.8.0 makes sense, but onboard if there is value to the community
+- Primary benefit being able to easily see what has been changed between releases.
+
+---
+
+#### Help Wanted
+- Discussed https://github.com/openbmc/webui-vue/issues/43 and the value of the story
+    - Story was moved to the `To Do` column
+    - IBM will look into this, but also happy to accept any and all help from the community
+
+---
+
+#### Design Review
+- Brief overview of the designs in progress
+
+---
+
+#### Concerns with different FW Update requirements
+- Intel is interested in using the single file upload pattern
+    - Intel currently does not have the same use case as IBM. The host does not need to be powered down in order to upload a new FW image
+- Intel does not support TFTP FW uploads
+- Bruce M. asked brought up use case about a single file upload that was BMC Only and did that require a host to be powered off in order to apply the update
+ 
+##### Actions
+- Research Redfish spec and the `allowed` property to see how to dynamically render GUI elements
+- Send email to community email list to start discussion about single file update with BMC only update use case
+
+---
+
+#### DBus Performance Profiler
+- Pasha demo'd a browser based prototype of the profiling tool
+- Asked if anyone had concerns with using a visualization library
+    - Concerns about size if being bundled with production code
+    - Suggestions were to make back-end changes needed and run client-side code locally to avoide bundle size increases
+    - Planning to use tree-shaking and hoping to keep size increase to minimum
+    - Sui suggested writing visualization code from scratch
+        - Ed T worried about performance if the capture size were large
+- Further discussion about using Redfish
+    - Ed T offered guidance if needed
+    - Gunnar M and Jason B discussed how to use the trigger that is part of the Refish Log services
+
+##### Outcome
+- Tool will be helpful to many community members
+- Group prefers avoiding having to maintain that code and finding a way to move forward with a supported third-party library
 
 ## 10/16/20
 ### Agenda
