@@ -79,7 +79,9 @@ The list below is contains representative secure assurance documentation; it is 
  - The [OpenBMC workflow][] impacts security.
  - The [Operating System Protection Profile (OSPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=442&id=442), where the OS is OpenBMC, and recognizing that OpenBMC is not intended as general purpose operating system.
 - The [Virtualization Protection Profile (VPP)](https://www.niap-ccevs.org/Profile/Info.cfm?PPID=408&id=408) considers the BMC to be part of the platform management system.
-- The Cloud Security Industry Summit [CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md).
+- The Cloud Security Industry Summit:
+   - [CSIS Secure Firmware Development Best Practices](https://github.com/opencomputeproject/Security/blob/master/SecureFirmwareDevelopmentBestPractices.md).
+   - [CSIS A Case for a Trustworthy BMC](https://cloudsecurityindustrysummit.s3.us-east-2.amazonaws.com/a-case-for-a-trustworthy-bmc.pdf).
 - The Open Compute Project [OCP Security Project](https://www.opencompute.org/wiki/Security).
 - The [Center for Internet Security (CIS)](https://www.cisecurity.org/).
 
