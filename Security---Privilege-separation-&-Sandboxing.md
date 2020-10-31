@@ -8,6 +8,33 @@
 | xyz.openbmc_project.ObjectMapper | * | root | ipmi |
 
 #### Files
+For dev-access the corresponding udev-rules should be provided.
+For sysfs-write access it's possible to change ownership (the group) at run-time.
+
+### [entity-manager](https://github.com/openbmc/entity-manager)
+
+#### Users & groups
+Use **DynamicUser** feature.
+
+#### ACL
+| Bus Name | Method | Owner | Sender Groups | Sender Users |
+| -------- | ------ | ----- | ------ | ----- |
+| xyz.openbmc_project.EntityManager | * | *dynamic* | 
+| xyz.openbmc_project.FruDevice | * | *dynamic* | 
+
+#### Files
+Requires access to i2c devices and sysfs.
+The /tmp/overlays and /tmp/configuration should be moved to /run/entity-manager directory.
+| Path     |  Mode | User  | Group |
+| -------- | ----- | ----- | ----- |
+| /dev/i2c-mux | 0660 | *dynamic* | i2c-rw |
+| /etc/fru/baseboard.fru.bin | 0644 | *dynamic* | *dynamic* |
+| /tmp/configuration/ | 0755 | *dynamic* | *dynamic* |
+| /tmp/configuration/last.json | 0644 | *dynamic* | *dynamic* |
+| /tmp/overlays | 0755 | *dynamic* | *dynamic* |
+| /var/configuration/system.json | 0644 | *dynamic* | *dynamic* |
+| /usr/share/entity-manager/blacklist.json | 0644 | *dynamic* | *dynamic* |
+| /usr/share/entity-manager/configurations/schemas/global.json | 0644 | *dynamic* | *dynamic* |
 
 ### [phosphor-dbus-monitor](https://github.com/openbmc/phosphor-dbus-monitor)
 
@@ -18,6 +45,30 @@ Use **DynamicUser** feature.
 | Bus Name | Method | Owner | Sender Groups | Sender Users |
 | -------- | ------ | ----- | ------ | ----- |
 | xyz.openbmc_project.Events | * | *dynamic* | 
+
+### [phosphor-health-monitor](https://github.com/openbmc/phosphor-health-monitor)
+
+#### Users & groups
+Use **DynamicUser** feature.
+
+#### ACL
+| Bus Name | Method | Owner | Sender Groups | Sender Users |
+| -------- | ------ | ----- | ------ | ----- |
+| xyz.openbmc_project.HealthMon | * | *dynamic* | *TBD* | 
+
+#### Files
+
+### [phosphor-led-manager](https://github.com/openbmc/phosphor-led-manager)
+
+#### Users & groups
+Use **DynamicUser** feature.
+
+#### ACL
+| Bus Name | Method | Owner | Sender Groups | Sender Users |
+| -------- | ------ | ----- | ------ | ----- |
+| xyz.openbmc_project.LedManager | * | *dynamic* | *TBD* | 
+
+#### Files
 
 ### [phosphor-network](https://github.com/openbmc/phosphor-networkd)
 
