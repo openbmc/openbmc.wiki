@@ -11,12 +11,31 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Meeting on 10/26/2020 is cancelled due to holiday. Next meeting will be on 11/2/2020
-
-Agenda 11/2/2020
+Agenda 11/9/2020
 
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
-* Sumanth - PLDM state sensors and effectors design flow. --> Moved to 11/2/2020
+* Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
+
+## Minutes 11/2/20
+Attendees: Intel (Smriti, Sumanth, Arun, Iwona, Rajashekar, Mansi)
+IBM (Tom, Andrew)
+
+```
+Sumanth - Explained PLDM command flow for Base, Platform M&C and FRU.
+Tom - Is BMC is the one assigns the TID?
+Sumanth - Yes, BMC is the one who holds the TIDs.
+Sumanth - IBM is supporting the static EID?
+Tom- yes, For now IBM support static EIDs only.
+Tom- Is the sensor polling frequency defined by PDR?
+Sumanth - Yes, also we will have an upper threshold policy defined by BMC to consider physical interface limitation.
+Sumanth - For numeric sensors how the events will be sent to BMC? For what value the events will be generated. How to configure it?
+Tom - The device itself will indicate what are the event sources.
+Tom - Proposed to use a GetNumericEffector before SetNumbericEffector command so that user will know what is the current value before performing a set operation.
+Tom - IBM is currently not supporting SetFRU. What is the use case for SetFRU Record Table in case of Intel?
+Sumanth - Can be used to update the device FRU during device manufacturing and also to update some OEM FRU data fields.
+```
+
+## Meeting on 10/26/2020 is cancelled due to holiday. Next meeting will be on 11/2/2020
 
 ## Minutes 10/19/20
 Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar, Mansi)
