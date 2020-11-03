@@ -19,6 +19,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep 22 2020 | y    | n     | y   | y     | y     | y     |
 | Tue Oct 06 2020 | y    | n     | y   | y     | y     | y     |
 | Tue Oct 20 2020 | y    | y     | n   | y     | y     | y     |
+| Tue Nov  3 2020 | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -28,15 +29,12 @@ Add new topics to the top of the list, directly underneath
 | Tue Oct 06 2020 | y    | n     | y   | ?     | y     | ?     |
 | Tue Oct 20 2020 | y    | ?     | y   | y     | y     | y     |
 | Tue Nov  3 2020 | y    | n     | ?   | y     | y     | y     |
+| Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
 
 ## ****Active Topics****
 
-### Brad: TSC forum
+### Brad: What is the name of the new repo "forum"
 ---
-* do more work over email.
-* but email can be missed.
-#### Tue Oct 20 2020
-* would prefer private correspondance
 
 ### Brad: New repositories
 ---
@@ -47,6 +45,12 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Oct 20 2020
 * **Brad** still needs to do this.
+
+#### Tue Nov 03 2020
+* Draft sent, wait for feedback from TSC members
+* **all** lets aim for indentifying the list by next time
+
+#### Nov 03 2020
 
 ### Brad: OpenBMC foundation proposal from Kurt Taylor, IBM
 ---
@@ -67,24 +71,6 @@ Add new topics to the top of the list, directly underneath
 #### Oct 20 2020
 - Kurt not ready with a comeback yet.
 
-### Nancy: Virtual OSFC
----
-* Should plan to have an OpenBMC presence?
-* Good option for this year's OpenBMC Hackathon.
-#### Tue Aug 25 2020
-* 1st week of December.
-* Talk submissions close October 1st.
-* This is more of a conf than a hackathon.
-* FB is sponsoring.  We should attend.
-* next steps: Announce on mailing list, call for OpenBMC topics.
-* **everyone** think about topics that are important for all of OpenBMC to suggest to our teams.
-#### Tue Oct 06 2020
-* **everyone** deadline extended to the 14th
-
-#### Tue Oct 20 2020
-* no update this week.
-* remove from the topic list for now.
-
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -95,6 +81,8 @@ Add new topics to the top of the list, directly underneath
 * General consensus is removing the groups would help with confusion.
 * Need to preserve a mechanism for showcasing involvement.
 #### Tue Oct 20 2020
+* no update
+#### Tue Nov 03 2020
 * no update
 
 ---
@@ -114,6 +102,11 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Oct 20 2020
 * no education prepared
+
+#### Tue Nov 03 2020
+* no education prepared
+* Andrew mentioned this in the education session, as a potential future work
+  possibility.
 
 ---
 ### Pain point: unified software stack or a toolbox (lock-in)
@@ -135,12 +128,39 @@ Add new topics to the top of the list, directly underneath
 #### Tue Oct 20 2020
 * Need Sai to make progress here.
 
+#### Tue Nov 03 2020
+* Still a pain point, but good step is new-repo oversight forum.
+  * enusre these other points are added to the responsibilities for the new repo forum members:
+    * design/arch review board/forum.
+    * maintainer enforcement
+    * interface compatibility review
+  * how would the design review forum look?
+    * need to figure out how the design review process can be made efficient.
+
 ---
-### Pain point: peer review
+### Pain point: peer revie
 ---
 #### Tue Oct 20 2020
 * is it getting better or worse?
 * it is getting better in places.  more involvement.
+
+#### Tue Nov 03 2020
+* a case study:
+  * lots of feedback, lots of iterations
+  * overall experience is that design takes 5-7 days to get any feedback.
+  * 2-3 days on comebacks from submitter.
+  * +1 after 5 or 6 iterations.
+  * +2 takes ~3 weeks
+  * list mail, direct mail, irc doesn't help.
+* so what to do when the feedback doesn't come?
+  * reject by default?
+  * accept by default?
+    * might come in useful later
+    * idea is gone if not acted on
+* covered by the new repo forum?
+* this anecdotal for now, look at gathering metrics?
+* *sai* look at a similar case study for code reviews?
+* *all* can we poll the teams for code review latency?
 
 ---
 ### x86 reference design update
@@ -151,21 +171,8 @@ Got a resource to work on build and test hooked into jenkins.
 #### Tue Oct 20 2020
 Nothing new to report
 
----
-### Executive order for tik-tok.  Does it impact us?
----
-#### 8/11/20
-* September 15th deadline for US buyer.
-* Do we need a policy?  What should be our action?
-* Bytedance is TLF member.
-* Reach out to TLF for guidance.
-* **Sagar** to reach out to TLF/Mike Dolan.
-* We have a maintainer from bytedance.
-* Hoping for similar guidance from TLF we got for Huawei.
-
-#### Tue Oct 20 2020
-* reply from Mike was "dont worry about it"
-* remove from the agenda
+#### Tue Nov 03 2020
+* working on real hardware test of intel-bmc build artifacts
 
 ---
 ### Next steps for use of master, slave, others
@@ -200,8 +207,54 @@ sending to the list.
 * Can probably remove, but wait for Sai.
 
 ## ****Completed Topics****
+### Brad: TSC forum
+---
+* do more work over email.
+* but email can be missed.
+#### Tue Oct 20 2020
+* would prefer private correspondance
 
-* in-band redfish proposal - in the spec now?
+#### Nov 03 2020
+* remove from agenda
+
+---
+### Executive order for tik-tok.  Does it impact us?
+---
+#### 8/11/20
+* September 15th deadline for US buyer.
+* Do we need a policy?  What should be our action?
+* Bytedance is TLF member.
+* Reach out to TLF for guidance.
+* **Sagar** to reach out to TLF/Mike Dolan.
+* We have a maintainer from bytedance.
+* Hoping for similar guidance from TLF we got for Huawei.
+
+#### Tue Oct 20 2020
+* reply from Mike was "dont worry about it"
+* remove from the agenda
+
+
+### Nancy: Virtual OSFC
+---
+* Should plan to have an OpenBMC presence?
+* Good option for this year's OpenBMC Hackathon.
+#### Tue Aug 25 2020
+* 1st week of December.
+* Talk submissions close October 1st.
+* This is more of a conf than a hackathon.
+* FB is sponsoring.  We should attend.
+* next steps: Announce on mailing list, call for OpenBMC topics.
+* **everyone** think about topics that are important for all of OpenBMC to suggest to our teams.
+#### Tue Oct 06 2020
+* **everyone** deadline extended to the 14th
+
+#### Tue Oct 20 2020
+* no update this week.
+* remove from the topic list for now.
+
+
+### Samer: inband redfish proposal
+---
    * 8/11/20
       * Feedback window was closed.
       * In process for publication.  End of August?
