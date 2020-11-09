@@ -10,11 +10,22 @@ Join by phone
 
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
+## Meeting on 11/16/2020 stands cancelled (Bangalore holiday). We will meet on 11/23/2020
 
-Agenda 11/9/2020
+Agenda 11/23/2020
 
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
 * Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
+* MCTP routing related discussion.
+
+## Minutes 11/9/2020
+```
+Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Mansi, Rashmi, Richard)
+IBM(Andrew).
+Andrew & Richard - Discussed about current MCTP routing patch status. Andrew addressed comments already and will be pushing updated patches this week. 
+Sumanth presentation about PLDM FW update is postponed to next meeting, as Tom is on leave today, and decided to wait for his comments & feedback.
+*Note was short meeting and decided to meet on 11/23/2020
+```
 
 ## Minutes 11/2/20
 Attendees: Intel (Smriti, Sumanth, Arun, Iwona, Rajashekar, Mansi)
