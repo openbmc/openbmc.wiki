@@ -15,6 +15,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
 
+## 11/11/20
+### Agenda
+- [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
+- [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
+
+
 ## 10/28/20
 ### Agenda
 - [Mutual TLS](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/36918)
