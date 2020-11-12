@@ -38,6 +38,8 @@ Session#12: [IPMI Subsystem](https://www.youtube.com/watch?v=tAiua7CJ9es) ([Slid
 
 Session#13: [OpenBMC Infrastructure](https://www.youtube.com/watch?v=jNQQ0w45qoc) ([Slides](https://drive.google.com/file/d/1X8vnW3UJr8_NmH4HUS6iGI6P9QL-_fdP/view?usp=sharing))
 
+Session#14: [SPDM: Security Protocol Data Model](https://www.youtube.com/watch?v=PmgXkLJYI-E) ([Slides](https://drive.google.com/file/d/1upCHET-7h9HZ9hNflWUyvlhRpGbsNwVk/view?usp=sharing))
+
 
 # Talks about OpenBMC
 
