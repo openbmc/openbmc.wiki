@@ -15,6 +15,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
 
+## 12/09/20
+### Agenda
+- Discuss potential Information Architecture changes to accommodate more GUI features 
+
 ## 11/11/20
 ### Agenda
 - [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
