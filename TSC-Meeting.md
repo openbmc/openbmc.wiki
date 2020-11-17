@@ -20,6 +20,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Oct 06 2020 | y    | n     | y   | y     | y     | y     |
 | Tue Oct 20 2020 | y    | y     | n   | y     | y     | y     |
 | Tue Nov  3 2020 | y    | n     | y   | y     | y     | y     |
+| Tue Nov 17 2020 | y    | y     | y   | n     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -30,11 +31,25 @@ Add new topics to the top of the list, directly underneath
 | Tue Oct 20 2020 | y    | ?     | y   | y     | y     | y     |
 | Tue Nov  3 2020 | y    | n     | ?   | y     | y     | y     |
 | Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
+| Tue Dec  1 2020 | y    | y     | y   | ?     | y     | y     |
 
 ## ****Active Topics****
 
+### Sai: Metrics for success for OpenBMC
+* how does we(the TSC) grade ourselves?
+
 ### Brad: What is the name of the new repo "forum"
 ---
+#### Tue Nov 17 2020
+* *** repository oversight forum *** <- use this as the name
+* design review forum
+* arch review committee
+* tech review forum
+
+* how do I get on the new forum
+  * call for volunteers
+
+* *Brad* tweak wording and resubmit for review.
 
 ### Brad: New repositories
 ---
@@ -49,8 +64,6 @@ Add new topics to the top of the list, directly underneath
 #### Tue Nov 03 2020
 * Draft sent, wait for feedback from TSC members
 * **all** lets aim for indentifying the list by next time
-
-#### Nov 03 2020
 
 ### Brad: OpenBMC foundation proposal from Kurt Taylor, IBM
 ---
@@ -84,6 +97,8 @@ Add new topics to the top of the list, directly underneath
 * no update
 #### Tue Nov 03 2020
 * no update
+#### Tue Nov 17 2020
+* no update
 
 ---
 ### Brad: Moving off of Gerrit
@@ -107,6 +122,9 @@ Add new topics to the top of the list, directly underneath
 * no education prepared
 * Andrew mentioned this in the education session, as a potential future work
   possibility.
+
+#### Tue Nov 17 2020
+* no education prepared
 
 ---
 ### Pain point: unified software stack or a toolbox (lock-in)
@@ -137,8 +155,12 @@ Add new topics to the top of the list, directly underneath
   * how would the design review forum look?
     * need to figure out how the design review process can be made efficient.
 
+#### Tue Nov 17 2020
+* should be addressed by the repository oversight forum
+* can remove from the list
+
 ---
-### Pain point: peer revie
+### Pain point: peer review
 ---
 #### Tue Oct 20 2020
 * is it getting better or worse?
@@ -161,6 +183,12 @@ Add new topics to the top of the list, directly underneath
 * this anecdotal for now, look at gathering metrics?
 * *sai* look at a similar case study for code reviews?
 * *all* can we poll the teams for code review latency?
+
+#### Tue Nov 17 2020
+* work in progress
+* *all* can we poll the teams for code review latency satisfaction?
+* if unsatisfied, dig deeper
+  * manage expectations next
 
 ---
 ### x86 reference design update
@@ -205,6 +233,14 @@ sending to the list.
 #### Tue Oct 20 2020
 * going well.
 * Can probably remove, but wait for Sai.
+
+#### Tue Nov 17 2020
+* ending in december
+* ran out of volunteers
+* possible security mini-series next year
+* possibly doing this once a year
+* Sai can continue next year.
+* remove from the agenda.
 
 ## ****Completed Topics****
 ### Brad: TSC forum
