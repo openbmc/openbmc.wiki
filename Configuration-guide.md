@@ -49,6 +49,15 @@ Control if the network IPMI service is enabled by default by adding a bbappend t
 This specifies if the SSH service is built into the image, and if so, if it is enabled by default.
 Currently: SSH is built into the image, along with supporting pieces such as for Linux-PAM and the presence of the "ssh" group in phosphor-user-manager.  It is enabled by default.
 
+### BMC console shell access.
+By default, the BMC's serial console provides access to the BMC's command shell.  Configure this as follows:
+- U-boot: See ast-common.h under CONFIG_CONS_INDEX.
+- Kernel command line:
+   - This comes from U-boot since that is what launches the kernel and passes along the command line to the kernel.
+   - Last seen in U-boot v2016.07-aspeed-openbmc in ast-common.h.
+- Userspace via SERIAL_CONSOLE or SERIAL_CONSOLES:
+   - For example, here https://github.com/openbmc/openbmc/blob/master/meta-aspeed/conf/machine/evb-ast2500.conf
+
 ### BMCWeb.
 See https://github.com/openbmc/bmcweb/blob/master/README.md#configuration 
 
