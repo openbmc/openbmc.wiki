@@ -24,6 +24,32 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - [Help Wanted stories](https://github.com/openbmc/webui-vue/projects/2)
 - [Design Review items](https://github.com/openbmc/webui-vue/projects/1)
 
+### Attendees
+- Jason Bills (Intel)
+- Ed Tanous
+- Bruce Mitchell (IBM)
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Nicole Conser (IBM)
+- Gunnar Mills (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### webui-vue hardcodes redfish addresses
+- Discussed the value this provides
+    - Would not have to work with BMCWeb
+- Ed noted we are not following the Redfish spec
+- Requires a significant amount of rework and changes to the store
+- There are some changes needed to BMCWeb in order to fully accommodate this functionality
+- Need to create a plan for updating it in phases
+- Chasis could be first since it's not part of BMCWeb
+
+#### Firmware Design updates
+- Intel has contractors willing to help with any FW work
+- Discussion about Redfish v1 and if there will be a v2
+- Discussion about GRPC conversatoins with DMTF community
+- Parishrut will be posting initial FW designs for community feedback
 
 ## 10/28/20
 ### Agenda
