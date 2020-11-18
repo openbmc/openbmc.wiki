@@ -109,6 +109,8 @@ Replace the self-signed HTTPS site identity certificate with one signed by a cer
 Is this URI /xyz/openbmc_project/certs/server/https?
 https://github.com/openbmc/phosphor-dbus-interfaces/tree/master/xyz/openbmc_project/Certs
 
+For general advice: https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html
+
 ### TLS authentication
 Install certificates for Transport Layer Security (TLS) authentication.
 https://github.com/openbmc/docs/blob/master/security/TLS-configuration.md
