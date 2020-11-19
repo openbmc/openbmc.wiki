@@ -1,6 +1,8 @@
 # Configuration guide
 Purpose: This lists BMC configuration items, provides guidance, and shows how to configure each item.
 
+**Entries in this wiki page are work-in-progress and user beware.  This is intended to be helpful but is not guaranteed to be complete or accurate.  Please contribute.**
+
 This relates directly to https://github.com/openbmc/docs/blob/master/architecture/user-management.md#deployment---out-of-factory and to what the BMC admin does with a newly-deployed system.  The reader is assumed to be familiar with concepts and terminology in https://github.com/openbmc/docs/blob/master/architecture/user-management.md, and specifically, privilege roles and group roles.
 
 There are two sections:
