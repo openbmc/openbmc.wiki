@@ -12,11 +12,32 @@ Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 ## Meeting on 11/16/2020 stands cancelled (Bangalore holiday). We will meet on 11/23/2020
 
-Agenda 11/23/2020
+Agenda 11/30/2020
 
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
 * Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
 * MCTP routing related discussion.
+
+## Minutes 11/23/2020
+Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Arun, Mansi, Richard)
+IBM(Andrew, Deepak).
+
+```
+Sumanth: PLDM Firmware update overview
+Andrew: How the pull model works when there is a mux in the path?
+Sumanth: PLDM spec doesn't cover how it needs to be handled. But we are holding the mux until the update is complete.
+
+Open: 
+Deepak: What is the status of the MCTP/PLDM code on the Intel OpenBMC branch? What are the plans on upstreaming?
+Richard: Our plan is to upstream but may not happen within end of this quarter.
+The code in Intel OpenBMC is tested code. We will be able to send MCTP/PLDM commands in bus owner and endpoint with multiple devices.
+Deepak: Have you tried pldm tool to issue commands?
+Sumanth: No, we have APIs exposed by mctpd to send PLDM commands
+Sumanth: Are you guys have any use case for PLDM through redfish ?
+Deepak: Not currently but interested to have discussion.
+Richard: We can have detailed discussion regarding the same in upcoming weeks.
+
+```
 
 ## Minutes 11/9/2020
 ```
