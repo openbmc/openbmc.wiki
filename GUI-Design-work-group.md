@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CST**<br>
-**Next Meeting**: November 11, 2020
+**Next Meeting**: December 9, 2020
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -18,6 +18,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 12/09/20
 ### Agenda
 - Discuss potential Information Architecture changes to accommodate more GUI features 
+
+## 11/25/20
+Cancelled
 
 ## 11/11/20
 ### Agenda
