@@ -10,9 +10,9 @@ Join by phone
 
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
-## Meeting on 11/16/2020 stands cancelled (Bangalore holiday). We will meet on 11/23/2020
+## Meeting on 11/30/2020 stands cancelled. We will meet on 12/07/2020
 
-Agenda 11/30/2020
+Agenda 12/07/2020
 
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
 * Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
