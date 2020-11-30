@@ -45,6 +45,7 @@ See https://github.com/openbmc/docs/blob/master/architecture/interface-overview.
 ### Network IPMI service.
 This specifies if the network IPMI service is present in the image, and if so, if it is enabled by default.
 Currently: The phosphor-ipmi-net recipe is built into the image, along with supporting pieces such as pam-ipmi and the presence of the "ipmi" group in phosphor-user-manager.  It is enabled by default.
+Create a new encryption key (nominally /etc/key_file) for the IPMI password file (/etc/ipmi_pass) https://github.com/openbmc/pam-ipmi/blob/master/key_file.
 Control if the network IPMI service is enabled by default by adding a bbappend to the [phosphor-ipmi-net recipe]() with content like: `SYSTEMD_AUTO_ENABLE_${PN} = "disable"`.  Obviously, this applies only when network IPMI is included in the image.
 
 ### SSH service.
