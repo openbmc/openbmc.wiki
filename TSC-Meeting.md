@@ -21,6 +21,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Oct 20 2020 | y    | y     | n   | y     | y     | y     |
 | Tue Nov  3 2020 | y    | n     | y   | y     | y     | y     |
 | Tue Nov 17 2020 | y    | y     | y   | n     | y     | y     |
+| Tue Dec  1 2020 | y    | y     | y   | y     | y     | n     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -32,11 +33,47 @@ Add new topics to the top of the list, directly underneath
 | Tue Nov  3 2020 | y    | n     | ?   | y     | y     | y     |
 | Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
 | Tue Dec  1 2020 | y    | y     | y   | ?     | y     | y     |
+| Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
 
 ## ****Active Topics****
 
+### Nancy: Developing the relationship with OCP
+
 ### Sai: Metrics for success for OpenBMC
-* how does we(the TSC) grade ourselves?
+* how is the project doing?  What metrics are there for success for OpenBMC
+
+#### Tue Dec 01 2020
+* 3 years in March.  How are we doing?
+* Possible Metrics:
+  * number of people contributing
+  * degree of fragmentation/collaboration
+  * code quality
+  * test coverage
+  * code reliability
+  * code content - features - absolute number vs percentage
+  * adoption
+  * hiring
+  * number of clas signed - number of companies contributing.
+    * sign of interest, not necessarily contribution
+  * boot time
+  * can we measure security?
+    * need community testing to get here.
+      * need a reference platform to get here.
+  * number of testcases vs passing/failing tests
+  * communication (how active is the project, how siloed is the project) - discord, mailing list, github issues.
+  * time to productivity for newcomers
+    * documentation metrics
+  * how many times has OpenBMC been in the news.
+  * how many CVEs
+  * time to fix for CVEs
+  * number of bugs - time to fix
+  * design review latency, quantity, quality
+  * code review latency, quantity, quality
+
+* long list - now what?
+* in 2021, we can pick a couple and implement something (in terms of metrics).
+* publish the metrics?  yes.  update periodically.
+* **everyone** come up with top 3.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -50,6 +87,10 @@ Add new topics to the top of the list, directly underneath
   * call for volunteers
 
 * *Brad* tweak wording and resubmit for review.
+
+#### Tue Dec 01 2020
+
+* *Brad* no update
 
 ### Brad: New repositories
 ---
@@ -100,6 +141,9 @@ Add new topics to the top of the list, directly underneath
 #### Tue Nov 17 2020
 * no update
 
+#### Tue Dec 01 2020
+documentation says to get added to the github organization.  this isn't required.
+
 ---
 ### Brad: Moving off of Gerrit
 ---
@@ -126,69 +170,9 @@ Add new topics to the top of the list, directly underneath
 #### Tue Nov 17 2020
 * no education prepared
 
----
-### Pain point: unified software stack or a toolbox (lock-in)
----
-#### Tue Aug 25 2020
-* Jeremy's note outlines some of the problems.
-  * interfaces not compliant
-  * tightly coupled repositories
-  * out of tree projects - things not available upstream
+#### Tue Dec 01 2020
+* Check with Andrew
 
-* possible solutions
-  * documentation of interactions between components.
-  * maintainer enforcement
-  * interface compatibility review
-  * any tooling to help maintainers enforce
-  * design/arch review board/forum.
-  * get the design into the open?
-
-#### Tue Oct 20 2020
-* Need Sai to make progress here.
-
-#### Tue Nov 03 2020
-* Still a pain point, but good step is new-repo oversight forum.
-  * enusre these other points are added to the responsibilities for the new repo forum members:
-    * design/arch review board/forum.
-    * maintainer enforcement
-    * interface compatibility review
-  * how would the design review forum look?
-    * need to figure out how the design review process can be made efficient.
-
-#### Tue Nov 17 2020
-* should be addressed by the repository oversight forum
-* can remove from the list
-
----
-### Pain point: peer review
----
-#### Tue Oct 20 2020
-* is it getting better or worse?
-* it is getting better in places.  more involvement.
-
-#### Tue Nov 03 2020
-* a case study:
-  * lots of feedback, lots of iterations
-  * overall experience is that design takes 5-7 days to get any feedback.
-  * 2-3 days on comebacks from submitter.
-  * +1 after 5 or 6 iterations.
-  * +2 takes ~3 weeks
-  * list mail, direct mail, irc doesn't help.
-* so what to do when the feedback doesn't come?
-  * reject by default?
-  * accept by default?
-    * might come in useful later
-    * idea is gone if not acted on
-* covered by the new repo forum?
-* this anecdotal for now, look at gathering metrics?
-* *sai* look at a similar case study for code reviews?
-* *all* can we poll the teams for code review latency?
-
-#### Tue Nov 17 2020
-* work in progress
-* *all* can we poll the teams for code review latency satisfaction?
-* if unsatisfied, dig deeper
-  * manage expectations next
 
 ---
 ### x86 reference design update
@@ -224,6 +208,11 @@ sending to the list.
 * Got reponses.  Hoping to start in November.
 * **Nancy** will get a schedule together.
 
+#### Tue Dec 01 2020
+* could use the office hours function on discord
+
+
+## ****Completed Topics****
 ---
 ### Video learning series
 ---
@@ -242,7 +231,76 @@ sending to the list.
 * Sai can continue next year.
 * remove from the agenda.
 
-## ****Completed Topics****
+
+---
+### Pain point: peer review
+---
+#### Tue Oct 20 2020
+* is it getting better or worse?
+* it is getting better in places.  more involvement.
+
+#### Tue Nov 03 2020
+* a case study:
+  * lots of feedback, lots of iterations
+  * overall experience is that design takes 5-7 days to get any feedback.
+  * 2-3 days on comebacks from submitter.
+  * +1 after 5 or 6 iterations.
+  * +2 takes ~3 weeks
+  * list mail, direct mail, irc doesn't help.
+* so what to do when the feedback doesn't come?
+  * reject by default?
+  * accept by default?
+    * might come in useful later
+    * idea is gone if not acted on
+* covered by the new repo forum?
+* this anecdotal for now, look at gathering metrics?
+* *sai* look at a similar case study for code reviews?
+* *all* can we poll the teams for code review latency?
+
+#### Tue Nov 17 2020
+* work in progress
+* *all* can we poll the teams for code review latency satisfaction?
+* if unsatisfied, dig deeper
+  * manage expectations next
+
+#### Tue Dec 01 2020
+* remove from agenda in favor of a metrics discussion?
+* doit
+
+---
+### Pain point: unified software stack or a toolbox (lock-in)
+---
+#### Tue Aug 25 2020
+* Jeremy's note outlines some of the problems.
+  * interfaces not compliant
+  * tightly coupled repositories
+  * out of tree projects - things not available upstream
+
+* possible solutions
+  * documentation of interactions between components.
+  * maintainer enforcement
+  * interface compatibility review
+  * any tooling to help maintainers enforce
+  * design/arch review board/forum.
+  * get the design into the open?
+
+#### Tue Oct 20 2020
+* Need Sai to make progress here.
+
+#### Tue Nov 03 2020
+* Still a pain point, but good step is new-repo oversight forum.
+  * enusre these other points are added to the responsibilities for the new repo forum members:
+    * design/arch review board/forum.
+    * maintainer enforcement
+    * interface compatibility review
+  * how would the design review forum look?
+    * need to figure out how the design review process can be made efficient.
+
+#### Tue Nov 17 2020
+* should be addressed by the repository oversight forum
+* can remove from the list
+
+
 ### Brad: TSC forum
 ---
 * do more work over email.
