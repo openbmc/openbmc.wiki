@@ -13,6 +13,9 @@ There are two sections:
 
 This shows configuration items for a [system integrator](https://en.wikipedia.org/wiki/Systems_integrator) to consider when building a BMC firmware image.
 
+### Image identification
+Customize the [os-release](https://www.linux.org/docs/man5/os-release.html) file on the BMC's file system.  The default appears as `NAME="Phosphor OpenBMC (Phosphor OpenBMC Project Reference Distro)"` and is set via bitbake variable `DISTRO_NAME` in phosphor-base.inc.
+
 ### Predefined accounts.
 This specifies which accounts are pre-created (if any) such as root and admin.  This also includes account properties including role (aka privilege role), initial password, and access privileges (aka group roles).
 Currently: The root account is created.
