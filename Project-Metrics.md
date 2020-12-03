@@ -6,6 +6,8 @@ This data was gathered from Gerrit using developers listed there in the CI-Appro
 Autobumps are filtered in these reports, although more filtering around openbmc/openbmc bumps are TBD.
 
 ## Reports
+* [October 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Oct20)
+* [September 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Sept20)
 * [August 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Aug20)
 * [July 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/July20)
 * [June 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/June20)
