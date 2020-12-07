@@ -11,7 +11,33 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 ## Meeting on 11/30/2020 stands cancelled. We will meet on 12/07/2020
+Agenda 12/07/2020
 
+
+* MCTP routing related discussion.
+
+```
+Opens:
+1. Moving to biweekly meeting - Deepak: Should be okay (other discussions can be through discord/mail list)
+AR Richard - check can Intel use discord for community calls?
+
+Richard - does nVidia have any usecases for PLDM?
+Deepak - plannning to get mctp over smbus working, probably next year we will look into PLDM requester (M&C, Firmware updates). Mostly on sensor monitoring and not much usecase for effecters.
+Deepak - has anyone looked at emulated responses for BMC requester? This is to enable testing without the device side of the code being ready.
+I2C stub exists today. A mock driver can be written which can send out fixed responses.
+Richard - We have an MCTP emulator which mocks responses at MCTP layer level.
+Andrew - You could transmit using a "mock binding". It is in the test suite of libmctp.
+
+Agenda: Routing patchset
+
+Richard - I reviewed most of the routing infra patchset. Good with the overall model. 
+
+```
+
+## Minutes 11/23/2020
+Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Mansi, Gokul, Nidhin, Richard)
+IBM (Andrew)
+Nvidia (Deepak)
 Agenda 12/07/2020
 
 * Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
