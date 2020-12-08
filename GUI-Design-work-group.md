@@ -18,7 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 12/09/20
 ### Agenda
 - Discuss potential Information Architecture changes to accommodate more GUI features
-- Will anyone be availble for the 12/20 meeting?
+- Will anyone be available for the 12/20 meeting?
 - FW Update
     - Is it possible to have a backend notification of the requirement to shut down host>
     - IBM will be using eMMC flash and which will require both the host and BMC FW images to be uploaded. Expectation is that backend in place for other organizations
