@@ -10,39 +10,48 @@ Join by phone
 
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
-## Meeting on 11/30/2020 stands cancelled. We will meet on 12/07/2020
-Agenda 12/07/2020
 
+## WG meeting is cancelled till 1/11/2020 as there are plans for vacation. Next meeting is on 1/11/2020
 
-* MCTP routing related discussion.
+Agenda 1/11/2020
 
+* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
+* Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
+* MCTP routing related discussion - follow-up discussion from 12/08/2020, if needed.
+
+## Minutes 12/08/2020
+Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Mansi, Gokul, Nidhin, Richard)
+IBM (Andrew)
+Nvidia (Deepak)
 ```
 Opens:
 1. Moving to biweekly meeting - Deepak: Should be okay (other discussions can be through discord/mail list)
-AR Richard - check can Intel use discord for community calls?
+AR Richard - check can Intel use discord for community calls? Richard will check with legal team and get back (may take few weeks for this) - Not sure about the support for discord too.
+Due to holidays, next meeting is postponed to 1/11/2021
 
-Richard - does nVidia have any usecases for PLDM?
-Deepak - plannning to get mctp over smbus working, probably next year we will look into PLDM requester (M&C, Firmware updates). Mostly on sensor monitoring and not much usecase for effecters.
+Richard - Does nVidia have any new usecases for PLDM or priority feature support for PLDM?
+Deepak - Plannning to get mctp over smbus working, probably next year we will look into PLDM requester (M&C, Firmware updates). Mostly on sensor monitoring and not much usecase for effecters.
 Deepak - has anyone looked at emulated responses for BMC requester? This is to enable testing without the device side of the code being ready.
 I2C stub exists today. A mock driver can be written which can send out fixed responses.
 Richard - We have an MCTP emulator which mocks responses at MCTP layer level.
 Andrew - You could transmit using a "mock binding". It is in the test suite of libmctp.
 
 Agenda: Routing patchset
+Richard - reviewed most of the routing infra patchset. Good with the overall model. 
+Richard & Andrew - Discussed on the major comments in the patch-set (mostly to understand the usage direction or how it will be done in upcoming patchset). still need to revisit the Provisional EID concept patch. 
+Richard - reference count usage makes the route entry holder to use the same (irrespective of validity), should not cause caching issue. So, better to use 1. direct usage - get & use don't hold logic, else 2. have reference count, but still refer the validity flag (so that caching won't be a problem). 
+Andrew - Can't address it in current patchset. 
+Richard - that should be fine. I hate introducing everything in single patchset - as long as it will be done in up-coming patchset should be fine.
+Andrew - Will check and revert. 
+Richard - Other clarification required is, in the entry we don't have a mechanism to tell whether EID is endpoint device or bridge etc. 
+Andrew - For what purpose it may be needed. 
+Richard - This is needed so that we will be able to indicate any routing table update to any bridge devices etc.
+Andrew - Need to investigate on this. 
 
-Richard - I reviewed most of the routing infra patchset. Good with the overall model. 
+
 
 ```
-
-## Minutes 11/23/2020
-Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Mansi, Gokul, Nidhin, Richard)
-IBM (Andrew)
-Nvidia (Deepak)
-Agenda 12/07/2020
-
-* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
-* Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
-* MCTP routing related discussion.
+## Meeting on 11/30/2020 stands cancelled. We will meet on 12/07/2020
 
 ## Minutes 11/23/2020
 Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Arun, Mansi, Richard)
