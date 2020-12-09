@@ -20,7 +20,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - TBD
 
 ## 12/23/20
-### Cancelled - Happy Holidays and Happy New Year
+Cancelled - **Happy Holidays and Happy New Year**
 
 ## 12/09/20
 ### Agenda
