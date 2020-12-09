@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: December 9, 2020
+**Next Meeting**: January 6, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,6 +14,13 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 **Access code**: <br>
+
+## 01/06/21
+### Agenda
+- TBD
+
+## 12/23/20
+### Cancelled - Happy Holidays and Happy New Year
 
 ## 12/09/20
 ### Agenda
@@ -24,6 +31,12 @@ Hosted by Derick Montague (derick.montague@ibm.com)
     - Is it possible to have a backend notification of the requirement to shut down host>
     - IBM will be using eMMC flash and which will require both the host and BMC FW images to be uploaded. Expectation is that backend in place for other organizations
 - DBus Virtualizer demo
+
+### Attendees
+WIP
+
+### Notes
+WIP
 
 
 ## 11/25/20
