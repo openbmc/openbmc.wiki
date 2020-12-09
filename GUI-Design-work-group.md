@@ -23,6 +23,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - FW Update
     - Is it possible to have a backend notification of the requirement to shut down host>
     - IBM will be using eMMC flash and which will require both the host and BMC FW images to be uploaded. Expectation is that backend in place for other organizations
+- DBus Virtualizer demo
 
 
 ## 11/25/20
