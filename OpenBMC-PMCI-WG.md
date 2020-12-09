@@ -11,7 +11,7 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## WG meeting is cancelled till 1/11/2020 as there are plans for vacation. Next meeting is on 1/11/2020
+## WG meeting is cancelled till 1/11/2021 as there are plans for vacation. Next meeting is on 1/11/2021
 
 Agenda 1/11/2020
 
