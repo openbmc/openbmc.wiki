@@ -13,7 +13,6 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
-**Access code**: <br>
 
 ## 01/06/21
 ### Agenda
