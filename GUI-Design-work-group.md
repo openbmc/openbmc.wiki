@@ -59,7 +59,7 @@ Cancelled - **Happy Holidays and Happy New Year**
 - Feature is needed by other organizations like Intel
 - IBM will remove or find better terminology for the page
 
-### Firmware Update
+### Firmware Update - https://github.com/openbmc/webui-vue/issues/44
 - Verified that the only difference between single file and two file upload is the display of the different FW images (Host and BMC)
     - Upload component is not image type specific
 - Backend to handle the actual updates are handled downstream by all orgs, so IBM's requirement for both host and BMC images to be part of the file upload doe snot impact other organizations
