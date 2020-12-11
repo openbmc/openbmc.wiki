@@ -32,11 +32,43 @@ Cancelled - **Happy Holidays and Happy New Year**
 - DBus Virtualizer demo
 
 ### Attendees
-WIP
+- Jason Bills (Intel)
+- Lukasz Kepinski (Intel)
+- Maciej Magdziarz (Intel)
+- Michal Szopinski (Intel)
+- Sui Chen
+- Pasha
+- Bruce Mitchell (IBM)
+- Rahul Maheshwari (IBM)
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Parishrut Pillai (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Derick Montague (IBM)
 
 ### Notes
-WIP
+### Information Architecture
+- Nicole Conser showed functionality that IBM needs to integrate into the OpenBMC GUI
+- Will be sharing out more as any changes become clear to find consensus with community
+- Experimenting with new top level navigation grouping
 
+### Client Sessions - https://github.com/openbmc/webui-vue/issues/46
+- Discussed the text contained on the page and how it impacts other organizations
+- The term `Management Console` is not shared. Intel used `Rack Manager`
+- Feature is needed by other organizations like Intel
+- IBM will remove or find better terminology for the page
+
+### Firmware Update
+- Verified that the only difference between single file and two file upload is the display of the different FW images (Host and BMC)
+    - Upload component is not image type specific
+- Backend to handle the actual updates are handled downstream by all orgs, so IBM's requirement for both host and BMC images to be part of the file upload doe snot impact other organizations
+    - Not clear where there is commonality between organizations
+- Not all organizations allow for the host to be updated by the BMC GUI
+- IBM will only support `ApplyImmediate` which is part of the FW single-file view that is currently only used by IBM. It is upstream and referenced in IBMs .env file
+    - IBM requires a server shutdown in order to apply the update, which is also part of the single-file upload view used by IBM
+    - Common page, which is the two-file upload page will have both Redfish options avaialble
+    - Changes needed by other orgs can be made downstream or new views can be created and referenced in an org specific .env file
 
 ## 11/25/20
 Cancelled
