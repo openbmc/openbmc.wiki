@@ -11,17 +11,18 @@ Add new topics to the top of the list, directly underneath
 ```
 
 ### Attendance
-| Date            | Brad | Samer | Sai | James | Nancy | Sagar |
-| ---             | ---  | ---   | --- | ---   | ---   | ---   |
-| Tue Aug 11 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Sep  8 2020 |      |       |     |       |       |       |
-| Tue Sep 22 2020 | y    | n     | y   | y     | y     | y     |
-| Tue Oct 06 2020 | y    | n     | y   | y     | y     | y     |
-| Tue Oct 20 2020 | y    | y     | n   | y     | y     | y     |
-| Tue Nov  3 2020 | y    | n     | y   | y     | y     | y     |
-| Tue Nov 17 2020 | y    | y     | y   | n     | y     | y     |
-| Tue Dec  1 2020 | y    | y     | y   | y     | y     | n     |
+| Date               | Brad | Samer | Sai | James | Nancy | Sagar |
+| ---                | ---  | ---   | --- | ---   | ---   | ---   |
+| Tue Aug 11 2020    | y    | y     | y   | y     | y     | y     |
+| Tue Aug 25 2020    | y    | y     | y   | y     | y     | y     |
+| Tue Sep  8 2020    |      |       |     |       |       |       |
+| Tue Sep 22 2020    | y    | n     | y   | y     | y     | y     |
+| Tue Oct 06 2020    | y    | n     | y   | y     | y     | y     |
+| Tue Oct 20 2020    | y    | y     | n   | y     | y     | y     |
+| Tue Nov  3 2020    | y    | n     | y   | y     | y     | y     |
+| Tue Nov 17 2020    | y    | y     | y   | n     | y     | y     |
+| Tue Dec  1 2020    | y    | y     | y   | y     | y     | n     |
+| Tue Dec 15 2020    | y    | y     | y   | n     | n     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -34,46 +35,55 @@ Add new topics to the top of the list, directly underneath
 | Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
 | Tue Dec  1 2020 | y    | y     | y   | ?     | y     | y     |
 | Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
+| Tue Jan 12 2020 | y    | y     | y   | ?     | ?     | y     |
 
 ## ****Active Topics****
 
 ### Nancy: Developing the relationship with OCP
+#### Tue Dec 15 2020
+* should probably wait for Nancy and James
 
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
-
 #### Tue Dec 01 2020
 * 3 years in March.  How are we doing?
 * Possible Metrics:
-  * number of people contributing
-  * degree of fragmentation/collaboration
+  * number of people contributing (samer)
+  * degree of fragmentation/collaboration (brad)
   * code quality
   * test coverage
   * code reliability
   * code content - features - absolute number vs percentage
-  * adoption
+  * adoption (sai, samer)
   * hiring
   * number of clas signed - number of companies contributing.
     * sign of interest, not necessarily contribution
-  * boot time
+  * bmc boot time (samer)
+  * redfish interface SLAs - latency, throughput. (samer, sagar)
   * can we measure security?
     * need community testing to get here.
       * need a reference platform to get here.
   * number of testcases vs passing/failing tests
-  * communication (how active is the project, how siloed is the project) - discord, mailing list, github issues.
-  * time to productivity for newcomers
+  * communication (how active is the project, how siloed is the project) - discord, mailing list, github issues. (brad, sai)
+  * time to productivity for newcomers (sagar)
     * documentation metrics
   * how many times has OpenBMC been in the news.
   * how many CVEs
   * time to fix for CVEs
   * number of bugs - time to fix
-  * design review latency, quantity, quality
-  * code review latency, quantity, quality
+  * design review latency, quantity, quality (sai, sagar)
+  * code review latency, quantity, quality (sai, sagar)
+  * upstream (yocto, systemd, u-boot, linux) engagement.
+  * release cadence
 
 * long list - now what?
 * in 2021, we can pick a couple and implement something (in terms of metrics).
 * publish the metrics?  yes.  update periodically.
 * **everyone** come up with top 3.
+
+#### Tue Dec 15 2020
+* **everyone** mark your top 3 for next time offline.
+* revisit with the whole team
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -91,6 +101,12 @@ Add new topics to the top of the list, directly underneath
 #### Tue Dec 01 2020
 
 * *Brad* no update
+
+#### Tue Dec 15 2020
+* *Brad* sent out finally
+* sai - seems good to go.
+* brad - should we reorganize?  "OpenBMC SC"
+* sai, sure, but try it out first - 6 months
 
 ### Brad: New repositories
 ---
@@ -124,6 +140,9 @@ Add new topics to the top of the list, directly underneath
 * **Kurt**: comeback/status October 20th
 #### Oct 20 2020
 - Kurt not ready with a comeback yet.
+#### Tue Dec 15 2020
+- Lets figure out the problem before coming up with the solution.
+- remove from the agenda until the problem is better understood
 
 ---
 ### Brad: Removing groups, non committers from Github org?
