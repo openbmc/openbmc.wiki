@@ -40,6 +40,10 @@ Session#13: [OpenBMC Infrastructure](https://www.youtube.com/watch?v=jNQQ0w45qoc
 
 Session#14: [SPDM: Security Protocol Data Model](https://www.youtube.com/watch?v=PmgXkLJYI-E) ([Slides](https://drive.google.com/file/d/1upCHET-7h9HZ9hNflWUyvlhRpGbsNwVk/view?usp=sharing))
 
+Session#15: [Add-On Card Modeling-PLDM](https://www.youtube.com/watch?v=Q7ygqGPyRSc) ([Slides](https://drive.google.com/file/d/11mCQ6SrY1cyxLm8mEybCtrpMoS8k7Wss/view?usp=sharing))
+
+
+
 
 # Talks about OpenBMC
 
