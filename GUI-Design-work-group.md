@@ -16,6 +16,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ## 01/06/21
 ### Agenda
+- Review dumps layout and copy
 - TBD
 
 ## 12/23/20
