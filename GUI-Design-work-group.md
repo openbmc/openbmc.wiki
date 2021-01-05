@@ -17,7 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 01/06/21
 ### Agenda
 - Review dumps layout and copy
-- TBD
+- Discuss strategy for handling functionality and/or content (copy, terminology) that does not share community consensus or need
 
 ## 12/23/20
 Cancelled - **Happy Holidays and Happy New Year**
