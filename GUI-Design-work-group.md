@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: January 6, 2021
+**Next Meeting**: January 20, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,10 +14,52 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 
+## 01/20/21
+### Agenda
+- Review help wanted stories
+- TBD
+
 ## 01/06/21
 ### Agenda
 - Review dumps layout and copy
 - Discuss strategy for handling functionality and/or content (copy, terminology) that does not share community consensus or need
+
+### Attendees
+- Jason Bills (Intel)
+- Clive Souter
+- Javaneh
+- Bruce Mitchell (IBM)
+- Yoshie Muranaka (IBM)
+- Priyanka Bhatia (IBM)
+- Parishrut Pillai (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Dumps review
+- IBM has implemented a Dumps page behind their environment flag
+- The dumps table is reusable as it is just displaying the results of the log server
+- Initiating dumps is done using Redfish, but dump types that can be initiated are static
+- Intel has different set of dumps and may include a page like this in the future and would add it behind the Intel environmental variable most likely
+- Layout and design aesthetic were complimented and agreed on
+
+#### Impementation strategy for functionality, content, or terminology
+- Discussed how we could handle content and the locales files.
+    - Not sure how we can support the entire communit with one file
+    - Concerns about what is being translated when and by who
+    - Typically each translation will be slightly different
+    - Will be timing issues based on releases
+    - **Currently going to try and use one file and try to resolve issues as they arise**
+    - **May be necessary to update content downstream and allow each org to determine when/if/what needs to be translated**
+- Discussed how issues with pages that are behind an environmental flag, but share functionality
+    - Goal was to minimize the burden of merge conflicts downstream and maximize the transparency by developing upstream
+    - Could lead to maintenance issues and potential bugs maintaining multiple files with the same functionality
+    - **No clear solution.  A future conversation will be required when/if we experience this issue**
+    - **Group members will share out proprietary pages as they are being designed and/or implemented in order to maintain transparency and maximize open source value**
+- Discussed custom navigation and routing and need to replicate default routing and navigation for each org that implements a custom solution behind their environmental variable (flag)
+
 
 ## 12/23/20
 Cancelled - **Happy Holidays and Happy New Year**
