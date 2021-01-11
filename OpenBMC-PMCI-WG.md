@@ -154,7 +154,7 @@ Tom: Earlier there were mentioned about a problem for Event message, how that wi
 Sumanth: for devices behind Mux, it can't send the message as MUX can't be switched by Add-in-card device
 Richard: Adding to that, in that case of event, BMC will do PollforPlatformEventMessage instead of receiving the event message in async form.
 
-``
+```
 ## Minutes 10/12/20
 Attendees: Intel (Smriti, Sumanth, Arun, Richard, Iwona, Rajashekar)
 IBM (Tom, Andrew)
@@ -244,7 +244,7 @@ Tom- How it is different from the FRU?
 Richard - PLDM device can have multiple sub devices and can have component images for each. This will be exposed as results of FWU Inventory commands.
 TOM- How to identify the target device if there are multiple PLDM devices?
 Raja- Redfish exposes the target path and using which redfish can identify the particular PLDM device to update. Else by default all the devices will be updated.
-````.
+```
 
 ## Meeting on 9/14/20 is cancelled
 
