@@ -11,13 +11,40 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## WG meeting is cancelled till 1/11/2021 as there are plans for vacation. Next meeting is on 1/11/2021
-
-Agenda 1/11/2020
-
-* Tom& Richard - Continue discussion on how to identify the exposed sensor/effector is related to a specific PLDM device. 
+Agenda 01/25/2021
+* MCTP routing/reserve bandwidth follow-up discussion : 15 mins
+* D-Bus interfaces for sensors and effecters : 20 mins
+* Opens from HCL: 5-10 mins
 * Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
-* MCTP routing related discussion - follow-up discussion from 12/08/2020, if needed.
+
+## Minutes 01/11/2020
+Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Nidhin, Richard)
+IBM (Andrew, Tom)
+Nvidia (Deepak)
+Dell (Dharma)
+HCL(Kumar, Velu, Sathish, Priyatharshan)
+
+```
+Agenda: MCTP routing 
+Richard: What is the plan to expose provisional EID to other applications when a flag is used to differentiate between normal EIDs and provisional EIDs.
+Andrew: Upper layer applications should consider provisional EID as null EID.
+Richard: How upper application will send back the response in above case?
+Andrew: We need to use context to respond for the same.
+Follow up discussion in upcoming meeting.
+
+Richard & Tom: How to identify an effecter. Lets say there an effecter 'x' which control power, how to identify that effecter 'x' is the one which should be used to change the value. There should be something which explains the relation/association to identify the same with that of the PLDM device.
+Will be revisiting on the topic at later point.
+
+Opens:
+HCL interested in PLDM Firmware update and sensors over NC-SI.
+Richard: Status on current PLDM and MCTP implementation from intel
+Velu: How the D-Bus interfaces for PLDM sensors are planned?
+Arun: dbus-interfaces for IPMI sensors are reused in PLDM sensors. To identify the sensor names and other sensor details PDRs provided by PLDM device is used.
+Velu: What if PDRs are not supported? Can i use entity-manager to advertise the configuration?
+Richard: Recommended way is to expose static PDRs from a file or so if the device is not supporting PDRs.
+```
+
+## WG meeting is cancelled till 1/11/2021 as there are plans for vacation. Next meeting is on 1/11/2021
 
 ## Minutes 12/08/2020
 Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Mansi, Gokul, Nidhin, Richard)
