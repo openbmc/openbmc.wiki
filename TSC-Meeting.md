@@ -23,6 +23,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Nov 17 2020    | y    | y     | y   | n     | y     | y     |
 | Tue Dec  1 2020    | y    | y     | y   | y     | y     | n     |
 | Tue Dec 15 2020    | y    | y     | y   | n     | n     | y     |
+| Tue Jan 12 2021    | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -35,26 +36,51 @@ Add new topics to the top of the list, directly underneath
 | Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
 | Tue Dec  1 2020 | y    | y     | y   | ?     | y     | y     |
 | Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
-| Tue Jan 12 2020 | y    | y     | y   | ?     | ?     | y     |
+| Tue Jan 12 2021 | y    | y     | y   | ?     | ?     | y     |
+| Tue Jan 26 2021 | y    | ?     | y   | y     | y     | y     |
 
 ## ****Active Topics****
+
+### Sai:  Discord vs IRC
+#### Tue Jan 12 2021
+* big improvements in adoption
+
+### Brad:  OpenBMC 2.9
+#### Tue Jan 12 2021
+* this is happening today
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
 * should probably wait for Nancy and James
+#### Tue Jan 12 2021
+* what would ties with OCP look like?
+* OSF - This is host code - should it include BMC?  Desire is to standardize and Open Source it.
+* OSF - no code, but defining OCP specs.
+* **everyone** think about what we could do to help.
+  * for example more participation in ocp forums.
+  * any links to ongoing work in OSF?  there are meeting minutes, and mailing list.
+* what are benefits for ocp?
+  * ocp purpose is to standardize. examples: mezzanine cards.  OAM.  runbmc, dc-scm.
+  * ocp participants have a standardized bmc implementation/interfaces.
+    * specs, reference implementations, compliancy tests, tools.
+* what are benefits for openbmc?
+  * we can see where we can expand to - e.g. OpenRMC.
+  * Adoption into more spaces.
+  * More contribution, testing, adoption.
+* would it bottom up, organic or top down - building the collaboration.
 
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
 #### Tue Dec 01 2020
 * 3 years in March.  How are we doing?
 * Possible Metrics:
-  * number of people contributing (samer)
+  * number of people contributing (samer, nancy)
   * degree of fragmentation/collaboration (brad)
   * code quality
-  * test coverage
+  * number of testcases vs passing/failing tests - test coverage
   * code reliability
-  * code content - features - absolute number vs percentage
-  * adoption (sai, samer)
+  * code content - features - absolute number vs percentage, rate of delivery
+  * adoption (sai, samer, james, nancy)
   * hiring
   * number of clas signed - number of companies contributing.
     * sign of interest, not necessarily contribution
@@ -63,7 +89,6 @@ Add new topics to the top of the list, directly underneath
   * can we measure security?
     * need community testing to get here.
       * need a reference platform to get here.
-  * number of testcases vs passing/failing tests
   * communication (how active is the project, how siloed is the project) - discord, mailing list, github issues. (brad, sai)
   * time to productivity for newcomers (sagar)
     * documentation metrics
@@ -84,6 +109,11 @@ Add new topics to the top of the list, directly underneath
 #### Tue Dec 15 2020
 * **everyone** mark your top 3 for next time offline.
 * revisit with the whole team
+
+#### Tue Jan 12 2021
+* brainstorm ways to measure improvement.
+  * adoption - join ocp 
+* **everyone** mark your top 3 for next time offline.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -107,6 +137,10 @@ Add new topics to the top of the list, directly underneath
 * sai - seems good to go.
 * brad - should we reorganize?  "OpenBMC SC"
 * sai, sure, but try it out first - 6 months
+
+#### Tue Jan 12 2021
+* Brad - sent out the note
+* review candidates next time.
 
 ### Brad: New repositories
 ---
@@ -205,6 +239,9 @@ Nothing new to report
 #### Tue Nov 03 2020
 * working on real hardware test of intel-bmc build artifacts
 
+#### Tue Jan 12 2021
+* there was a demo of the test suite.  coming soon.
+
 ---
 ### Next steps for use of master, slave, others
 ---
@@ -230,6 +267,8 @@ sending to the list.
 #### Tue Dec 01 2020
 * could use the office hours function on discord
 
+#### Tue Jan 12 2021
+* will send out an email.
 
 ## ****Completed Topics****
 ---
