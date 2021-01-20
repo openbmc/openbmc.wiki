@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: January 20, 2021
+**Next Meeting**: February 3, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,10 +14,34 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 
+## 02/03/21
+### Agenda
+- Review WIP
+- Review `Help Wanted` project stories
+- Review `Design Review` project stories 
+
 ## 01/20/21
 ### Agenda
 - Review help wanted stories
-- TBD
+
+### Attendees
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Michal Szopinski (Intel)
+- Sui Chen
+- Bruce Mitchell (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Yoshie Muranaka (IBM)
+
+### Notes
+- Short meeting due to minimal agenda items
+- Briefly discussed what Intel and IBM are currently working on
+    - Intel working downstream behind environmental flags
+    - IBM working upstream behind environmental flags
+- Intel will have time to contribute more code to community in future
+- Reviewed stories in help wanted project
+- Sui working on DBUS profiler and has some questions about performance that he is posting in Discord
 
 ## 01/06/21
 ### Agenda
