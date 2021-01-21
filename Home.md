@@ -3,7 +3,7 @@ Welcome to the OpenBMC wiki!
 # Getting Started
 
 Come join us!
-Jump in Discord and say hello! Tons of good info and links to mail/chat channels: https://github.com/openbmc/docs
+Jump in Discord and say hello! Tons of good info and links to mail/chat channels: https://github.com/openbmc/docs#openbmc-documentation
 
 Also, feel free to use #openbmc-meeting for side discussions, but check that a working group in not already using it for a weekly meeting for a specific time.
 
