@@ -3,7 +3,7 @@ Welcome to the OpenBMC wiki!
 # Getting Started
 
 Come join us!
-We hang out in IRC on #openbmc on Freenode. Jump in channel and say hello!
+Jump in Discord and say hello! Tons of good info and links to mail/chat channels: https://github.com/openbmc/docs
 
 Also, feel free to use #openbmc-meeting for side discussions, but check that a working group in not already using it for a weekly meeting for a specific time.
 
