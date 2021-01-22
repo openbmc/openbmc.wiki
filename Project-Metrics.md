@@ -3,9 +3,10 @@ There are many ways to contribute to the project. Code commits alone are not a g
 
 This data was gathered from Gerrit using developers listed there in the CI-Approved groups, per company.
 
-Autobumps are filtered in these reports, although more filtering around openbmc/openbmc bumps are TBD.
+Autobumps tagged in "topic" are filtered in these reports, as well as all openbmc/openbmc bumps.
 
 ## Reports
+* [December 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Dec20)
 * [November 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Nov20)
 * [October 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Oct20)
 * [September 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Sept20)
