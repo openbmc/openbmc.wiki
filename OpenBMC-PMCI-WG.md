@@ -16,11 +16,12 @@ Agenda 01/25/2021
 * Sumanth: D-Bus interfaces for sensors and effecters : 20 mins
 * Opens from HCL: 5-10 mins
 
-Minutes 01/25/2021
+## Minutes 01/25/2021
 Attendees:
-Intel
-IBM - Sampa
+Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Nidhin, Gokul, Iwona
+IBM - Andrew, Tom, Sampa
 Nvidia - Deepak
+Dell - Dharma
 
 ```
 Open -
