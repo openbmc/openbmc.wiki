@@ -13,9 +13,8 @@ Conference ID: 33945974
 
 Agenda 01/25/2021
 * MCTP routing/reserve bandwidth follow-up discussion : 15 mins
-* D-Bus interfaces for sensors and effecters : 20 mins
+* Sumanth: D-Bus interfaces for sensors and effecters : 20 mins
 * Opens from HCL: 5-10 mins
-* Sumanth - PLDM state sensors and effectors design flow. How to expose the PLDM data to user(Over D-Bus/Redfish).
 
 ## Minutes 01/11/2020
 Attendess: Intel (Smriti, Sumanth, Iwona, Rajasekhar, Nidhin, Richard)
