@@ -1,4 +1,6 @@
 # Release Content for current development cycle
+## Release 2.10
+* Yocto refresh to "Hardknott" 3.3
 
 ## Release 2.9
 * Yocto refresh to "Gatesgarth" 3.2
