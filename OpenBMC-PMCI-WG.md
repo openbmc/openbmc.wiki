@@ -38,8 +38,7 @@ Sensor.type can be introduced ?
 
 2. State Sensors: 
 We do not have standard phosphor-dbus-interface today for state sensors. Do we need a standard
-state sensor interface? What are community's usecases? Intel uses state sensor interface.
-
+state sensor interface? What are community's usecases? 
 High level interface to 
 
 3. Numeric Effecters:
