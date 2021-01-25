@@ -19,23 +19,28 @@ Agenda 01/25/2021
 Minutes 01/25/2021
 Attendees:
 Intel
-HCL
-IBM
-Nvidia
+IBM - Sampa
+Nvidia - Deepak
 
 ```
+Open -
+1. Deepak - FRU related design doc update
+Sumanth will push a patchset on top this
 * MCTP routing/reserve bandwidth follow-up discussion : 15 mins
 * Sumanth: D-Bus interfaces for sensors and effecters : 20 mins
 * Opens from HCL on PLDM Firmware Update: 5-10 mins
 
-D-Bus interfaces for sensors and effecters:
+D-Bus interfaces for PLDM sensors and effecters:
 1. Numeric sensors : Re-use the standard phosphor-dbus-interfaces interfaces available today.
 We have sensor.value, sensor.threshold (and additional interfaces to mark available/operational)
 This can be used irrespective of polled v/s evented sensor
+Sensor.type can be introduced ?
 
 2. State Sensors: 
 We do not have standard phosphor-dbus-interface today for state sensors. Do we need a standard
 state sensor interface? What are community's usecases? Intel uses state sensor interface.
+
+High level interface to 
 
 3. Numeric Effecters:
 4. State effecters:
