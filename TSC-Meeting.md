@@ -24,6 +24,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Dec  1 2020    | y    | y     | y   | y     | y     | n     |
 | Tue Dec 15 2020    | y    | y     | y   | n     | n     | y     |
 | Tue Jan 12 2021    | y    | n     | y   | y     | y     | y     |
+| Tue Jan 26 2021    | y    | y     | y   | y     | y     |       |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -38,6 +39,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
 | Tue Jan 12 2021 | y    | y     | y   | ?     | ?     | y     |
 | Tue Jan 26 2021 | y    | ?     | y   | y     | y     | y     |
+| Tue Feb  9 2021 | y    | y     | y   | y     | y     |       |
 
 ## ****Active Topics****
 
@@ -45,9 +47,15 @@ Add new topics to the top of the list, directly underneath
 #### Tue Jan 12 2021
 * big improvements in adoption
 
+#### Tue Jan 26 2021
+* can remove from the agenda.
+
 ### Brad:  OpenBMC 2.9
 #### Tue Jan 12 2021
 * this is happening today
+
+#### Tue Jan 26 2021
+* can remove from the agenda.
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
@@ -69,6 +77,17 @@ Add new topics to the top of the list, directly underneath
   * More contribution, testing, adoption.
 * would it bottom up, organic or top down - building the collaboration.
 
+#### Tue Jan 26 2021
+* DC-SCM - more concrete thing related to OpenBMC.
+* HW-mgmt WG? - can have specs for manageability?
+* Require OCP accepted logo to have open source firmware?
+  * Action *Sai* *Samer* find where BMC OSS is required/recommended.
+* DC-SCM - have an overview at a TSC call?  Guest speaker?  *Samer*
+* Anything else happening in hw-mgmt group?
+* https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit 
+* DC-SCM spec: https://www.opencompute.org/documents/ocp-dc-scm-spec-rev-0-95-pdf14:34
+* The OCP BMC open source requirements is part of the OCP Platform Design Spec, not the OSF Checklist. It is here in section 9.1 https://drive.google.com/file/d/1-AhabATPazAu5ndHryuHgslDQaXgZ8sv/view14:48
+
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
 #### Tue Dec 01 2020
@@ -77,7 +96,7 @@ Add new topics to the top of the list, directly underneath
   * number of people contributing (samer, nancy)
   * degree of fragmentation/collaboration (brad)
   * code quality
-  * number of testcases vs passing/failing tests - test coverage
+  * number of testcases vs passing/failing tests - test coverage (james)
   * code reliability
   * code content - features - absolute number vs percentage, rate of delivery
   * adoption (sai, samer, james, nancy)
@@ -96,8 +115,8 @@ Add new topics to the top of the list, directly underneath
   * how many CVEs
   * time to fix for CVEs
   * number of bugs - time to fix
-  * design review latency, quantity, quality (sai, sagar)
-  * code review latency, quantity, quality (sai, sagar)
+  * design review latency, quantity, quality (sai, sagar, james, nancy) - holding people back.
+  * code review latency, quantity, quality (sai, sagar, nancy)
   * upstream (yocto, systemd, u-boot, linux) engagement.
   * release cadence
 
@@ -114,6 +133,12 @@ Add new topics to the top of the list, directly underneath
 * brainstorm ways to measure improvement.
   * adoption - join ocp 
 * **everyone** mark your top 3 for next time offline.
+
+#### Tue Jan 26 2021
+* what next?  come up with plans to improve on these.
+* looking like code/design review latency is pretty important
+* gerrit has lots of rest apis.
+* *Brad* to ask Kurt about this.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -141,6 +166,13 @@ Add new topics to the top of the list, directly underneath
 #### Tue Jan 12 2021
 * Brad - sent out the note
 * review candidates next time.
+
+#### Tue Jan 26 2021
+* got responses back
+* 10 seems a bit big, so need to whittle down a bit.
+* rotate through?  continuity?
+* elections?  once a year?
+* top of the agenda next time.
 
 ### Brad: New repositories
 ---
