@@ -85,6 +85,7 @@ Genesis boot. Give guidance to the BMC administrator for the following:
 - How to access the BMC (which interfaces are available).
 - Logging in and setting a password.
 - Configure IP.
+- Set or check the BMC's time of day.
 - Add users or configure LDAP.
 - Replace BMCWeb HTTPS site certificate.
 - Disable unneeded interfaces
@@ -106,6 +107,7 @@ An administrator can configure the BMC by using REST APIs as follows:
     - AccountLockoutThreshold
 - /redfish/v1/SessionService properties:
     - SessionTimeout
+- TODO: APIs related the the BMC's time of day
 
 ### Network setup
 See https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/Network/README.md
