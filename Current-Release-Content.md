@@ -1,6 +1,7 @@
 # Release Content for current development cycle
 ## Release 2.10
 * Yocto refresh to "Hardknott" 3.3
+* Deprecated Linux-PAM modules (pam_tally2 and pam_cracklib) removed and replaced by supported modules to maintain compatible equivalent Redfish REST API function. Users may find some minor differences when changing passwords (exactly which new passwords are allowed) and for account lockout behavior (and note the pam_tally2 Linux command will be removed and replaced with its equivalent).
 
 ## Release 2.9
 * Yocto refresh to "Gatesgarth" 3.2
