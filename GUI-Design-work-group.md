@@ -13,12 +13,44 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 02/17/21
+### Agenda
+
 
 ## 02/03/21
 ### Agenda
 - Review WIP
 - Review `Help Wanted` project stories
-- Review `Design Review` project stories 
+- Review `Design Review` project stories
+
+### Attendees
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Michal Szopinski (Intel)
+- Sui Chen
+- Ed Tanous
+- Yoshie Muranaka (IBM)
+- Bruce Mitchell (IBM)
+- Nicole Conser (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Gerrit reviews
+- Agreed that org specfic pages do not require other community members added to the review
+- Anyone interested in repo activity can have Gerrit send email notifications to stay informed
+
+#### Strategy for shared components
+Part of the Gerrit review conversation led to the topic of shared pages that possibly have features or functions included that are organiztion specific. The solutions discussed were:
+
+- Use Redfish `AllowedValues` to determine what content should be displayed on the page
+- Some work would be required in D-Bus
+    - Derick and Gunnar will meet to discuss some of these needs
+
+#### D-Bus Profiler
+Sui will be updating some of the code and  pushing to Gerrit for community review
+- This is a development only feature that seems well received from various community members
 
 ## 01/20/21
 ### Agenda
