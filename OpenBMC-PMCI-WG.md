@@ -11,6 +11,31 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
+Agenda 02/08/2021
+* PLDM FWU
+
+Attendees:
+Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona
+Nvidia - Deepak
+Dell - Dharma
+
+## Minutes 02/080201
+```
+Open :
+Richard - Regarding discord calls, legal is ok to use. Richard and Andrew can have  a dry run and we can move sync meetings to discord.
+Might have to have a meeting in US friendly timezone.
+
+Richard - Since Andrew is not present let us move routing related topic to next week.
+
+Agenda - PLDM FWU design
+
+Richard - Any reason why want bmcweb to talk to pldmd directly?
+Deepak - bmcweb just needs to know about the d-bus api and shouldn't bother about the daemon implementing it. My concern with phosphor-software-manager is that it causes another layer and it causes a new d-bus method to pldmd. We can achieve all these by implementing the item updater and image manager both in pldmd.
+
+
+
+```
+
 Agenda 01/25/2021
 * MCTP routing/reserve bandwidth follow-up discussion : 15 mins
 * Sumanth: D-Bus interfaces for sensors and effecters : 20 mins
