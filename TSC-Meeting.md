@@ -24,7 +24,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Dec  1 2020    | y    | y     | y   | y     | y     | n     |
 | Tue Dec 15 2020    | y    | y     | y   | n     | n     | y     |
 | Tue Jan 12 2021    | y    | n     | y   | y     | y     | y     |
-| Tue Jan 26 2021    | y    | y     | y   | y     | y     |       |
+| Tue Jan 26 2021    | y    | y     | y   | y     | y     | n     |
+| Tue Feb  9 2021    | y    | n     | n   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -39,7 +40,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
 | Tue Jan 12 2021 | y    | y     | y   | ?     | ?     | y     |
 | Tue Jan 26 2021 | y    | ?     | y   | y     | y     | y     |
-| Tue Feb  9 2021 | y    | y     | y   | y     | y     |       |
+| Tue Feb  9 2021 | y    | y     | y   | y     | y     | ?     |
+| Tue Feb 23 2021 | y    | ?     | ?   | y     | y     | y     |
 
 ## ****Active Topics****
 
@@ -173,6 +175,28 @@ Add new topics to the top of the list, directly underneath
 * rotate through?  continuity?
 * elections?  once a year?
 * top of the agenda next time.
+
+#### Tue Feb 09 2021
+* volunteers:
+    * Benjamin Fair - Google
+    * Vernon Mauery - Intel
+    ** Andrei Kartashev - Yadro
+    ** Lei Yu - Bytedance
+    ** Deepak Kodihalli - Nvidia
+    ** Richard Thomaiyar - Intel
+    * Patrick Williams - Facebook
+    ** Andrew Jeffery - IBM
+    * Brad Bishop - IBM
+    * Ed Tanous - Google
+
+* 10 might be a bit much
+* commitment required to attend.
+* Delegation ok?
+* What if you aren't committed enough?
+  * let them figure it out?  if they can't, escalate to the tsc.
+* let them figure out the time zone logistics, no limits based on geo, commitment is required though.
+* target size?  brad likes 5, 6, 7 (by company)
+* form a contract to be approved by tsc, then announce on the mailing list.
 
 ### Brad: New repositories
 ---
