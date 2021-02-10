@@ -15,9 +15,14 @@ Agenda 02/08/2021
 * PLDM FWU
 
 Attendees:
-Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona
-Nvidia - Deepak
+Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard
+
+Nvidia - Deepak, Tom
+
 Dell - Dharma
+
+HCL - Velu, Kumar
+Pavithra, Sampa, Sagar, Jayashankar Padath
 
 ## Minutes 02/080201
 ```
