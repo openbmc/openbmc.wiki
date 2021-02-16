@@ -18,9 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - TBD
 
 ## 02/17/21
-### Agenda
-- Cancelled
-
+### Cancelled due to winter storm
 
 ## 02/03/21
 ### Agenda
