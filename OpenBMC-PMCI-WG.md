@@ -24,7 +24,7 @@ Dell - Dharma
 HCL - Velu, Kumar
 Pavithra, Sampa, Sagar, Jayashankar Padath
 
-## Minutes 02/080201
+## Minutes 02/08/2021
 ```
 Open :
 Richard - Regarding discord calls, legal is ok to use. Richard and Andrew can have  a dry run and we can move sync meetings to discord.
