@@ -16,10 +16,10 @@ Conference ID: 33945974
 
 ## Minutes 02/22/2021
 Attendees:
-Intel (Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard)
-Nvidia (Deepak)
-IBM (Andrew)
-Jeremy Kerr
+ - Intel (Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard)
+ - Nvidia (Deepak)
+ - IBM (Andrew)
+ - Code Construct (Jeremy Kerr)
 ```
 Opens: No opens
 Agenda: 
