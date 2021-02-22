@@ -14,17 +14,14 @@ Conference ID: 33945974
 Agenda 02/08/2021
 * PLDM FWU
 
+## Minutes 02/08/2021
 Attendees:
 Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard
-
 Nvidia - Deepak, Tom
-
 Dell - Dharma
-
 HCL - Velu, Kumar
 Pavithra, Sampa, Sagar, Jayashankar Padath
 
-## Minutes 02/08/2021
 ```
 Open :
 Richard - Regarding discord calls, legal is ok to use. Richard and Andrew can have  a dry run and we can move sync meetings to discord.
@@ -36,8 +33,6 @@ Agenda - PLDM FWU design
 
 Richard - Any reason why want bmcweb to talk to pldmd directly?
 Deepak - bmcweb just needs to know about the d-bus api and shouldn't bother about the daemon implementing it. My concern with phosphor-software-manager is that it causes another layer and it causes a new d-bus method to pldmd. We can achieve all these by implementing the item updater and image manager both in pldmd.
-
-
 
 ```
 
