@@ -11,18 +11,45 @@ Join by phone
 Local dial in number https://dial.intel.com/?id=33945974
 Conference ID: 33945974
 
-## Agenda 02/22/2021
-* PLDM FWU
-* MCTP kernal design
-* Provisional EID logic
+## Agenda 03/08/2021
+* PLDM FWUP
+
+## Minutes 02/22/2021
+Attendees:
+Intel (Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard)
+Nvidia (Deepak)
+IBM (Andrew)
+Jeremy Kerr
+```
+Opens: No opens
+Agenda: 
+MCTP kernel design
+* Richard - MCTP needs to support NULL EID logic to communicate until the EIDs can be assigned by topmost bus owner. Also kernel MCTP design need to have option to support SPDM so that MCTP can send messages with or without SPDM encapsulation.
+Jeremy - In agreement with same.
+
+PLDM FWUP:
+ Deepak - What are the issues that can happen if image manager and image updater is implemented by pldmd? 
+ Richard - The images will be kept in separate staging. How the size of the image will be restricted or it will be cleaned later?
+ Richard - Proposals to update the design.
+ * single point(image updater) where multiple user can upload the image 
+ * common place to manage multicomponent image(PLDM, non-PLDM etc..)
+ * handling image signing 
+ 
+AR's: 
+* Richard/Sumanth to edit the FWUP doc as per the discussions and proposals.
+* Deepak to have a look at libpldm code in Intel-BMC. If good Richard will try to upstream the code with less effort.
+
+Provisional EID logic :
+Richard - We are purging it, as we will directly move to Kernel and kernel design doesn't need Provisional EID
+
+```
 
 ## Minutes 02/08/2021
 Attendees:
 Intel - Smriti, Sumanth, Raja Sekhar, Mansi, Arun, Gokul, Iwona, Richard
 Nvidia - Deepak, Tom
 Dell - Dharma
-HCL - Velu, Kumar
-Pavithra, Sampa, Sagar, Jayashankar Padath
+HCL - Velu, Kumar, Pavithra, Sampa, Sagar, Jayashankar Padath
 
 ```
 Open :
