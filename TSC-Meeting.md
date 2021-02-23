@@ -26,38 +26,26 @@ Add new topics to the top of the list, directly underneath
 | Tue Jan 12 2021    | y    | n     | y   | y     | y     | y     |
 | Tue Jan 26 2021    | y    | y     | y   | y     | y     | n     |
 | Tue Feb  9 2021    | y    | n     | n   | y     | y     | y     |
+| Tue Feb 22 2021    | y    | y     | y   | y     | y     | y     |
 
 ### Next meeting roll call
-| Date            | Brad | Samer | Sai | James | Nancy | Sagar |
-| ---             | ---  | ---   | --- | ---   | ---   | ---   |
-| Tue Aug 25 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Sep  8 2020 | y    | y     | y   | y     | y     | y     |
-| Tue Oct 06 2020 | y    | n     | y   | ?     | y     | ?     |
-| Tue Oct 20 2020 | y    | ?     | y   | y     | y     | y     |
-| Tue Nov  3 2020 | y    | n     | ?   | y     | y     | y     |
-| Tue Nov 17 2020 | y    | ?     | y   | n     | y     | y     |
-| Tue Dec  1 2020 | y    | y     | y   | ?     | y     | y     |
-| Tue Dec 15 2020 | y    | y     | y   | n     | y     | ?     |
-| Tue Jan 12 2021 | y    | y     | y   | ?     | ?     | y     |
-| Tue Jan 26 2021 | y    | ?     | y   | y     | y     | y     |
-| Tue Feb  9 2021 | y    | y     | y   | y     | y     | ?     |
-| Tue Feb 23 2021 | y    | ?     | ?   | y     | y     | y     |
+| Date               | Brad | Samer | Sai | James | Nancy | Sagar |
+| ---                | ---  | ---   | --- | ---   | ---   | ---   |
+| Tue Aug 25 2020    | y    | y     | y   | y     | y     | y     |
+| Tue Sep  8 2020    | y    | y     | y   | y     | y     | y     |
+| Tue Oct 06 2020    | y    | n     | y   | ?     | y     | ?     |
+| Tue Oct 20 2020    | y    | ?     | y   | y     | y     | y     |
+| Tue Nov  3 2020    | y    | n     | ?   | y     | y     | y     |
+| Tue Nov 17 2020    | y    | ?     | y   | n     | y     | y     |
+| Tue Dec  1 2020    | y    | y     | y   | ?     | y     | y     |
+| Tue Dec 15 2020    | y    | y     | y   | n     | y     | ?     |
+| Tue Jan 12 2021    | y    | y     | y   | ?     | ?     | y     |
+| Tue Jan 26 2021    | y    | ?     | y   | y     | y     | y     |
+| Tue Feb  9 2021    | y    | y     | y   | y     | y     | ?     |
+| Tue Feb 23 2021    | y    | ?     | ?   | y     | y     | y     |
+| Tue Mar  9  2021   | y    | y     | y   | y     | y     | y     |
 
 ## ****Active Topics****
-
-### Sai:  Discord vs IRC
-#### Tue Jan 12 2021
-* big improvements in adoption
-
-#### Tue Jan 26 2021
-* can remove from the agenda.
-
-### Brad:  OpenBMC 2.9
-#### Tue Jan 12 2021
-* this is happening today
-
-#### Tue Jan 26 2021
-* can remove from the agenda.
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
@@ -83,7 +71,7 @@ Add new topics to the top of the list, directly underneath
 * DC-SCM - more concrete thing related to OpenBMC.
 * HW-mgmt WG? - can have specs for manageability?
 * Require OCP accepted logo to have open source firmware?
-  * Action *Sai* *Samer* find where BMC OSS is required/recommended.
+  * Action *Sai* *Samer* find where BMC OSF is required/recommended.
 * DC-SCM - have an overview at a TSC call?  Guest speaker?  *Samer*
 * Anything else happening in hw-mgmt group?
 * https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit 
@@ -142,6 +130,12 @@ Add new topics to the top of the list, directly underneath
 * gerrit has lots of rest apis.
 * *Brad* to ask Kurt about this.
 
+#### Tue Feb 23 2021
+* Kurt is willing to help
+* This is ongoing effort
+* sai: **brad** - could the technical oversight forum help identify some goals here?
+* sai: **brad** - revisit the desired metrics discussion with the technical oversight forum for their high priority metric
+
 ### Brad: What is the name of the new repo "forum"
 ---
 #### Tue Nov 17 2020
@@ -178,25 +172,30 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Feb 09 2021
 * volunteers:
-    * Benjamin Fair - Google
-    * Vernon Mauery - Intel
-    ** Andrei Kartashev - Yadro
-    ** Lei Yu - Bytedance
-    ** Deepak Kodihalli - Nvidia
-    ** Richard Thomaiyar - Intel
+    Benjamin Fair - Google
+    Vernon Mauery - Intel
+    * Andrei Kartashev - Yadro
+    * Lei Yu - Bytedance
+    * Deepak Kodihalli - Nvidia
+    * Richard Thomaiyar - Intel
     * Patrick Williams - Facebook
-    ** Andrew Jeffery - IBM
+    Andrew Jeffery - IBM
     * Brad Bishop - IBM
     * Ed Tanous - Google
 
 * 10 might be a bit much
 * commitment required to attend.
-* Delegation ok?
+* Delegation ok? - if necessary
 * What if you aren't committed enough?
   * let them figure it out?  if they can't, escalate to the tsc.
 * let them figure out the time zone logistics, no limits based on geo, commitment is required though.
 * target size?  brad likes 5, 6, 7 (by company)
 * form a contract to be approved by tsc, then announce on the mailing list.
+
+#### Tue Feb 23 2021
+* Brad to recuse himself from the new forum escalation process entirely
+* first agenda item is defining the contract
+* temporary name - technical oversight forum
 
 ### Brad: New repositories
 ---
@@ -327,6 +326,21 @@ sending to the list.
 * will send out an email.
 
 ## ****Completed Topics****
+### Brad:  OpenBMC 2.9
+#### Tue Jan 12 2021
+* this is happening today
+
+#### Tue Jan 26 2021
+* can remove from the agenda.
+
+
+### Sai:  Discord vs IRC
+#### Tue Jan 12 2021
+* big improvements in adoption
+
+#### Tue Jan 26 2021
+* can remove from the agenda.
+
 ---
 ### Video learning series
 ---
