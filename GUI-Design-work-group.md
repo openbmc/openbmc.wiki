@@ -16,6 +16,8 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 03/03/21
 ### Agenda
 - [PostCode support](https://github.com/openbmc/webui-vue/issues/51)
+- Review Factory reset
+- Review Hardware inventory
 - TBD - Add your item or reach out to the email list of [webui channel in discord](https://discord.gg/2nACQ6Xm)
 
 ## 02/17/21
