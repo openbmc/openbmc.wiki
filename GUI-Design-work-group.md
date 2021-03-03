@@ -13,12 +13,48 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 03/17/21
+### Agenda
+- Review Hardware inventory
+- TBD - Add your item or reach out to the email list of [webui channel in discord](https://discord.gg/2nACQ6Xm)
+
 ## 03/03/21
 ### Agenda
 - Discuss [PostCode support](https://github.com/openbmc/webui-vue/issues/51)
 - Review Factory reset
-- Review Hardware inventory
-- TBD - Add your item or reach out to the email list of [webui channel in discord](https://discord.gg/2nACQ6Xm)
+
+### Attendees
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Sui Chen
+- Bruce Mitchell (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Sandeepa Singh (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### PostCode support
+- IBM will be designing a PostCodes page and will share with the community
+- This will be a community facing page
+- Intel has questions about the design as theirs supports multiple boots and is interested in reviewing the design
+- Discussion about PostCodes is happening in the [General Discord channel](https://discord.gg/JBwRBGmB) currently
+
+#### Review of Factory Reset
+- Using the following Redfish API end points:
+    - /redfish/v1/Systems/system/Bios/Actions/Bios.ResetBios
+    - /redfish/v1/Managers/bmc/Actions/Manager.ResetToDefaults
+- Some helper text is IBM-centric and does not reflect other community member implementations
+- Intel has a BMC only and a Host (BIOS) only reset
+- IBM has a BMC and Host or a Host (BIOS) only reset
+- May need to work on determining what options are avaialable based on Redfish to determine GUI interface
+- **Still not clear how we are going to support different content design needs**, i.e. copy or verbiage that is org specific
+
+#### D-Bus profiler
+- Sui stated that work is still moving forward
+- Some have used the tool to uncover issues
+
+### 
 
 ## 02/17/21
 ### Cancelled due to winter storm
