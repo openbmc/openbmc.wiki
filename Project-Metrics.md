@@ -5,7 +5,7 @@ This code commit data was gathered from Gerrit using developers listed there in 
 
 ## Reports
 * [February 2021](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Feb21)
-* [January 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Jan21)
+* [January 2021](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Jan21)
 * [December 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Dec20)
 * [November 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Nov20)
 * [October 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Oct20)
