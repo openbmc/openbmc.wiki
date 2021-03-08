@@ -7,11 +7,13 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Agenda 03/08/2021
 Attendees: 
- - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi
+ - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi, Rajashekar
  - Jeremy
  - Deepak
- - Manoj, Sagar, Kumar, Pavithra
+ - Manoj, Sagar, Pavithra
+ - Velu, Kumar
 * PLDM FWUP
+
 
 ```
 Richard - Kernel design doc looks okay. We can merge the document and subsequent changes can be pushed as document update.
