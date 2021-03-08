@@ -7,11 +7,11 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Agenda 03/08/2021
 Attendees: 
- - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi, Rajashekar
- - Jeremy
- - Deepak
- - Manoj, Sagar, Pavithra
- - Velu, Kumar
+ - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi, Rajashekar (Intel)
+ - Jeremy (CodeConstruct)
+ - Deepak (NVidia)
+ - Manoj, Sagar, Pavithra, Jaypadanth (IBM)
+ - Velu, Kumar(HCL)
 * PLDM FWUP
 
 
