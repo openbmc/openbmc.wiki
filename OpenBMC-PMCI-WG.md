@@ -6,7 +6,30 @@ Weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30), starting 10 Feb 2020
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
 ## Agenda 03/08/2021
+Attendees: 
+ - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi
+ - Jeremy
+ - Deepak
+ - Manoj, Sagar, Kumar, Pavithra
 * PLDM FWUP
+
+```
+Richard - Kernel design doc looks okay. We can merge the document and subsequent changes can be pushed as document update.
+Jeremy - Patrick will look at this one. 
+Richard - MCTP_ADDRESS_ANY has a value; when the first SET_EID/GET_EID is sent out, NULL EID can be sent out. 
+Jeremy - Yes, NULL_EID can be associated with physical address and sent out. If the device responds with a EID also, the same socket can expose the same packet. MCTP Control is special in that way. 
+Richard - If PLDM has to send messages to 3 devices, should the application open 3 sockets? 
+Jeremy - Connect is for requester, bind is for responder. 
+Richard - Message Tag expires if you send a message to a new EID?
+Jeremy - You can retain message tag for old EID by defining a timeout. 
+Richard - Concurrent messages to same EID ?
+Jeremy - Not at socket level but Kernel supports interleaving (with different Message Tags). It is allowed for something like NVMe to send multiple replies to same request with same message tag. 
+
+PLDM Firmware Update:
+
+
+
+```
 
 ## Minutes 02/22/2021
 Attendees:
