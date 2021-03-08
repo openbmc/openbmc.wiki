@@ -1,9 +1,7 @@
 # OpenBMC Project Metrics
-There are many ways to contribute to the project. Code commits alone are not a good indicator of the value a group or individual adds. Use this data carefully, as it may not be a true representation of project contribution.
+There are many ways to contribute to the project. Code commits alone are not a good indicator of the value a group or individual adds. Use this data carefully, as it may not be a true representation of overall project contribution. Contributing to the good of the project can take many forms including: chat conversations, patch reviews, email discussions, meeting attendance and more.  
 
-This data was gathered from Gerrit using developers listed there in the CI-Approved groups, per company.
-
-Autobumps tagged in "topic" are filtered in these reports, as well as all openbmc/openbmc bumps.
+This code commit data was gathered from Gerrit using developers listed there in the CI-Approved groups, per company. In an effort to make these results more accurate, autobumps tagged in "topic" are filtered in these reports. Also, starting in September 2020 forward, the results will also filter out all openbmc/openbmc bumps.
 
 ## Reports
 * [December 2020](https://github.com/krtaylor/OpenBMC-Metrics/blob/master/Reports/Dec20)
