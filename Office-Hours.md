@@ -22,7 +22,7 @@ Dates will be added per quarter.  Please add your name in this wiki page to sign
 |------|-------------|------------------------|----------------
 | Ed Tanous | March 24th 2021 2PM PST | | |
 | Anton Kachalov | April 2021 CET | | |
-| Brad Bishop | May 2021 EST | | |
+| Brad Bishop | May 18th 2021 3PM EST | | |
 | Adriana Kobylak | June 15th 2021 1PM CST | | |
 | Patrick Williams | July 2021 CST | | |
 | Jeremy Kerr | August 2021 AWST | | |
