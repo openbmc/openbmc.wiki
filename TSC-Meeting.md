@@ -1,6 +1,5 @@
 The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
 be posted here.
-
 ### Instructions
 Add new topics to the top of the list, directly underneath
 [Active Topics](#active-topics):
@@ -27,6 +26,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Jan 26 2021    | y    | y     | y   | y     | y     | n     |
 | Tue Feb  9 2021    | y    | n     | n   | y     | y     | y     |
 | Tue Feb 22 2021    | y    | y     | y   | y     | y     | y     |
+| Tue Mar  9 2021    | y    | y     | y   | y     | y     | n     |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -44,6 +44,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Feb  9 2021    | y    | y     | y   | y     | y     | ?     |
 | Tue Feb 23 2021    | y    | ?     | ?   | y     | y     | y     |
 | Tue Mar  9  2021   | y    | y     | y   | y     | y     | y     |
+| Tue Mar 23  2021   | y    | n     | y   | ?     | y     | ?     |
 
 ## ****Active Topics****
 
@@ -77,6 +78,10 @@ Add new topics to the top of the list, directly underneath
 * https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit 
 * DC-SCM spec: https://www.opencompute.org/documents/ocp-dc-scm-spec-rev-0-95-pdf14:34
 * The OCP BMC open source requirements is part of the OCP Platform Design Spec, not the OSF Checklist. It is here in section 9.1 https://drive.google.com/file/d/1-AhabATPazAu5ndHryuHgslDQaXgZ8sv/view14:48
+
+#### Tue Mar 09 2021
+* Section in the OCP platform design spec/template - a section on OpenBMC
+  source code as an option
 
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
@@ -135,6 +140,9 @@ Add new topics to the top of the list, directly underneath
 * This is ongoing effort
 * sai: **brad** - could the technical oversight forum help identify some goals here?
 * sai: **brad** - revisit the desired metrics discussion with the technical oversight forum for their high priority metric
+
+#### Tue Mar 09 2021
+* Topic on hold until the technical oversight forum makes a recommendation.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -197,41 +205,9 @@ Add new topics to the top of the list, directly underneath
 * first agenda item is defining the contract
 * temporary name - technical oversight forum
 
-### Brad: New repositories
----
-#### Tue Oct 06 2020
-* maintainers vote on it?
-* TSC defines the vision to give to a list of people.
-  * *Brad* to draft
-
-#### Tue Oct 20 2020
-* **Brad** still needs to do this.
-
-#### Tue Nov 03 2020
-* Draft sent, wait for feedback from TSC members
-* **all** lets aim for indentifying the list by next time
-
-### Brad: OpenBMC foundation proposal from Kurt Taylor, IBM
----
-* 15 minutes for Kurt
-#### Tue Sep 22 2020
-- current infrastructure at the whim of company budgets, schedules.
-- poorly equiped to handle disaster, maint
-- member funded infrastructure proposal
-- openbmc foundation
-- board of directors, distinct from TSC
-- looking for a green light to take investigation to the next step
-
-* feedback from the tsc
-  * provide a clearer problem statement motivating the proposal?
-  * quantify the problem - specific infrastructure cost burden
-  * what are the defining responsibilites of the board.
-* **Kurt**: comeback/status October 20th
-#### Oct 20 2020
-- Kurt not ready with a comeback yet.
-#### Tue Dec 15 2020
-- Lets figure out the problem before coming up with the solution.
-- remove from the agenda until the problem is better understood
+#### Tue Mar 09 2021
+* Have set up a private discord channel - private for now, possibly open later
+* Next step hash out first meeting time.
 
 ---
 ### Brad: Removing groups, non committers from Github org?
@@ -252,6 +228,61 @@ Add new topics to the top of the list, directly underneath
 #### Tue Dec 01 2020
 documentation says to get added to the github organization.  this isn't required.
 
+
+---
+### x86 reference design update
+---
+#### 8/11/20
+Got a resource to work on build and test hooked into jenkins.
+
+#### Tue Oct 20 2020
+Nothing new to report
+
+#### Tue Nov 03 2020
+* working on real hardware test of intel-bmc build artifacts
+
+#### Tue Jan 12 2021
+* there was a demo of the test suite.  coming soon.
+
+#### Tue Mar 09 2021
+* working in intel-bmc - planning on upstreaming work to robot-framework.
+
+---
+### Next steps for use of master, slave, others
+---
+#### 8/11/20
+**Brad** to draft the guidance and will come back to TSC for review before
+sending to the list.
+
+#### Tue Oct 20 2020
+* No progress.
+
+#### Tue Mar 09 2021
+* No progress.
+
+---
+### Office hours
+---
+#### 8/11/20
+* Once a month to start with.  Can increase/reduce based on success.
+* **Nancy** to send out an email with office hours logistics to anyone
+  experienced, esp maintainers.
+
+#### Tue Oct 20 2020
+* Got reponses.  Hoping to start in November.
+* **Nancy** will get a schedule together.
+
+#### Tue Dec 01 2020
+* could use the office hours function on discord
+
+#### Tue Jan 12 2021
+* will send out an email.
+
+#### Tue Mar 09 2021
+* Nancy has a schedule for office hours for the next year
+* How to sign up?  Wiki?
+
+## ****Completed Topics****
 ---
 ### Brad: Moving off of Gerrit
 ---
@@ -281,51 +312,53 @@ documentation says to get added to the github organization.  this isn't required
 #### Tue Dec 01 2020
 * Check with Andrew
 
+#### Tue Mar 09 2021
+* Ed deployed the Owners plugin
+* sai: does it enable less repos?
+* brad: yes
+* brad: sagar to fix GitHub :-)
+* No change for now.
+* Remove from agenda.
 
+
+### Brad: OpenBMC foundation proposal from Kurt Taylor, IBM
 ---
-### x86 reference design update
+* 15 minutes for Kurt
+#### Tue Sep 22 2020
+- current infrastructure at the whim of company budgets, schedules.
+- poorly equiped to handle disaster, maint
+- member funded infrastructure proposal
+- openbmc foundation
+- board of directors, distinct from TSC
+- looking for a green light to take investigation to the next step
+
+* feedback from the tsc
+  * provide a clearer problem statement motivating the proposal?
+  * quantify the problem - specific infrastructure cost burden
+  * what are the defining responsibilites of the board.
+* **Kurt**: comeback/status October 20th
+#### Oct 20 2020
+- Kurt not ready with a comeback yet.
+#### Tue Dec 15 2020
+- Lets figure out the problem before coming up with the solution.
+- remove from the agenda until the problem is better understood
+
+
+
+### Brad: New repositories
 ---
-#### 8/11/20
-Got a resource to work on build and test hooked into jenkins.
+#### Tue Oct 06 2020
+* maintainers vote on it?
+* TSC defines the vision to give to a list of people.
+  * *Brad* to draft
 
 #### Tue Oct 20 2020
-Nothing new to report
+* **Brad** still needs to do this.
 
 #### Tue Nov 03 2020
-* working on real hardware test of intel-bmc build artifacts
+* Draft sent, wait for feedback from TSC members
+* **all** lets aim for indentifying the list by next time
 
-#### Tue Jan 12 2021
-* there was a demo of the test suite.  coming soon.
-
----
-### Next steps for use of master, slave, others
----
-#### 8/11/20
-**Brad** to draft the guidance and will come back to TSC for review before
-sending to the list.
-
-#### Tue Oct 20 2020
-* No progress.
-
----
-### Office hours
----
-#### 8/11/20
-* Once a month to start with.  Can increase/reduce based on success.
-* **Nancy** to send out an email with office hours logistics to anyone
-  experienced, esp maintainers.
-
-#### Tue Oct 20 2020
-* Got reponses.  Hoping to start in November.
-* **Nancy** will get a schedule together.
-
-#### Tue Dec 01 2020
-* could use the office hours function on discord
-
-#### Tue Jan 12 2021
-* will send out an email.
-
-## ****Completed Topics****
 ### Brad:  OpenBMC 2.9
 #### Tue Jan 12 2021
 * this is happening today
