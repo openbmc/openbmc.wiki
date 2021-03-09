@@ -20,7 +20,7 @@ Dates will be added per quarter.  Please add your name in this wiki page to sign
 ## Schedule
 | Name | Date & Time | Notes from host | Sign up (Name)
 |------|-------------|------------------------|----------------
-| Ed Tanous | March 24th 2021 2PM PST | | |
+| Ed Tanous | March 16th 2021 2PM PST | | |
 | Anton Kachalov | April 2021 CET | | |
 | Brad Bishop | May 18th 2021 3PM EST | | |
 | Adriana Kobylak | June 15th 2021 1PM CST | | |
