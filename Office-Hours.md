@@ -11,8 +11,8 @@ We will be making use of the #Office Hours voice channel in the OpenBMC Discord 
 Please remember to hang up when you are done in the voice channel.
 
 ## How to sign up to ask questions at Office Hours?
-Plesae sign up if you want to make use of an office hour.  If there are no signups within 24hrs, the office hour would be canceled (ie/ host will not show up on the voice channel)
-
+Please sign up if you want to make use of an office hour.  Multiple people can sign up for a slot.
+ If there are no signups within 24hrs, the office hour is canceled (ie/ host will not show up on the voice channel).
 The schedule lists the host's date and time.  Please take note of the timezone.  Each office hour is listed by the host's timezone.
 
 Dates will be added per quarter.  Please add your name in this wiki page to sign up.
