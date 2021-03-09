@@ -1,7 +1,6 @@
-# Office Hours (for newcomers to OpenBMC)
+# For newcomers to OpenBMC
 
-
-# What are the office hours for?
+# What are the Office Hours for?
 OpenBMC can be complex to people learning or evaluating OpenBMC.
 These office hours are staffed by volunteers experienced with OpenBMC where
 newcomers can dial in at a scheduled time and ask questions.  It is meant to be a direct, 1:1 forum for newcomers to get answers, figure out which questions to ask, etc.
