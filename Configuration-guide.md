@@ -75,6 +75,9 @@ Customize the web application: https://gerrit.openbmc-project.xyz/c/openbmc/webu
 ### Image signature.
 This specifies the keys used to create and validate the digital signature over the BMC firmware image.
 See https://github.com/openbmc/openbmc/blob/master/meta-phosphor/classes/image_types_phosphor.bbclass.
+
+Assign SIGNING_KEY to your private key for signing image.  If it is not set, https://github.com/openbmc/openbmc/blob/master/meta-phosphor/recipes-phosphor/flash/phosphor-insecure-signing-key-native.bb will be applied.
+
 TODO: Advice on how to generate and handle private keys.
 
 ## Admin Configuration
