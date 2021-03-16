@@ -1,7 +1,8 @@
 OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications in OpenBMC
 
 ## Meeting Information:
-Weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30), starting 10 Feb 2020
+Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
+Next Meeting on: 22nd March 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
@@ -28,8 +29,6 @@ Richard - Concurrent messages to same EID ?
 Jeremy - Not at socket level but Kernel supports interleaving (with different Message Tags). It is allowed for something like NVMe to send multiple replies to same request with same message tag. 
 
 PLDM Firmware Update:
-
-
 
 ```
 
