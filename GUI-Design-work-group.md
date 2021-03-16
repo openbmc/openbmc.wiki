@@ -15,8 +15,9 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 ## 03/17/21
 ### Agenda
-- Review Hardware inventory
-- TBD - Add your item or reach out to the email list of [webui channel in discord](https://discord.gg/2nACQ6Xm)
+- Firmware: Switch to backup - [Gerrit review](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/41022)
+- Moving TPM out of Power server operations and into Security panel
+- WIP Round table discussion
 
 ## 03/03/21
 ### Agenda
