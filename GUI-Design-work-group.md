@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: March 17, 2021
+**Next Meeting**: March 31, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -13,11 +13,58 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 03/31/21
+### Agenda
+- WIP Round table discussion
+- TBD
+
 ## 03/17/21
 ### Agenda
 - Firmware: Switch to backup - [Gerrit review](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/41022)
 - Moving TPM out of Power server operations and into Security panel
-- WIP Round table discussion
+- Intel hack-a-thon announcement
+- Security confirmation modal
+
+### Attendees
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Bruce Mitchell (IBM)
+- Dixsie Wolmers (IBM)
+- Nicole Conser (IBM)
+- Sandeepa Singh (IBM)
+- Derick Montague (IBM)
+
+### Notes
+#### Firmware: Switch to backup
+- Everyone agreed that the path forward is to use Redfish Allowable Actions
+- Maciej will lead this dicussion in Discord with the community
+- Jason will do the work in BMCWeb
+- One concerns surfaced:
+    - Where will be have a list of all the actions that are supported
+    - Will this be in the schema?
+- Discussed that not all companies will limit file types allowed for upload to .tar files
+    - Determination was to remove the .tar setting in the upload component and remove the helper text
+    - This was only helpful for the UI indicating the files that matched that type
+    - Help wanted story: https://github.com/openbmc/webui-vue/issues/55
+
+#### Moving TPM
+- IBM has suggested moving the Host TPM setting out of the Power server operations page and to the Security panel
+- All agreed this was acceptable with the following requirement:
+    - Label the TPM as `Host TPM` in order to make it clear to the user that are disabling the Host, not the BMC TPM
+
+#### Intel Hack-a-thon
+- Date: 4/19/21 - 4/23/21
+- James (Intel) will also be discussing in the Security Work Group today
+- Some will be security focused and Intel teams will be targeting the GUI
+- Intel volunteered to fix some of the issues, but any issues requiring community triage still need a place to live
+    - Hope that James (Intel) and Joseph (IBM) will have a suggestion for managing any vulnerabilities surfaced by the event
+
+#### Security confirmation modal
+- Intel discussed an idea about a popup notification, possibly at login, indicating to a user that the server settings have left the system in a debug or vulnerable state
+- Bruce suggested this could surface the opportunity and possibly make the state known to bad actors
+- The current solution is to use the Event log service to surface these concerns
+- Discussed possibly making a list of states and potentially having them surfaced on the overview page or in the header to show important states to users.
+
 
 ## 03/03/21
 ### Agenda
