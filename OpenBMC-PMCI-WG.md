@@ -6,10 +6,43 @@ Next Meeting on: 22nd March 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Agenda 03/22/2021
-
+## Agenda 04/05/2021
 * PLDM FWU
-* Supporting RBT in PLDM
+
+## Minutes 3/22/2021
+Attendees: 
+ - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi (Intel)
+ - Jeremy (CodeConstruct)
+ - Andrew, Manoj, Pavithra, Jaypadanth (IBM)
+ - Velu (HCL)
+
+```
+Opens - No Opens
+
+Kernel implementation Plans:
+Richard: Regarding the implementation plans and what binding is targeted immediatelf
+Jeremey: Working in kernel coding now, and as first item will be covering self channel, followed by Serial (which will be easier to debug). Later need to add support for  LPC, I2C.
+Richard: Intel is interested in I2C & PCIe binding, and can contribute / collaborate on the same. 
+
+PLDM FWupdate:
+Richard: Deepak sent message reg confict. So, if no one is having urgent need, then we can postpone this topic to next session.
+Richard: As no concern expressed, postponing this topic to next week.
+
+PLDM over RBT:
+Sumanth: Presented the high level flow of how the PLDM daemon will separate the layer of PLDM over MCTP & PLDM over RBT. With TID (layer type field / bit), we can differentiate it, and accordingly do TID to MC-CH-ID (RBT) conversion or TID to EID mapping conversion. Same needs to be mapped during the TID assignment as well. 
+Richard to Velu: What is the immediate requirement trying to address here & current progress
+Velu: Currently we are working in daemon to do PLDM FW Update, but investigating an issue which makes us not to send more than 58 bytes of data. 
+Richard: NC-SI must support ~1500 bytes of data. How the issue has been verified
+Velu: Yes, it must support 1500 bytes, we confirmed this, because if we send Get Sensor reading command (which comes to 54 bytes), that is working. Because of this, we were not able to put the device in Fw Update mode. 
+Richard: We are interested in PLDM over NC-SI interface. But, we won't be starting in another 2 months (at-least).
+Velu: Ok. Will go through the code, and will ping for any queries
+Richard; Sure.
+
+Up-stream sync: 
+Richard: Will be pushing the changes which we have on our branch to community repo starting from next week. 
+Idea here is to push the changes to review first, and give 3 weeks for comments, based on that next step will be planned / scheduled.
+```
+
 
 ## Agenda 03/08/2021
 Attendees: 
