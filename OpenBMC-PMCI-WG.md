@@ -6,6 +6,11 @@ Next Meeting on: 22nd March 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
+## Agenda 03/22/2021
+
+* PLDM FWU
+* Supporting RBT in PLDM
+
 ## Agenda 03/08/2021
 Attendees: 
  - Richard, Sumanth, Iwona, Gokul, Nidhin, Smriti, Mansi, Rajashekar (Intel)
@@ -14,6 +19,7 @@ Attendees:
  - Manoj, Sagar, Pavithra, Jaypadanth (IBM)
  - Velu, Kumar(HCL)
 * PLDM FWUP
+* MCTP Kernel design
 
 
 ```
