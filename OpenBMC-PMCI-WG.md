@@ -29,6 +29,7 @@ Richard - Concurrent messages to same EID ?
 Jeremy - Not at socket level but Kernel supports interleaving (with different Message Tags). It is allowed for something like NVMe to send multiple replies to same request with same message tag. 
 
 PLDM Firmware Update:
+Sumanth to propose the edits as a separate patch on top of Deepak's patch.
 
 ```
 
