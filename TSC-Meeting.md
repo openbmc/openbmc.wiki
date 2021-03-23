@@ -27,6 +27,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Feb  9 2021    | y    | n     | n   | y     | y     | y     |
 | Tue Feb 22 2021    | y    | y     | y   | y     | y     | y     |
 | Tue Mar  9 2021    | y    | y     | y   | y     | y     | n     |
+| Tue Mar 23 2021    | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -43,8 +44,9 @@ Add new topics to the top of the list, directly underneath
 | Tue Jan 26 2021    | y    | ?     | y   | y     | y     | y     |
 | Tue Feb  9 2021    | y    | y     | y   | y     | y     | ?     |
 | Tue Feb 23 2021    | y    | ?     | ?   | y     | y     | y     |
-| Tue Mar  9  2021   | y    | y     | y   | y     | y     | y     |
-| Tue Mar 23  2021   | y    | n     | y   | ?     | y     | ?     |
+| Tue Mar  9 2021    | y    | y     | y   | y     | y     | y     |
+| Tue Mar 23 2021    | y    | n     | y   | ?     | y     | ?     |
+| Tue Apr  6 2021    | y    | ?     | y   | y     | y     | y     |
 
 ## ****Active Topics****
 
@@ -82,6 +84,18 @@ Add new topics to the top of the list, directly underneath
 #### Tue Mar 09 2021
 * Section in the OCP platform design spec/template - a section on OpenBMC
   source code as an option
+
+#### Tue Mar 23 2021
+* Coreboot, other software stacks have 1st class representation in OCP
+* There is another openbmc community with netflix and twitter...
+* active: OpenBMC community reach out to the customers and increase adoption - actively bring them to our community/forums.
+* passive: Another alternative - can we bring the OCP to our community?
+* we have been passive until now.  Do we want to change?
+* is there value in active?  Yes.
+* Is it urgent?  Not at the moment.
+* Would someone on the TOF volunteer or take turns?
+  * less articulation required here because of a smaller?
+  * Brad to add this as an agenda item.
 
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
@@ -142,7 +156,7 @@ Add new topics to the top of the list, directly underneath
 * sai: **brad** - revisit the desired metrics discussion with the technical oversight forum for their high priority metric
 
 #### Tue Mar 09 2021
-* Topic on hold until the technical oversight forum makes a recommendation.
+* TOF: Topic on hold until the technical oversight forum makes a recommendation.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -209,6 +223,9 @@ Add new topics to the top of the list, directly underneath
 * Have set up a private discord channel - private for now, possibly open later
 * Next step hash out first meeting time.
 
+#### Tue Mar 23 2021
+* First meeting either Thursday or Tuesday
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -247,6 +264,10 @@ Nothing new to report
 #### Tue Mar 09 2021
 * working in intel-bmc - planning on upstreaming work to robot-framework.
 
+#### Tue Mar 23 2021
+* brad: what is the exit criteria?
+* james: When you can test on Intel hardware upstream.
+
 ---
 ### Next steps for use of master, slave, others
 ---
@@ -281,6 +302,10 @@ sending to the list.
 #### Tue Mar 09 2021
 * Nancy has a schedule for office hours for the next year
 * How to sign up?  Wiki?
+
+#### Tue Mar 23 2021
+* Not much sign up
+* should we have a #noob channel?
 
 ## ****Completed Topics****
 ---
