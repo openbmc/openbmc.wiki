@@ -5,7 +5,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: March 31, 2021
+**Next Meeting**: April 14, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -13,10 +13,69 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 04/14/21
+### Agenda
+- Firmware Update - AllowedActions progress
+- Event Logs - Delete all entries progress
+- Redfish Hard coded end points progress
+- Global and OEM content progress
+
 ## 03/31/21
 ### Agenda
-- WIP Round table discussion
-- TBD
+- Round table discussion
+
+### Attendees
+- Jason Bills (Intel)
+- Lukasz Kepinski (Intel)
+- Maciej Magdziarz (Intel)
+- Dixsie Wolmers (IBM)
+- Nicole Conser (IBM)
+- Sukanya Pandey (IBM)
+- Sandeepa Singh (IBM)
+- Derick Montague (IBM)
+
+
+### Notes
+#### Firmware Update - Intel wants to remove copy to running functionality
+- Intel does not support this functionality in their Web UI
+- They are looking for collaboration and support for an AllowedActions update
+    - [Discord conversation](https://discord.com/channels/775381525260664832/776550056391606352/826789448368783401)
+    - [Gerrit patchset](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/41022)
+
+#### Global and OEM content
+- IBM requires translation and has a specific set of content guidelines that may not meet the needs of all community members
+- Our goal is to find consensus when possible, but we do not have a path forward if consensus is not found
+- One page now with IBM specific content in the Factory Reset page that  has helper text that is specific to IBM user needs
+
+#### Event Logs - Intel does not support single delete. 
+- They get a 405, which is corrected based on the Redfish spec
+- Delete is supported by sending a DELETE call for the specific event log entry
+    - Web UI meets spec, but is not a good experience
+- Discussed if there is a need for the trashcan for deleting individual entries when the user can use the checkbox select and perform that action using the action toolbar
+    - Yes, keyboard users need this in order to be able to easily delete entries. The action toolbox is a great for mouse users, but not usable for keyboard users
+    - No easy way to delete all log entries. Actually, it's not possible if pagination is not set to show all as the selections are removed when paging
+        - Unclear if this is a component limitation or an implementation issue
+- When there are a large number of error logs, the performance is too slow and is not practical for non-mouse users
+- IBM will look into a design update to accommodate the deletion of all event logs
+- This issue will be discussed at the next work group
+
+#### Hard coded Redfish endpoints
+- There is a bug that Ed Tanous added that needs to be addressed
+- Intel may have a bug that is related and will be adding information to the story
+
+#### Issues with page redirect not working
+- Intel has been working on page redirect as part of https://github.com/openbmc/webui-vue/issues/28
+- The [patchset in Gerrit](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/36469) has been ongoing and has had more than one author
+- Intel will be looking deepert in the feature
+
+#### IA update
+- IBM has conducted a significant amount of user research and are in the process of a large card sort to integrate IBM functionality into the Web UI
+- A [design review story](https://github.com/openbmc/webui-vue/issues/56) was opened and the findings will be shared with the community 
+
+#### We would like to increase community engagement with the work group and the Web UI
+- Discord activity has increased
+- Dixsie will keep track of the discussion topics that could be discussed at future work groups
+- Dixsie will create a template and post weekly to promote the work group
 
 ## 03/17/21
 ### Agenda
