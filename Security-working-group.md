@@ -259,6 +259,9 @@ todo
 todo
 ### Development process
 This includes planning, designs, reviews, secure coding.
+References:
+ - [CONTRIBUTING](https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md)
+ - Discord > OpenBMC > [#workflows](https://discord.com/channels/775381525260664832/824012611539828808)
 ### Documentation
 These describe where to find information about specifications, architecture, designs, code, and configuration.
 #### Audit logs
