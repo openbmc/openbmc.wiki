@@ -28,6 +28,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Feb 22 2021    | y    | y     | y   | y     | y     | y     |
 | Tue Mar  9 2021    | y    | y     | y   | y     | y     | n     |
 | Tue Mar 23 2021    | y    | n     | y   | y     | y     | y     |
+| Tue Apr  6 2021    | y    | n     | y   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -47,8 +48,29 @@ Add new topics to the top of the list, directly underneath
 | Tue Mar  9 2021    | y    | y     | y   | y     | y     | y     |
 | Tue Mar 23 2021    | y    | n     | y   | ?     | y     | ?     |
 | Tue Apr  6 2021    | y    | ?     | y   | y     | y     | y     |
+| Tue Apr 20 2021    | y    | ?     | y   | y     | y     | y     |
+
+## ****Wish List Backlog****
+* Automated/Integrated CCLA/ICLA management
 
 ## ****Active Topics****
+
+### Learning series
+#### Tue Apr 06 2021
+* 600/700 times learning series videos viewed, very good outcome
+* need some security coverage
+* *Sai* looking into a new mini-workshop/series on security
+* who are the top people working on/focused/passionate about security mini-series?
+* Bring security-wg to the mainstream
+
+### ICLA process needs improvement
+#### Tue Apr 06 2021
+* there is contributor agreement support in gerrit.
+* need to fix the documentation that says submit to the mailing list.
+* This should help the privacy concerns
+* still room for improvement around automation
+* could update the wiki with clear instructions that cla and gerrit ci group is in sync
+* **brad** to fix the 'send to the mailing list documentation' and respond to the thread in #tsc
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
@@ -96,6 +118,9 @@ Add new topics to the top of the list, directly underneath
 * Would someone on the TOF volunteer or take turns?
   * less articulation required here because of a smaller?
   * Brad to add this as an agenda item.
+
+#### Tue Apr 06 2021
+* Still waiting on TOF
 
 ### Sai: Metrics for success for OpenBMC
 * how is the project doing?  What metrics are there for success for OpenBMC
@@ -157,6 +182,9 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Mar 09 2021
 * TOF: Topic on hold until the technical oversight forum makes a recommendation.
+
+#### Tue Apr 06 2021
+* Still waiting on TOF
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -225,6 +253,12 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Mar 23 2021
 * First meeting either Thursday or Tuesday
+
+#### Tue Apr 06 2021
+* First meeting held
+* picked a time, 7am pacific, every other monday
+* transparency is important - this will be in the contract
+* will shoot for 3 sessions/6 weeks for contract
 
 ---
 ### Brad: Removing groups, non committers from Github org?
