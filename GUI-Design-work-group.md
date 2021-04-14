@@ -40,31 +40,31 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 ### Notes
 #### Firmware Update - AllowedActions progress
-- We have not made much progress on this inititive. The conversastion was started in Discord and Gerrit, but there has been minimal activity.
+- We have not made much progress on this initiative. The conversation was started in Discord and Gerrit, but there has been minimal activity.
 - We should discuss again in a future work group
 
 #### Redfish Hard coded end points progress
 - Intel has a bug regarding Chassis power
   - They will start the process of using the odata to get the chassis group and make changes to the Power management page
-  - IBM agreed to help by providing design feedback and guidance for the supporting multiple chassis's on the Power management page
+  - IBM agreed to help by providing design feedback and guidance for supporting multiple chassis's on the Power management page
   - This page is to serve as the first page using hypermedia links
 - Ed Tanous asked if we could agree to not develop any more pages using hard coded endpoints
   - This was agreed upon and we should hold each other accountable
   - Any concerns or challenges can be discussed to find a path forward in Discord
   - Some concerns brought up in the [Help Wanted story](https://github.com/openbmc/webui-vue/issues/43) revolve around the [expand and filter support](https://github.com/openbmc/webui-vue/issues/43#issuecomment-805985558)
-    - Ed suggested that there is some progress that should help make the implmentation of these easier.
+    - Ed suggested that there is some progress that should help make the implementation of these easier.
 
 #### Event Logs - Delete all entries progress
 - Discussed the page design for Intel since they do not support deleting individual log entries
-  - Ed suggested we need to get support for the Allow header so we can based UI on allowable actions
+  - Ed suggested we need to get support for the Allow header so we can base the UI on allowable actions
   - It was suggested that we try to plan for future support and test for the Allow header values for a resource and if not available, fallback to using an environmental value to support the Allow header without requiring UI changes
   - Intel is going to work on this initiative on the event logs page
 - IBM was interested in if other community members use the EventId property in Redfish
-  - They would like to add it to the event logs tabe header
-  - This may not be a good use for all community members. Intel does not populuate EventId and it is an optional Redfish field
+  - They would like to add it to the event logs table header
+  - This may not be a good use for all community members. Intel does not populate the EventId and it is an optional Redfish field
   - There was a suggestion to determine if there could be a dynamic table if it was critical to avoid requiring separate community member pages
   - It was suggested that possibly it was not needed in the table header
-  - There wasn't consensus on this item as we hit the 1 hour work group timebox
+  - There wasn't consensus on this item as we hit the 1 hour work group time box
 
 #### Global and OEM content progress
 - Did not get to talk about this item
