@@ -11,7 +11,10 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Minutes 04/19/2021
 Attendees: 
- - Richard, Sumanth,  (Intel)
+ - Richard, Sumanth, Arun, Smriti, Rajasekhar, Gokul  (Intel)
+ - Manoj (IBM)
+ - Velu (HCL)
+ - Tom, Deepak (Nvidia)
 
 ```
 Opens - No opens
