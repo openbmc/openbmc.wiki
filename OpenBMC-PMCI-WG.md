@@ -7,7 +7,8 @@ Next Meeting on: 22nd March 2021
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
 ## Agenda 04/19/2021
-* PLDM FWU 
+* PLDM FWU
+* libpldm encode/decode error codes
 
 ## Agenda 04/12/2021 - Meeting cancelled due to holiday in BDC.
 ## Agenda 04/05/2021 - Meeting cancelled due to holiday & conflict.
