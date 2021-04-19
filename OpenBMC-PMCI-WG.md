@@ -6,10 +6,25 @@ Next Meeting on: 22nd March 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Agenda 04/19/2021
+## Agenda 05/03/2021
 * PLDM FWU
-* libpldm encode/decode error codes
 
+## Minutes 04/19/2021
+Attendees: 
+ - Richard, Sumanth,  (Intel)
+
+```
+Opens - No opens
+
+PLDM FWU:
+Sumanth discussed bmcweb to phosphor-software-manager interactions and the D-Bus method to invoke a particular daemon for PLDM FWUP.
+
+Sumanth - Intel has implemented only requester side of encode/decode APIs(without downstream device support in PLDM FWU- spec v1.1.0 ). Will be pushing the same to upstream.
+Sumanth - Planning to define separate error codes(enums) for encode/decode APIs other than using PLDM error codes.
+Tom/Deepak - In agreement with the modification. 
+Sumanth - Will look into the efforts needed at pldmd side modifications for the same before making the change.
+
+```
 ## Agenda 04/12/2021 - Meeting cancelled due to holiday in BDC.
 ## Agenda 04/05/2021 - Meeting cancelled due to holiday & conflict.
 
