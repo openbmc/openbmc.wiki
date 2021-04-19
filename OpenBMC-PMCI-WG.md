@@ -15,6 +15,7 @@ Attendees:
  - Manoj (IBM)
  - Velu (HCL)
  - Tom, Deepak (Nvidia)
+ - Joeri, Kumar
 
 ```
 Opens - No opens
