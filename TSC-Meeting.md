@@ -29,6 +29,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Mar  9 2021    | y    | y     | y   | y     | y     | n     |
 | Tue Mar 23 2021    | y    | n     | y   | y     | y     | y     |
 | Tue Apr  6 2021    | y    | n     | y   | y     | y     | y     |
+| Tue Apr 20 2021    | y    | y     | n   | y     | y     | y     |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy | Sagar |
@@ -49,11 +50,15 @@ Add new topics to the top of the list, directly underneath
 | Tue Mar 23 2021    | y    | n     | y   | ?     | y     | ?     |
 | Tue Apr  6 2021    | y    | ?     | y   | y     | y     | y     |
 | Tue Apr 20 2021    | y    | ?     | y   | y     | y     | y     |
+| Tue May  4 2021    | y    | y     | ?   | y     | y     | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
 
 ## ****Active Topics****
+#### Tue Apr 20 2021
+* *Nancy* next OpenBMC hackathon - in a year?
+* *brad* to ask
 
 ### Learning series
 #### Tue Apr 06 2021
@@ -71,6 +76,12 @@ Add new topics to the top of the list, directly underneath
 * still room for improvement around automation
 * could update the wiki with clear instructions that cla and gerrit ci group is in sync
 * **brad** to fix the 'send to the mailing list documentation' and respond to the thread in #tsc
+
+#### Tue Apr 20 2021
+* directions no longer say to send cclas to the list
+* still some work to do to get the repository access controlled
+* Do we need home addresses?
+* *brad* - will see if we can get rid of addresses in CLAs.
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
@@ -260,6 +271,9 @@ Add new topics to the top of the list, directly underneath
 * transparency is important - this will be in the contract
 * will shoot for 3 sessions/6 weeks for contract
 
+#### Tue Apr 20 2021
+* no meeting last time
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -340,6 +354,10 @@ sending to the list.
 #### Tue Mar 23 2021
 * Not much sign up
 * should we have a #noob channel?
+
+#### Tue Apr 20 2021
+* *nancy* remind for the next one in #announcements (or #general)
+* *brad* to ask in #general
 
 ## ****Completed Topics****
 ---
