@@ -16,6 +16,21 @@ This shows configuration items for a [system integrator](https://en.wikipedia.or
 ### Image identification
 Customize the [os-release](https://www.linux.org/docs/man5/os-release.html) file on the BMC's file system.  The default appears as `NAME="Phosphor OpenBMC (Phosphor OpenBMC Project Reference Distro)"` and is set via bitbake variable `DISTRO_NAME` in phosphor-base.inc.
 
+You can find the OpenBMC version like this:
+- If you are in your source tree, `git log -1` will show the commit number.
+- If you have access to the BMC's file system, see file /etc/os-release.
+
+See OpenBMC releases here: https://github.com/openbmc/openbmc/wiki/Releases
+
+### Component software license and version.
+Given a specific OpenBMC version, which versions of open source packages are pulled in and what licenses apply to them?
+
+The bitbake build process can produce license information; this also has the exact source package versions used.  For example, it can reliably tell you which version of OpenSSL was used.  For details, refer to the Yocto project `license.bbclass` and the Yocto project development manual section titled "Maintaining Open Source License Compliance During Your Product's Lifecycle".  OpenBMC builds write this license manifest data to files under build/tmp/deploy/licenses/{your-image-name}/.
+
+Here are some specifics for component parts including the Linux kernel and OpenSSL:
+1. You can find the Linux kernel version from your source, like this: https://github.com/openbmc/openbmc/blob/master/meta-aspeed/recipes-kernel/linux/linux-aspeed_git.bb
+2. You can find the OpenSSL recipe under: https://github.com/openbmc/openbmc/tree/master/poky/meta/recipes-connectivity/openssl
+
 ### Predefined accounts.
 This specifies which accounts are pre-created (if any) such as root and admin.  This also includes account properties including role (aka privilege role), initial password, and access privileges (aka group roles).
 Currently: The root account is created.
@@ -55,6 +70,8 @@ Control if the network IPMI service is enabled by default by adding a bbappend t
 This specifies if the SSH service is built into the image, and if so, if it is enabled by default.
 Currently: SSH is built into the image, along with supporting pieces such as for Linux-PAM and the presence of the "ssh" group in phosphor-user-manager.  It is enabled by default.
 
+The SSH server SSL transport layer security is configured by compile time options here: https://github.com/openbmc/openbmc/blob/master/meta-phosphor/recipes-core/dropbear/dropbear/options.patch
+
 ### BMC console shell access.
 By default, the BMC's serial console provides access to the BMC's command shell.  Configure this as follows:
 - U-boot: See ast-common.h under CONFIG_CONS_INDEX.
@@ -68,6 +85,8 @@ By default, the BMC's serial console provides access to the BMC's command shell.
 See https://github.com/openbmc/bmcweb/blob/master/README.md#configuration 
 
 If wanted, pre-load a mTLS certificate.
+
+The SSL transport layer security is configured here: https://github.com/openbmc/bmcweb/blob/master/include/ssl_key_handler.hpp
 
 ### Web application.
 Customize the web application: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
