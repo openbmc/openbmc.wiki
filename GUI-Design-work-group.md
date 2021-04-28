@@ -18,6 +18,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Firmware Update - AllowedActions
 - Global and OEM content
+- Event logs review
 - BYOT - Bring Your Own Topic
 
 ## 04/14/21
