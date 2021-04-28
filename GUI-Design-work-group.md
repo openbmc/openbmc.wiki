@@ -17,6 +17,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ## 04/28/21
 ### Agenda
 - Firmware Update - AllowedActions
+- Redfish Hard coded end points progress
 - Global and OEM content
 - Event logs review
 - BYOT - Bring Your Own Topic
