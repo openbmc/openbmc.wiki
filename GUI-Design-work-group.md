@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: April 28, 2021
+**Next Meeting**: May 12, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,13 +14,63 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+
+## 05/12/21
+### Agenda
+- Information architecture proposal
+- Redfish Hard coded end points progress
+- [Display NIC status in Network settings](https://github.com/openbmc/webui-vue/issues/59)
+- Firmware Update - AllowedActions
+- Global and OEM content
+- BYOT - Bring Your Own Topic
+
 ## 04/28/21
 ### Agenda
-- Firmware Update - AllowedActions
 - Redfish Hard coded end points progress
-- Global and OEM content
-- Event logs review
-- BYOT - Bring Your Own Topic
+- Event logs review export and delete buttons
+- Post Code logs review ASCII and HEX content and how to support community need
+
+### Attendees
+- Bruce Mitchell (IBM)
+- Derick Montague (IBM)
+- Dixsie Wolmers (IBM)
+- Gunnar Mills (IBM)
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Manojkiran Eda (IBM)
+- Michal Szopiriski (Intel)
+- Nicole Conser (IBM)
+- Parishrut Bhatia (IBM)
+- Priyanka Pilli (IBM)
+- Snehaben Patel (IBM)
+- Sukanya Pandey (IBM)
+
+### Notes
+#### Redfish Hard coded end points progress
+- /redfish/v1/Chassis/AC_Baseboard/Power is an Intel specific endpoint, "/redfish/v1/Chassis/chassis/Power" is IBM 
+  - This is why it is important not to hardcode paths
+  - We should loop through `members` and look through the resources instead
+- Gunnar has sent out informtion to the mail list to discuss support for a single rack servers
+  - Determined as we are waiting for backend changes, the UI will simply use the first item in the `Chasis` collection
+    - There will only be support for one chasis until there is a community need that is raised and supported in Redfish
+
+#### Post Code logs review ASCII and HEX content
+- Conversation taking  place now in discord related to message content (boot count, TS, post code, code in ASCII)
+- Post codes can be presented in hex or ASCII
+- Backend proposal is to split the message objects to have one that has a separate message to support ASCII
+  - Intel suggested that the message args that set type as `number` are part of the challenge
+    - Jason will comment on the Gerrit review to discuss the possibility of moving from type `number` to `string` to allow support for HEX or ASCII and remove the need for anothe message
+- Design needs to add a delete all entries button similar to the one being introduced in event logs
+  - Intel is creating an environmental variable that can be used to hide the trash action on individual table rows for systems that do not support the deletion of individual log entries
+
+#### Event logs
+- Toggle in table for resolve/unresolve introduced 
+  - Intel would like to for there to be a way to show/hide depending on if it is available on the backend 
+- This is similar to delete log entries, which isn't always supported either
+- As functionality grows, to scale, we need to be able to add allowable actions so the GUI can rely on Redfish and not individual configuration variables
+  - Configuration variables should be short term solutions and we should acknowledge that when adding them, we are increasing maintenance complexity and increasing the chance of errors
+  - This should probably be considered technical debt
+
 
 ## 04/14/21
 ### Agenda
