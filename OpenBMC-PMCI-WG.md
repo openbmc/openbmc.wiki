@@ -6,7 +6,9 @@ Next Meeting on: 22nd March 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Agenda 05/03/2021
+## Cancelling Meeting on 05/03/2021 - to take care of priorities by India community members
+
+## Agenda 05/17/2021
 * PLDM FWU
 
 ## Minutes 04/19/2021
