@@ -10,55 +10,83 @@ Add new topics to the top of the list, directly underneath
 ```
 
 ### Attendance
-| Date               | Brad | Samer | Sai | James | Nancy | Sagar |
-| ---                | ---  | ---   | --- | ---   | ---   | ---   |
-| Tue Aug 11 2020    | y    | y     | y   | y     | y     | y     |
-| Tue Aug 25 2020    | y    | y     | y   | y     | y     | y     |
-| Tue Sep  8 2020    |      |       |     |       |       |       |
-| Tue Sep 22 2020    | y    | n     | y   | y     | y     | y     |
-| Tue Oct 06 2020    | y    | n     | y   | y     | y     | y     |
-| Tue Oct 20 2020    | y    | y     | n   | y     | y     | y     |
-| Tue Nov  3 2020    | y    | n     | y   | y     | y     | y     |
-| Tue Nov 17 2020    | y    | y     | y   | n     | y     | y     |
-| Tue Dec  1 2020    | y    | y     | y   | y     | y     | n     |
-| Tue Dec 15 2020    | y    | y     | y   | n     | n     | y     |
-| Tue Jan 12 2021    | y    | n     | y   | y     | y     | y     |
-| Tue Jan 26 2021    | y    | y     | y   | y     | y     | n     |
-| Tue Feb  9 2021    | y    | n     | n   | y     | y     | y     |
-| Tue Feb 22 2021    | y    | y     | y   | y     | y     | y     |
-| Tue Mar  9 2021    | y    | y     | y   | y     | y     | n     |
-| Tue Mar 23 2021    | y    | n     | y   | y     | y     | y     |
-| Tue Apr  6 2021    | y    | n     | y   | y     | y     | y     |
-| Tue Apr 20 2021    | y    | y     | n   | y     | y     | y     |
+| Date            | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---            | ---   |
+| Tue Aug 11 2020 | y    | y     | y   | y     | y              | y     |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y              | y     |
+| Tue Sep  8 2020 |      |       |     |       |                |       |
+| Tue Sep 22 2020 | y    | n     | y   | y     | y              | y     |
+| Tue Oct 06 2020 | y    | n     | y   | y     | y              | y     |
+| Tue Oct 20 2020 | y    | y     | n   | y     | y              | y     |
+| Tue Nov  3 2020 | y    | n     | y   | y     | y              | y     |
+| Tue Nov 17 2020 | y    | y     | y   | n     | y              | y     |
+| Tue Dec  1 2020 | y    | y     | y   | y     | y              | n     |
+| Tue Dec 15 2020 | y    | y     | y   | n     | n              | y     |
+| Tue Jan 12 2021 | y    | n     | y   | y     | y              | y     |
+| Tue Jan 26 2021 | y    | y     | y   | y     | y              | n     |
+| Tue Feb  9 2021 | y    | n     | n   | y     | y              | y     |
+| Tue Feb 22 2021 | y    | y     | y   | y     | y              | y     |
+| Tue Mar  9 2021 | y    | y     | y   | y     | y              | n     |
+| Tue Mar 23 2021 | y    | n     | y   | y     | y              | y     |
+| Tue Apr  6 2021 | y    | n     | y   | y     | y              | y     |
+| Tue Apr 20 2021 | y    | y     | n   | y     | y              | y     |
+| Tue May  4 2021 | y    | n     | n   | y     | y              | y     |
 
 ### Next meeting roll call
-| Date               | Brad | Samer | Sai | James | Nancy | Sagar |
-| ---                | ---  | ---   | --- | ---   | ---   | ---   |
-| Tue Aug 25 2020    | y    | y     | y   | y     | y     | y     |
-| Tue Sep  8 2020    | y    | y     | y   | y     | y     | y     |
-| Tue Oct 06 2020    | y    | n     | y   | ?     | y     | ?     |
-| Tue Oct 20 2020    | y    | ?     | y   | y     | y     | y     |
-| Tue Nov  3 2020    | y    | n     | ?   | y     | y     | y     |
-| Tue Nov 17 2020    | y    | ?     | y   | n     | y     | y     |
-| Tue Dec  1 2020    | y    | y     | y   | ?     | y     | y     |
-| Tue Dec 15 2020    | y    | y     | y   | n     | y     | ?     |
-| Tue Jan 12 2021    | y    | y     | y   | ?     | ?     | y     |
-| Tue Jan 26 2021    | y    | ?     | y   | y     | y     | y     |
-| Tue Feb  9 2021    | y    | y     | y   | y     | y     | ?     |
-| Tue Feb 23 2021    | y    | ?     | ?   | y     | y     | y     |
-| Tue Mar  9 2021    | y    | y     | y   | y     | y     | y     |
-| Tue Mar 23 2021    | y    | n     | y   | ?     | y     | ?     |
-| Tue Apr  6 2021    | y    | ?     | y   | y     | y     | y     |
-| Tue Apr 20 2021    | y    | ?     | y   | y     | y     | y     |
-| Tue May  4 2021    | y    | y     | ?   | y     | y     | y     |
+| Date            | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---            | ---   |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y              | y     |
+| Tue Sep  8 2020 | y    | y     | y   | y     | y              | y     |
+| Tue Oct 06 2020 | y    | n     | y   | ?     | y              | ?     |
+| Tue Oct 20 2020 | y    | ?     | y   | y     | y              | y     |
+| Tue Nov  3 2020 | y    | n     | ?   | y     | y              | y     |
+| Tue Nov 17 2020 | y    | ?     | y   | n     | y              | y     |
+| Tue Dec  1 2020 | y    | y     | y   | ?     | y              | y     |
+| Tue Dec 15 2020 | y    | y     | y   | n     | y              | ?     |
+| Tue Jan 12 2021 | y    | y     | y   | ?     | ?              | y     |
+| Tue Jan 26 2021 | y    | ?     | y   | y     | y              | y     |
+| Tue Feb  9 2021 | y    | y     | y   | y     | y              | ?     |
+| Tue Feb 23 2021 | y    | ?     | ?   | y     | y              | y     |
+| Tue Mar  9 2021 | y    | y     | y   | y     | y              | y     |
+| Tue Mar 23 2021 | y    | n     | y   | ?     | y              | ?     |
+| Tue Apr  6 2021 | y    | ?     | y   | y     | y              | y     |
+| Tue Apr 20 2021 | y    | ?     | y   | y     | y              | y     |
+| Tue May  4 2021 | y    | y     | ?   | y     | y              | y     |
+| Tue May 18 2021 | y    | ?     | ?   | n     | y              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
 
 ## ****Active Topics****
-#### Tue Apr 20 2021
-* *Nancy* next OpenBMC hackathon - in a year?
-* *brad* to ask
+---
+### Next steps for use of master, slave, others
+---
+#### 8/11/20
+**Brad** to draft the guidance and will come back to TSC for review before
+sending to the list.
+
+#### Tue Oct 20 2020
+* No progress.
+
+#### Tue Mar 09 2021
+* No progress.
+
+#### Tue May 04 2021
+* looking for volunteers
+* *brad* add links to the agenda with examples
+* *everyone* prepare for next time, will write in the meeting
+
+---
+### nancy: can we support a self-service model?
+---
+
+---
+### Nancy -> Benjamin
+---
+#### Tue May 04 2021
+* Benjamin here for the rest of the year.
+* Lets add some TSC documentation.
+  * define the scope.
 
 ### Learning series
 #### Tue Apr 06 2021
@@ -82,6 +110,177 @@ Add new topics to the top of the list, directly underneath
 * still some work to do to get the repository access controlled
 * Do we need home addresses?
 * *brad* - will see if we can get rid of addresses in CLAs.
+
+
+### Brad: What is the name of the new repo "forum"
+---
+#### Tue Nov 17 2020
+* *** repository oversight forum *** <- use this as the name
+* design review forum
+* arch review committee
+* tech review forum
+
+* how do I get on the new forum
+  * call for volunteers
+
+* *Brad* tweak wording and resubmit for review.
+
+#### Tue Dec 01 2020
+
+* *Brad* no update
+
+#### Tue Dec 15 2020
+* *Brad* sent out finally
+* sai - seems good to go.
+* brad - should we reorganize?  "OpenBMC SC"
+* sai, sure, but try it out first - 6 months
+
+#### Tue Jan 12 2021
+* Brad - sent out the note
+* review candidates next time.
+
+#### Tue Jan 26 2021
+* got responses back
+* 10 seems a bit big, so need to whittle down a bit.
+* rotate through?  continuity?
+* elections?  once a year?
+* top of the agenda next time.
+
+#### Tue Feb 09 2021
+* volunteers:
+    Benjamin Fair - Google
+    Vernon Mauery - Intel
+    * Andrei Kartashev - Yadro
+    * Lei Yu - Bytedance
+    * Deepak Kodihalli - Nvidia
+    * Richard Thomaiyar - Intel
+    * Patrick Williams - Facebook
+    Andrew Jeffery - IBM
+    * Brad Bishop - IBM
+    * Ed Tanous - Google
+
+* 10 might be a bit much
+* commitment required to attend.
+* Delegation ok? - if necessary
+* What if you aren't committed enough?
+  * let them figure it out?  if they can't, escalate to the tsc.
+* let them figure out the time zone logistics, no limits based on geo, commitment is required though.
+* target size?  brad likes 5, 6, 7 (by company)
+* form a contract to be approved by tsc, then announce on the mailing list.
+
+#### Tue Feb 23 2021
+* Brad to recuse himself from the new forum escalation process entirely
+* first agenda item is defining the contract
+* temporary name - technical oversight forum
+
+#### Tue Mar 09 2021
+* Have set up a private discord channel - private for now, possibly open later
+* Next step hash out first meeting time.
+
+#### Tue Mar 23 2021
+* First meeting either Thursday or Tuesday
+
+#### Tue Apr 06 2021
+* First meeting held
+* picked a time, 7am pacific, every other monday
+* transparency is important - this will be in the contract
+* will shoot for 3 sessions/6 weeks for contract
+
+#### Tue Apr 20 2021
+* no meeting last time
+
+#### Tue May 04 2021
+* contract work ongoing, will come back to TSC with it.
+* *everyone* please look at the Fedora Council documentation.
+
+---
+### Brad: Removing groups, non committers from Github org?
+---
+* No point other than branding.
+* Caveat - committers would own issues.
+* Can we have a different way to showcase contributors and users?
+#### Tue Aug 25 2020
+* General consensus is removing the groups would help with confusion.
+* Need to preserve a mechanism for showcasing involvement.
+#### Tue Oct 20 2020
+* no update
+#### Tue Nov 03 2020
+* no update
+#### Tue Nov 17 2020
+* no update
+
+#### Tue Dec 01 2020
+documentation says to get added to the github organization.  this isn't required.
+
+
+---
+### x86 reference design update
+---
+#### 8/11/20
+Got a resource to work on build and test hooked into jenkins.
+
+#### Tue Oct 20 2020
+Nothing new to report
+
+#### Tue Nov 03 2020
+* working on real hardware test of intel-bmc build artifacts
+
+#### Tue Jan 12 2021
+* there was a demo of the test suite.  coming soon.
+
+#### Tue Mar 09 2021
+* working in intel-bmc - planning on upstreaming work to robot-framework.
+
+#### Tue Mar 23 2021
+* brad: what is the exit criteria?
+* james: When you can test on Intel hardware upstream.
+
+#### Tue May 04 2021
+* james: people staffed to integrate into robot upstream.
+
+---
+### Office hours
+---
+#### 8/11/20
+* Once a month to start with.  Can increase/reduce based on success.
+* **Nancy** to send out an email with office hours logistics to anyone
+  experienced, esp maintainers.
+
+#### Tue Oct 20 2020
+* Got reponses.  Hoping to start in November.
+* **Nancy** will get a schedule together.
+
+#### Tue Dec 01 2020
+* could use the office hours function on discord
+
+#### Tue Jan 12 2021
+* will send out an email.
+
+#### Tue Mar 09 2021
+* Nancy has a schedule for office hours for the next year
+* How to sign up?  Wiki?
+
+#### Tue Mar 23 2021
+* Not much sign up
+* should we have a #noob channel?
+
+#### Tue Apr 20 2021
+* *nancy* remind for the next one in #announcements (or #general)
+* *brad* to ask in #general
+
+#### Tue May 04 2021
+* *brad* ask patrick to make the channel
+* ready to cancel office hours?
+* lets do both for now.  revisit next time.
+
+## ****Future Topics****
+### Hackathon
+#### Tue Apr 20 2021
+* *Nancy* next OpenBMC hackathon - in a year?
+* *brad* to ask
+
+#### Tue May 04 2021
+* brad asked - probably works.
 
 ### Nancy: Developing the relationship with OCP
 #### Tue Dec 15 2020
@@ -196,168 +395,6 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Apr 06 2021
 * Still waiting on TOF
-
-### Brad: What is the name of the new repo "forum"
----
-#### Tue Nov 17 2020
-* *** repository oversight forum *** <- use this as the name
-* design review forum
-* arch review committee
-* tech review forum
-
-* how do I get on the new forum
-  * call for volunteers
-
-* *Brad* tweak wording and resubmit for review.
-
-#### Tue Dec 01 2020
-
-* *Brad* no update
-
-#### Tue Dec 15 2020
-* *Brad* sent out finally
-* sai - seems good to go.
-* brad - should we reorganize?  "OpenBMC SC"
-* sai, sure, but try it out first - 6 months
-
-#### Tue Jan 12 2021
-* Brad - sent out the note
-* review candidates next time.
-
-#### Tue Jan 26 2021
-* got responses back
-* 10 seems a bit big, so need to whittle down a bit.
-* rotate through?  continuity?
-* elections?  once a year?
-* top of the agenda next time.
-
-#### Tue Feb 09 2021
-* volunteers:
-    Benjamin Fair - Google
-    Vernon Mauery - Intel
-    * Andrei Kartashev - Yadro
-    * Lei Yu - Bytedance
-    * Deepak Kodihalli - Nvidia
-    * Richard Thomaiyar - Intel
-    * Patrick Williams - Facebook
-    Andrew Jeffery - IBM
-    * Brad Bishop - IBM
-    * Ed Tanous - Google
-
-* 10 might be a bit much
-* commitment required to attend.
-* Delegation ok? - if necessary
-* What if you aren't committed enough?
-  * let them figure it out?  if they can't, escalate to the tsc.
-* let them figure out the time zone logistics, no limits based on geo, commitment is required though.
-* target size?  brad likes 5, 6, 7 (by company)
-* form a contract to be approved by tsc, then announce on the mailing list.
-
-#### Tue Feb 23 2021
-* Brad to recuse himself from the new forum escalation process entirely
-* first agenda item is defining the contract
-* temporary name - technical oversight forum
-
-#### Tue Mar 09 2021
-* Have set up a private discord channel - private for now, possibly open later
-* Next step hash out first meeting time.
-
-#### Tue Mar 23 2021
-* First meeting either Thursday or Tuesday
-
-#### Tue Apr 06 2021
-* First meeting held
-* picked a time, 7am pacific, every other monday
-* transparency is important - this will be in the contract
-* will shoot for 3 sessions/6 weeks for contract
-
-#### Tue Apr 20 2021
-* no meeting last time
-
----
-### Brad: Removing groups, non committers from Github org?
----
-* No point other than branding.
-* Caveat - committers would own issues.
-* Can we have a different way to showcase contributors and users?
-#### Tue Aug 25 2020
-* General consensus is removing the groups would help with confusion.
-* Need to preserve a mechanism for showcasing involvement.
-#### Tue Oct 20 2020
-* no update
-#### Tue Nov 03 2020
-* no update
-#### Tue Nov 17 2020
-* no update
-
-#### Tue Dec 01 2020
-documentation says to get added to the github organization.  this isn't required.
-
-
----
-### x86 reference design update
----
-#### 8/11/20
-Got a resource to work on build and test hooked into jenkins.
-
-#### Tue Oct 20 2020
-Nothing new to report
-
-#### Tue Nov 03 2020
-* working on real hardware test of intel-bmc build artifacts
-
-#### Tue Jan 12 2021
-* there was a demo of the test suite.  coming soon.
-
-#### Tue Mar 09 2021
-* working in intel-bmc - planning on upstreaming work to robot-framework.
-
-#### Tue Mar 23 2021
-* brad: what is the exit criteria?
-* james: When you can test on Intel hardware upstream.
-
----
-### Next steps for use of master, slave, others
----
-#### 8/11/20
-**Brad** to draft the guidance and will come back to TSC for review before
-sending to the list.
-
-#### Tue Oct 20 2020
-* No progress.
-
-#### Tue Mar 09 2021
-* No progress.
-
----
-### Office hours
----
-#### 8/11/20
-* Once a month to start with.  Can increase/reduce based on success.
-* **Nancy** to send out an email with office hours logistics to anyone
-  experienced, esp maintainers.
-
-#### Tue Oct 20 2020
-* Got reponses.  Hoping to start in November.
-* **Nancy** will get a schedule together.
-
-#### Tue Dec 01 2020
-* could use the office hours function on discord
-
-#### Tue Jan 12 2021
-* will send out an email.
-
-#### Tue Mar 09 2021
-* Nancy has a schedule for office hours for the next year
-* How to sign up?  Wiki?
-
-#### Tue Mar 23 2021
-* Not much sign up
-* should we have a #noob channel?
-
-#### Tue Apr 20 2021
-* *nancy* remind for the next one in #announcements (or #general)
-* *brad* to ask in #general
 
 ## ****Completed Topics****
 ---
