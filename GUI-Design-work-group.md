@@ -22,6 +22,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - [Display NIC status in Network settings](https://github.com/openbmc/webui-vue/issues/59)
 - Firmware Update - AllowedActions
 - Global and OEM content
+- Gerrit Reviewers/CC
 - BYOT - Bring Your Own Topic
 
 ## 04/28/21
