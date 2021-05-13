@@ -29,7 +29,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Firmware Update - AllowedActions
 - Global and OEM content
 - Gerrit Reviewers/CC
-- Information architecture proposal
+- Information architecture study progress
 - BYOT - Bring Your Own Topic
 
 ### Attendees
@@ -47,10 +47,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 
 #### Redfish hardcoded endpoint progress
 - oData value is what should be used to access endpoints 
-    - Bmcweb is currently not supporting this due to some paths being hardcoded in bmcweb
+    - Bmcweb is currently not supporting this due to some paths being hard-coded in bmcweb
 - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/42988 fixes the bug Intel was having
-- Further discussion needed to decide what is optimal for resolving hardcoded endpoint issues
-- Intel would like to update the manage power usage page hardcoded endpoint, sometimes Intel machines have more than one machine that needs to be managed on this page
+- Further discussion needed to decide what is optimal for resolving hard-coded endpoint issues
+- Intel would like to update the manage power usage page hard-coded endpoint, sometimes Intel machines have more than one machine that needs to be managed on this page
 - Removing hard coded paths will be a step process that is based on optimal vs practical implementation and ROI
    - Current plan is to resolve issues as they arise, similar to Chassis story
 - Need a larger conversation with the community to discuss making Chassis discoverable from the service root
@@ -58,14 +58,14 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 #### Display NIC status in Network Settings
 - Network settings page redesign is in progress
 - Need to assess how Default Gateway changes affect the UI https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/24106
-- Intel has requeste more information be added to the design.
+- Intel has requested more information be added to the design.
     - IBM will add this to the design and share back to the group
 
 #### Firmware Update - AllowedActions
-- AllowedActions are the direction the groupl would like to use instead of creating additional logic on the frontend
+- AllowedActions are the direction the group would like to use instead of creating additional logic on the frontend
 - When AllowedActions aren’t used the UI will rely on env variables
 - Env variables need to be reviewed and documented 
-    - Should be added in the Vuepress docs
+    - Should be added in the VuePress docs
     - Rename `Theming` section of docs to `Customization` and include env documentation
 
 #### Language file translations
@@ -78,10 +78,10 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 #### Gerrit Reviewers/CC updated process
 - Reviewers are required to review as code review owners
 - Those tagged in CC can optionally review
-- Intel will discuss internally how they want to proceed with reviews (CC/Reviewer) and bring feedback to next workgroup 
+- Intel will discuss internally how they want to proceed with reviews (CC/Reviewer) and bring feedback to next work group 
 - IBM social contract specifies it is important to review community contributions as well
 
-#### IA proposa
+#### Information architecture study progress
 - In progress study. With goal to gain alignment on what we are doing with the UI between IBM proprietary GUI and OpenBMC
 - 36 total participants across 11 different companies
 - IBM will share out results for community and if there are areas for concern that cannot be resolved, the path will be downstream customization
