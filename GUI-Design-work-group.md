@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: May 12, 2021
+**Next Meeting**: May 26, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,6 +14,13 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+
+## 05/26/21
+### Agenda
+- Information architecture review
+- Network Settings progress
+- BYOT - Bring Your Own Topic
+
 
 ## 05/12/21
 ### Agenda
@@ -24,6 +31,61 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Gerrit Reviewers/CC
 - Information architecture proposal
 - BYOT - Bring Your Own Topic
+
+### Attendees
+- Bruce Mitchell (IBM)
+- Derick Montague (IBM)
+- Dixsie Wolmers (IBM)
+- Jason Bills (Intel)
+- Maciej Magdziarz (Intel)
+- Michal Szopiriski (Intel)
+- Nicole Conser (IBM)
+- Sandeepa Singh (IBM)
+- Sukanya Pandey (IBM)
+
+### Notes
+
+#### Redfish hardcoded endpoint progress
+- oData value is what should be used to access endpoints 
+    - Bmcweb is currently not supporting this due to some paths being hardcoded in bmcweb
+- https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/42988 fixes the bug Intel was having
+- Further discussion needed to decide what is optimal for resolving hardcoded endpoint issues
+- Intel would like to update the manage power usage page hardcoded endpoint, sometimes Intel machines have more than one machine that needs to be managed on this page
+- Removing hard coded paths will be a step process that is based on optimal vs practical implementation and ROI
+   - Current plan is to resolve issues as they arise, similar to Chassis story
+- Need a larger conversation with the community to discuss making Chassis discoverable from the service root
+
+#### Display NIC status in Network Settings
+- Network settings page redesign is in progress
+- Need to assess how Default Gateway changes affect the UI https://gerrit.openbmc-project.xyz/c/openbmc/bmcweb/+/24106
+- Intel has requeste more information be added to the design.
+    - IBM will add this to the design and share back to the group
+
+#### Firmware Update - AllowedActions
+- AllowedActions are the direction the groupl would like to use instead of creating additional logic on the frontend
+- When AllowedActions aren’t used the UI will rely on env variables
+- Env variables need to be reviewed and documented 
+    - Should be added in the Vuepress docs
+    - Rename `Theming` section of docs to `Customization` and include env documentation
+
+#### Language file translations
+- How will language files be managed? Should it be upstream or downstream?
+- Intel is currently not using translations, future translations may only be required in Chinese
+- Verbiage and terms can vary by company. For example: Post codes v. Progress codes
+- Upstream. Translation concerns are that languages other than English can become out of sync if they are not managed regularly
+- IBM translations will be downstream to mitigate concerns with content changing upstream
+
+#### Gerrit Reviewers/CC updated process
+- Reviewers are required to review as code review owners
+- Those tagged in CC can optionally review
+- Intel will discuss internally how they want to proceed with reviews (CC/Reviewer) and bring feedback to next workgroup 
+- IBM social contract specifies it is important to review community contributions as well
+
+#### IA proposa
+- In progress study. With goal to gain alignment on what we are doing with the UI between IBM proprietary GUI and OpenBMC
+- 36 total participants across 11 different companies
+- IBM will share out results for community and if there are areas for concern that cannot be resolved, the path will be downstream customization
+
 
 ## 04/28/21
 ### Agenda
