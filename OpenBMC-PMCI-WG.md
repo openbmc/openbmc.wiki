@@ -10,6 +10,7 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Agenda 05/17/2021
 * PLDM FWU
+* MCTPD D-Bus Interfaces
 
 ## Minutes 04/19/2021
 Attendees: 
