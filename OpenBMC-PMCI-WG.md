@@ -16,7 +16,7 @@ Attendees:
  Tom (Nvidia)
  Jeremy
  Kumar
-
+```
 Jeremy - Update on MCTP kernel - Tree is up at the moment. Fragmentation is in kernel, I2C usage of kernel, other are WIP.
 Testing is done over EVB board, and discussed about PCIe add-on card connected.
 Approx timeline, expecting control & address assignment to be ready by Aug Mid (without bridging).
@@ -30,7 +30,7 @@ Sumanth- Heard that Deepak is also aligning towards the Update-manager based FW 
 Tom - Wil check with Deepak and get back.
 Sumanth - Will be pushing the flow as separate document in review. 
 
-
+```
 ## Minutes 04/19/2021
 Attendees: 
  - Richard, Sumanth, Arun, Smriti, Rajasekhar, Gokul  (Intel)
