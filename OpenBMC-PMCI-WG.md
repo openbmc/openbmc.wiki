@@ -6,11 +6,30 @@ Next Meeting on: 17 May 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Cancelling Meeting on 05/03/2021 - to take care of priorities by India community members
+## Agenda 05/31/2021
+PLDM FW  Update - discussion on design doc review
+MCTP Wrapper - To align with Jermy on kernel implementation. 
 
-## Agenda 05/17/2021
-* PLDM FWU
-* MCTPD D-Bus Interfaces
+## Minutes 05/17/2021
+Attendees: 
+ Richard, Sumanth, Arun, Iwona (Intel)
+ Tom (Nvidia)
+ Jeremy
+ Kumar
+
+Jeremy - Update on MCTP kernel - Tree is up at the moment. Fragmentation is in kernel, I2C usage of kernel, other are WIP.
+Testing is done over EVB board, and discussed about PCIe add-on card connected.
+Approx timeline, expecting control & address assignment to be ready by Aug Mid (without bridging).
+
+# MCTP D-Bus interface:
+Sumanth: Thanked Tom for PLDM review. Looked at the D-Bus interface for MCTP. Please check Intel sent review for the MCTP D-Bus interface for MCTP. Also, what is the use case ? Sumanth discussed about protocol exposing the objects etc.
+Discussed about the kernel implementation and exposure it to the application - (Already captured the same in the documents, hence not capturing it the minutes here).
+
+# PLDM FW update:
+Sumanth- Heard that Deepak is also aligning towards the Update-manager based FW update, or is there any change.
+Tom - Wil check with Deepak and get back.
+Sumanth - Will be pushing the flow as separate document in review. 
+
 
 ## Minutes 04/19/2021
 Attendees: 
