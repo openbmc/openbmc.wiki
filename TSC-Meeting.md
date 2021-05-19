@@ -31,6 +31,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Apr  6 2021 | y    | n     | y   | y     | y              | y     |
 | Tue Apr 20 2021 | y    | y     | n   | y     | y              | y     |
 | Tue May  4 2021 | y    | n     | n   | y     | y              | y     |
+| Tue May 18 2021 | y    | y     | y   | n     | y              | y     |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -53,6 +54,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Apr 20 2021 | y    | ?     | y   | y     | y              | y     |
 | Tue May  4 2021 | y    | y     | ?   | y     | y              | y     |
 | Tue May 18 2021 | y    | ?     | ?   | n     | y              | y     |
+| Tue Jun  1 2021 | y    | ?     | y   | ?     | ?              | n     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -75,6 +77,14 @@ sending to the list.
 * looking for volunteers
 * *brad* add links to the agenda with examples
 * *everyone* prepare for next time, will write in the meeting
+
+#### Tue May 18 2021
+* https://inclusivenaming.org/
+* https://training.linuxfoundation.org/training/inclusive-speaker-orientation/
+* proposed - https://lkml.org/lkml/2020/7/4/229
+* merged - https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=49decddd39e5f6132ccd7d9fdc3d7c470b0061bb
+
+
 
 ---
 ### nancy: can we support a self-service model?
