@@ -258,7 +258,7 @@ systemctl restart systemd-journald.service
 
 - PLDM
 ```
-sed -i 's/0/1/' /etc/default/pldmd
+sed -i 's/0/1/' /etc/default/pldm_verbosity
 systemctl restart pldmd.service
 ```
 
