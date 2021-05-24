@@ -135,7 +135,8 @@ An administrator can configure the BMC by using REST APIs as follows:
 See https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/Network/README.md
 
 ### Site-identity certificate
-Replace the self-signed HTTPS site identity certificate with one signed by a certificate authority (CA).
+Replace the self-signed [HTTPS site identity certificate](https://github.com/openbmc/bmcweb/blob/master/README.md
+) with one signed by a certificate authority (CA).
 Is this URI /xyz/openbmc_project/certs/server/https?
 https://github.com/openbmc/phosphor-dbus-interfaces/tree/master/xyz/openbmc_project/Certs
 
