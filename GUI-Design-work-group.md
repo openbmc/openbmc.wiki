@@ -19,6 +19,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 ### Agenda
 - Information architecture review
 - Network Settings progress
+- Hardware status page - Hardware Type columm in table ([Invision Mockup](https://ibm.invisionapp.com/share/VQO16ZXAGKE))
 - BYOT - Bring Your Own Topic
 
 
