@@ -20,6 +20,7 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Information architecture review
 - Network Settings progress
 - Hardware status page - Hardware Type columm in table ([Invision Mockup](https://ibm.invisionapp.com/share/VQO16ZXAGKE))
+- POST codes and Real-time indicators ([Github story](https://github.com/openbmc/webui-vue/issues/62))
 - BYOT - Bring Your Own Topic
 
 
