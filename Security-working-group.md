@@ -5,14 +5,11 @@
 | [**Security advisories**](https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory)
 
 ## Purpose
-The security working group helps move toward security ideals.
-Recent topics are:
-* Implement best practices from upstream projects, nginx [controls](https://docs.nginx.com/nginx/admin-guide/security-controls) and [advisories](http://nginx.org/en/security_advisories.html) for example.
-* Implement [static code analysis](https://en.wikipedia.org/wiki/Static_program_analysis).  Some repos perform cppcheck as part of the Gerrit code review process.  Details are in https://github.com/openbmc/openbmc-build-scripts.
-* Design focus: User management (for BMC user roles and authorization).
-* Document security-relevant BMC interfaces (attack surfaces) as part of a threat model, and team practices.
-   - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
-   - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/22404 (BMC threat model - in review)
+The security working group helps move toward security ideals.  This group seeks to:
+1. Address security topics as they happen.  For example, discuss reviews which have security impact, or how to apply best practices.
+2. Apply world-class security schemes to produce usable community documentation.  For example, produce architectural descriptions needed by threat models.
+
+The group does not produce definitive work, and is not an authority.  Instead, results from this group should motivate follow-up contributions in community communication channels (such as email and code reviews).
 
 ## Access information (meetings)
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT).
