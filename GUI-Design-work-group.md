@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: May 26, 2021
+**Next Meeting**: June 9, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,6 +14,13 @@
 Hosted by Derick Montague (derick.montague@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+
+## 06/09/21
+### Agenda
+- Login screen design update proposal (Derick)
+- Network Settings progress (Derick)
+- KVM connection bug - https://github.com/openbmc/webui-vue/issues/61
+- BYOT - Bring Your Own Topic
 
 ## 05/26/21
 ### Agenda
@@ -23,6 +30,47 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - POST codes and Real-time indicators ([Github story](https://github.com/openbmc/webui-vue/issues/62))
 - BYOT - Bring Your Own Topic
 
+### Attendees
+- Derick Montague (IBM)
+- Dixsie Wolmers (IBM)
+- Jason Bills (Intel)
+- Parishrut Bhatia (IBM)
+- Sandeepa Singh (IBM)
+- Snehaben Patel (IBM)
+- Sukanya Pandey (IBM)
+
+### Notes
+
+#### Information Architecture (IA) summary
+- IBM is moving forward with IA changes based on feedback from users during a 3 month long IA study
+   - Includes proposed name changes for pages and primary navigation items
+   - First phase could take 2-4 weeks to implement
+- Client sessions will be changed to Sessions upstream
+    - IBM will be making changes downstream to add in the addition of management consoles to the menu name
+- All UI translations will be downstream to mitigate issues with having to keep the translations in sync with the GUI content
+- Firmware was missing from the IA
+    - IA should have been listed in the `Operations` menu
+
+#### Network settings redesign
+- Trying to follow hardware status page patterns that use jump links that allow the user to quickly evaluate and jump to content within the page. This is similar to design changes that were shared for Hardware Inventory.
+
+#### Hardware type table header
+- Hardware type is a label used to represent the `name` property in Redfish
+- It can have duplicative values to the `id` property and should not be part of any page header
+- **Conclusion**: Use Redfish property name (`name`) instead of `hardware type` and move it to the details section for all tables
+    - Users can search if they need to find a name
+- Reviewed jump links
+    - New design this will be a new pattern on longer pages moving forward
+    - Allow the user to quickly evaluate and jump to content within the page.
+
+#### POST codes and Real-time indicators 
+- Post code shown in table header will be the 3rd arg in the PostCode log service
+    - IBM is adding a 4th argument downstream to pass in the ASCII code required by users
+- Export Log - Will create a downloadable JSON file
+- Download additional data - Will download the file associated with the `AdditionalDataURI` property 
+- View in real time button opens a new window that shows post codes updating in real-time
+- To accommodate multiple call to action (CTA) buttons on the page, the `Export all logs` button has been moved closer to the logs table
+- The export all logs button is a way for users to initiate a download of all logs so users do not need to select all the logs from the table and use the batch actions
 
 ## 05/12/21
 ### Agenda
