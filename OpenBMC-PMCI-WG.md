@@ -6,10 +6,26 @@ Next Meeting on: 31 May 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Agenda 05/31/2021
-PLDM FW  Update - discussion on design doc review
+## Agenda 06/14/2021
+Sumanth - MCTP D-Bus interface design
 MCTP Wrapper - To align with Jermy on kernel implementation. 
 
+## Minutes 05/31/2021
+Attendees: 
+ Sumanth, Arun, Iwona, Mansi, Smriti, Gokul, Nidhin (Intel)
+ Tom (Nvidia)
+ Jeremy, Kumar, Manojkiram, Pavithra, Srinivas, Gilbert
+```
+PLDM FW design:
+Rajasekar- Explained PLDM FWUP D-Bus interfaces proposed
+Tom- Does the complete firmware update package will get unpacked by software-manager?
+Sumanth - Only the minimal meta data info to identify the target and information like company signatures(if present) will be extracted in phosphor-software-manager and then the complete package will be handed over to PLDM daemon to proceed.
+Tom- When having multiple target devices, how PLDM firmware update is handled if update is for specific targets or what if target is not specified?
+Rajasekar- The user can use the inventory info exposed by software manager to specify the targets. If none are specified by user the PLDM daemon will update the image for all targets.
+
+Kumar- Any code reference to use PLDM firmware update over NC-SI?
+Sumanth- You can leverage the mctp-wrapper library in the Intel-BMC to bind to different transport layer keeping the PLDM code the same.
+```
 ## Minutes 05/17/2021
 Attendees: 
  Richard, Sumanth, Arun, Iwona (Intel)
