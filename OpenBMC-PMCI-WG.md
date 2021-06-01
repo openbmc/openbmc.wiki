@@ -8,13 +8,16 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Agenda 06/14/2021
 Sumanth - MCTP D-Bus interface design
-MCTP Wrapper - To align with Jermy on kernel implementation. 
+MCTP Wrapper - To align with Jeremy on kernel implementation. 
 
 ## Minutes 05/31/2021
 Attendees: 
- Sumanth, Arun, Iwona, Mansi, Smriti, Gokul, Nidhin (Intel)
- Tom (Nvidia)
- Jeremy, Kumar, Manojkiram, Pavithra, Srinivas, Gilbert
+Sumanth, Arun, Iwona, Mansi, Smriti, Gokul, Nidhin (Intel)
+Tom (Nvidia)
+Jeremy ,Matt Johnston (Code Construct)
+Kumar (HCL)
+Manojkiran, Pavithra (IBM)
+Srinivas, Gilbert
 ```
 PLDM FW design:
 Rajasekar- Explained PLDM FWUP D-Bus interfaces proposed
