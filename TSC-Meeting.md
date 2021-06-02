@@ -125,6 +125,8 @@ sending to the list.
 * Do we need home addresses?
 * *brad* - will see if we can get rid of addresses in CLAs.
 
+#### Kurt: please review new CLA documents -> https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
+
 
 ### Brad: What is the name of the new repo "forum"
 ---
