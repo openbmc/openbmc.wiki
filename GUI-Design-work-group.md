@@ -20,13 +20,14 @@ Hosted by Derick Montague (derick.montague@ibm.com)
 - Login screen design update proposal (Derick)
 - Network Settings progress (Derick)
 - KVM connection bug - https://github.com/openbmc/webui-vue/issues/61
+- Gerrit working agreement discussion
 - BYOT - Bring Your Own Topic
 
 ## 05/26/21
 ### Agenda
 - Information architecture review
 - Network Settings progress
-- Hardware status page - Hardware Type columm in table ([Invision Mockup](https://ibm.invisionapp.com/share/VQO16ZXAGKE))
+- Hardware status page - Hardware Type column in table ([Invision Mockup](https://ibm.invisionapp.com/share/VQO16ZXAGKE))
 - POST codes and Real-time indicators ([Github story](https://github.com/openbmc/webui-vue/issues/62))
 - BYOT - Bring Your Own Topic
 
