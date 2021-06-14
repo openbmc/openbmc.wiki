@@ -6,10 +6,52 @@ Next Meeting on: 14 June 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
-## Agenda 06/14/2021
-Sumanth - MCTP D-Bus interface design
+## Agenda 06/28/2021
 
-Deepak/Tom - Usage of PLDM for packaging of the any updateable component
+
+## Minutes 06/14/2021
+Attendees: 
+Sumanth, Arun, Iwona, Mansi, Smriti, Gokul, Nidhin, Rajashekar (Intel)
+Tom (Nvidia)
+Jeremy (Code Construct)
+Kumar (HCL)
+Manojkiran, Pavithra (IBM)
+Srinivas, Gilbert, Jayashankar, Srinivas
+```
+Opens:
+Iwona: MCTP security arrangements on kernel implementation.
+Jeremy: Planning to add capability to define the packet permissions as a table
+Iwona: How about in case of responder?
+Jeremy: Will come up with a document to address security and will review the same.
+
+Sumanth: Concern about NVMe-MI basic implementation going to dbus-sensors repo.
+Will be continuing the discussion on gerrit.
+
+Velumani: Can the PLDM sensors be monitored over redfish?
+Tom: No, the community PLDM sensors are not exposed on redfish. The community implementation is basically responder flow. But there are some host sensors wich are exposed.
+Sumanth: Intel implementation has the D-Bus exposure using Sensor.Value interface. Sumanth to give reference to implementation.
+
+Velumani: we have requirement to update NIC-C firmware through PLDM. Is the same redfish uri for the PLDM firmware update and BMC firmware update?
+Sumanth/Tom: we have 2 PLDM firmware update design docs in review which explains the details.
+
+Sumanth: MCTP D-Bus interfaces review
+Tom: planning to give network ID and UUID along with EID to expose endpoint
+Jeremy: The socket implementation needs network id and EID to identify the endpoint but the UUID can be an optional
+Sumanth: Is this same as the spec defined network id which is optional. 
+Jeremy: not exactly the same, its the network id needed to track the physical location of the device explained in kernel readme
+Sumanth: Is it possible to have binding specific filtering?
+Jeremy: interested to know the use case for the same.
+Sumanth: We can have a separate discussion later when its needed.
+
+
+Deepak: Detail on PLDM packaging for non PLDM type
+Can certain UA implementation use the PLDM packaging to package non PLDM devices as well. Handling different packaging on seems difficult, which triggered this thought.
+Sumanth: How the enumerations will handle
+Sumanth: does the existing update mechanism move to PLDM (existing BIOS and BMC update mechanism)?
+Deepak: If there are platforms without any PLDM capable device then there this may not be used
+Sumanth: the proposal seems ok but to co-exist the same with previous update mechanisms in place will be tricky. How to address that?
+Deepak: Planning to do it as an optional feature. PLDM daemon will be responsible to handle the other non PLDM type updates as well where it may not support PLDM.
+```
 
 ## Minutes 05/31/2021
 Attendees: 
