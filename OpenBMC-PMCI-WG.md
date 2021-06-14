@@ -31,7 +31,7 @@ Velumani: Can the PLDM sensors be monitored over redfish?
 Tom: No, the community PLDM sensors are not exposed on redfish. The community implementation is basically responder flow. But there are some host sensors wich are exposed.
 Sumanth: Intel implementation has the D-Bus exposure using Sensor.Value interface. Sumanth to give reference to implementation.
 
-Velumani: we have requirement to update NIC-C firmware through PLDM. Is the same redfish uri for the PLDM firmware update and BMC firmware update?
+Velumani: we have requirement to update NIC-SI firmware through PLDM. Is the same redfish uri for the PLDM firmware update and BMC firmware update?
 Sumanth/Tom: we have 2 PLDM firmware update design docs in review which explains the details.
 
 Sumanth: MCTP D-Bus interfaces review
