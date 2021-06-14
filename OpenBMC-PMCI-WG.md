@@ -2,13 +2,13 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
-Next Meeting on: 31 May 2021
+Next Meeting on: 14 June 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
 ## Agenda 06/14/2021
 Sumanth - MCTP D-Bus interface design
-MCTP Wrapper - To align with Jeremy on kernel implementation. 
+Deepak/Tom - Usage of PLDM for packaging of the components
 
 ## Minutes 05/31/2021
 Attendees: 
