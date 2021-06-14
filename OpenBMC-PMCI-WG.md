@@ -8,7 +8,8 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 
 ## Agenda 06/14/2021
 Sumanth - MCTP D-Bus interface design
-Deepak/Tom - Usage of PLDM for packaging of the components
+
+Deepak/Tom - Usage of PLDM for packaging of the any updateable component
 
 ## Minutes 05/31/2021
 Attendees: 
