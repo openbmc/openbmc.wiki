@@ -32,34 +32,49 @@ Add new topics to the top of the list, directly underneath
 | Tue Apr 20 2021 | y    | y     | n   | y     | y              | y     |
 | Tue May  4 2021 | y    | n     | n   | y     | y              | y     |
 | Tue May 18 2021 | y    | y     | y   | n     | y              | y     |
+| Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
 
 ### Next meeting roll call
-| Date            | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
-| ---             | ---  | ---   | --- | ---   | ---            | ---   |
-| Tue Aug 25 2020 | y    | y     | y   | y     | y              | y     |
-| Tue Sep  8 2020 | y    | y     | y   | y     | y              | y     |
-| Tue Oct 06 2020 | y    | n     | y   | ?     | y              | ?     |
-| Tue Oct 20 2020 | y    | ?     | y   | y     | y              | y     |
-| Tue Nov  3 2020 | y    | n     | ?   | y     | y              | y     |
-| Tue Nov 17 2020 | y    | ?     | y   | n     | y              | y     |
-| Tue Dec  1 2020 | y    | y     | y   | ?     | y              | y     |
-| Tue Dec 15 2020 | y    | y     | y   | n     | y              | ?     |
-| Tue Jan 12 2021 | y    | y     | y   | ?     | ?              | y     |
-| Tue Jan 26 2021 | y    | ?     | y   | y     | y              | y     |
-| Tue Feb  9 2021 | y    | y     | y   | y     | y              | ?     |
-| Tue Feb 23 2021 | y    | ?     | ?   | y     | y              | y     |
-| Tue Mar  9 2021 | y    | y     | y   | y     | y              | y     |
-| Tue Mar 23 2021 | y    | n     | y   | ?     | y              | ?     |
-| Tue Apr  6 2021 | y    | ?     | y   | y     | y              | y     |
-| Tue Apr 20 2021 | y    | ?     | y   | y     | y              | y     |
-| Tue May  4 2021 | y    | y     | ?   | y     | y              | y     |
-| Tue May 18 2021 | y    | ?     | ?   | n     | y              | y     |
-| Tue Jun  1 2021 | y    | ?     | y   | ?     | ?              | n     |
+| Date             | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
+| ---              | ---  | ---   | --- | ---   | ---            | ---   |
+| Tue Aug 25 2020  | y    | y     | y   | y     | y              | y     |
+| Tue Sep  8 2020  | y    | y     | y   | y     | y              | y     |
+| Tue Oct 06 2020  | y    | n     | y   | ?     | y              | ?     |
+| Tue Oct 20 2020  | y    | ?     | y   | y     | y              | y     |
+| Tue Nov  3 2020  | y    | n     | ?   | y     | y              | y     |
+| Tue Nov 17 2020  | y    | ?     | y   | n     | y              | y     |
+| Tue Dec  1 2020  | y    | y     | y   | ?     | y              | y     |
+| Tue Dec 15 2020  | y    | y     | y   | n     | y              | ?     |
+| Tue Jan 12 2021  | y    | y     | y   | ?     | ?              | y     |
+| Tue Jan 26 2021  | y    | ?     | y   | y     | y              | y     |
+| Tue Feb  9 2021  | y    | y     | y   | y     | y              | ?     |
+| Tue Feb 23 2021  | y    | ?     | ?   | y     | y              | y     |
+| Tue Mar  9 2021  | y    | y     | y   | y     | y              | y     |
+| Tue Mar 23 2021  | y    | n     | y   | ?     | y              | ?     |
+| Tue Apr  6 2021  | y    | ?     | y   | y     | y              | y     |
+| Tue Apr 20 2021  | y    | ?     | y   | y     | y              | y     |
+| Tue May  4 2021  | y    | y     | ?   | y     | y              | y     |
+| Tue May 18 2021  | y    | ?     | ?   | n     | y              | y     |
+| Tue Jun  1 2021  | y    | ?     | y   | ?     | ?              | n     |
+| Tue Jun 29 2021  | y    | y     | n   | y     | ?              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
+* Learning series
+  * 600/700 times learning series videos viewed, very good outcome
+  * need some security coverage
+  * *Sai* looking into a new mini-workshop/series on security
+  * who are the top people working on/focused/passionate about security mini-series?
+  * Bring security-wg to the mainstream
 
 ## ****Active Topics****
+---
+### OCP OpenBMC project update
+---
+#### Tue Jun 15 2021
+* Brad - I will submit an abstract for a "OpenBMC status update"
+* Sai - due shortly (closes 7/23)
+
 ---
 ### Next steps for use of master, slave, others
 ---
@@ -84,31 +99,24 @@ sending to the list.
 * proposed - https://lkml.org/lkml/2020/7/4/229
 * merged - https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=49decddd39e5f6132ccd7d9fdc3d7c470b0061bb
 
-
+#### Tue Jun 15 2021
+* Sai: start with something basic like Linux.
+* Brad: are there any licensing issues?
+* Brad will submit the document we drafted on the call.
+* We will all revieew the feedback in two weeks.
+* Sai: advertise on the list.
+* Brad: will do.
 
 ---
 ### nancy: can we support a self-service model?
 ---
 
----
-### brad: dmca takedown notices
----
-
----
 ### Nancy -> Benjamin
 ---
 #### Tue May 04 2021
 * Benjamin here for the rest of the year.
 * Lets add some TSC documentation.
   * define the scope.
-
-### Learning series
-#### Tue Apr 06 2021
-* 600/700 times learning series videos viewed, very good outcome
-* need some security coverage
-* *Sai* looking into a new mini-workshop/series on security
-* who are the top people working on/focused/passionate about security mini-series?
-* Bring security-wg to the mainstream
 
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
@@ -127,6 +135,8 @@ sending to the list.
 
 #### Kurt: please review new CLA documents -> https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
 
+#### Tue Jun 15 2021
+* brad: TSC members to check with respective legal teams and come back and +1 as indicator of legal approval.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -208,6 +218,13 @@ sending to the list.
 #### Tue May 04 2021
 * contract work ongoing, will come back to TSC with it.
 * *everyone* please look at the Fedora Council documentation.
+
+#### Tue Jun 15 2021
+* brad: not much progress.   meetings being canceled.
+* brad: will send out a link to the draft
+* sai: should you propose a drop-dead date?
+* brad: I will propose that.
+* sai: can you work on real problems in parallel with defining the process?
 
 ---
 ### Brad: Removing groups, non committers from Github org?
@@ -413,6 +430,15 @@ Nothing new to report
 * Still waiting on TOF
 
 ## ****Completed Topics****
+---
+### brad: dmca takedown notices
+---
+#### Tue Jun 15 2021
+* Brad needs to talk with Patrick more about what this was.
+* Sai: we can wait until there is use case that appears.
+
+---
+
 ---
 ### Brad: Moving off of Gerrit
 ---
