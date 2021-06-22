@@ -18,6 +18,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ## 06/23/21
 ### Agenda
 - PCIe Hardware Topology (Parishrut)
+- I/O Enclosure Settings (Priyanka)
 
 ## 06/09/21
 ### Agenda
