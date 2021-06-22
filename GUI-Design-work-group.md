@@ -28,6 +28,36 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Gerrit working agreement discussion
 - BYOT - Bring Your Own Topic
 
+### Attendees
+- Derick Montague (IBM)
+- Dixsie Wolmers (IBM)
+- Jason Bills (Intel)
+- Parishrut Bhatia (IBM)
+- Sandeepa Singh (IBM)
+- Snehaben Patel (IBM)
+- Sukanya Pandey (IBM)
+
+### Notes
+
+#### Login page
+- all agreed in the direction
+- Intel going to discuss OpenBMC logo and text with team as they have a solution already
+
+#### Network Settings progress
+- Intel wants to add Link status and speed
+- IBM showed Network settings access
+- All agreed that  direction was good
+- Discussed if values are not present, we will use existing patter of "--" as value
+- IBM will be posting the first iteration for feedback and to assure it meets the needs of the community
+
+#### KVM connection bug - https://github.com/openbmc/webui-vue/issues/61 
+- Bug is posted in Help Wanted board
+- IBM does not use KVM and asks if others can review the bug
+
+#### Gerrit working agreement discussion
+- Changes will only be merged if all comments are resolved and acknowledged  (“Ack”) or marked as “done.”
+
+
 ## 05/26/21
 ### Agenda
 - Information architecture review
