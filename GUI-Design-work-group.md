@@ -29,13 +29,12 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - BYOT - Bring Your Own Topic
 
 ### Attendees
+- Maciej Magdziarz (Intel)
 - Derick Montague (IBM)
 - Dixsie Wolmers (IBM)
 - Jason Bills (Intel)
-- Parishrut Bhatia (IBM)
 - Sandeepa Singh (IBM)
 - Snehaben Patel (IBM)
-- Sukanya Pandey (IBM)
 
 ### Notes
 
