@@ -19,6 +19,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ### Agenda
 - PCIe Hardware Topology (Parishrut)
 - I/O Enclosure Settings (Priyanka)
+- Login Page Redesign
 
 ## 06/09/21
 ### Agenda
