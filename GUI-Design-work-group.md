@@ -20,6 +20,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - PCIe Hardware Topology (Parishrut)
 - I/O Enclosure Settings (Priyanka)
 - Login Page Redesign
+- [KVM Bug Patch](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44223)
 
 ## 06/09/21
 ### Agenda
