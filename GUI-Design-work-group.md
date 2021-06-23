@@ -17,8 +17,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 06/23/21
 ### Agenda
-- PCIe Hardware Topology (Parishrut)
-- I/O Enclosure Settings (Priyanka)
+- PCIe Hardware Topology
+- I/O Enclosure Settings 
 - [Login Page Redesign](https://github.com/openbmc/webui-vue/issues/63)
 - [KVM Bug Patch](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44223)
 
