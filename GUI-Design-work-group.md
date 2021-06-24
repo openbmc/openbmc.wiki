@@ -22,6 +22,58 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [Login Page Redesign](https://github.com/openbmc/webui-vue/issues/63)
 - [KVM Bug Patch](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44223)
 
+### Attendees
+- Dixsie Wolmers (IBM)
+- Andrei (Intel)
+- Sandeepa Singh(IBM)
+- Parishrut Bhatia (IBM)
+- Bruce Mitchell (IBM)
+- Maciej (Intel)
+- Jason Bills (Intel)
+- Derick Montague (IBM)
+​
+### Notes
+#### PCIe Hardware Topology (Low fidelity Mock-up)
+- This page is to check status of cabling and links, cable type and length, port locations and link type/speed/width
+- Resetting link shuts off link briefly - Modal is used to ask user’s if they are sure since this is a disruptive activity
+- User’s are able to toggle location/identify LEDs
+- Question 1: Is this a feature used by other community members? If yes, is there any part of this page you don’t use?
+  - This is still being worked on w/ Redfish, this design is just a proposal based on user feedback. Table properties are TBD
+  - Intel - this level of detail may not have been seen before
+    - May be useful, but no certain
+  - IBM - This page can be excluded using custom navigation
+- This proposal is available on the mail list
+​
+#### I/O enclosure settings
+- This feature allows users to access enclosure location, type, serial number, firmware and location LED status
+- Question: Is this useful for community members? If yes, are there any terms that do not make sense?
+  - Intel
+    - does not have this feature
+    - does not use Dumps page or resource dumps
+    - plan to add host boot dumps in the future
+- There is a kernel dump coming that may be valuable to the community
+  - If true, the dump listing may have value, but not the ability to initiate dumps
+  - Will evaluate in the future
+​
+#### Login Page Redesign
+- Concern on “BMC System Management” page title
+  - Can this be configurable? This title could vary by company
+  - Title size should allow for visible hierarchy between brand logo, title and login section
+  - Companies can customize this title via the translation files downstream
+- Purpose of redesign is to focus on aesthetic-usability effect
+  - Company branding over OpenBMC branding being the main focus
+  - The cleaner design will help to foster a positive attitude about the web-ui starting at the login screen
+- Discussed using temporary logo in place of brand logo that can be updated downstream
+​
+#### KVM
+- Gerrit change has 2 +1’s
+- Intel having concern with permissions on KVM
+  - Current privilege settings allow pages to be shown or hidden based on privilege (upstream), redirects with 403 Unauthorized page
+  - Hiding and showing parts of a page based on privilege is something to be discussed at a later date and based on problem statements that need resolution
+​
+#### Other
+- Intel seeing event log time stamp after 24 hours ex: 24:24 [chrome bug](https://support.google.com/chrome/thread/29828561/chrome-80-shows-timestamp-24-xx-instead-of-00-00?hl=en)
+
 ## 06/09/21
 ### Agenda
 - Login screen design update proposal (Derick)
