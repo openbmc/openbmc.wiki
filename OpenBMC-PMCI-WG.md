@@ -9,6 +9,25 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 ## Agenda 06/28/2021
 1) MCTP Transport Wrapper
 
+## Minutes 06/28/2021
+Attendees: 
+Sumanth, Arun, Iwona, Mansi, Smriti, Nidhin, Rajashekar (Intel)
+Tom (Nvidia)
+Jeremy (Code Construct)
+Kumar (HCL)
+Manojkiran, Pavithra (IBM)
+Dharma, Srinivas, Gilbert, Jayashankar, Logananth, Naveen, Sagar, Selvamuthu
+```
+Opens: 
+Jeremy: Need more details(documentation/ Spec) on Nvidia Mellanox card
+Tom: Will check with team and try to get details
+
+Sumanth: MCTP Wrapper detailed
+Jeremy: Not interested to have a wrapper with hard dependency(usage of sdbusplus) to OpenBMC. But ok to have it for OpenBMC specific use case.
+Planning to have control particle daemon written in C as part of generic utilities tools which can be used outside OpenBMC also.
+Sumanth: Will come up with a design doc for review.
+```
+
 
 ## Minutes 06/14/2021
 Attendees: 
