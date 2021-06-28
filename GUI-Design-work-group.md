@@ -15,6 +15,11 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 
+## 07/07/21
+### Agenda
+- Server overview
+- Application header content
+
 ## 06/23/21
 ### Agenda
 - PCIe Hardware Topology
