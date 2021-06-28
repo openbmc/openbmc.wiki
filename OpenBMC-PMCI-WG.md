@@ -7,7 +7,7 @@ Next Meeting on: 14 June 2021
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
 
 ## Agenda 06/28/2021
-1) MCTP Wrapper
+1) MCTP Transport Wrapper
 
 
 ## Minutes 06/14/2021
