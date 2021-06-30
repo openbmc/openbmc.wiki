@@ -33,6 +33,7 @@ Add new topics to the top of the list, directly underneath
 | Tue May  4 2021 | y    | n     | n   | y     | y              | y     |
 | Tue May 18 2021 | y    | y     | y   | n     | y              | y     |
 | Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
+| Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
 
 ### Next meeting roll call
 | Date             | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -57,6 +58,7 @@ Add new topics to the top of the list, directly underneath
 | Tue May 18 2021  | y    | ?     | ?   | n     | y              | y     |
 | Tue Jun  1 2021  | y    | ?     | y   | ?     | ?              | n     |
 | Tue Jun 29 2021  | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 13 2021  | y    | y     | n   | y     | ?              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -74,6 +76,11 @@ Add new topics to the top of the list, directly underneath
 #### Tue Jun 15 2021
 * Brad - I will submit an abstract for a "OpenBMC status update"
 * Sai - due shortly (closes 7/23)
+
+#### Tue Jun 29 2021
+* Brad - still planning on doing this.
+* Sai - New PLDM function.  Multi-host support.
+* Sagar - highlight what has changed in Redfish.
 
 ---
 ### Next steps for use of master, slave, others
@@ -107,6 +114,9 @@ sending to the list.
 * Sai: advertise on the list.
 * Brad: will do.
 
+#### Tue Jun 29 2021
+* Brad: submitted yesterday.  Review feedback next time.
+
 ---
 ### nancy: can we support a self-service model?
 ---
@@ -137,6 +147,9 @@ sending to the list.
 
 #### Tue Jun 15 2021
 * brad: TSC members to check with respective legal teams and come back and +1 as indicator of legal approval.
+
+#### Tue Jun 29 2021
+* brad: reminder to please do this.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -226,6 +239,12 @@ sending to the list.
 * brad: I will propose that.
 * sai: can you work on real problems in parallel with defining the process?
 
+#### Tue Jun 29 2021
+* brad: met last two weeks, meet weekly
+* brad: should have something for this team to review in a month.
+* sai: need an escalation path - cannot build consensus forever.
+* brad: make sure the tof frames votes correctly - not X vs Y but X - yes,no Y - yes, no
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -245,6 +264,22 @@ sending to the list.
 #### Tue Dec 01 2020
 documentation says to get added to the github organization.  this isn't required.
 
+#### Tue Jun 29 2021
+brad: should we revisit - we keep getting forked?
+james: test to pass, minimum bar to meet.
+brad: is this important right now?
+james: yes.  OpenBMC in name only.  Suggests OpenBMC compliancy.
+sai: forking is a common fact.
+samer: add incentives by listed products somewhere, with criteria.
+brad: should I remove from the agenda?
+sai: when OCP publishes OpenBMC - customers think this is OpenBMC.
+sai: this could be a problem for customers - don't have the latest.
+sai: we should do more, to improve adoption.  forking best practices.
+sagar: ocp should consider contribution back to LF for criteria for OCP listing
+samer: other oss firmware projects lost this fight.  everyone uses TC, little contribution back.  lots of forks.
+samer: this hasn't seemed to be a large issue.
+james: misleading using the name but everything has changed.
+sai: will check with OCP on the contribution back to LF criteria.
 
 ---
 ### x86 reference design update
