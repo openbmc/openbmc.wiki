@@ -132,13 +132,14 @@ An administrator can configure the BMC by using REST APIs as follows:
 - TODO: APIs related the the BMC's time of day
 
 ### Network setup
-See https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/xyz/openbmc_project/Network/README.md
+See https://github.com/openbmc/phosphor-dbus-interfaces/blob/master/yaml/xyz/openbmc_project/Network/README.md
 
 ### Site-identity certificate
 Replace the self-signed [HTTPS site identity certificate](https://github.com/openbmc/bmcweb/blob/master/README.md
 ) with one signed by a certificate authority (CA).
 Is this URI /xyz/openbmc_project/certs/server/https?
-https://github.com/openbmc/phosphor-dbus-interfaces/tree/master/xyz/openbmc_project/Certs
+See also 
+https://github.com/openbmc/phosphor-dbus-interfaces/tree/master/yaml/xyz/openbmc_project/Certs
 
 For general advice: https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html
 
