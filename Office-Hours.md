@@ -24,7 +24,10 @@ Dates will be added per quarter.  Please add your name in this wiki page to sign
 | Anton Kachalov | April 14th 2021 11AM CET | | |
 | Brad Bishop | May 18th 2021 3PM EST | No signup required|  |
 | Adriana Kobylak | June 15th 2021 1PM CST | | |
-| Patrick Williams | July 2021 CST | | |
+| Patrick Williams | July 7th 2021 1PM CST | | |
+| Patrick Williams | July 14th 2021 10AM CST | | |
+| Patrick Williams | July 21th 2021 1PM CST | | |
+| Patrick Williams | July 28th 2021 10AM CST | | |
 | Jeremy Kerr | August 2021 AWST | | |
 | Vijay Khemka | September 2021 PST | | |
 | Ed Tanous | October 2021 PST | | |
