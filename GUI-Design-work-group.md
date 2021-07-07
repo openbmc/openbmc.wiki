@@ -15,10 +15,13 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
 
-## 07/07/21
+## 07/21/21
 ### Agenda
 - Server overview - need to ask what information should be shown here.
 - Application header content - need to ask what information should be shown here.
+
+## 07/7/21
+Meeting cancelled
 
 ## 06/23/21
 ### Agenda
