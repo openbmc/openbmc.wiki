@@ -17,8 +17,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 07/07/21
 ### Agenda
-- Server overview
-- Application header content
+- Server overview - need to ask what information should be shown here.
+- Application header content - need to ask what information should be shown here.
 
 ## 06/23/21
 ### Agenda
