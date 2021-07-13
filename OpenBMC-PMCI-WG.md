@@ -2,12 +2,16 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
-Next Meeting on: 14 June 2021
+Next Meeting on: 26 July 2021
 
-Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).  
+Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
+
+## Agenda 07/26/2021
+ 
 
 ## Agenda 07/12/2021
-
+No Agenda topics
+Open questions from Sumanth, Richard.
 
 ## Minutes 07/12/2021
 Attendees: 
