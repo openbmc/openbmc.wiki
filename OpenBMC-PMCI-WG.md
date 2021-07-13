@@ -9,6 +9,40 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 ## Agenda 07/12/2021
 
 
+## Minutes 07/12/2021
+Attendees: 
+Sumanth, Arun, Iwona, Smriti, Nidhin, Rajashekar, Richard (Intel)
+Tom (Nvidia)
+Jeremy (Code Construct)
+Velu, Naveen (HCL)
+Manojkiran, Pavithra (IBM)
+Gilbert
+```
+
+Sumanth: Does the support for i2c devices ready?
+Jeremy: yes, Base is ready. Yet to test with a hardware
+Sumanth: does the device behind the mux will be able to start a communication?
+Jeremy: no, Only the bus owner will be able to hold the mux.
+Sumanth: When can we expect message assembly and disassembly?
+Jeremy: It's already added
+
+Sumanth: How do we model the entity association using discovery agent?
+Will be re-visiting the topic at later point.
+Tom: pldm will need some sort of bus topology information, but not necessary to have association on MCTP D-Bus.
+Sumanth: Another way could be obtaining the system topology information through Entity Manager
+Tom: Yeah, we can think through and discuss in future meetings.
+
+Naveen: How do we support NC-SI binding in OpenBMC?
+Sumanth and Velu: It can supported via wrapper, this was discussed in earlier meetings.
+Richard - Sumanth can propose the design on how you can use the transport "mapper" concept.
+Sumanth - yes, for the MCTP transport, a PLDM terminus can be mapped to an EID, for a NC-SI/RBT transport it can be mapped
+to Channel ID/package ID.
+Velu - We will plan to discuss our usecase with community 
+Sumanth - Yes we can focus on solving firmware update related problem in near future.
+
+```
+
+
 ## Minutes 06/28/2021
 Attendees: 
 Sumanth, Arun, Iwona, Mansi, Smriti, Nidhin, Rajashekar (Intel)
