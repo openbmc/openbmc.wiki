@@ -34,6 +34,7 @@ Add new topics to the top of the list, directly underneath
 | Tue May 18 2021 | y    | y     | y   | n     | y              | y     |
 | Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
+| Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
 
 ### Next meeting roll call
 | Date             | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -59,6 +60,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Jun  1 2021  | y    | ?     | y   | ?     | ?              | n     |
 | Tue Jun 29 2021  | y    | y     | n   | y     | ?              | y     |
 | Tue Jul 13 2021  | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 27 2021  | y    | n     | ?   | y     | y              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -68,6 +70,9 @@ Add new topics to the top of the list, directly underneath
   * *Sai* looking into a new mini-workshop/series on security
   * who are the top people working on/focused/passionate about security mini-series?
   * Bring security-wg to the mainstream
+
+* Lets add some TSC documentation.
+  * define the scope.
 
 ## ****Active Topics****
 ---
@@ -81,6 +86,9 @@ Add new topics to the top of the list, directly underneath
 * Brad - still planning on doing this.
 * Sai - New PLDM function.  Multi-host support.
 * Sagar - highlight what has changed in Redfish.
+
+#### Tue Jul 13 2021
+* Brad - still planning on doing this, unless anyone really wants to...
 
 ---
 ### Next steps for use of master, slave, others
@@ -117,16 +125,29 @@ sending to the list.
 #### Tue Jun 29 2021
 * Brad: submitted yesterday.  Review feedback next time.
 
+#### Tue Jul 13 2021
+https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
+* is GPL ok?  Yes, but would lose any work if we switch later.
+* We should probably switch to the OCP, so we have CC from ground zero.
+* benjamin: just have a link, no need to reproduce the content.
+* Brad: lets wait for Sai.
+* Benjamin: can this go in the contributing file in the docs repo?
+* Brad: will make the update.
+
 ---
 ### nancy: can we support a self-service model?
 ---
+#### Tue Jul 13 2021
+* benjamin: figure out best practices to achieve goals with direct community involvement.
+* benjamin: what are others doing?
+* benjamin: getting fork version as close to upstream as possible.
+* benjamin: pointing teams towards the mailing list, getting reviews for designs in the community rather than internally.
+* benjamin: splitting the designs, code with shareable/not shareable.
+* benjamin: OpenBMC community prefers to see the review, progression in the open.
+* benjamin: What kinds of arguments can be made to improve willingness to invest in open source/openbmc?
+* benjamin: rebase every week.
+* brad: IBM does this too.
 
-### Nancy -> Benjamin
----
-#### Tue May 04 2021
-* Benjamin here for the rest of the year.
-* Lets add some TSC documentation.
-  * define the scope.
 
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
@@ -150,6 +171,10 @@ sending to the list.
 
 #### Tue Jun 29 2021
 * brad: reminder to please do this.
+
+#### Tue Jul 13 2021
+* samer, sagar: planning on reviewing.
+* benjamin: will have a look.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -281,6 +306,10 @@ samer: this hasn't seemed to be a large issue.
 james: misleading using the name but everything has changed.
 sai: will check with OCP on the contribution back to LF criteria.
 
+#### Tue Jul 13 2021
+* no meeting last week - Brad had a conflict
+* no meeting next week.
+
 ---
 ### x86 reference design update
 ---
@@ -305,6 +334,9 @@ Nothing new to report
 
 #### Tue May 04 2021
 * james: people staffed to integrate into robot upstream.
+
+#### Tue Jul 13 2021
+* james: access to hw from a lab, for external access.
 
 ---
 ### Office hours
