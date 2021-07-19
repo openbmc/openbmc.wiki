@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: June 9, 2021
+**Next Meeting**: July 21, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
