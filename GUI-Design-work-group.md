@@ -19,6 +19,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ### Agenda
 - Server overview - need to ask what information should be shown here.
 - Application header content - need to ask what information should be shown here.
+- Network settings [#36](https://github.com/openbmc/webui-vue/issues/36)
 
 ## 07/7/21
 Meeting cancelled
