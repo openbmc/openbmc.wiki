@@ -20,6 +20,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Server overview - need to ask what information should be shown here.
 - Application header content - need to ask what information should be shown here.
 - Network settings [#36](https://github.com/openbmc/webui-vue/issues/36)
+- Boot settings issue - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45072
+- Event logs pagination - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45075
 
 ## 07/7/21
 Meeting cancelled
