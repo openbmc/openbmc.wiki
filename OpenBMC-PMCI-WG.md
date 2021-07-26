@@ -6,13 +6,23 @@ Next Meeting on: 26 July 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
-## Agenda 07/26/2021
-Agenda topic: PLDM Firmware updates - postponed to next meeting
-Open questions-
+## Agenda 08/09/2021
+Agenda topic: PLDM Firmware updates 
 
-## Agenda 07/12/2021
-No Agenda topics
-Open questions from Sumanth, Richard.
+## Minutes 07/26/2021
+Attendees: 
+Sumanth, Arun, Mansi, Smriti, Nidhin, Richard (Intel)
+Jeremy (Code Construct)
+Naveen (HCL)
+Manojkiran(IBM)
+
+```
+Agenda topic: PLDM Firmware updates - postponed to next meeting
+
+Naveen - PLDM over NC-SI implementation explained
+AR: Sumanth to create a tracking sheet to update PMCI implementation status
+
+```
 
 ## Minutes 07/12/2021
 Attendees: 
