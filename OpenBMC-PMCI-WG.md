@@ -7,7 +7,8 @@ Next Meeting on: 26 July 2021
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
 ## Agenda 07/26/2021
- 
+Agenda topic: PLDM Firmware updates - postponed to next meeting
+Open questions-
 
 ## Agenda 07/12/2021
 No Agenda topics
