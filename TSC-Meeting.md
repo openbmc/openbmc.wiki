@@ -35,32 +35,34 @@ Add new topics to the top of the list, directly underneath
 | Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
+| Tue Jul 27 2021 | y    | n     | y   | y     | y              |      |
 
 ### Next meeting roll call
-| Date             | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
-| ---              | ---  | ---   | --- | ---   | ---            | ---   |
-| Tue Aug 25 2020  | y    | y     | y   | y     | y              | y     |
-| Tue Sep  8 2020  | y    | y     | y   | y     | y              | y     |
-| Tue Oct 06 2020  | y    | n     | y   | ?     | y              | ?     |
-| Tue Oct 20 2020  | y    | ?     | y   | y     | y              | y     |
-| Tue Nov  3 2020  | y    | n     | ?   | y     | y              | y     |
-| Tue Nov 17 2020  | y    | ?     | y   | n     | y              | y     |
-| Tue Dec  1 2020  | y    | y     | y   | ?     | y              | y     |
-| Tue Dec 15 2020  | y    | y     | y   | n     | y              | ?     |
-| Tue Jan 12 2021  | y    | y     | y   | ?     | ?              | y     |
-| Tue Jan 26 2021  | y    | ?     | y   | y     | y              | y     |
-| Tue Feb  9 2021  | y    | y     | y   | y     | y              | ?     |
-| Tue Feb 23 2021  | y    | ?     | ?   | y     | y              | y     |
-| Tue Mar  9 2021  | y    | y     | y   | y     | y              | y     |
-| Tue Mar 23 2021  | y    | n     | y   | ?     | y              | ?     |
-| Tue Apr  6 2021  | y    | ?     | y   | y     | y              | y     |
-| Tue Apr 20 2021  | y    | ?     | y   | y     | y              | y     |
-| Tue May  4 2021  | y    | y     | ?   | y     | y              | y     |
-| Tue May 18 2021  | y    | ?     | ?   | n     | y              | y     |
-| Tue Jun  1 2021  | y    | ?     | y   | ?     | ?              | n     |
-| Tue Jun 29 2021  | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 13 2021  | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 27 2021  | y    | n     | ?   | y     | y              | y     |
+| Date               | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
+| ---                | ---  | ---   | --- | ---   | ---            | ---   |
+| Tue Aug 25 2020    | y    | y     | y   | y     | y              | y     |
+| Tue Sep  8 2020    | y    | y     | y   | y     | y              | y     |
+| Tue Oct 06 2020    | y    | n     | y   | ?     | y              | ?     |
+| Tue Oct 20 2020    | y    | ?     | y   | y     | y              | y     |
+| Tue Nov  3 2020    | y    | n     | ?   | y     | y              | y     |
+| Tue Nov 17 2020    | y    | ?     | y   | n     | y              | y     |
+| Tue Dec  1 2020    | y    | y     | y   | ?     | y              | y     |
+| Tue Dec 15 2020    | y    | y     | y   | n     | y              | ?     |
+| Tue Jan 12 2021    | y    | y     | y   | ?     | ?              | y     |
+| Tue Jan 26 2021    | y    | ?     | y   | y     | y              | y     |
+| Tue Feb  9 2021    | y    | y     | y   | y     | y              | ?     |
+| Tue Feb 23 2021    | y    | ?     | ?   | y     | y              | y     |
+| Tue Mar  9 2021    | y    | y     | y   | y     | y              | y     |
+| Tue Mar 23 2021    | y    | n     | y   | ?     | y              | ?     |
+| Tue Apr  6 2021    | y    | ?     | y   | y     | y              | y     |
+| Tue Apr 20 2021    | y    | ?     | y   | y     | y              | y     |
+| Tue May  4 2021    | y    | y     | ?   | y     | y              | y     |
+| Tue May 18 2021    | y    | ?     | ?   | n     | y              | y     |
+| Tue Jun  1 2021    | y    | ?     | y   | ?     | ?              | n     |
+| Tue Jun 29 2021    | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 13 2021    | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 27 2021    | y    | n     | ?   | y     | y              | y     |
+| Tue Aug 10 2021    | y    | ?     | y   | y     | y              |       |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -76,6 +78,10 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
+### CCLA process with Kurt leaving
+---
+
+---
 ### OCP OpenBMC project update
 ---
 #### Tue Jun 15 2021
@@ -89,6 +95,11 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Jul 13 2021
 * Brad - still planning on doing this, unless anyone really wants to...
+
+#### Tue Jul 27 2021
+* Brad - submitted.  will wait and see.
+* On hold until we hear back from OCP.
+* Benjamin - Google also submitted an abstract about Google.
 
 ---
 ### Next steps for use of master, slave, others
@@ -134,6 +145,11 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * Benjamin: can this go in the contributing file in the docs repo?
 * Brad: will make the update.
 
+#### Tue Jul 27 2021
+* Sai: on board with using the OCP as our base.
+* Brad: will make the update.
+* Sai: Could mention this in the OCP/OpenBMC presentation - highlight the collaboration.
+
 ---
 ### nancy: can we support a self-service model?
 ---
@@ -148,6 +164,11 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * benjamin: rebase every week.
 * brad: IBM does this too.
 
+#### Tue Jul 27 2021
+* brad: remove from the agenda.
+* brad: remove the middle-person.
+* *benjamin*: will ask about sticking points.
+* sai: Is there a case study of upstream first + success?
 
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
@@ -175,6 +196,9 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 #### Tue Jul 13 2021
 * samer, sagar: planning on reviewing.
 * benjamin: will have a look.
+
+#### Tue Jul 27 2021
+* sign offs from TSC complete, but needs additional effort.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -270,6 +294,11 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * sai: need an escalation path - cannot build consensus forever.
 * brad: make sure the tof frames votes correctly - not X vs Y but X - yes,no Y - yes, no
 
+#### Tue Jul 27 2021
+* brad: https://docs.google.com/document/d/1V7Qj2zsUTa396e15fuzrHYt9Bq3U6dGfyvDWsIxzgPI/edit#
+* brad: ready for TSC review.
+* sai: first question will be what does the TSC do?
+
 ---
 ### Brad: Removing groups, non committers from Github org?
 ---
@@ -310,6 +339,9 @@ sai: will check with OCP on the contribution back to LF criteria.
 * no meeting last week - Brad had a conflict
 * no meeting next week.
 
+#### Tue Jul 27 2021
+* brad: will remove from agenda
+
 ---
 ### x86 reference design update
 ---
@@ -337,6 +369,10 @@ Nothing new to report
 
 #### Tue Jul 13 2021
 * james: access to hw from a lab, for external access.
+
+#### Tue Jul 27 2021
+* james: PECI patches are resubmitted.
+* james: working on hardware CI.
 
 ---
 ### Office hours
@@ -372,6 +408,12 @@ Nothing new to report
 * *brad* ask patrick to make the channel
 * ready to cancel office hours?
 * lets do both for now.  revisit next time.
+
+#### Tue Jul 27 2021
+* brad: not a lot of participation.
+* brad: time zone was not great for Asia.
+* Sai: discord is really what is solving the problem here.
+* Sai: see if the next few go any better.  if not, maybe we stop.
 
 ## ****Future Topics****
 ### Hackathon
