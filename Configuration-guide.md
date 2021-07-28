@@ -72,6 +72,8 @@ Currently: SSH is built into the image, along with supporting pieces such as for
 
 The SSH server SSL transport layer security is configured by compile time options here: https://github.com/openbmc/openbmc/blob/master/meta-phosphor/recipes-core/dropbear/dropbear/options.patch
 
+The SSH server per-session idle timeout can be configured.  For the dropbear SSH server, set either the compile-time symbol DEFAULT_IDLE_TIMEOUT per https://github.com/mkj/dropbear/blob/master/default_options.h or [start the dropbear service](https://github.com/openbmc/openbmc/blob/master/poky/meta/recipes-core/dropbear/dropbear/dropbear%40.service) with the `-I` option, for example by setting DROPBEAR_EXTRA_ARGS.
+
 ### BMC console shell access.
 By default, the BMC's serial console provides access to the BMC's command shell.  Configure this as follows:
 - U-boot: See ast-common.h under CONFIG_CONS_INDEX.
@@ -87,6 +89,8 @@ See https://github.com/openbmc/bmcweb/blob/master/README.md#configuration
 If wanted, pre-load a mTLS certificate.
 
 The SSL transport layer security is configured here: https://github.com/openbmc/bmcweb/blob/master/include/ssl_key_handler.hpp
+
+A per-session inactivity timeout is set via compile-time constant [timeoutInSeconds](https://github.com/openbmc/bmcweb/blob/master/include/sessions.hpp) which defaults to 3600 seconds (1 hour).
 
 ### Web application.
 Customize the web application: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
