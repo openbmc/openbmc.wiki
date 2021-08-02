@@ -14,6 +14,14 @@
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 08/04/21
+### Agenda
+- [IA Update](https://gerrit.openbmc-project.xyz/q/topic:%22IA+Update%22+(status:open%20OR%20status:merged))
+
+### Attendees
+
+### Notes
+
 
 ## 07/21/21
 ### Agenda
@@ -22,6 +30,61 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Virtual TTY
 - Boot settings issue - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45072
 - Event logs pagination - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45075
+
+### Attendees
+-  Dixsie Wolmers (IBM)
+-  Maciej Magdziarz (Intel)
+-  Michal Szopiriski (Intel)
+-  Parishrut Bhatia (IBM)
+-  Derick Montague (IBM)
+-  Sandeepa Singh (IBM)
+
+### Notes
+
+#### Server overview & header content 
+- IBM shared new design progress
+- Tiles used to organize information
+- Each section links to the page that manages a feature
+- May be more changes, still iterating on design
+- Network settings button on top section of overview was moved to the network settings tile. 
+  - The button is replaced with view real time post codes button. 
+  - Users shared that post codes has a higher value to be placed on top of the page
+-  Need to further discuss with Jason/Intel
+    - A design review story will be added to the webui-vue repo
+
+#### Boot settings issue - https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45072 
+-  Unclear what the issue is and just needs some testing
+-  Will be reviewed in Gerrit
+
+
+#### Event logs pagination 
+- https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45075
+- Intel experiencing issues when having 1000+ entries
+-  Backend limits log entries up to 1000
+- Original design considered speed of pagination and filtering when all records are loaded
+    - Server-side pagination and filtering will require a call to get each set of records from the API
+-  IBM - should this be upstream/downstream?
+-  Will revisit in Gerrit or next WG
+
+#### Key clear
+- Will discuss next time when Jason can join
+- IBM shared current design
+
+#### Virtual TTY
+-  Will discuss next time when Jason can join
+
+#### Network Settings
+- https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44628
+- Intel also working on same fix
+- If there are no static addresses, user is not able to set default gateway. Front end handles with error toast
+- DHCP cannot be enabled without any DHCP addresses, will bring down machine so front end prevents this with error toast
+
+#### Handle API error messages
+- https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/43837
+- Local user management provides detailed error messages for local user management 
+- Message returned from Redfish repsonse does not provide useful information to the user
+  - `The value test-user for the property UserName is of a different format than the property can accept.`
+-  Backend error response cannot be translated in the UI, which is another reason we are not using the response returned in the response
 
 ## 07/7/21
 Meeting cancelled
