@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: August 04, 2021
+**Next Meeting**: August 18, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -23,16 +23,39 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Notes
 
-
 ## 08/04/21
 ### Agenda
 - [IA Update](https://gerrit.openbmc-project.xyz/q/topic:%22IA+Update%22+(status:open%20OR%20status:merged))
 - Network settings design review
 
-### Attendees
-
+### Attendees	
+- Dixsie Wolmers (IBM)
+- Maciej Magdziarz (Intel)
+- Michal Szopiriski (Intel)
+- Bruce Mitchell (IBM)
+- Derick Montague (IBM)
+- Dylan Burkhart (IBM)
+- Graguzax (Intel)
+- Jason Bills (Intel)
+​
+​
 ### Notes
-
+### IA update
+- https://gerrit.openbmc-project.xyz/q/topic:%22IA+Update%22+(status:open%20OR%20status:merged)
+- Most stories have +1 or +2’s
+- IBM tested and verified the IBM, Intel and default builds
+- Intel is good to move forward with IA changes
+- RU translation file out of sync, CC’d the committer who added the file that it will need to be updated (keys will default to English if they don’t exist)
+​
+### Network settings redesign
+- Need to show DHCP gateway in UI
+- DHCP info (address, subnet and origin) will be displayed in the IP table
+- Discussed gateway and IP address saving issues: static address needed to save gateway
+- Will track conversation in Github story #59 Display NIC in Network Settings
+​
+### Event Logs
+- IBM needs to validate if all systems have a record count and determine how proposed changes affect IBM systems
+- IBM will review https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230 
 
 ## 07/21/21
 ### Agenda
