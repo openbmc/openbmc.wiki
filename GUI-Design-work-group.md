@@ -17,6 +17,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ## 08/04/21
 ### Agenda
 - [IA Update](https://gerrit.openbmc-project.xyz/q/topic:%22IA+Update%22+(status:open%20OR%20status:merged))
+- Network settings design review
 
 ### Attendees
 
