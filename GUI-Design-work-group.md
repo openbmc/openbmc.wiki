@@ -14,6 +14,16 @@
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+
+## 08/18/21
+### Agenda
+- Enable certificate authentication
+
+### Attendees
+
+### Notes
+
+
 ## 08/04/21
 ### Agenda
 - [IA Update](https://gerrit.openbmc-project.xyz/q/topic:%22IA+Update%22+(status:open%20OR%20status:merged))
