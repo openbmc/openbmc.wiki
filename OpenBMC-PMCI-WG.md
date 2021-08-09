@@ -7,8 +7,7 @@ Next Meeting on: 26 July 2021
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
 ## Agenda 08/23/2021
-Agenda topic: Converging Intel PMCI code 
-PLDM Firmware updates
+Agenda topic: PLDM Firmware updates
 
 ## Minutes 08/09/2021
 Attendees: 
