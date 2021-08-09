@@ -6,22 +6,36 @@ Next Meeting on: 26 July 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
-## Agenda 08/09/2021
+## Agenda 08/23/2021
 Agenda topic: Converging Intel PMCI code 
+PLDM Firmware updates
 
-## Minutes 07/26/2021
+## Minutes 08/09/2021
 Attendees: 
-Sumanth, Arun, Mansi, Smriti, Nidhin, Richard (Intel)
+Sumanth, Arun, Iwona, Gokul, Mansi, Nidhin, Rajasekhar, Richard (Intel)
 Jeremy (Code Construct)
-Naveen (HCL)
-Manojkiran(IBM)
+Naveen, Velu (HCL)
+Manojkiran (IBM)
+Tom(NVDIA)
+Gilbert, Jayashankar, Logananth, Pavithra
+```
+Sumanth: Intel PMCI code overview
+Jeremy: No plan to have different daemon for each physical binding. MCTP wrapper can be optional.
+Tom: How the MCTP daemon can take platform configurations?
+Jeremy: Currently it doesn't have any configuration. But we can have configuration files or D-Bus.
+
+Sumanth: Took recommendations and comments on Intel PMCI code convergence
+libmctp (Intel supports- PCIe Binding, SMBus binding, MCTP Control messages) - MCTP Control commands can be up-streamed to libmctp for other projects
+mctpd (Intel supports- Multiple MCTP daemon instances, Dynamic EID support, Supports Bus Owner & Endpoint roles) Jeremy - mctpd is already hosted. Yet to create recipes.
+libpldm (Intel supports- PLDM Type 2, Type 4 and Type 5); Type 2, Type 4 already exists in community- Type 5 (FWUP) in review
+pldmd (Intel supports- "Requester" functionalities & dynamic PLDM Terminus discovery; Type 2,4 and 5). Community has majorly "PLDM Responder". Align with MCTP Wrapper proposal to converge. Tom - PLDM FWU requester is being written down
+pmci-launcher - Provides platform portability. Good to have in community
 
 ```
 Agenda topic: PLDM Firmware updates - postponed to next meeting
 
 Naveen - PLDM over NC-SI implementation explained
 AR: Sumanth to create a tracking sheet to update PMCI implementation status
-
 ```
 
 ## Minutes 07/12/2021
