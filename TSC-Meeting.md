@@ -35,7 +35,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
-| Tue Jul 27 2021 | y    | n     | y   | y     | y              |      |
+| Tue Jul 27 2021 | y    | n     | y   | y     | y              |       |
+| Tue Aug 10 2021 | y    |       |     |       |                |       |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -63,6 +64,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Jul 13 2021    | y    | y     | n   | y     | ?              | y     |
 | Tue Jul 27 2021    | y    | n     | ?   | y     | y              | y     |
 | Tue Aug 10 2021    | y    | ?     | y   | y     | y              |       |
+| Tue Aug 24 2021    | y    |       |     |       |                |       |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -150,25 +152,6 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * Brad: will make the update.
 * Sai: Could mention this in the OCP/OpenBMC presentation - highlight the collaboration.
 
----
-### nancy: can we support a self-service model?
----
-#### Tue Jul 13 2021
-* benjamin: figure out best practices to achieve goals with direct community involvement.
-* benjamin: what are others doing?
-* benjamin: getting fork version as close to upstream as possible.
-* benjamin: pointing teams towards the mailing list, getting reviews for designs in the community rather than internally.
-* benjamin: splitting the designs, code with shareable/not shareable.
-* benjamin: OpenBMC community prefers to see the review, progression in the open.
-* benjamin: What kinds of arguments can be made to improve willingness to invest in open source/openbmc?
-* benjamin: rebase every week.
-* brad: IBM does this too.
-
-#### Tue Jul 27 2021
-* brad: remove from the agenda.
-* brad: remove the middle-person.
-* *benjamin*: will ask about sticking points.
-* sai: Is there a case study of upstream first + success?
 
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
@@ -298,49 +281,6 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * brad: https://docs.google.com/document/d/1V7Qj2zsUTa396e15fuzrHYt9Bq3U6dGfyvDWsIxzgPI/edit#
 * brad: ready for TSC review.
 * sai: first question will be what does the TSC do?
-
----
-### Brad: Removing groups, non committers from Github org?
----
-* No point other than branding.
-* Caveat - committers would own issues.
-* Can we have a different way to showcase contributors and users?
-#### Tue Aug 25 2020
-* General consensus is removing the groups would help with confusion.
-* Need to preserve a mechanism for showcasing involvement.
-#### Tue Oct 20 2020
-* no update
-#### Tue Nov 03 2020
-* no update
-#### Tue Nov 17 2020
-* no update
-
-#### Tue Dec 01 2020
-documentation says to get added to the github organization.  this isn't required.
-
-#### Tue Jun 29 2021
-brad: should we revisit - we keep getting forked?
-james: test to pass, minimum bar to meet.
-brad: is this important right now?
-james: yes.  OpenBMC in name only.  Suggests OpenBMC compliancy.
-sai: forking is a common fact.
-samer: add incentives by listed products somewhere, with criteria.
-brad: should I remove from the agenda?
-sai: when OCP publishes OpenBMC - customers think this is OpenBMC.
-sai: this could be a problem for customers - don't have the latest.
-sai: we should do more, to improve adoption.  forking best practices.
-sagar: ocp should consider contribution back to LF for criteria for OCP listing
-samer: other oss firmware projects lost this fight.  everyone uses TC, little contribution back.  lots of forks.
-samer: this hasn't seemed to be a large issue.
-james: misleading using the name but everything has changed.
-sai: will check with OCP on the contribution back to LF criteria.
-
-#### Tue Jul 13 2021
-* no meeting last week - Brad had a conflict
-* no meeting next week.
-
-#### Tue Jul 27 2021
-* brad: will remove from agenda
 
 ---
 ### x86 reference design update
@@ -539,6 +479,71 @@ Nothing new to report
 * Still waiting on TOF
 
 ## ****Completed Topics****
+---
+### nancy: can we support a self-service model?
+---
+#### Tue Jul 13 2021
+* benjamin: figure out best practices to achieve goals with direct community involvement.
+* benjamin: what are others doing?
+* benjamin: getting fork version as close to upstream as possible.
+* benjamin: pointing teams towards the mailing list, getting reviews for designs in the community rather than internally.
+* benjamin: splitting the designs, code with shareable/not shareable.
+* benjamin: OpenBMC community prefers to see the review, progression in the open.
+* benjamin: What kinds of arguments can be made to improve willingness to invest in open source/openbmc?
+* benjamin: rebase every week.
+* brad: IBM does this too.
+
+#### Tue Jul 27 2021
+* brad: remove from the agenda.
+* brad: remove the middle-person.
+* *benjamin*: will ask about sticking points.
+* sai: Is there a case study of upstream first + success?
+
+---
+### Brad: Removing groups, non committers from Github org?
+---
+* No point other than branding.
+* Caveat - committers would own issues.
+* Can we have a different way to showcase contributors and users?
+#### Tue Aug 25 2020
+* General consensus is removing the groups would help with confusion.
+* Need to preserve a mechanism for showcasing involvement.
+#### Tue Oct 20 2020
+* no update
+#### Tue Nov 03 2020
+* no update
+#### Tue Nov 17 2020
+* no update
+
+#### Tue Dec 01 2020
+documentation says to get added to the github organization.  this isn't required.
+
+#### Tue Jun 29 2021
+brad: should we revisit - we keep getting forked?
+james: test to pass, minimum bar to meet.
+brad: is this important right now?
+james: yes.  OpenBMC in name only.  Suggests OpenBMC compliancy.
+sai: forking is a common fact.
+samer: add incentives by listed products somewhere, with criteria.
+brad: should I remove from the agenda?
+sai: when OCP publishes OpenBMC - customers think this is OpenBMC.
+sai: this could be a problem for customers - don't have the latest.
+sai: we should do more, to improve adoption.  forking best practices.
+sagar: ocp should consider contribution back to LF for criteria for OCP listing
+samer: other oss firmware projects lost this fight.  everyone uses TC, little contribution back.  lots of forks.
+samer: this hasn't seemed to be a large issue.
+james: misleading using the name but everything has changed.
+sai: will check with OCP on the contribution back to LF criteria.
+
+#### Tue Jul 13 2021
+* no meeting last week - Brad had a conflict
+* no meeting next week.
+
+#### Tue Jul 27 2021
+* brad: will remove from agenda
+
+
+
 ---
 ### brad: dmca takedown notices
 ---
