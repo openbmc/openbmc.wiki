@@ -35,8 +35,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
 | Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
-| Tue Jul 27 2021 | y    | n     | y   | y     | y              |       |
-| Tue Aug 10 2021 | y    |       |     |       |                |       |
+| Tue Jul 27 2021 | y    | n     | y   | y     | y              | y     |
+| Tue Aug 10 2021 | y    | y     | y   | y     | y              | y     |
 
 ### Next meeting roll call
 | Date               | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -63,8 +63,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Jun 29 2021    | y    | y     | n   | y     | ?              | y     |
 | Tue Jul 13 2021    | y    | y     | n   | y     | ?              | y     |
 | Tue Jul 27 2021    | y    | n     | ?   | y     | y              | y     |
-| Tue Aug 10 2021    | y    | ?     | y   | y     | y              |       |
-| Tue Aug 24 2021    | y    |       |     |       |                |       |
+| Tue Aug 10 2021    | y    | ?     | y   | y     | y              | ?     |
+| Tue Aug 24 2021    | y    | y     | y   | n     | y              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -78,10 +78,21 @@ Add new topics to the top of the list, directly underneath
 * Lets add some TSC documentation.
   * define the scope.
 
+* ICLA process needs improvement
+  * https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
+
 ## ****Active Topics****
+---
+### TSC self-assesment
+---
+
 ---
 ### CCLA process with Kurt leaving
 ---
+#### Tue Jun 15 2021
+* Brad - I will do it.
+* Brad - Remove from agenda.
+* Brad - I will keep doing the current process.
 
 ---
 ### OCP OpenBMC project update
@@ -102,6 +113,9 @@ Add new topics to the top of the list, directly underneath
 * Brad - submitted.  will wait and see.
 * On hold until we hear back from OCP.
 * Benjamin - Google also submitted an abstract about Google.
+
+#### Tue Aug 10 2021
+* Still on hold.
 
 ---
 ### Next steps for use of master, slave, others
@@ -152,6 +166,8 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * Brad: will make the update.
 * Sai: Could mention this in the OCP/OpenBMC presentation - highlight the collaboration.
 
+#### Tue Aug 10 2021
+* Brad: updated - please have a look before next time.
 
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
@@ -182,6 +198,9 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 
 #### Tue Jul 27 2021
 * sign offs from TSC complete, but needs additional effort.
+
+#### Tue Aug 10 2021
+* move to wish-list, remove from agenda.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -281,6 +300,14 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * brad: https://docs.google.com/document/d/1V7Qj2zsUTa396e15fuzrHYt9Bq3U6dGfyvDWsIxzgPI/edit#
 * brad: ready for TSC review.
 * sai: first question will be what does the TSC do?
+
+#### Tue Aug 10 2021
+* brad: please review the documentation.
+* james: is an escalation path needed?
+* sai: introductory email can cover the differences between tof/tsc.
+* brad: I will draft something and send for review.
+* sai: there might be situations where tof cannot reach consensus.
+* brad: its change vs no change - so no escalation is required.
 
 ---
 ### x86 reference design update
@@ -498,6 +525,16 @@ Nothing new to report
 * brad: remove the middle-person.
 * *benjamin*: will ask about sticking points.
 * sai: Is there a case study of upstream first + success?
+
+#### Tue Aug 10 2021
+* feedback from benjamin:
+  * slow review speed is a big one.
+  * design proposals don't get much interest, but then code gets design interest.
+  * maintainers have different bars for quality, expectations.  Hard to know what they want.
+  * don't see many discussions that are relevant on Discord.
+* feedback from sai:
+  * new people expect their code to be reviewed
+  * this is in contrast with maintainer expectations.
 
 ---
 ### Brad: Removing groups, non committers from Github org?
