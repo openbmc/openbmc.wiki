@@ -9,6 +9,10 @@ There are two sections:
 1. The Build Configuration section lists items that are configured at build time.
 2. The Admin Configuration section lists items that are configured by a BMC administrator.
 
+Ideally OpenBMC would incorporate configuration guidance from its upstream projects:
+- See [Yocto's proposed configuration guide](https://bugzilla.yoctoproject.org/show_bug.cgi?id=14509)
+- TODO: Configuration guides from BMC manufacturers
+
 ## Build Configuration
 
 This shows configuration items for a [system integrator](https://en.wikipedia.org/wiki/Systems_integrator) to consider when building a BMC firmware image.
