@@ -279,7 +279,7 @@ This section could possibly still need some more polishing. The basic idea is to
 
 The latest SDK's can be found [here](https://jenkins.openbmc.org/job/latest-master-sdk/). See [Download and Install SDK](https://github.com/openbmc/docs/blob/master/development/dev-environment.md#download-and-install-sdk).
 
-One should be able to generate a core file by issuing a command such as "kill -3 <process ID>".
+One should be able to generate a core file by issuing a command such as `kill -3 <process ID>`.
 
 ### Generic Summary of Core File Debug Steps
 1. Source the SDK.
