@@ -275,15 +275,78 @@ systemctl restart phosphor-ipmi-host.service
 ```
 
 ## Core File Debug
-This section needs some more polishing but here are some rough notes. The basic idea is to take a core file from a BMC and then parse it using an SDK. The latest SDK's can be found [here](https://jenkins.openbmc.org/job/latest-master-sdk/). Here is an example of how to debug a phosphor-state-manger core:
+This section could possibly still need some more polishing. The basic idea is to take a core file from a BMC and then debug it using the SDK. 
+
+The latest SDK's can be found [here](https://jenkins.openbmc.org/job/latest-master-sdk/). See [Download and Install SDK](https://github.com/openbmc/docs/blob/master/development/dev-environment.md#download-and-install-sdk).
+
+One should be able to generate a core file by issuing a command such as "kill -3 <process ID>".
+
+### Generic Summary of Core File Debug Steps
+1. Source the SDK.
+2. Go to the `$SDKTARGETSYSROOT` directory.
+3. Start up `arm-openbmc-linux-gnueabi-gdb` (or appropriate GNU debugger).
+4. Set `sysroot`.
+   - I think the $SDKTARGETSYSROOT somehow gets lost once you are in GDB, thus the hardcoded path in the example.
+5. Point at the various source directories needed to debug the application.
+   - All that directory stuff seems a bit verbose, but there is command completion with tabs. I suspect the git hash or version values can change from one SDK to the next.
+6. Point at the executable file.
+7. Point at and load the core file.
+8. Start debugging.
+
+### Example Commands to Debug phosphor-fan-presence-tach core dump
+
+The example commands below assume that you downloaded the SDK for p10bmc (IBM Rainier, Everest, etc.) into a `src/openbmc/sdk/p10bmc` directory under your home directory, and expanded it into a directory called latest (or a symlink to it called latest).
+
+The example commands below assume that you created a `src/openbmc/dumps` directory under your home directory, where you have stored core dump files.
+
 ```
-Generate a core by issuing a "kill -3 <process id>"
+# Source SDK.
+$ source ~/src/openbmc/sdk/p10bmc/latest/environment-setup-armv7ahf-vfpv4d16-openbmc-linux-gnueabi
+$ export PS1="(p110bmcsdk)$PS1
+(p10bmcsdk)$ 
+# Go to the SDKTARGETSYSROOT directory.
+(p10bmcsdk)$ cd $SDKTARGETSYSROOT
+# Start up debugger.
+(p10bmcsdk)$ arm-openbmc-linux-gnueabi-gdb
+# Commands to show and setup various debugger variables.
+show sysroot
+set sysroot ~/src/openbmc/sdk/p10bmc/2021-08-11/sysroots/armv7ahf-vfpv4d16-openbmc-linux-gnueabi
+show sysroot
 
-arm-openbmc-linux-gnueabi-gdb ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/bin/phosphor-bmc-state-manager ./obmcdump_1_1580415546/core.phosphor-bmc-st.0.23cc9c74092140c5ba6fce21c66add28.324.1580415542000000000000
+# Previous instructions had commands to set solib-search-path. Not needed if set sysroot.(?)
+show solib-search-path # that set sysroot seems to make the set solib-search-path unnecessary.
 
-set solib-search-path ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/lib/
-set solib-search-path ./sysroots/arm1176jzs-openbmc-linux-gnueabi/lib/
+# Point at the various source directories. Use tab for auto-completion
+directory ./usr/src/debug/phosphor-fan/1.0+gitAUTOINC+5a2b501786-r1/git/
+directory ./usr/src/debug/sdeventplus/0.1+gitAUTOINC+dce7381a71-r1/git/
+directory ./usr/src/debug/sdbusplus/1.0+gitAUTOINC+270f242cc2-r1/git/
+directory ./usr/src/debug/stdplus/0.1+gitAUTOINC+73a20c4a7b-r1/git/
+directory ./usr/src/debug/systemd/1_248.3-r0/git/
+directory ./usr/src/debug/fmt/7.1.3-r0/git/
+directory ./usr/src/debug/glib-2.0/1_2.68.3-r0/glib-2.68.3/
+directory ./usr/src/debug/glibc/2.33-r0/git/
+directory ./usr/src/debug/libcap/2.50-r0/libcap-2.50/
 
-directory ./sysroots/arm1176jzs-openbmc-linux-gnueabi/usr/src/debug/phosphor-state-manager/1.0+gitAUTOINC+4640d48e99-r1/git/
+# Point at executable file you need for the core dump
+exec-file ./usr/bin/phosphor-fan-presence-tach
+
+# Prior to loading the core dump file, the sharedlibrary list should be empty
+info sharedlibrary
+
+# Something with setting sysroot will generate a security complaint about safe paths when trying to load the core dumpe file.
+# If you leave this out, and try to load the core file, it should output a message recommending what to run.
+add-auto-load-safe-path ~/src/openbmc/sdk/p10bmc/2021-08-11/sysroots/armv7ahf-vfpv4d16-openbmc-linux-gnueabi/usr/lib/libstdc++.so.6.0.29-gdb.py
+
+# Point at the core file to debug
+core-file ~/src/openbmc/dumps/obmcdump_2_1628637100/core.phosphor-fan-pr.0.f5d2ee9e5fea4a3f911c6aeb28a61778.380.1628637097000000
+
+# Check the list of loaded shared libraries
+info sharedlibrary
+
+# Get the backtrace
+bt
 ```
-Then just utilize standard gdb commands like "bt, frame <frame num>, list".
+
+See `arm-openbmc-linux-gnueabi-gdb --help` to see command line options.
+
+See [GDB User Manual](https://sourceware.org/gdb/current/onlinedocs/gdb/).
