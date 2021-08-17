@@ -19,6 +19,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ### Agenda
 - Enable certificate authentication
 - [Network Settings](https://github.com/openbmc/webui-vue/issues/59#issuecomment-876071256)
+- [Manage Power Usage](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44850)
 
 ### Attendees
 
