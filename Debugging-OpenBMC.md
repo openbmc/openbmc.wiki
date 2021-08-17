@@ -302,7 +302,8 @@ The example commands below assume that you created a `src/openbmc/dumps` directo
 ```
 # Source SDK.
 $ source ~/src/openbmc/sdk/p10bmc/latest/environment-setup-armv7ahf-vfpv4d16-openbmc-linux-gnueabi
-$ export PS1="(p110bmcsdk)$PS1
+# Setup PS1 to give a subtle reminder on the command line that this is using the SDK for system p10bmc.
+$ export PS1="(p10bmcsdk)$PS1
 (p10bmcsdk)$ 
 # Go to the SDKTARGETSYSROOT directory.
 (p10bmcsdk)$ cd $SDKTARGETSYSROOT
