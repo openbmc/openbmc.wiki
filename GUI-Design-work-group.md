@@ -20,10 +20,34 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Enable certificate authentication
 - [Network Settings](https://github.com/openbmc/webui-vue/issues/59#issuecomment-876071256)
 - [Manage Power Usage](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44850)
+- [Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
 ### Attendees
+- Dixsie Wolmers (IBM)
+- Maciej Magdziarz (Intel)
+- Michal Szopiriski (Intel)
+- Bruce Mitchell (IBM)
+- Derick Montague (IBM)
+- Dylan Burkhart (IBM)
+- Jason Bills (Intel)
+- Sandeepa Singh (IBM)
 
 ### Notes
+#### Enable certificate authentication
+- Intel asked for solutions on displaying user name in UI when a user is automatically logged in via certificate
+- Need to research how certificate authentication works
+
+#### Network settings
+- IBM shared current network setting design, no one in the meeting had any objections or concerns regarding redesign
+- Design is still in progress and needs user testing
+
+#### Manage Power Usage
+- Current changes in Gerrit do not break IBM
+- Intel & IBM decided to move forward with change
+- Will discuss and plan for traversing the Redfish paths outside of this commit
+
+#### Change page loading event logs
+- Derick will share Redfish specs for query parameters and have discussion in Discord
 
 ## 08/04/21
 ### Agenda
