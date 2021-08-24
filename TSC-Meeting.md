@@ -37,34 +37,36 @@ Add new topics to the top of the list, directly underneath
 | Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
 | Tue Jul 27 2021 | y    | n     | y   | y     | y              | y     |
 | Tue Aug 10 2021 | y    | y     | y   | y     | y              | y     |
+| Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
 
 ### Next meeting roll call
-| Date               | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
-| ---                | ---  | ---   | --- | ---   | ---            | ---   |
-| Tue Aug 25 2020    | y    | y     | y   | y     | y              | y     |
-| Tue Sep  8 2020    | y    | y     | y   | y     | y              | y     |
-| Tue Oct 06 2020    | y    | n     | y   | ?     | y              | ?     |
-| Tue Oct 20 2020    | y    | ?     | y   | y     | y              | y     |
-| Tue Nov  3 2020    | y    | n     | ?   | y     | y              | y     |
-| Tue Nov 17 2020    | y    | ?     | y   | n     | y              | y     |
-| Tue Dec  1 2020    | y    | y     | y   | ?     | y              | y     |
-| Tue Dec 15 2020    | y    | y     | y   | n     | y              | ?     |
-| Tue Jan 12 2021    | y    | y     | y   | ?     | ?              | y     |
-| Tue Jan 26 2021    | y    | ?     | y   | y     | y              | y     |
-| Tue Feb  9 2021    | y    | y     | y   | y     | y              | ?     |
-| Tue Feb 23 2021    | y    | ?     | ?   | y     | y              | y     |
-| Tue Mar  9 2021    | y    | y     | y   | y     | y              | y     |
-| Tue Mar 23 2021    | y    | n     | y   | ?     | y              | ?     |
-| Tue Apr  6 2021    | y    | ?     | y   | y     | y              | y     |
-| Tue Apr 20 2021    | y    | ?     | y   | y     | y              | y     |
-| Tue May  4 2021    | y    | y     | ?   | y     | y              | y     |
-| Tue May 18 2021    | y    | ?     | ?   | n     | y              | y     |
-| Tue Jun  1 2021    | y    | ?     | y   | ?     | ?              | n     |
-| Tue Jun 29 2021    | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 13 2021    | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 27 2021    | y    | n     | ?   | y     | y              | y     |
-| Tue Aug 10 2021    | y    | ?     | y   | y     | y              | ?     |
-| Tue Aug 24 2021    | y    | y     | y   | n     | y              | y     |
+| Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
+| ---                 | ---  | ---   | --- | ---   | ---            | ---   |
+| Tue Aug 25 2020     | y    | y     | y   | y     | y              | y     |
+| Tue Sep  8 2020     | y    | y     | y   | y     | y              | y     |
+| Tue Oct 06 2020     | y    | n     | y   | ?     | y              | ?     |
+| Tue Oct 20 2020     | y    | ?     | y   | y     | y              | y     |
+| Tue Nov  3 2020     | y    | n     | ?   | y     | y              | y     |
+| Tue Nov 17 2020     | y    | ?     | y   | n     | y              | y     |
+| Tue Dec  1 2020     | y    | y     | y   | ?     | y              | y     |
+| Tue Dec 15 2020     | y    | y     | y   | n     | y              | ?     |
+| Tue Jan 12 2021     | y    | y     | y   | ?     | ?              | y     |
+| Tue Jan 26 2021     | y    | ?     | y   | y     | y              | y     |
+| Tue Feb  9 2021     | y    | y     | y   | y     | y              | ?     |
+| Tue Feb 23 2021     | y    | ?     | ?   | y     | y              | y     |
+| Tue Mar  9 2021     | y    | y     | y   | y     | y              | y     |
+| Tue Mar 23 2021     | y    | n     | y   | ?     | y              | ?     |
+| Tue Apr  6 2021     | y    | ?     | y   | y     | y              | y     |
+| Tue Apr 20 2021     | y    | ?     | y   | y     | y              | y     |
+| Tue May  4 2021     | y    | y     | ?   | y     | y              | y     |
+| Tue May 18 2021     | y    | ?     | ?   | n     | y              | y     |
+| Tue Jun  1 2021     | y    | ?     | y   | ?     | ?              | n     |
+| Tue Jun 29 2021     | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 13 2021     | y    | y     | n   | y     | ?              | y     |
+| Tue Jul 27 2021     | y    | n     | ?   | y     | y              | y     |
+| Tue Aug 10 2021     | y    | ?     | y   | y     | y              | ?     |
+| Tue Aug 24 2021     | y    | y     | y   | n     | y              | y     |
+| Tue Sep 07 2021     | y    | y     | y   | ?     | ?              | ?     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -83,16 +85,15 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
-### TSC self-assesment
+### OpenBMC Summit?
 ---
+Host our own?
+OSFC ?
+Embedded Linux?
 
 ---
-### CCLA process with Kurt leaving
+### TSC self-assesment
 ---
-#### Tue Jun 15 2021
-* Brad - I will do it.
-* Brad - Remove from agenda.
-* Brad - I will keep doing the current process.
 
 ---
 ### OCP OpenBMC project update
@@ -116,6 +117,9 @@ Add new topics to the top of the list, directly underneath
 
 #### Tue Aug 10 2021
 * Still on hold.
+
+#### Tue Aug 24 2021
+* Rejected
 
 ---
 ### Next steps for use of master, slave, others
@@ -169,38 +173,9 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 #### Tue Aug 10 2021
 * Brad: updated - please have a look before next time.
 
-### ICLA process needs improvement
-#### Tue Apr 06 2021
-* there is contributor agreement support in gerrit.
-* need to fix the documentation that says submit to the mailing list.
-* This should help the privacy concerns
-* still room for improvement around automation
-* could update the wiki with clear instructions that cla and gerrit ci group is in sync
-* **brad** to fix the 'send to the mailing list documentation' and respond to the thread in #tsc
+#### Tue Aug 24 2021
+* Merged
 
-#### Tue Apr 20 2021
-* directions no longer say to send cclas to the list
-* still some work to do to get the repository access controlled
-* Do we need home addresses?
-* *brad* - will see if we can get rid of addresses in CLAs.
-
-#### Kurt: please review new CLA documents -> https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
-
-#### Tue Jun 15 2021
-* brad: TSC members to check with respective legal teams and come back and +1 as indicator of legal approval.
-
-#### Tue Jun 29 2021
-* brad: reminder to please do this.
-
-#### Tue Jul 13 2021
-* samer, sagar: planning on reviewing.
-* benjamin: will have a look.
-
-#### Tue Jul 27 2021
-* sign offs from TSC complete, but needs additional effort.
-
-#### Tue Aug 10 2021
-* move to wish-list, remove from agenda.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -506,6 +481,47 @@ Nothing new to report
 * Still waiting on TOF
 
 ## ****Completed Topics****
+### ICLA process needs improvement
+#### Tue Apr 06 2021
+* there is contributor agreement support in gerrit.
+* need to fix the documentation that says submit to the mailing list.
+* This should help the privacy concerns
+* still room for improvement around automation
+* could update the wiki with clear instructions that cla and gerrit ci group is in sync
+* **brad** to fix the 'send to the mailing list documentation' and respond to the thread in #tsc
+
+#### Tue Apr 20 2021
+* directions no longer say to send cclas to the list
+* still some work to do to get the repository access controlled
+* Do we need home addresses?
+* *brad* - will see if we can get rid of addresses in CLAs.
+
+#### Kurt: please review new CLA documents -> https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
+
+#### Tue Jun 15 2021
+* brad: TSC members to check with respective legal teams and come back and +1 as indicator of legal approval.
+
+#### Tue Jun 29 2021
+* brad: reminder to please do this.
+
+#### Tue Jul 13 2021
+* samer, sagar: planning on reviewing.
+* benjamin: will have a look.
+
+#### Tue Jul 27 2021
+* sign offs from TSC complete, but needs additional effort.
+
+#### Tue Aug 10 2021
+* move to wish-list, remove from agenda.
+
+---
+### CCLA process with Kurt leaving
+---
+#### Tue Jun 15 2021
+* Brad - I will do it.
+* Brad - Remove from agenda.
+* Brad - I will keep doing the current process.
+
 ---
 ### nancy: can we support a self-service model?
 ---
