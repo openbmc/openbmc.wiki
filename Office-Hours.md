@@ -28,7 +28,7 @@ Dates will be added per quarter.  Please add your name in this wiki page to sign
 | Patrick Williams | July 14th 2021 10AM CST | | |
 | Patrick Williams | July 21th 2021 1PM CST | | |
 | Patrick Williams | July 28th 2021 10AM CST | | |
-| Jeremy Kerr | August 2021 AWST | | |
+| Jeremy Kerr | August 31st 2021 9AM-11AM AWST | No signup required | |
 | Vijay Khemka | September 2021 PST | | |
 | Ed Tanous | October 2021 PST | | |
 | Anton Kachalov | November 2021 CET | | |
