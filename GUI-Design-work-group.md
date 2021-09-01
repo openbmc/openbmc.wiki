@@ -16,7 +16,24 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 **United States Toll**: 1-669-234-1178 <br>
 ## 09/01/21
 ### Agenda
+- Realtime Progress Indicators & Websockets
+- Current code reviews
+- Overview reedesign demo
 
+
+### Attendees
+- 
+
+
+### Notes
+#### Realtime Progress Indicators & Websockets
+-
+
+#### Current code reviews
+-
+
+#### Overview reedesign demo
+-
 
 ## 08/18/21
 ### Agenda
