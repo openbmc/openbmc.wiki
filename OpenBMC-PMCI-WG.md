@@ -6,8 +6,25 @@ Next Meeting on: 26 July 2021
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
-## Agenda 08/23/2021
-Agenda topic: PLDM Firmware updates
+## Agenda 09/20/2021
+
+## Minutes 09/06/2021
+Attendees: 
+Sumanth, Arun, Iwona, Nidhin, Richard (Intel)
+Jeremy (Code Construct)
+Naveen, Velu (HCL)
+Deepak, Andrew(IBM)
+Tom(NVDIA)
+Gilbert, Jayashankar, Logananth, Pavithra
+```
+Jeremy - mctp infrastructure discussion(https://github.com/CodeConstruct/openbmc-docs/blob/mctp/mctp-infrastructure.md)
+Sumanth - Who does the EID pool management?
+Jeremy - mctpd does the pool management. EID pool will be managed internally. Control interface can be used to trigger EID assignment.
+Sumanth - How the fru data will trigger MCTP discovery?
+Jeremy - Say NVMe devices exposes the device details through FRU, which can be queried by an NVMe daemon over smbus and it can trigger the MCTP discovery.
+Deepak - How device discovery can be done in PCIe?
+Richard - Explained Intel implementation of PCIe binding. When BMC acts as PCIe endpoint, it sends Get Routing Table Entry command to get other endpoint information.
+```
 
 ## Minutes 08/09/2021
 Attendees: 
