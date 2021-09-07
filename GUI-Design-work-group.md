@@ -22,7 +22,12 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 
 ### Attendees
-- 
+- Dixsie Wolmers (IBM)
+- Maciej Magdziarz (Intel)
+- Michal Szopiriski (Intel)
+- Jason Bills (Intel)
+- Grzegorz Raguza (Intel)
+- Sandeepa Singh (IBM)
 
 
 ### Notes
@@ -46,7 +51,6 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Dixsie Wolmers (IBM)
 - Maciej Magdziarz (Intel)
 - Michal Szopiriski (Intel)
-- Bruce Mitchell (IBM)
 - Derick Montague (IBM)
 - Dylan Burkhart (IBM)
 - Jason Bills (Intel)
@@ -78,7 +82,6 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Dixsie Wolmers (IBM)
 - Maciej Magdziarz (Intel)
 - Michal Szopiriski (Intel)
-- Bruce Mitchell (IBM)
 - Derick Montague (IBM)
 - Dylan Burkhart (IBM)
 - Graguzax (Intel)
