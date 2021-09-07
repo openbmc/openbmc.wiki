@@ -38,6 +38,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Jul 27 2021 | y    | n     | y   | y     | y              | y     |
 | Tue Aug 10 2021 | y    | y     | y   | y     | y              | y     |
 | Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
+| Tue Sep 07 2021 | y    | y     | y   | y     | y              | y     |
 
 ### Next meeting roll call
 | Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -67,6 +68,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 10 2021     | y    | ?     | y   | y     | y              | ?     |
 | Tue Aug 24 2021     | y    | y     | y   | n     | y              | y     |
 | Tue Sep 07 2021     | y    | y     | y   | ?     | ?              | ?     |
+| Tue Sep 21 2021     | y    | y     | n   | y     | y              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -91,91 +93,26 @@ Host our own?
 OSFC ?
 Embedded Linux?
 
+#### Tue Sep 07 2021
+* Anything prior to 2022 - spring or later isn't a good fit for the TSC member companies.
+* park this - revisit next year.
+
 ---
 ### TSC self-assesment
 ---
-
----
-### OCP OpenBMC project update
----
-#### Tue Jun 15 2021
-* Brad - I will submit an abstract for a "OpenBMC status update"
-* Sai - due shortly (closes 7/23)
-
-#### Tue Jun 29 2021
-* Brad - still planning on doing this.
-* Sai - New PLDM function.  Multi-host support.
-* Sagar - highlight what has changed in Redfish.
-
-#### Tue Jul 13 2021
-* Brad - still planning on doing this, unless anyone really wants to...
-
-#### Tue Jul 27 2021
-* Brad - submitted.  will wait and see.
-* On hold until we hear back from OCP.
-* Benjamin - Google also submitted an abstract about Google.
-
-#### Tue Aug 10 2021
-* Still on hold.
-
-#### Tue Aug 24 2021
-* Rejected
-
----
-### Next steps for use of master, slave, others
----
-#### 8/11/20
-**Brad** to draft the guidance and will come back to TSC for review before
-sending to the list.
-
-#### Tue Oct 20 2020
-* No progress.
-
-#### Tue Mar 09 2021
-* No progress.
-
-#### Tue May 04 2021
-* looking for volunteers
-* *brad* add links to the agenda with examples
-* *everyone* prepare for next time, will write in the meeting
-
-#### Tue May 18 2021
-* https://inclusivenaming.org/
-* https://training.linuxfoundation.org/training/inclusive-speaker-orientation/
-* proposed - https://lkml.org/lkml/2020/7/4/229
-* merged - https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=49decddd39e5f6132ccd7d9fdc3d7c470b0061bb
-
-#### Tue Jun 15 2021
-* Sai: start with something basic like Linux.
-* Brad: are there any licensing issues?
-* Brad will submit the document we drafted on the call.
-* We will all revieew the feedback in two weeks.
-* Sai: advertise on the list.
-* Brad: will do.
-
-#### Tue Jun 29 2021
-* Brad: submitted yesterday.  Review feedback next time.
-
-#### Tue Jul 13 2021
-https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
-* is GPL ok?  Yes, but would lose any work if we switch later.
-* We should probably switch to the OCP, so we have CC from ground zero.
-* benjamin: just have a link, no need to reproduce the content.
-* Brad: lets wait for Sai.
-* Benjamin: can this go in the contributing file in the docs repo?
-* Brad: will make the update.
-
-#### Tue Jul 27 2021
-* Sai: on board with using the OCP as our base.
-* Brad: will make the update.
-* Sai: Could mention this in the OCP/OpenBMC presentation - highlight the collaboration.
-
-#### Tue Aug 10 2021
-* Brad: updated - please have a look before next time.
-
-#### Tue Aug 24 2021
-* Merged
-
+#### Tue Sep 07 2021
+* What impact have we had on the community?
+* James: holding the hackathons, having OpenBMC community at OSFC.
+* James: office hours.
+* Brad: learing sessions were very impactful.
+* Sai: Inclusive naming.
+* Sai: CLA process improvement.
+* Sagar: finding out pain points.
+* Benjamin: what should we accomplish?
+  * Brad: More documentation, process for the TSC.
+  * Sagar: Identify and remove barriers - for example - pain points, coming up to speed on OpenBMC is hard.
+  * Sagar: Do it periodically.  There are lots of issues to tackle.
+* outcome: go through the pain point exercise again.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -284,6 +221,12 @@ https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
 * sai: there might be situations where tof cannot reach consensus.
 * brad: its change vs no change - so no escalation is required.
 
+#### Tue Sep 07 2021
+* how do the elections work?
+* sai: every 6 months seems too fast.
+* brad: will dig out why TOF chose elections every 6 months instead of a year.
+* sai: if there is a change, make to consider the impact on resignations.
+
 ---
 ### x86 reference design update
 ---
@@ -356,6 +299,9 @@ Nothing new to report
 * brad: time zone was not great for Asia.
 * Sai: discord is really what is solving the problem here.
 * Sai: see if the next few go any better.  if not, maybe we stop.
+
+#### Tue Sep 07 2021
+* brad: I will find out the latest.
 
 ## ****Future Topics****
 ### Hackathon
@@ -481,6 +427,88 @@ Nothing new to report
 * Still waiting on TOF
 
 ## ****Completed Topics****
+---
+### Next steps for use of master, slave, others
+---
+#### 8/11/20
+**Brad** to draft the guidance and will come back to TSC for review before
+sending to the list.
+
+#### Tue Oct 20 2020
+* No progress.
+
+#### Tue Mar 09 2021
+* No progress.
+
+#### Tue May 04 2021
+* looking for volunteers
+* *brad* add links to the agenda with examples
+* *everyone* prepare for next time, will write in the meeting
+
+#### Tue May 18 2021
+* https://inclusivenaming.org/
+* https://training.linuxfoundation.org/training/inclusive-speaker-orientation/
+* proposed - https://lkml.org/lkml/2020/7/4/229
+* merged - https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=49decddd39e5f6132ccd7d9fdc3d7c470b0061bb
+
+#### Tue Jun 15 2021
+* Sai: start with something basic like Linux.
+* Brad: are there any licensing issues?
+* Brad will submit the document we drafted on the call.
+* We will all revieew the feedback in two weeks.
+* Sai: advertise on the list.
+* Brad: will do.
+
+#### Tue Jun 29 2021
+* Brad: submitted yesterday.  Review feedback next time.
+
+#### Tue Jul 13 2021
+https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/44522
+* is GPL ok?  Yes, but would lose any work if we switch later.
+* We should probably switch to the OCP, so we have CC from ground zero.
+* benjamin: just have a link, no need to reproduce the content.
+* Brad: lets wait for Sai.
+* Benjamin: can this go in the contributing file in the docs repo?
+* Brad: will make the update.
+
+#### Tue Jul 27 2021
+* Sai: on board with using the OCP as our base.
+* Brad: will make the update.
+* Sai: Could mention this in the OCP/OpenBMC presentation - highlight the collaboration.
+
+#### Tue Aug 10 2021
+* Brad: updated - please have a look before next time.
+
+#### Tue Aug 24 2021
+* Merged
+
+
+---
+### OCP OpenBMC project update
+---
+#### Tue Jun 15 2021
+* Brad - I will submit an abstract for a "OpenBMC status update"
+* Sai - due shortly (closes 7/23)
+
+#### Tue Jun 29 2021
+* Brad - still planning on doing this.
+* Sai - New PLDM function.  Multi-host support.
+* Sagar - highlight what has changed in Redfish.
+
+#### Tue Jul 13 2021
+* Brad - still planning on doing this, unless anyone really wants to...
+
+#### Tue Jul 27 2021
+* Brad - submitted.  will wait and see.
+* On hold until we hear back from OCP.
+* Benjamin - Google also submitted an abstract about Google.
+
+#### Tue Aug 10 2021
+* Still on hold.
+
+#### Tue Aug 24 2021
+* Rejected
+
 ### ICLA process needs improvement
 #### Tue Apr 06 2021
 * there is contributor agreement support in gerrit.
