@@ -55,6 +55,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Dylan Burkhart (IBM)
 - Jason Bills (Intel)
 - Sandeepa Singh (IBM)
+- Lukas Kepinski (Intel)
 
 ### Notes
 #### Enable certificate authentication
