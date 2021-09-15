@@ -23,8 +23,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 09/15/21
 ### Agenda
-- Demo idea for getting redfish responses from store
-- [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
+- Discuss hardcoding Redfish endpoints fix
+- [#76: Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
 - [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
 - [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46511)
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
@@ -39,7 +39,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Notes
 #### Translation for dynamically generated text
-- Shouldnt translate industry specific acronyms (cd, pxe, usb, etc)
+- Should not translate industry specific acronyms (cd, pxe, usb, etc)
 - Should translate on/off, enable/disable and help text strings
 
 #### Code Review
@@ -50,8 +50,9 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
   - Gunnar will follow up on Gerrit
 
-#### Demo idea for getting redfish responses from store
-- Grzegorz demo'd getting `/redfish/v1` in the index.js store and using watcher to get responses for each feature store
+#### Discuss hardcoding Redfish endpoints fix
+- Grzegorz demo'd getting `/redfish/v1` in the index.js store and using watchers to get responses for each feature store
+- This proposal solves hardcoding endpoints and making multiple calls to the same endpoint
 - Will continue conversation on Gerrit with WIP commit
 
 ## 09/01/21
