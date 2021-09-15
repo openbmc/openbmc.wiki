@@ -18,6 +18,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ### Agenda
 - [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
 - Code review
+- Demo idea for getting refish responses from store
 
 
 ### Attendees
@@ -35,7 +36,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
   - Demo'd last design wg, needs review
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
-#### Topic 3
+#### Demo idea for getting refish responses from store
 -
 
 ## 09/01/21
