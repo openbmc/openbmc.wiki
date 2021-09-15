@@ -39,6 +39,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 #### Demo idea for getting redfish responses from store
 - Grzegorz demo'd getting `/redfish/v1` in the index.js store and using watcher to get responses for each feature store
+- Will continue conversation on Gerrit with WIP commit
 
 ## 09/01/21
 ### Agenda
