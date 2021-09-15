@@ -23,7 +23,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Attendees
 - Dixsie Wolmers (IBM)
-- Maciej (Intel)
+- Maciej Magdziarz (Intel)
+- Grzegorz Raguza (Intel)
 - Jason Bills (Intel)
 
 ### Notes
