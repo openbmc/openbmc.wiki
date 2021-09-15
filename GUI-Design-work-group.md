@@ -14,6 +14,11 @@
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 9/29/21
+### Agenda
+- Logging in with certificates
+
+
 ## 09/15/21
 ### Agenda
 - [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
