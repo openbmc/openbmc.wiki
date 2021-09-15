@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: September 15, 2021
+**Next Meeting**: September 29, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -19,6 +19,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Logging in with certificates
 - Follow up on hardcoding redfish endpoints discussion from Gerrit
 - Follow up on changing event logs
+- Realtime Progress Indicators & Websockets
 
 
 ## 09/15/21
@@ -70,16 +71,6 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Grzegorz Raguza (Intel)
 - Sandeepa Singh (IBM)
 
-
-### Notes
-#### Realtime Progress Indicators & Websockets
--
-
-#### Current code reviews
--
-
-#### Overview reedesign demo
--
 
 ## 08/18/21
 ### Agenda
