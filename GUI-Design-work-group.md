@@ -37,8 +37,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
   - Demo'd last design wg, needs review
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
-#### Demo idea for getting refish responses from store
--
+#### Demo idea for getting redfish responses from store
+- Grzegorz demo'd getting `/redfish/v1` in the index.js store and using watcher to get responses for each feature store
 
 ## 09/01/21
 ### Agenda
