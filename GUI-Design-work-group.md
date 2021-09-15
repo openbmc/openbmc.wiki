@@ -17,7 +17,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ## 09/15/21
 ### Agenda
 - [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
-- Code review
+- Code review: virtual media, overview page, & changing event logs)
 - Demo idea for getting refish responses from store
 
 
@@ -33,7 +33,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 #### Code Review
 - [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
-- [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/465110)
+- [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46511)
   - Demo'd last design wg, needs review
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
