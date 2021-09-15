@@ -74,6 +74,8 @@ Control if the network IPMI service is enabled by default by adding a bbappend t
 This specifies if the SSH service is built into the image, and if so, if it is enabled by default.
 Currently: SSH is built into the image, along with supporting pieces such as for Linux-PAM and the presence of the "ssh" group in phosphor-user-manager.  It is enabled by default.
 
+The "scp" (secure copy) protocol is provided along with SSH.
+
 The SSH server SSL transport layer security is configured by compile time options here: https://github.com/openbmc/openbmc/blob/master/meta-phosphor/recipes-core/dropbear/dropbear/options.patch
 
 The SSH server per-session idle timeout can be configured.  For the dropbear SSH server, set either the compile-time symbol DEFAULT_IDLE_TIMEOUT per https://github.com/mkj/dropbear/blob/master/default_options.h or [start the dropbear service](https://github.com/openbmc/openbmc/blob/master/poky/meta/recipes-core/dropbear/dropbear/dropbear%40.service) with the `-I` option, for example by setting DROPBEAR_EXTRA_ARGS.
