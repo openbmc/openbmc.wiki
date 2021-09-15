@@ -41,7 +41,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ### Notes
 #### Translation for dynamically generated text
 - Should not translate industry specific acronyms (cd, pxe, usb, etc)
-- Should translate on/off, enable/disable and help text strings
+- Should translate on/off, enable/disable and other text strings
+- Available for anyone to pick up from the [Help Wanted](https://github.com/openbmc/webui-vue/projects/2) board
 
 #### Code Review
 - [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
