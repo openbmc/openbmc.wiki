@@ -6,7 +6,7 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: September 1, 2021
+**Next Meeting**: September 15, 2021
 
 ## Meeting Info
 **Meeting number (access code)**: 145 297 1406<br>
@@ -14,6 +14,29 @@
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 **United States Toll**: 1-669-234-1178 <br>
+## 09/15/21
+### Agenda
+- [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
+- Code review
+
+
+### Attendees
+- Dixsie Wolmers (IBM)
+- 
+
+### Notes
+#### Help wanted board
+- Translation for dynamically generated text
+
+#### Code Review
+- [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
+- [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/465110)
+  - Demo'd last design wg, needs review
+- 
+
+#### Topic 3
+-
+
 ## 09/01/21
 ### Agenda
 - Realtime Progress Indicators & Websockets
