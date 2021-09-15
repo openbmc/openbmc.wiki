@@ -17,8 +17,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ## 09/15/21
 ### Agenda
 - [Translation for dynamically generated text](https://github.com/openbmc/webui-vue/issues/76)
-- Code review: virtual media, overview page, & changing event logs)
-- Demo idea for getting refish responses from store
+- Code review: virtual media, overview page, & changing event logs
+- Demo idea for getting redfish responses from store
 
 
 ### Attendees
