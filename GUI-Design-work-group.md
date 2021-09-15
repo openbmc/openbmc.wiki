@@ -22,7 +22,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Attendees
 - Dixsie Wolmers (IBM)
-- 
+- Maciej (Intel)
+- Jason Bills (Intel)
 
 ### Notes
 #### Help wanted board
@@ -32,7 +33,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
 - [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/465110)
   - Demo'd last design wg, needs review
-- 
+- [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
 #### Topic 3
 -
