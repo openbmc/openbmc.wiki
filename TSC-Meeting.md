@@ -39,6 +39,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 10 2021 | y    | y     | y   | y     | y              | y     |
 | Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
 | Tue Sep 07 2021 | y    | y     | y   | y     | y              | y     |
+| Tue Sep 21 2021 | y    | y     | n   | n     | y              | y     |
 
 ### Next meeting roll call
 | Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -69,6 +70,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 24 2021     | y    | y     | y   | n     | y              | y     |
 | Tue Sep 07 2021     | y    | y     | y   | ?     | ?              | ?     |
 | Tue Sep 21 2021     | y    | y     | n   | y     | y              | y     |
+| Tue Oct 05 2021     | y    | y     | ?   | ?     | y              | n     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -87,17 +89,6 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
-### OpenBMC Summit?
----
-Host our own?
-OSFC ?
-Embedded Linux?
-
-#### Tue Sep 07 2021
-* Anything prior to 2022 - spring or later isn't a good fit for the TSC member companies.
-* park this - revisit next year.
-
----
 ### TSC self-assesment
 ---
 #### Tue Sep 07 2021
@@ -113,6 +104,9 @@ Embedded Linux?
   * Sagar: Identify and remove barriers - for example - pain points, coming up to speed on OpenBMC is hard.
   * Sagar: Do it periodically.  There are lots of issues to tackle.
 * outcome: go through the pain point exercise again.
+
+#### Tue Sep 21 2021
+* **everyone** please go do this with your teams.
 
 ### Brad: What is the name of the new repo "forum"
 ---
@@ -227,6 +221,9 @@ Embedded Linux?
 * brad: will dig out why TOF chose elections every 6 months instead of a year.
 * sai: if there is a change, make to consider the impact on resignations.
 
+#### Tue Sep 21 2021
+Will continue to work over email.
+
 ---
 ### x86 reference design update
 ---
@@ -303,7 +300,21 @@ Nothing new to report
 #### Tue Sep 07 2021
 * brad: I will find out the latest.
 
+#### Tue Sep 21 2021
+* brad: no update on this.  Need to find out how many have been coming to office hours.
+
 ## ****Future Topics****
+---
+### OpenBMC Summit?
+---
+Host our own?
+OSFC ?
+Embedded Linux?
+
+#### Tue Sep 07 2021
+* Anything prior to 2022 - spring or later isn't a good fit for the TSC member companies.
+* park this - revisit next year.
+
 ### Hackathon
 #### Tue Apr 20 2021
 * *Nancy* next OpenBMC hackathon - in a year?
