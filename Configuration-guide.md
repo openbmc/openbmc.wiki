@@ -110,11 +110,13 @@ Assign SIGNING_KEY to your private key for signing image.  If it is not set, htt
 TODO: Advice on how to generate and handle private keys.
 
 ### KVM aka ikvm aka KVMip implements VNC
-This provides a KVM (keyboard, video, mouse) function which connects the host to network users via BMC port 5900.  Carefully consider if this function is desired.  You can remove this function by adding a line your system's recipes-phosphor/packagegroups/packagegroup-obmc-apps.bbappend file, like this:
+This provides a KVM (keyboard, video, mouse) function which connects the host to network users via URI /kvm/0 via BMC port 5900.  Carefully consider if this function is desired.  You can remove this function by adding a line your system's recipes-phosphor/packagegroups/packagegroup-obmc-apps.bbappend file, like this:
 `RDEPENDS:${PN}-extras:remove = "obmc-ikvm"`.
 
 Or in your machine's conf/machine/include configuration:
 `IMAGE_FEATURES:remove = "obmc-ikvm"`.
+
+And disabling BMCWeb's kvm feature.
 
 ## Admin Configuration
 This shows topics for a BMC administrator to perform.
