@@ -17,9 +17,8 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 ## 9/29/21
 ### Agenda
 - Logging in with certificates
-- Follow up on hardcoding redfish endpoints discussion from Gerrit
-- Follow up on changing event logs
-- Realtime Progress Indicators & Websockets
+- [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
+- [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
 
 ## 09/15/21
