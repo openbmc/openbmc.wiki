@@ -9,6 +9,23 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 ## Agenda 10/04/2021
 1. Transport wrapper proposal from HCL
 
+## Minutes 10/04/2021
+Attendees: 
+Sumanth, Arun, Iwona, Nidhin, Richard, Anjali (Intel)
+Andrew(IBM)
+Velu, Naveen (HCL)
+Gilbert(ARM), Jayashankar, Logananth
+```
+Naveen presented on PLDM transport layer proposal. He will be pushing the design proposal for review.
+The transport wrapper will provide consistent APIs for TX and RX of PLDM packets over multiple transports,
+and abstracts the IPC mechanism from PLDM.
+
+Open topic: How to handle devices which don't have PDRs?
+Proposal 1: Devices without PDR can have static PDRs advertised by entity manager
+Proposal 2: Have device specific static configurations in pldmd
+
+```
+
 ## Minutes 09/06/2021
 Attendees: 
 Sumanth, Arun, Iwona, Nidhin, Richard (Intel)
