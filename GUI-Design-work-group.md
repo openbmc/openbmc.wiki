@@ -2,24 +2,45 @@
 
 - AngularJS: phosphor-webui repo: https://github.com/openbmc/phosphor-webui
 - Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
-- [Discord OpenBMC webui channel](https://discord.gg/SmUzMZ83)
+- [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: September 29, 2021
+**Next Meeting**: October 13, 2021
 
 ## Meeting Info
-**Meeting number (access code)**: 145 943 4541<br>
-**Meeting Link**: https://ibm.webex.com/ibm/j.php?MTID=mf871634f84f13096ec942afea50c1cf2 <br>
+**Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
-**United States Toll**: 1-669-234-1178 <br>
+## 10/13/21
+### Agenda
+- TBD
+
+### Attendees
+-
+
+### Notes
+#### Topic 1
+-
+
 ## 9/29/21
 ### Agenda
 - Logging in with certificates
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
+### Attendees
+-
+
+### Notes
+#### Logging in with certificates
+- 
+
+#### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
+-
+
+#### [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+-
 
 ## 09/15/21
 ### Agenda
@@ -28,8 +49,6 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [46575: Change filtering virtual media](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46575)
 - [46511: Update overview layout](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46511)
 - [45230: Change loading event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
-
-
 
 ### Attendees
 - Dixsie Wolmers (IBM)
