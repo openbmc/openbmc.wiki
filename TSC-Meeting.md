@@ -40,6 +40,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
 | Tue Sep 07 2021 | y    | y     | y   | y     | y              | y     |
 | Tue Sep 21 2021 | y    | y     | n   | n     | y              | y     |
+| Tue Oct 05 2021 | y    | y     | y   | y     | y              |       |
 
 ### Next meeting roll call
 | Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -71,6 +72,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep 07 2021     | y    | y     | y   | ?     | ?              | ?     |
 | Tue Sep 21 2021     | y    | y     | n   | y     | y              | y     |
 | Tue Oct 05 2021     | y    | y     | ?   | ?     | y              | n     |
+| Tue Oct 19 2021     | y    | n     | y   | y     | y              | ?     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -89,6 +91,13 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
+### Meeting cadence
+---
+* should we look at monthly?  light on topics.
+* we have been using email effectively and can make progress that way.
+* monthly starting the 19th.
+
+---
 ### TSC self-assesment
 ---
 #### Tue Sep 07 2021
@@ -106,6 +115,9 @@ Add new topics to the top of the list, directly underneath
 * outcome: go through the pain point exercise again.
 
 #### Tue Sep 21 2021
+* **everyone** please go do this with your teams.
+
+#### Tue Oct 05 2021
 * **everyone** please go do this with your teams.
 
 ### Brad: What is the name of the new repo "forum"
@@ -224,6 +236,9 @@ Add new topics to the top of the list, directly underneath
 #### Tue Sep 21 2021
 Will continue to work over email.
 
+#### Tue Oct 05 2021
+* completed - remove from agenda.
+
 ---
 ### x86 reference design update
 ---
@@ -255,6 +270,9 @@ Nothing new to report
 #### Tue Jul 27 2021
 * james: PECI patches are resubmitted.
 * james: working on hardware CI.
+
+#### Tue Oct 05 2021
+* james: lets put hison the future topics list.
 
 ---
 ### Office hours
