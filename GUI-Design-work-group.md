@@ -14,7 +14,9 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 10/13/21
 ### Agenda
-- TBD
+- Logging in with certificates
+- [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
+- [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
 ### Attendees
 -
@@ -29,18 +31,6 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
-### Attendees
--
-
-### Notes
-#### Logging in with certificates
-- 
-
-#### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
--
-
-#### [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
--
 
 ## 09/15/21
 ### Agenda
