@@ -10,7 +10,7 @@ PLDM transport wrapper from HCL
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
-## Agenda 10/04/2021
+## Agenda 10/18/2021
 1. Transport wrapper proposal from HCL
 
 ## Minutes 10/04/2021
