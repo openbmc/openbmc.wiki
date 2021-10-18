@@ -34,7 +34,7 @@ Richard: The entity-manager can detect the devices based on FRU(IPMI/PLDM) and g
 Sumanth & Gilbert: In agreement with the same.
 
 Richard: Like to understand how much current upstream pldm is getting used now? Based on the effort needed I like to understand is it easy to port pldmd in Intel stack to upstream or the other way.
-Deepak: Not sure how much the current stack is getting used. But if the intel-BMC stack can be pushed upstream, we can take measures to speed up the review process and merge faster.
+Deepak: Not sure how much the current stack is getting used across all users and forks. It is certainly being used by IBM and Nvidia. But if the intel-BMC stack can be pushed upstream, we can take measures to speed up the review process and merge faster.
 Richard: Is it ok to push wrapper for upstream?
 Deepak: Yes. Once the patches are available upstream we can test and see if something is breaking.
 ```
