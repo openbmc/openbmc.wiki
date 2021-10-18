@@ -37,7 +37,6 @@ Richard: Like to understand how much current upstream pldm is getting used now? 
 Deepak: Not sure how much the current stack is getting used. But if the intel-BMC stack can be pushed upstream, we can take measures to speed up the review process and merge faster.
 Richard: Is it ok to push wrapper for upstream?
 Deepak: Yes. Once the patches are available upstream we can test and see if something is breaking.
-
 ```
 ## Minutes 10/04/2021
 Attendees: 
