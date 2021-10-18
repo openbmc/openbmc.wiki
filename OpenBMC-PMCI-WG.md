@@ -10,9 +10,35 @@ PLDM transport wrapper from HCL
 
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
 
-## Agenda 10/18/2021
-1. Transport wrapper proposal from HCL
+## Agenda 11/01/2021
 
+
+## Minutes 10/18/2021
+Attendees: 
+Sumanth, Richard, Arun, Iwona, Nidhin, Ananth(Intel)
+Andrew(IBM)
+Velu, Naveen (HCL)
+Gilbert(ARM), Logananth, Kumar
+```
+Naveen presented on PLDM transport layer wrapper. https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519 
+Deepak: Out of 2 option in the design doc, the implementation to integrate the wrapper to pldm looks good. Sumanth in agreement with the same.
+Sumanth: It will be better to separate out the static PDR related discussion to Gilbert's PLDM design.
+Naveen to update the doc's with the comments.
+Deepak: where can be the NCSI wrapper should sit it. part of phosphor-network or pldm?
+Richard: It can't be the part of phosphor-network. phosphor-network handles more of user side config like mac address, ip addresses etc.. Scope of NCSI wrapper will be more than that.
+Naveen to update the documents with more details to come up to the decision.
+
+Opens:
+Sumanth: To load static PDRs, we need consider type of devices which doesn't support PLDM FRU, but IPMI FRU instead. Need to consider support for such devices as well.
+Richard: The entity-manager can detect the devices based on FRU(IPMI/PLDM) and give the config file to PLDM. Then pldm can load the PDR config files and parse. But the json file should have the data in the PDR format and pldmd should parse the same to get details.
+Sumanth & Gilbert: In agreement with the same.
+
+Richard: Like to understand how much current upstream pldm is getting used now? Based on the effort needed I like to understand is it easy to port pldmd in Intel stack to upstream or the other way.
+Deepak: Not sure how much the current stack is getting used. But if the intel-BMC stack can be pushed upstream, we can take measures to speed up the review process and merge faster.
+Richard: Is it ok to push wrapper for upstream?
+Deepak: Yes. Once the patches are available upstream we can test and see if something is breaking.
+
+```
 ## Minutes 10/04/2021
 Attendees: 
 Sumanth, Arun, Iwona, Nidhin, Richard, Anjali (Intel)
