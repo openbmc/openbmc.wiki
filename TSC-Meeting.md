@@ -40,7 +40,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
 | Tue Sep 07 2021 | y    | y     | y   | y     | y              | y     |
 | Tue Sep 21 2021 | y    | y     | n   | n     | y              | y     |
-| Tue Oct 05 2021 | y    | y     | y   | y     | y              |       |
+| Tue Oct 05 2021 | y    | y     | y   | y     | y              | n     |
+| Tue Oct 19 2021 | y    | n     | y   | y     | y              | y     |
 
 ### Next meeting roll call
 | Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -73,6 +74,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep 21 2021     | y    | y     | n   | y     | y              | y     |
 | Tue Oct 05 2021     | y    | y     | ?   | ?     | y              | n     |
 | Tue Oct 19 2021     | y    | n     | y   | y     | y              | ?     |
+| Tue Nov 16 2021     | y    | ?     | y   | y     | y              | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -91,11 +93,10 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
-### Meeting cadence
+### TSC meet up at OCP summit.
 ---
-* should we look at monthly?  light on topics.
-* we have been using email effectively and can make progress that way.
-* monthly starting the 19th.
+#### Tue Oct 19 2021
+* should meet if able.
 
 ---
 ### TSC self-assesment
@@ -120,159 +121,11 @@ Add new topics to the top of the list, directly underneath
 #### Tue Oct 05 2021
 * **everyone** please go do this with your teams.
 
-### Brad: What is the name of the new repo "forum"
----
-#### Tue Nov 17 2020
-* *** repository oversight forum *** <- use this as the name
-* design review forum
-* arch review committee
-* tech review forum
-
-* how do I get on the new forum
-  * call for volunteers
-
-* *Brad* tweak wording and resubmit for review.
-
-#### Tue Dec 01 2020
-
-* *Brad* no update
-
-#### Tue Dec 15 2020
-* *Brad* sent out finally
-* sai - seems good to go.
-* brad - should we reorganize?  "OpenBMC SC"
-* sai, sure, but try it out first - 6 months
-
-#### Tue Jan 12 2021
-* Brad - sent out the note
-* review candidates next time.
-
-#### Tue Jan 26 2021
-* got responses back
-* 10 seems a bit big, so need to whittle down a bit.
-* rotate through?  continuity?
-* elections?  once a year?
-* top of the agenda next time.
-
-#### Tue Feb 09 2021
-* volunteers:
-    Benjamin Fair - Google
-    Vernon Mauery - Intel
-    * Andrei Kartashev - Yadro
-    * Lei Yu - Bytedance
-    * Deepak Kodihalli - Nvidia
-    * Richard Thomaiyar - Intel
-    * Patrick Williams - Facebook
-    Andrew Jeffery - IBM
-    * Brad Bishop - IBM
-    * Ed Tanous - Google
-
-* 10 might be a bit much
-* commitment required to attend.
-* Delegation ok? - if necessary
-* What if you aren't committed enough?
-  * let them figure it out?  if they can't, escalate to the tsc.
-* let them figure out the time zone logistics, no limits based on geo, commitment is required though.
-* target size?  brad likes 5, 6, 7 (by company)
-* form a contract to be approved by tsc, then announce on the mailing list.
-
-#### Tue Feb 23 2021
-* Brad to recuse himself from the new forum escalation process entirely
-* first agenda item is defining the contract
-* temporary name - technical oversight forum
-
-#### Tue Mar 09 2021
-* Have set up a private discord channel - private for now, possibly open later
-* Next step hash out first meeting time.
-
-#### Tue Mar 23 2021
-* First meeting either Thursday or Tuesday
-
-#### Tue Apr 06 2021
-* First meeting held
-* picked a time, 7am pacific, every other monday
-* transparency is important - this will be in the contract
-* will shoot for 3 sessions/6 weeks for contract
-
-#### Tue Apr 20 2021
-* no meeting last time
-
-#### Tue May 04 2021
-* contract work ongoing, will come back to TSC with it.
-* *everyone* please look at the Fedora Council documentation.
-
-#### Tue Jun 15 2021
-* brad: not much progress.   meetings being canceled.
-* brad: will send out a link to the draft
-* sai: should you propose a drop-dead date?
-* brad: I will propose that.
-* sai: can you work on real problems in parallel with defining the process?
-
-#### Tue Jun 29 2021
-* brad: met last two weeks, meet weekly
-* brad: should have something for this team to review in a month.
-* sai: need an escalation path - cannot build consensus forever.
-* brad: make sure the tof frames votes correctly - not X vs Y but X - yes,no Y - yes, no
-
-#### Tue Jul 27 2021
-* brad: https://docs.google.com/document/d/1V7Qj2zsUTa396e15fuzrHYt9Bq3U6dGfyvDWsIxzgPI/edit#
-* brad: ready for TSC review.
-* sai: first question will be what does the TSC do?
-
-#### Tue Aug 10 2021
-* brad: please review the documentation.
-* james: is an escalation path needed?
-* sai: introductory email can cover the differences between tof/tsc.
-* brad: I will draft something and send for review.
-* sai: there might be situations where tof cannot reach consensus.
-* brad: its change vs no change - so no escalation is required.
-
-#### Tue Sep 07 2021
-* how do the elections work?
-* sai: every 6 months seems too fast.
-* brad: will dig out why TOF chose elections every 6 months instead of a year.
-* sai: if there is a change, make to consider the impact on resignations.
-
-#### Tue Sep 21 2021
-Will continue to work over email.
-
-#### Tue Oct 05 2021
-* completed - remove from agenda.
-
----
-### x86 reference design update
----
-#### 8/11/20
-Got a resource to work on build and test hooked into jenkins.
-
-#### Tue Oct 20 2020
-Nothing new to report
-
-#### Tue Nov 03 2020
-* working on real hardware test of intel-bmc build artifacts
-
-#### Tue Jan 12 2021
-* there was a demo of the test suite.  coming soon.
-
-#### Tue Mar 09 2021
-* working in intel-bmc - planning on upstreaming work to robot-framework.
-
-#### Tue Mar 23 2021
-* brad: what is the exit criteria?
-* james: When you can test on Intel hardware upstream.
-
-#### Tue May 04 2021
-* james: people staffed to integrate into robot upstream.
-
-#### Tue Jul 13 2021
-* james: access to hw from a lab, for external access.
-
-#### Tue Jul 27 2021
-* james: PECI patches are resubmitted.
-* james: working on hardware CI.
-
-#### Tue Oct 05 2021
-* james: lets put hison the future topics list.
+#### Tue Oct 19 2021
+* many are the same as last time.
+* lets hold off on the pain points for now - going to be very similar to the last time.
+* please think about ways the TSC can help the community.
+* could check on the TOF, other workgroups, and offer advice.  what do new community members find challenging?
 
 ---
 ### Office hours
@@ -322,6 +175,41 @@ Nothing new to report
 * brad: no update on this.  Need to find out how many have been coming to office hours.
 
 ## ****Future Topics****
+---
+### x86 reference design update
+---
+#### 8/11/20
+Got a resource to work on build and test hooked into jenkins.
+
+#### Tue Oct 20 2020
+Nothing new to report
+
+#### Tue Nov 03 2020
+* working on real hardware test of intel-bmc build artifacts
+
+#### Tue Jan 12 2021
+* there was a demo of the test suite.  coming soon.
+
+#### Tue Mar 09 2021
+* working in intel-bmc - planning on upstreaming work to robot-framework.
+
+#### Tue Mar 23 2021
+* brad: what is the exit criteria?
+* james: When you can test on Intel hardware upstream.
+
+#### Tue May 04 2021
+* james: people staffed to integrate into robot upstream.
+
+#### Tue Jul 13 2021
+* james: access to hw from a lab, for external access.
+
+#### Tue Jul 27 2021
+* james: PECI patches are resubmitted.
+* james: working on hardware CI.
+
+#### Tue Oct 05 2021
+* james: lets put hison the future topics list.
+
 ---
 ### OpenBMC Summit?
 ---
@@ -456,6 +344,136 @@ Embedded Linux?
 * Still waiting on TOF
 
 ## ****Completed Topics****
+---
+### Brad: What is the name of the new repo "forum"
+---
+#### Tue Nov 17 2020
+* *** repository oversight forum *** <- use this as the name
+* design review forum
+* arch review committee
+* tech review forum
+
+* how do I get on the new forum
+  * call for volunteers
+
+* *Brad* tweak wording and resubmit for review.
+
+#### Tue Dec 01 2020
+
+* *Brad* no update
+
+#### Tue Dec 15 2020
+* *Brad* sent out finally
+* sai - seems good to go.
+* brad - should we reorganize?  "OpenBMC SC"
+* sai, sure, but try it out first - 6 months
+
+#### Tue Jan 12 2021
+* Brad - sent out the note
+* review candidates next time.
+
+#### Tue Jan 26 2021
+* got responses back
+* 10 seems a bit big, so need to whittle down a bit.
+* rotate through?  continuity?
+* elections?  once a year?
+* top of the agenda next time.
+
+#### Tue Feb 09 2021
+* volunteers:
+    Benjamin Fair - Google
+    Vernon Mauery - Intel
+    * Andrei Kartashev - Yadro
+    * Lei Yu - Bytedance
+    * Deepak Kodihalli - Nvidia
+    * Richard Thomaiyar - Intel
+    * Patrick Williams - Facebook
+    Andrew Jeffery - IBM
+    * Brad Bishop - IBM
+    * Ed Tanous - Google
+
+* 10 might be a bit much
+* commitment required to attend.
+* Delegation ok? - if necessary
+* What if you aren't committed enough?
+  * let them figure it out?  if they can't, escalate to the tsc.
+* let them figure out the time zone logistics, no limits based on geo, commitment is required though.
+* target size?  brad likes 5, 6, 7 (by company)
+* form a contract to be approved by tsc, then announce on the mailing list.
+
+#### Tue Feb 23 2021
+* Brad to recuse himself from the new forum escalation process entirely
+* first agenda item is defining the contract
+* temporary name - technical oversight forum
+
+#### Tue Mar 09 2021
+* Have set up a private discord channel - private for now, possibly open later
+* Next step hash out first meeting time.
+
+#### Tue Mar 23 2021
+* First meeting either Thursday or Tuesday
+
+#### Tue Apr 06 2021
+* First meeting held
+* picked a time, 7am pacific, every other monday
+* transparency is important - this will be in the contract
+* will shoot for 3 sessions/6 weeks for contract
+
+#### Tue Apr 20 2021
+* no meeting last time
+
+#### Tue May 04 2021
+* contract work ongoing, will come back to TSC with it.
+* *everyone* please look at the Fedora Council documentation.
+
+#### Tue Jun 15 2021
+* brad: not much progress.   meetings being canceled.
+* brad: will send out a link to the draft
+* sai: should you propose a drop-dead date?
+* brad: I will propose that.
+* sai: can you work on real problems in parallel with defining the process?
+
+#### Tue Jun 29 2021
+* brad: met last two weeks, meet weekly
+* brad: should have something for this team to review in a month.
+* sai: need an escalation path - cannot build consensus forever.
+* brad: make sure the tof frames votes correctly - not X vs Y but X - yes,no Y - yes, no
+
+#### Tue Jul 27 2021
+* brad: https://docs.google.com/document/d/1V7Qj2zsUTa396e15fuzrHYt9Bq3U6dGfyvDWsIxzgPI/edit#
+* brad: ready for TSC review.
+* sai: first question will be what does the TSC do?
+
+#### Tue Aug 10 2021
+* brad: please review the documentation.
+* james: is an escalation path needed?
+* sai: introductory email can cover the differences between tof/tsc.
+* brad: I will draft something and send for review.
+* sai: there might be situations where tof cannot reach consensus.
+* brad: its change vs no change - so no escalation is required.
+
+#### Tue Sep 07 2021
+* how do the elections work?
+* sai: every 6 months seems too fast.
+* brad: will dig out why TOF chose elections every 6 months instead of a year.
+* sai: if there is a change, make to consider the impact on resignations.
+
+#### Tue Sep 21 2021
+Will continue to work over email.
+
+#### Tue Oct 05 2021
+* completed - remove from agenda.
+
+---
+### Meeting cadence
+---
+* should we look at monthly?  light on topics.
+* we have been using email effectively and can make progress that way.
+* monthly starting the 19th.
+
+#### Tue Oct 19 2021
+* remove from agenda
+
 ---
 ### Next steps for use of master, slave, others
 ---
