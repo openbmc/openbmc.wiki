@@ -24,15 +24,24 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 
+### Attendees
+- Jason Bills
+- Gunnar Mills
+- Dixsie Wolmers
+- Sneha Patel
+- Sukanya Pandey
+- Bruce Mitchell
+- Derick Montague
+
 ### Notes
 
 #### Discord
-- There were techinical difficulties using Discord
-- Intel may not be able to screen share using Discord becuase of VPN issues. Is anyone else in the community experiencing similar issues?
+- There were technical difficulties using Discord
+- Intel may not be able to screen share using Discord because of VPN issues. Is anyone else in the community experiencing similar issues?
 - Will meet in Discord voice channel for next WG meeting
 
 #### Logging in with certificates
-- WIP in Gerrit
+- Not available for review yet, WIP 
 
 #### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - WIP, discussed comments in code review on Gerrit.
@@ -45,16 +54,35 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Logging in with certificates
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+- Network settings
+
+### Attendees
+- Jason Bills
+- Gunnar Mills
+- Dixsie Wolmers
+- Sneha Patel
+- Sukanya Pandey
+- Bruce Mitchell
+- Derick Montague
 
 ### Notes
 #### Logging in with certificates
-- WIP
+- Need to determine which session is currently active when logged in to the UI
+- Session has username and privilege level, how does bmcweb decide username? Which session is currently active?
+- Redfish token stored in cookie is not the redfish session ID
+- Decision: if username is empty when logging in with a certificate, harcode and display a generic username in the UI
+- Will continue discussion in Gerrit  
 
 #### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
-- WIP, discussed comments in code review on Gerrit.
+- WIP, will discuss next WG
 
 #### [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
 - Discussed doing an initial call to fetch at least a page full of event logs (20) then getting the rest in the background (i.e. a lazy load).
+
+#### Network settings redesign
+- Mockup is available https://github.com/openbmc/webui-vue/issues/59#issuecomment-876071256
+- Interfaces will be seperated by tabs
+- Default gateway will be labeled using a pill component, the first ipv4 address will be labeled with default gateway
 
 
 ## 09/15/21
