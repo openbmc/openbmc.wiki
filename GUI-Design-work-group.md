@@ -26,12 +26,12 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Attendees
 - Jason Bills
-- Gunnar Mills
 - Dixsie Wolmers
 - Sneha Patel
 - Sukanya Pandey
-- Bruce Mitchell
-- Derick Montague
+- Sandeepa Singh
+- Maciej Magdziarz
+- Grzegorz Raguza
 
 ### Notes
 
