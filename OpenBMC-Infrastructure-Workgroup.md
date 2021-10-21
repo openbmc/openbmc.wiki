@@ -383,11 +383,11 @@ NUMA node0 CPU(s):     0-79
 MemTotal:       267683904 kB
 ```
 
-### Infrastructure Scripts
+### Infrastructure Scripts and Jenkins Jobs
 
 #### [Build](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-setup.sh)
 
-Build the required docker image and then build the requested bitbake image. There is some discussion about breaking this into 2 separate scripts, 1 to build the docker container and one to build the image using the docker container. This enables easier unit test of changes to the docker building script.
+Build the required docker image and then build the requested bitbake image. This is the main script utilized by jenkins to do full image builds of all supported CI systems.
 
 #### [QEMU CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-qemu-robot-test.sh)
 
@@ -399,27 +399,18 @@ run-qemu-robot-test.sh waits for the QEMU docker container to indicate it has re
 
 #### [Unit Test CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-unit-test-docker.sh)
 
-This script calls [build-unit-test-docker.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-unit-test-docker.sh) to build the required docker container.
+This script calls [build-unit-test-docker](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-unit-test-docker) to build the required docker container.
 
 run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/dbus-unit-test.py). This script launches a dbus session, which is required for some unit tests.
 
 dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
 
-### [Jenkins Jobs](https://openpower.xyz/view/CI/)
+### [Jenkins Jobs](https://jenkins.openbmc.org/)
 
-[run-meta-ci](https://openpower.xyz/view/CI/job/run-meta-ci/) is the main job that triggers when a new gerrit commit is uploaded to a openbmc/meta-* layer.
+[ci-openbmc](https://jenkins.openbmc.org/job/ci-openbmc/) is the main job that triggers when a new gerrit commit is uploaded to a openbmc/openbmc layer.
 
-[build-openbmc](https://openpower.xyz/job/build-openbmc/) builds input target out of input workspace and archives the results.
+[run-ci-in-qemu](https://jenkins.openbmc.org/job/CI-MISC/job/run-ci-in-qemu/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
 
-[run-qemu-ci](https://openpower.xyz/job/run-qemu-ci/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
+[ci-repository](https://jenkins.openbmc.org/job/ci-repository/) is the job which runs unit tests on all sub-repo openbmc projects
 
-The call stack looks like the following:
-```
-run-meta-ci()
-  -> build-openbmc(palmetto)
-  -> build-openbmc(qemu)
-  -> build-openbmc(...)
-  -> build-openbmc(romulus)
-     -> run-qemu-ci()
-```
-So basically build all systems and run QEMU CI against the Romulus image.
+The bash scripts run by these jenkins jobs can be found up in the [jenkins](https://github.com/openbmc/openbmc-build-scripts/tree/master/jenkins) subdirectory.
