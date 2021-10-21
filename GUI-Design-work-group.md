@@ -80,7 +80,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Discussed doing an initial call to fetch at least a page full of event logs (20) then getting the rest in the background (i.e. a lazy load).
 
 #### Network settings redesign
-- Mockup is available https://github.com/openbmc/webui-vue/issues/59#issuecomment-876071256
+- Mockup is available https://github.com/openbmc/webui-vue/issues/59#issuecomment-930078872
 - Interfaces will be seperated by tabs
 - Default gateway will be labeled using a pill component, the first ipv4 address will be labeled with default gateway
 
