@@ -6,23 +6,55 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: October 13, 2021
+**Next Meeting**: October 27, 2021
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
+
+## 10/27/21
+### Agenda
+- TBD
+
 ## 10/13/21
 ### Agenda
+- Discord voice channel
 - Logging in with certificates
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+
+### Notes
+
+#### Discord
+- There were techinical difficulties using Discord
+- Intel may not be able to screen share using Discord becuase of VPN issues. Is anyone else in the community experiencing similar issues?
+- Will meet in Discord voice channel for next WG meeting
+
+#### Logging in with certificates
+- No updates, WIP
+
+#### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
+- WIP, discussed comments in code review on Gerrit.
+
+#### [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+- WIP in Gerrit
 
 ## 9/29/21
 ### Agenda
 - Logging in with certificates
 - [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+
+### Notes
+#### Logging in with certificates
+- WIP
+
+#### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
+- WIP, discussed comments in code review on Gerrit.
+
+#### [Changing event logs](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/45230)
+- Discussed doing an initial call to fetch at least a page full of event logs (20) then getting the rest in the background (i.e. a lazy load).
 
 
 ## 09/15/21
