@@ -32,7 +32,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 - Will meet in Discord voice channel for next WG meeting
 
 #### Logging in with certificates
-- No updates, WIP
+- WIP in Gerrit
 
 #### [Hardcoding redfish endpoints - fix proposal](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141)
 - WIP, discussed comments in code review on Gerrit.
