@@ -26,6 +26,8 @@ You can find the OpenBMC version like this:
 
 See OpenBMC releases here: https://github.com/openbmc/openbmc/wiki/Releases
 
+If you require a [reproducible build](https://en.wikipedia.org/wiki/Reproducible_builds), set the BUILD_ID per https://gerrit.openbmc-project.xyz/c/openbmc/openbmc/+/48204
+
 ### Component software license and version.
 Given a specific OpenBMC version, which versions of open source packages are pulled in and what licenses apply to them?
 
