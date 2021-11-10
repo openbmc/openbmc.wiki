@@ -14,7 +14,35 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 11/10/21
 ### Agenda
-- 
+- Welcome new team members
+- Follow up on status of Gerrit commits and review [Helped Wanted](https://github.com/openbmc/webui-vue/projects/2) board
+​
+### Attendees
+- Jason Bills (Intel)
+- Dixsie Wolmers (IBM)
+- Michal Szopinski (Intel)
+- Damian Celico (Intel)
+- Sandeepa Singh (IBM)
+- Maciej Magdziarz (Intel)
+- Kenneth Fullbright (IBM)
+​
+### Notes
+​
+#### Welcome
+- Welcome to the team Kenny and Damian! 
+- Grzegorz is not on the project anymore, his work will be picked up by Damian after he's more familiar with the codebase. Kenny will also be ramping up.
+- We should make sure to add everyone as a reviewer if we want them to leave a review, or CC them to inform that a change is available.
+​
+#### Gerrit/Help wanted
+- [44850: Remove hardcoded chassis in Manage power usage ]( https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/44850) should go in after [ 47141: Remove hardcoded api urls](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141) to avoid conflicts
+- [ 47141: Remove hardcoded api urls](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/47141) is no longer being worked on by Grzegorz, Damian will take it over once he ramps up. He will also remove the JS.doc files ending in `d.js` in the review as it is not needed and will make it easier to review the change.
+- [46960: Move TPM policy to Policies page](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/46960) is available in Gerrit, but based on feedback in Gerrit we want to wait to merge until the hardcoded endpoint is resolved. Intel was CC'd on the change
+- [48197: Network settings redesign - interface settings](https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/48197) is the parent commit for the network settings redesign. There will be multiple commits chained since it will be a large code drop. Everyone is in agreement that once approved we can merge it with the existing endpoint since this drop isn't adding new functionality- it is a redesign that will address existing bugs - Hostname can't be modified in DHCP mode from Network settings page [#70](https://github.com/openbmc/webui-vue/issues/70) and Display NIC status in Network settings tab [#59](https://github.com/openbmc/webui-vue/issues/59)
+-  Keep alive not working in chromium browsers [#87](https://github.com/openbmc/webui-vue/issues/87) - due to a bmcweb change we have faced issues running locally where when running the UI from local host we are kicked out after attempting to log in. The `keep-alive` header was added in the vue config file, but this is only a partial fix because it only work in firefox and not chromium browsers. Added this issue to the help wanted board and would appreciate help digging into it some more.
+- [Change loading event logs](https://github.com/openbmc/webui-vue/issues/80) and ["next" url forward](https://github.com/openbmc/webui-vue/issues/28) are still active reviews. 
+- Kenny will work on bug fix for [#81](https://github.com/openbmc/webui-vue/issues/81), documentation changes [#57](https://github.com/openbmc/webui-vue/issues/57) and possibly [#75](https://github.com/openbmc/webui-vue/issues/75)
+- Help is wanted on missing translations [#76](https://github.com/openbmc/webui-vue/issues/76) and is ready to be picked up
+- If any new issues or questions pop up we will use the help wanted board to track
 
 ## 10/27/21
 ### Agenda
