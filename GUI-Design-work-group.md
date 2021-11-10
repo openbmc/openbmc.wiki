@@ -6,12 +6,15 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: October 27, 2021
+**Next Meeting**: November 24, 2021
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
+## 11/10/21
+### Agenda
+- 
 
 ## 10/27/21
 ### Agenda
