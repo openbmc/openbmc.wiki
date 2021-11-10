@@ -15,7 +15,7 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 10/27/21
 ### Agenda
-- TBD
+- Cancelled
 
 ## 10/13/21
 ### Agenda
