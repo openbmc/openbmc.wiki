@@ -383,6 +383,39 @@ NUMA node0 CPU(s):     0-79
 MemTotal:       267683904 kB
 ```
 
+**Equinix:** 1 Compute Node,  Used for bitbake and per-repository CI
+builder_equinix_c0
+```
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Byte Order:                      Little Endian
+Address sizes:                   43 bits physical, 48 bits virtual
+CPU(s):                          48
+On-line CPU(s) list:             0-47
+Thread(s) per core:              2
+Core(s) per socket:              24
+Socket(s):                       1
+NUMA node(s):                    1
+Vendor ID:                       AuthenticAMD
+CPU family:                      23
+Model:                           49
+Model name:                      AMD EPYC 7402P 24-Core Processor
+Stepping:                        0
+CPU MHz:                         3213.979
+BogoMIPS:                        5589.74
+Virtualization:                  AMD-V
+L1d cache:                       768 KiB
+L1i cache:                       768 KiB
+L2 cache:                        12 MiB
+L3 cache:                        128 MiB
+NUMA node0 CPU(s):               0-47
+
+Total online memory:    63.8G
+```
+
+**Facebook:** 4 Compute Node,  Used for bitbake and per-repository CI
+builder_fb_c0, builder_fb_c1, builder_fb_c2, builder_fb_c3
+
 ### Infrastructure Scripts and Jenkins Jobs
 
 #### [Build](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-setup.sh)
