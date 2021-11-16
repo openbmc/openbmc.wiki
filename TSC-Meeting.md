@@ -93,6 +93,17 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
+### Welcome Terry, new TSC rep for Intel
+---
+#### Tue Nov 16 2021
+
+---
+### Next TSC meeting?
+---
+#### Tue Nov 16 2021
+* Quorum for December?
+
+---
 ### TSC meet up at OCP summit.
 ---
 #### Tue Oct 19 2021
