@@ -42,6 +42,7 @@ Add new topics to the top of the list, directly underneath
 | Tue Sep 21 2021 | y    | y     | n   | n     | y              | y     |
 | Tue Oct 05 2021 | y    | y     | y   | y     | y              | n     |
 | Tue Oct 19 2021 | y    | n     | y   | y     | y              | y     |
+| Tue Nov 16 2021 | y    | y     | y   | y     | y              | n     |
 
 ### Next meeting roll call
 | Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
@@ -75,6 +76,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Oct 05 2021     | y    | y     | ?   | ?     | y              | n     |
 | Tue Oct 19 2021     | y    | n     | y   | y     | y              | ?     |
 | Tue Nov 16 2021     | y    | ?     | y   | y     | y              | y     |
+| Tue Dec 21 2021     | n    | n     | n   |       | n              |       |
+| Tue Jan 18 2022     | y    | y     | y   | y     | y              | ?     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -93,21 +96,15 @@ Add new topics to the top of the list, directly underneath
 
 ## ****Active Topics****
 ---
-### Welcome Terry, new TSC rep for Intel
+### TSC role in defining OpenBMC?
 ---
-#### Tue Nov 16 2021
+* should we think about defining what this means?
+* benjamin: this is our asset.  how do we want to use it?
+* could it be used to drive participation?
+* what is our motivation to define it?
+* brad: to extract value from those that want to use our branding?
 
----
-### Next TSC meeting?
----
-#### Tue Nov 16 2021
-* Quorum for December?
-
----
-### TSC meet up at OCP summit.
----
-#### Tue Oct 19 2021
-* should meet if able.
+#### Tue Jan 18 2022
 
 ---
 ### TSC self-assesment
@@ -138,52 +135,12 @@ Add new topics to the top of the list, directly underneath
 * please think about ways the TSC can help the community.
 * could check on the TOF, other workgroups, and offer advice.  what do new community members find challenging?
 
----
-### Office hours
----
-#### 8/11/20
-* Once a month to start with.  Can increase/reduce based on success.
-* **Nancy** to send out an email with office hours logistics to anyone
-  experienced, esp maintainers.
+#### Tue Nov 16 2021
+* think about this over the break and be ready to talk in January.
+* think about what the TSC can do to help the community.
 
-#### Tue Oct 20 2020
-* Got reponses.  Hoping to start in November.
-* **Nancy** will get a schedule together.
+#### Tue Jan 18 2022
 
-#### Tue Dec 01 2020
-* could use the office hours function on discord
-
-#### Tue Jan 12 2021
-* will send out an email.
-
-#### Tue Mar 09 2021
-* Nancy has a schedule for office hours for the next year
-* How to sign up?  Wiki?
-
-#### Tue Mar 23 2021
-* Not much sign up
-* should we have a #noob channel?
-
-#### Tue Apr 20 2021
-* *nancy* remind for the next one in #announcements (or #general)
-* *brad* to ask in #general
-
-#### Tue May 04 2021
-* *brad* ask patrick to make the channel
-* ready to cancel office hours?
-* lets do both for now.  revisit next time.
-
-#### Tue Jul 27 2021
-* brad: not a lot of participation.
-* brad: time zone was not great for Asia.
-* Sai: discord is really what is solving the problem here.
-* Sai: see if the next few go any better.  if not, maybe we stop.
-
-#### Tue Sep 07 2021
-* brad: I will find out the latest.
-
-#### Tue Sep 21 2021
-* brad: no update on this.  Need to find out how many have been coming to office hours.
 
 ## ****Future Topics****
 ---
@@ -355,6 +312,87 @@ Embedded Linux?
 * Still waiting on TOF
 
 ## ****Completed Topics****
+---
+### Office hours
+---
+#### 8/11/20
+* Once a month to start with.  Can increase/reduce based on success.
+* **Nancy** to send out an email with office hours logistics to anyone
+  experienced, esp maintainers.
+
+#### Tue Oct 20 2020
+* Got reponses.  Hoping to start in November.
+* **Nancy** will get a schedule together.
+
+#### Tue Dec 01 2020
+* could use the office hours function on discord
+
+#### Tue Jan 12 2021
+* will send out an email.
+
+#### Tue Mar 09 2021
+* Nancy has a schedule for office hours for the next year
+* How to sign up?  Wiki?
+
+#### Tue Mar 23 2021
+* Not much sign up
+* should we have a #noob channel?
+
+#### Tue Apr 20 2021
+* *nancy* remind for the next one in #announcements (or #general)
+* *brad* to ask in #general
+
+#### Tue May 04 2021
+* *brad* ask patrick to make the channel
+* ready to cancel office hours?
+* lets do both for now.  revisit next time.
+
+#### Tue Jul 27 2021
+* brad: not a lot of participation.
+* brad: time zone was not great for Asia.
+* Sai: discord is really what is solving the problem here.
+* Sai: see if the next few go any better.  if not, maybe we stop.
+
+#### Tue Sep 07 2021
+* brad: I will find out the latest.
+
+#### Tue Sep 21 2021
+* brad: no update on this.  Need to find out how many have been coming to office hours.
+
+#### Tue Nov 16 2021
+* nancy: there were no-shows.
+* nancy: there is a need from Google.
+* brad: lets remove until someone asks about these again.
+
+---
+### TSC meet up at OCP summit.
+---
+#### Tue Oct 19 2021
+* should meet if able.
+
+#### Tue Nov 16 2021
+* sai: librebmc - interesting demo, open hardware (using dc-scm, fpga managing a power9 system)
+* sai: cerberus software is open source, on github.
+* nancy: anything about AMI OpenBMC on OCP github organization?  (megarac open edition)
+* samer: saw multiple servers using OpenBMC (not just megarac open edition, some upstream)
+* sai: also hp showing openbmc - not using Aspeed.
+* samer: OpenBMC is still missing host interfaces between host & bmc.
+* samer: yes we are seeing success stories, but we still have gaps that are preventing adoption of openbmc (host interfaces are one example).
+* sai: is there any compliance testing we should be doing?  what is openbmc exactly?
+* samer: redfish compliance is ready to go.
+
+---
+### Next TSC meeting?
+---
+#### Tue Nov 16 2021
+* Quorum for December?
+* No quorum, no meeting.
+
+---
+### Welcome Terry, new TSC rep for Intel
+---
+#### Tue Nov 16 2021
+
 ---
 ### Brad: What is the name of the new repo "forum"
 ---
