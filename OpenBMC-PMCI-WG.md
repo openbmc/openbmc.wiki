@@ -2,6 +2,7 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
+Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
 Next Meeting on: Nov 29 2021
 
 ##Agenda
@@ -13,15 +14,6 @@ Next Meeting on: Nov 29 2021
 ## Agenda
 
 PLDM transport wrapper from HCL
-
-Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel). 
-
-## Minutes 18 Oct 2021
-```
-Naveen Moses has pushed design doc for wrapper layer that can abstract MCTP and NC-SI layers.
-Explained the wrapper flow: 
-```
-
 
 ## Minutes 10/18/2021
 Attendees: 
