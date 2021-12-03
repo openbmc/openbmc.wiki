@@ -3,13 +3,65 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: Nov 29 2021
+Next Meeting on: Dec 13 2021
 
 ##Agenda
 
 1. MCTP update from Jeremy
 2. PLDM FWU queries
 3. PLDM Sensor monitoring proposal from Gilbert
+
+## Minutes 11/29/2021
+Attendees: Sumanth, Arun, Iwona, Gokul, Anjali (Intel)
+Deepak, Tom (Nvidia)
+Jeremy (Code Construct)
+Naveen Moses (HCL)
+```
+MCTP update from Jeremey:
+
+MCTP core code has been accepted in mainline linux and is expected to available with 5.16rc.
+Serial binding is integrated, i2c binding  is in review. mctp daemon with more generic d-bus interface
+is available in code construct (It doesn't have OpenBMC specific interface). Some code on
+libnvme to support mctp interface has been sent.
+Sumanth - Is I2c mux supported? Also, in PLDM firmware updates the i2c mux needs to be held so that
+the device behind i2c mux can initiate communication
+Jeremy - I2C muxes are supported in requester model; if device behind mux have to initiate the communication
+there is no way to do it
+Sumanth - We have control over when the devices will initiate communications - first the device
+behind i2c mux will be put into update mode and then the device can start pulling the data from BMC
+Jeremy - we could probably think of netlink interface to do it, but I need more details
+Sumanth - I will discuss with Richard and get back.
+
+PLDM Firmware update queries:
+
+Sumanth - I don't see MCTP message tags and tag owner bits getting
+supported; is there a plan to add support for this?
+Deepak - yes we are aware of the shortcoming- we can either do it in
+libmctp or could use kernel based approach which already supports
+message tagging and tag owner bits
+Sumanth - prefer moving to Kernel based approach
+
+Sumanth - Watcher configuration for pldmd - today it uses /tmp/images
+which is the image staging area (posted from bmcweb). however, if we have to do 
+signature verification, then it can be potentially done by a different service.
+Hope we can have a different staging area for pldmd
+Deepak - it should be configurable in nature
+
+Sumanth - Verify update behaviour: I skimmed through the code and it appears that
+we are not taking any action on verify update failures.
+Tom - I am congnizant of the fact and have work items to address it.
+
+Sumanth - Gilbert Chen's sensor monitoring proposal looks good, I think we
+can merge it
+Deepak - yeah, I agree
+
+Sumanth - Wrapper proposal discussion: the implementation needs to hide the 
+mctp layer specifics in the wrapper
+Deepak - yes, please think of the current MCTP implementation as one instantiation 
+of the wrapper, I left the comments on the same
+Naveen - I will address the comments
+
+```
 
 ## Agenda
 
