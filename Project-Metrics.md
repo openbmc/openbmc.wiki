@@ -5,7 +5,7 @@ This code commit data was gathered from Gerrit using developers listed there in 
 
 ## Reports
 * [November 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-11)
-* [October 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-1-)
+* [October 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-10)
 * [September 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-09)
 * [August 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-08)
 * [July 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-07)
