@@ -12,6 +12,9 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
+## 11/24/21
+Cancelled due to holiday
+
 ## 11/10/21
 ### Agenda
 - Welcome new team members
