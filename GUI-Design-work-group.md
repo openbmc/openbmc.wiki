@@ -13,7 +13,7 @@
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ## 01/05/22
-###Agenda
+### Agenda
 - Roundtable discussion
 
 ### Attendees
