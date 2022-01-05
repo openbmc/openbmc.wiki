@@ -18,10 +18,16 @@ Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
 ### Attendees
 - Dixsie Wolmers
+- Damian Celico
+- Maciej
+- Sandeepa Singh
+- Jason Bills
+- Kenneth Fullbright
 
 ### Notes
 
 #### Discussion
+- Reviewed Help wanted board https://github.com/openbmc/webui-vue/projects/2 and code review status in Gerrit
 
 
 ## 11/24/21
