@@ -7,9 +7,9 @@ Next Meeting on: 10 Jan 2022
 
 ##Agenda
 
-1. MCTP update from Jeremy
-2. PLDM FWU queries
-3. PLDM Sensor monitoring proposal from Gilbert
+1. Expose Message Tags and tag owner from libmctp
+2. PLDM wrapper proposal
+3. Handling i2c-muxes in kernel driver
 
 ## Minutes 11/29/2021
 Attendees: Sumanth, Arun, Iwona, Gokul, Anjali (Intel)
