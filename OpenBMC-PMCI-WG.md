@@ -3,14 +3,51 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 10 Jan 2022
+Next Meeting on: 24 Jan 2022
 
+##Agenda
+1. Jeremy - to introduce "mux holding" in kernel driver
+
+## Minutes 10 Jan 2022
+```
 ##Agenda
 
 1. Expose Message Tags and tag owner from libmctp
 2. PLDM wrapper proposal
 3. Handling i2c-muxes in kernel driver
 
+Attendees: Sumanth, Arun, Iwona, Nidhin, Anjali (Intel)
+Jeremy (Code Construct)
+Naveen (HCL)
+Andrew (IBM)
+
+Sumanth: I have pushed a new libmctp API that is going to break RX API
+compatibility - it introduces message tag and tag owner handling in libmctp.
+Andrew - Yep I will have a look at it.
+
+Sumanth: PLDM Wrapper proposal - needs some additional details in the design
+document. I have left comments, but overall idea looks good.
+Naveen: yes, I will address the comments and push again.
+Sumanth: We can talk more on this topic when Deepak and Tom join.
+
+Sumanth: For usecases such as PLDM firmware updates, the mux needs to be held in
+its position to allow the device behind the mux to talk to BMCs. We can introduce a
+"Reserve bandwidth" type of API that will allow us to "reserve bandwidth" for an endpoint.
+Jeremy: Yes, we think that can be done with sockopt or netlink
+Sumanth: Once we hold the mux, the other devices behind the mux could take a backseat.
+Anyway, I was thinking to introduce a d-bus call in mctpd, which applications can invoke
+in order to "reserve bandwidth". mctpd can translate this to a sockopt/netlink call.
+Andrew: This would create another layer of indirection, what advantage does this bring?
+Sumanth: Applications don't need to deal with physical layer details.
+Andrew: Applications can directly make a sock/netlink call with just EID-network-id combo.
+Kernel has the information necessary for it translate that to right method invocation.
+Probably 90% of bindings would not need this anyway but for SMBus, it would translate to mux holding
+logic
+Sumanth: Agree, we can discuss further on discord.
+
+No open queries.
+
+```
 ## Minutes 11/29/2021
 Attendees: Sumanth, Arun, Iwona, Gokul, Anjali (Intel)
 Deepak, Tom (Nvidia)
