@@ -10,74 +10,80 @@ Add new topics to the top of the list, directly underneath
 ```
 
 ### Attendance
-| Date            | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
-| ---             | ---  | ---   | --- | ---   | ---            | ---   |
-| Tue Aug 11 2020 | y    | y     | y   | y     | y              | y     |
-| Tue Aug 25 2020 | y    | y     | y   | y     | y              | y     |
-| Tue Sep  8 2020 |      |       |     |       |                |       |
-| Tue Sep 22 2020 | y    | n     | y   | y     | y              | y     |
-| Tue Oct 06 2020 | y    | n     | y   | y     | y              | y     |
-| Tue Oct 20 2020 | y    | y     | n   | y     | y              | y     |
-| Tue Nov  3 2020 | y    | n     | y   | y     | y              | y     |
-| Tue Nov 17 2020 | y    | y     | y   | n     | y              | y     |
-| Tue Dec  1 2020 | y    | y     | y   | y     | y              | n     |
-| Tue Dec 15 2020 | y    | y     | y   | n     | n              | y     |
-| Tue Jan 12 2021 | y    | n     | y   | y     | y              | y     |
-| Tue Jan 26 2021 | y    | y     | y   | y     | y              | n     |
-| Tue Feb  9 2021 | y    | n     | n   | y     | y              | y     |
-| Tue Feb 22 2021 | y    | y     | y   | y     | y              | y     |
-| Tue Mar  9 2021 | y    | y     | y   | y     | y              | n     |
-| Tue Mar 23 2021 | y    | n     | y   | y     | y              | y     |
-| Tue Apr  6 2021 | y    | n     | y   | y     | y              | y     |
-| Tue Apr 20 2021 | y    | y     | n   | y     | y              | y     |
-| Tue May  4 2021 | y    | n     | n   | y     | y              | y     |
-| Tue May 18 2021 | y    | y     | y   | n     | y              | y     |
-| Tue Jun 15 2021 | y    | y     | y   | y     | n              | y     |
-| Tue Jun 29 2021 | y    | y     | y   | y     | n              | y     |
-| Tue Jul 13 2021 | y    | y     | n   | y     | y              | y     |
-| Tue Jul 27 2021 | y    | n     | y   | y     | y              | y     |
-| Tue Aug 10 2021 | y    | y     | y   | y     | y              | y     |
-| Tue Aug 24 2021 | y    | y     | y   | n     | n              | n     |
-| Tue Sep 07 2021 | y    | y     | y   | y     | y              | y     |
-| Tue Sep 21 2021 | y    | y     | n   | n     | y              | y     |
-| Tue Oct 05 2021 | y    | y     | y   | y     | y              | n     |
-| Tue Oct 19 2021 | y    | n     | y   | y     | y              | y     |
-| Tue Nov 16 2021 | y    | y     | y   | y     | y              | n     |
+| Date            | Brad | Samer | Sai | James | Nancy    | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---      | ---   |
+| Tue Aug 11 2020 | y    | y     | y   | y     | y        | y     |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y        | y     |
+| Tue Sep  8 2020 |      |       |     |       |          |       |
+| Tue Sep 22 2020 | y    | n     | y   | y     | y        | y     |
+| Tue Oct 06 2020 | y    | n     | y   | y     | y        | y     |
+| Tue Oct 20 2020 | y    | y     | n   | y     | y        | y     |
+| Tue Nov  3 2020 | y    | n     | y   | y     | y        | y     |
+| Tue Nov 17 2020 | y    | y     | y   | n     | y        | y     |
+| Tue Dec  1 2020 | y    | y     | y   | y     | y        | n     |
+| Tue Dec 15 2020 | y    | y     | y   | n     | n        | y     |
+| Tue Jan 12 2021 | y    | n     | y   | y     | y        | y     |
+| Tue Jan 26 2021 | y    | y     | y   | y     | y        | n     |
+| Tue Feb  9 2021 | y    | n     | n   | y     | y        | y     |
+| Tue Feb 22 2021 | y    | y     | y   | y     | y        | y     |
+| Tue Mar  9 2021 | y    | y     | y   | y     | y        | n     |
+| Tue Mar 23 2021 | y    | n     | y   | y     | y        | y     |
+| Tue Apr  6 2021 | y    | n     | y   | y     | y        | y     |
+| Tue Apr 20 2021 | y    | y     | n   | y     | y        | y     |
+| Tue May  4 2021 | y    | n     | n   | y     | y        | y     |
+| Tue May 18 2021 | y    | y     | y   | n     | y        | y     |
+| Tue Jun 15 2021 | y    | y     | y   | y     | n        | y     |
+| Tue Jun 29 2021 | y    | y     | y   | y     | n        | y     |
+| Date            | Brad | Samer | Sai | James | Benjamin | Sagar |
+| Tue Jul 13 2021 | y    | y     | n   | y     | y        | y     |
+| Tue Jul 27 2021 | y    | n     | y   | y     | y        | y     |
+| Tue Aug 10 2021 | y    | y     | y   | y     | y        | y     |
+| Tue Aug 24 2021 | y    | y     | y   | n     | n        | n     |
+| Tue Sep 07 2021 | y    | y     | y   | y     | y        | y     |
+| Tue Sep 21 2021 | y    | y     | n   | n     | y        | y     |
+| Tue Oct 05 2021 | y    | y     | y   | y     | y        | n     |
+| Tue Oct 19 2021 | y    | n     | y   | y     | y        | y     |
+| Date            | Brad | Samer | Sai | Terry | Nancy    | Sagar |
+| Tue Nov 16 2021 | y    | y     | y   | y     | y        | n     |
+| Tue Jan 18 2022 | y    | y     | y   | y     | y        | y     |
 
 ### Next meeting roll call
-| Date                | Brad | Samer | Sai | James | Nancy/Benjamin | Sagar |
-| ---                 | ---  | ---   | --- | ---   | ---            | ---   |
-| Tue Aug 25 2020     | y    | y     | y   | y     | y              | y     |
-| Tue Sep  8 2020     | y    | y     | y   | y     | y              | y     |
-| Tue Oct 06 2020     | y    | n     | y   | ?     | y              | ?     |
-| Tue Oct 20 2020     | y    | ?     | y   | y     | y              | y     |
-| Tue Nov  3 2020     | y    | n     | ?   | y     | y              | y     |
-| Tue Nov 17 2020     | y    | ?     | y   | n     | y              | y     |
-| Tue Dec  1 2020     | y    | y     | y   | ?     | y              | y     |
-| Tue Dec 15 2020     | y    | y     | y   | n     | y              | ?     |
-| Tue Jan 12 2021     | y    | y     | y   | ?     | ?              | y     |
-| Tue Jan 26 2021     | y    | ?     | y   | y     | y              | y     |
-| Tue Feb  9 2021     | y    | y     | y   | y     | y              | ?     |
-| Tue Feb 23 2021     | y    | ?     | ?   | y     | y              | y     |
-| Tue Mar  9 2021     | y    | y     | y   | y     | y              | y     |
-| Tue Mar 23 2021     | y    | n     | y   | ?     | y              | ?     |
-| Tue Apr  6 2021     | y    | ?     | y   | y     | y              | y     |
-| Tue Apr 20 2021     | y    | ?     | y   | y     | y              | y     |
-| Tue May  4 2021     | y    | y     | ?   | y     | y              | y     |
-| Tue May 18 2021     | y    | ?     | ?   | n     | y              | y     |
-| Tue Jun  1 2021     | y    | ?     | y   | ?     | ?              | n     |
-| Tue Jun 29 2021     | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 13 2021     | y    | y     | n   | y     | ?              | y     |
-| Tue Jul 27 2021     | y    | n     | ?   | y     | y              | y     |
-| Tue Aug 10 2021     | y    | ?     | y   | y     | y              | ?     |
-| Tue Aug 24 2021     | y    | y     | y   | n     | y              | y     |
-| Tue Sep 07 2021     | y    | y     | y   | ?     | ?              | ?     |
-| Tue Sep 21 2021     | y    | y     | n   | y     | y              | y     |
-| Tue Oct 05 2021     | y    | y     | ?   | ?     | y              | n     |
-| Tue Oct 19 2021     | y    | n     | y   | y     | y              | ?     |
-| Tue Nov 16 2021     | y    | ?     | y   | y     | y              | y     |
-| Tue Dec 21 2021     | n    | n     | n   |       | n              |       |
-| Tue Jan 18 2022     | y    | y     | y   | y     | y              | ?     |
+| Date            | Brad | Samer | Sai | James | Nancy    | Sagar |
+| ---             | ---  | ---   | --- | ---   | ---      | ---   |
+| Tue Aug 25 2020 | y    | y     | y   | y     | y        | y     |
+| Tue Sep  8 2020 | y    | y     | y   | y     | y        | y     |
+| Tue Oct 06 2020 | y    | n     | y   | ?     | y        | ?     |
+| Tue Oct 20 2020 | y    | ?     | y   | y     | y        | y     |
+| Tue Nov  3 2020 | y    | n     | ?   | y     | y        | y     |
+| Tue Nov 17 2020 | y    | ?     | y   | n     | y        | y     |
+| Tue Dec  1 2020 | y    | y     | y   | ?     | y        | y     |
+| Tue Dec 15 2020 | y    | y     | y   | n     | y        | ?     |
+| Tue Jan 12 2021 | y    | y     | y   | ?     | ?        | y     |
+| Tue Jan 26 2021 | y    | ?     | y   | y     | y        | y     |
+| Tue Feb  9 2021 | y    | y     | y   | y     | y        | ?     |
+| Tue Feb 23 2021 | y    | ?     | ?   | y     | y        | y     |
+| Tue Mar  9 2021 | y    | y     | y   | y     | y        | y     |
+| Tue Mar 23 2021 | y    | n     | y   | ?     | y        | ?     |
+| Tue Apr  6 2021 | y    | ?     | y   | y     | y        | y     |
+| Tue Apr 20 2021 | y    | ?     | y   | y     | y        | y     |
+| Tue May  4 2021 | y    | y     | ?   | y     | y        | y     |
+| Tue May 18 2021 | y    | ?     | ?   | n     | y        | y     |
+| Tue Jun  1 2021 | y    | ?     | y   | ?     | ?        | n     |
+| Tue Jun 29 2021 | y    | y     | n   | y     | ?        | y     |
+| Date            | Brad | Samer | Sai | James | Benjamin | Sagar |
+| Tue Jul 13 2021 | y    | y     | n   | y     | ?        | y     |
+| Tue Jul 27 2021 | y    | n     | ?   | y     | y        | y     |
+| Tue Aug 10 2021 | y    | ?     | y   | y     | y        | ?     |
+| Tue Aug 24 2021 | y    | y     | y   | n     | y        | y     |
+| Tue Sep 07 2021 | y    | y     | y   | ?     | ?        | ?     |
+| Tue Sep 21 2021 | y    | y     | n   | y     | y        | y     |
+| Tue Oct 05 2021 | y    | y     | ?   | ?     | y        | n     |
+| Tue Oct 19 2021 | y    | n     | y   | y     | y        | ?     |
+| Date            | Brad | Samer | Sai | Terry | Nancy    | Sagar |
+| Tue Nov 16 2021 | y    | ?     | y   | y     | y        | y     |
+| Tue Dec 21 2021 | n    | n     | n   |       | n        |       |
+| Tue Jan 18 2022 | y    | y     | y   | y     | y        | ?     |
+| Tue Feb 15 2022 | y    | y     | y   | y     | y        | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -95,16 +101,6 @@ Add new topics to the top of the list, directly underneath
   * https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/43587
 
 ## ****Active Topics****
----
-### TSC role in defining OpenBMC?
----
-* should we think about defining what this means?
-* benjamin: this is our asset.  how do we want to use it?
-* could it be used to drive participation?
-* what is our motivation to define it?
-* brad: to extract value from those that want to use our branding?
-
-#### Tue Jan 18 2022
 
 ---
 ### TSC self-assesment
@@ -140,9 +136,26 @@ Add new topics to the top of the list, directly underneath
 * think about what the TSC can do to help the community.
 
 #### Tue Jan 18 2022
-
+* increase adoption of OpenBMC?
+* building and enabling the developer community?
+  * review 2x per patch?
 
 ## ****Future Topics****
+---
+### TSC role in defining OpenBMC?
+---
+* should we think about defining what this means?
+* benjamin: this is our asset.  how do we want to use it?
+* could it be used to drive participation?
+* what is our motivation to define it?
+* brad: to extract value from those that want to use our branding?
+
+#### Tue Jan 18 2022
+* engagement with ocp.  not good synergy here.
+* a good relationship with ocp could:
+  - increase adoption
+  - brad to bring back up in a couple months
+
 ---
 ### x86 reference design update
 ---
