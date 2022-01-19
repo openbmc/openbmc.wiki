@@ -6,15 +6,19 @@
 
 ## When
 **Every other Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: January 05, 2022
+**Next Meeting**: January 19, 2022
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 Hosted by Dixsie Wolmers (dixsie@ibm.com)
 
+## 01/19/22
+### Agenda
+- Round table discussion
+
 ## 01/05/22
 ### Agenda
-- Roundtable discussion
+- Round table discussion
 
 ### Attendees
 - Dixsie Wolmers
