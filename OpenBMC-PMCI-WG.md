@@ -7,6 +7,7 @@ Next Meeting on: 24 Jan 2022
 
 ##Agenda
 1. Jeremy - to introduce "mux holding" in kernel driver
+2. Discuss introduction of MCTP message tag and tag owner in demux daemon/pldmd
 
 ## Minutes 10 Jan 2022
 ```
