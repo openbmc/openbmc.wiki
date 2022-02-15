@@ -1,5 +1,5 @@
-The TSC meets every other Tuesday at 2PM Eastern Time.  Agenda and minutes will
-be posted here.
+The TSC meets the third Tuesday of the month at 2PM Eastern Time.  Agenda and
+minutes will be posted here.
 ### Instructions
 Add new topics to the top of the list, directly underneath
 [Active Topics](#active-topics):
@@ -46,6 +46,8 @@ Add new topics to the top of the list, directly underneath
 | Date            | Brad | Samer | Sai | Terry | Nancy    | Sagar |
 | Tue Nov 16 2021 | y    | y     | y   | y     | y        | n     |
 | Tue Jan 18 2022 | y    | y     | y   | y     | y        | y     |
+| Tue Feb 15 2022 | y    | y     | y   | y     | y        | y     |
+| Date            | TBD  | Samer | Sai | Terry | Nancy    | Sagar |
 
 ### Next meeting roll call
 | Date            | Brad | Samer | Sai | James | Nancy    | Sagar |
@@ -84,6 +86,8 @@ Add new topics to the top of the list, directly underneath
 | Tue Dec 21 2021 | n    | n     | n   |       | n        |       |
 | Tue Jan 18 2022 | y    | y     | y   | y     | y        | ?     |
 | Tue Feb 15 2022 | y    | y     | y   | y     | y        | y     |
+| Date            | TBD  | Samer | Sai | Terry | Nancy    | Sagar |
+| Tue Mar 15 2022 | ?    | y     | n   | ?     | y        | y     |
 
 ## ****Wish List Backlog****
 * Automated/Integrated CCLA/ICLA management
@@ -139,6 +143,14 @@ Add new topics to the top of the list, directly underneath
 * increase adoption of OpenBMC?
 * building and enabling the developer community?
   * review 2x per patch?
+
+#### Tue Feb 15 2022
+* A request for another set of learning series.  solicit topics?
+* Sai: doing a security mini-series.  other topics?  do we have enough content?  6-8 topics.  April/May timeframe - or August.
+* Nancy: New manager diagnostic schema.
+* **everyone** Go back to teams and solicit non-security learning series topics please.
+* look into github badging for recognition.
+
 
 ## ****Future Topics****
 ---
