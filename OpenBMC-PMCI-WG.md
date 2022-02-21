@@ -3,11 +3,29 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 24 Jan 2022
+Next Meeting on: 21 Feb 2022
+
+##Agenda
+
+1. pldmd MCTP device discovery
+2. mctp kernel driver queries
 
 ##Agenda
 1. Jeremy - to introduce "mux holding" in kernel driver
 2. Discuss introduction of MCTP message tag and tag owner in demux daemon/pldmd
+
+Minutes 24 Jan 2022
+```
+Sumanth - how can we introduce mux holding in kernel driver?
+Jeremy - there are ways to do that using mctp neighbour tables - you can do hold the mux in both topologies - when there is mux behind mux, and also when there are multiple muxes on the same bus
+Sumanth - I will reach out to you for the same.
+
+Sumanth - We can introduce mctp message tag and tag owner on demux daemon - socket ABI will be broken though.
+Andrew & Jeremy - better to use kernel infrastructure directly
+Sumanth - Need the usecases to be satisfied - like the PLDM firmware update's mux holding usecases. Will check with Richard and get back to you.
+
+
+```
 
 ## Minutes 10 Jan 2022
 ```
