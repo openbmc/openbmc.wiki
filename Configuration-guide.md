@@ -76,7 +76,7 @@ Control if the network IPMI service is enabled by default by adding a bbappend t
 This specifies if the SSH service is built into the image, and if so, if it is enabled by default.
 Currently: SSH is built into the image, along with supporting pieces such as for Linux-PAM and the presence of the "ssh" group in phosphor-user-manager.  It is enabled by default.
 
-The "scp" (secure copy) protocol is provided along with SSH.
+The "scp" (secure copy) protocol is provided along with SSH.  The BMC's provides an "sftp" server as SFTP-over-SSH.
 
 The SSH server SSL transport layer security is configured by compile time options here: https://github.com/openbmc/openbmc/blob/master/meta-phosphor/recipes-core/dropbear/dropbear/options.patch
 
