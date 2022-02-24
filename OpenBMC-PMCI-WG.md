@@ -3,12 +3,44 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 21 Feb 2022
+Next Meeting on: 07 March 2022
 
 ##Agenda
 
+
+
+Minutes 21 Feb 2022
+```
+##Agenda
+
+
+
 1. pldmd MCTP device discovery
 2. mctp kernel driver queries
+
+
+Attendees: Sumanth, Arun, Iwona, Nidhin, Anjali, Rajashekar, Gokul (Intel)
+Jeremy (Code Construct)
+Naveen (HCL)
+Andrew (IBM)
+Tom (NVIDIA)
+
+
+
+arj : we can make the entity manager to pass the configuration details to the driver/mctpd and make it work
+sumanth: will review the mctpd and kernal patches and come back with queries
+
+
+PLDM device discovery:
+sumanth: We can have a terminus handler and based on the type supported we can call the corresponding handles(M&C/FWUP). Also, Need support for pldm type version checks
+Sumanth: Even though the tid is not suported, we can have internal TIDs
+Naveen: Talked about the terminus handler design and explained how it communicates to mctp/ncsi via wrapper
+AR: Check with dmtf why setTID is optional in base spec.
+
+
+Sumanth: How to advertize endpoint role from mctpd? Say if an endpoint discovered by another busowner need to expose its suported message type so that PLDM can communicate further.
+jk-: Support is not implemented. Yet to be added.
+```
 
 ##Agenda
 1. Jeremy - to introduce "mux holding" in kernel driver
