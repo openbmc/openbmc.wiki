@@ -5,12 +5,15 @@ Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meetin
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
 Next Meeting on: 07 March 2022
 
-##Agenda 21 March 2022
+##Agenda 
 
+## Minutes 21 March 2022
+
+Cancelled and moved below topic to next meeting
 1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
 2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
 
-Minutes 21 Feb 2022
+## Minutes 21 Feb 2022
 ```
 ##Agenda
 
@@ -45,7 +48,7 @@ jk-: Support is not implemented. Yet to be added.
 1. Jeremy - to introduce "mux holding" in kernel driver
 2. Discuss introduction of MCTP message tag and tag owner in demux daemon/pldmd
 
-Minutes 24 Jan 2022
+## Minutes 24 Jan 2022
 ```
 Sumanth - how can we introduce mux holding in kernel driver?
 Jeremy - there are ways to do that using mctp neighbour tables - you can do hold the mux in both topologies - when there is mux behind mux, and also when there are multiple muxes on the same bus
@@ -237,7 +240,7 @@ pmci-launcher - Provides platform portability. Good to have in community
 
 ```
 Agenda topic: PLDM Firmware updates - postponed to next meeting
-
+```
 Naveen - PLDM over NC-SI implementation explained
 AR: Sumanth to create a tracking sheet to update PMCI implementation status
 ```
