@@ -7,13 +7,12 @@ Next Meeting on: 07 March 2022
 
 ##Agenda
 
-
+1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
+2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
 
 Minutes 21 Feb 2022
 ```
 ##Agenda
-
-
 
 1. pldmd MCTP device discovery
 2. mctp kernel driver queries
