@@ -5,7 +5,7 @@ Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meetin
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
 Next Meeting on: 07 March 2022
 
-##Agenda
+##Agenda 21 March 2022
 
 1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
 2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
