@@ -3,7 +3,11 @@ There are many ways to contribute to the project. Code commits alone are not a g
 
 This code commit data was gathered from Gerrit using developers listed there in the CI-Approved groups, per company. In an effort to make these results more accurate, autobumps tagged in "topic" are filtered in these reports. Also, starting in September 2020 forward, the results will also filter out all openbmc/openbmc bumps.
 
-## Reports
+## Reports* 
+* [March 2022](https://github.com/openbmc/docs/blob/master/release/metrics/2022-03)
+* [February 2022](https://github.com/openbmc/docs/blob/master/release/metrics/2022-02)
+* [January 2022](https://github.com/openbmc/docs/blob/master/release/metrics/2022-01)
+* [December 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-12)
 * [November 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-11)
 * [October 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-10)
 * [September 2021](https://github.com/openbmc/docs/blob/master/release/metrics/2021-09)
