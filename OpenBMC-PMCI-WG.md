@@ -6,6 +6,8 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Next Meeting on: 18 April 2022
 
 ##Agenda 
+1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
+2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
 
 ## Minutes 21 March 2022
 
