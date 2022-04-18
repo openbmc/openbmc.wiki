@@ -3,11 +3,39 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 18 April 2022
+Next Meeting on: 2 May 2022
 
-##Agenda 
+## Next Meeting Agenda 
+TBD
+
+## Minutes 18 April 2022
+
+Agenda
 1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
 2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
+
+Attendees:
+Intel (Ananth, Arun, Gokul, Nidhin, Rajasekhar, Sumanth, Vikas)
+HCL (Naveen Mosesss)
+ARM (Gilbert Chen)
+NVIDIA (Tom)
+
+```
+1. PLDM wrapper design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519
+Tom: how do you plan to trigger the discovery for pldm over ncsi?
+Naveen: phosphor-network-manager uses entity-manager configuration to identify the device and expose it.
+Sumanth: network reconfiguration callback is needed for non-responsive devices/after device reset/firmware update.
+Tom: Proposed to use similar interface like mctp(where an mctp dbus-interfaces are used to detect device added/removed)
+Naveen: Currnetly we have only static device and no dynamic endpoint support. Planning to start the implementation with the same.
+
+AR: Naveen to update design doc with the proposal on how pldmd discover devices on NCSI over RBT and address unresolved comments
+
+2. PLDM sensor design - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252
+AR: Gilbert to update desugn doc with terminus manager proposal(Terminus manager will implement PLDM base specification, handle device addition/removal, invoke PLDM type specific handlers based on supported PLDM types.)
+
+Opens -
+Sumanth: Sumanth to file github issues on message tag handling and configurable image path in pldm for tracking.
+```
 
 ## Minutes 21 March 2022
 
