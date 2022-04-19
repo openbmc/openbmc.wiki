@@ -6,5 +6,5 @@ This is a summary page of the meetings that occur and the workgroups that exist 
 |[TSC Meeting](TSC-Meeting)|Tuesday on odd weeks, 19:00 UTC|None|
 |[GUI Design workgroup](GUI-Design-work-group)| Wednesday on odd weeks, 12:30 UTC|https://ibm.webex.com/ibm/j.php?MTID=m49792ce33d5af28f2823638d351732f3|
 |[Infrastructure Workgroup](OpenBMC-Infrastructure-Workgroup)|Cancelled|N/A|
-|[Security working group](Security-working-group)|Wednesday on even weeks, 19:00 UTC|https://meet.google.com/fcr-ogje-etj|
+|[Security working group](Security-working-group)|Wednesday on even weeks, 19:00 UTC|See wiki|
 |[Test work group](Test-work-group)|Thursday on even weeks, 15:30 UTC|https://ibm.webex.com/meet/sivas.srr|
