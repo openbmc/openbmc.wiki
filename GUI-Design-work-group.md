@@ -6,13 +6,13 @@
 
 ## When
 **Monthly, every 4th Wednesday @ 10:00 AM CT**<br>
-**Next Meeting**: March 30, 2022
+**Next Meeting**: TBD
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 
 
-## 03/30/22
+## Date
 ### Agenda
 -
 
