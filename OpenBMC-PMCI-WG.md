@@ -3,11 +3,33 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 16 May 2022
+Next Meeting on: 30 May 2022
 
 ## Next Meeting Agenda 
+1. PLDM sensor naming - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/13..18/designs/pldm-stack.md#b357
+
+## Minutes 16 May 2022
+
+Attendees:
+Intel (Ananth, Arun, Rajasekhar, Sumanth, Vikas, Iwona)
+HCL (Naveen Mosesss)
+
+```
+Agenda:
 1. Good to merge? https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519/ & https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/
+Follow up offline.
 2. PLDM sensor naming - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/13..18/designs/pldm-stack.md#b357
+Moved to next week since PLDM maintainers(Deepak & Tom) are not able to attend meeting. 
+
+Open:
+Naveen: How can we check the mctp based pldm device implementation is working with new NCSI based implementation? Using Intel stack with qemu?
+Sumanth: If it is in Intel stack then you could use mctp-emulator which mimics the mctp responses.
+Naveen: Can LF openbmc mctp be tested with that?
+Sumanth: No. it works with socket and emulator uses dbus based implementation.
+Sumanth: Does your device support pldm over mctp, if yes you can use the same device to test it.
+Naveen: Will check the same and see if it is possible.
+Sumanth: Also, you can check with PLDM maintainers(Deepak & Tom) on the testing methods.
+```
 
 ## Minutes 18 April 2022
 
