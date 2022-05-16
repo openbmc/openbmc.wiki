@@ -6,7 +6,8 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Next Meeting on: 16 May 2022
 
 ## Next Meeting Agenda 
-TBD
+1. Good to merge? https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519/ & https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/
+2. PLDM sensor naming - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/13..18/designs/pldm-stack.md#b357
 
 ## Minutes 18 April 2022
 
