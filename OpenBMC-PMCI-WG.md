@@ -3,10 +3,47 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 30 May 2022
+Next Meeting on: 13 June 2022
 
 ## Next Meeting Agenda 
+TBD
+
+## Minutes 30 May 2022
+
+Attendees:
+Intel (Arun, Rajasekhar, Sumanth, Vikash, Iwona, Sai)
+HCL (Naveen Mosesss)
+NVDIA (Tom)
+Jeremy (Code Construct)
+
+```
+Agenda:
 1. PLDM sensor naming - https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/13..18/designs/pldm-stack.md#b357
+Arun: Proposed to include device location information in the sensor name along with sensor auxiliary name and entity auxiliary name. This information is required to uniquely identify the sensors on a platform
+* Say we have a temperature sensor on an add in card, and if fan control need to identify the right fan and control the speed then location information(slot 1, slot 2 etc..) is required along with sensor name
+Tom: Can we use the FRU information or association interface to solve this issue?
+Arun: It might be possible to associate the sensors with FRU but
+* If a platform has more than one identical add in cards connected, then it can result in duplicate sensor names appearing on the platform level sensor list.
+* Does BMC web will be able to list multiple sensors with same sensor names? The redfish URIs for sensors should be unique.
+Jeremy: It might not be a good idea to stuff all the information to the sensor name
+Tom: Understand the issue and will re-visit possible solutions in future after checking the consumers/usecase of sensor list. It's too early to make the decision. For now will go with having TID in sensor name.
+Arun: In agreement to continue discussion after checking the services which makes use of sensor list.
+ 
+Opens:
+1. Good to merge? https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47519/ & https://gerrit.openbmc-project.xyz/c/openbmc/docs/+/47252/
+Arun: Overall, the proposal looks good
+Tom: Proposal looks good. Expecting some initial patches to review
+Naveen: To push the changes for review
+
+2. Naveen: Current pldm service exits when mctp socket is not found on the platform. Need changes in pldm to look for other possible interfaces like NCSI and not to exit if mctp sockets are not found.
+Jermey & Tom: In agreement with the same. pldm should look for NCSI as well and should not exit only with mctp socket not found
+
+3. Arun: Is mctp driver is ready to use for pldm?
+Jermey: MCTP over i2c changes are merged upstream. MCTP over PCIe is not yet done. 
+Tom: Is there any timeline on which MCTP over PCIe will be implemented?
+Jermey: Ok to work on the same if needed but need some device to test it on.
+Tom: will check on the possible devices to test it with.
+```
 
 ## Minutes 16 May 2022
 
