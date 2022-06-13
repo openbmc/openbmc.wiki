@@ -3,10 +3,46 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 13 June 2022
+Next Meeting on: 27 June 2022
 
 ## Next Meeting Agenda 
-TBD
+1. Naveen - PLDM transport layer wrapper design walkthrough
+2. Jermey - NVMe-MI support in libnvme
+
+## Minutes 13 June 2022
+
+Attendees:
+Intel (Arun, Rajasekhar, Vikash, Iwona, Sai, Nidhin, Prithvi)
+NVDIA (Tom)
+Jeremy (Code Construct)
+
+```
+Opens:
+1. PLDM transport layer wrapper (https://gerrit.openbmc.org/c/openbmc/docs/+/47519)
+Tom: There are some portion of the design doc which are not fully clear.
+Arun & Tom: Agree to core design - a transport abstract layer. But there is some overlap between then wrapper design doc and PLDM sensor monitoring design doc which needs clarity.
+Tom: Let's have a walkthrough session from Naveen to finalize the doc and a re-review from Arun.
+
+AR: Arun to re-review the design doc and Naveen to have a walkthrough session of design doc
+
+2. Kernel MCTP driver
+Tom: Did Intel tried to use Kernel MCTP driver?
+Arun: Not yet. It is in our future plan.
+Tom: which are the bindings Intel is interested in?
+Arun: Intel is intrested in I2c/SMBus and PCIe. What about NVIDIA?
+Tom: Same. I2C/SMBus and PCIe.
+Arun: Did NVDIA tried using it?
+Tom: Not yet. But we are interested to use the same.
+Arun: Please update if there is some progress.
+
+3.NVMe-MI support in libnvmi
+Jeremy: NVMe-MI support in libnvmi repo is merged. Please have a look and provide your comments if any. https://github.com/linux-nvme/libnvme/pull/76
+Arun: Do we have a design doc for the same pushed to review?
+Jeremy: This is not part of openbmc.
+Arun: If others are also interested please explain on supported features added.
+Tom: Good to have a knowledge sharing session.
+Jeremy: Will prepare and present in next meeting.
+```
 
 ## Minutes 30 May 2022
 
