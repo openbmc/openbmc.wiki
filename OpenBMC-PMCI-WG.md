@@ -3,11 +3,33 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 27 June 2022
+Next Meeting on: 11 July 2022
 
 ## Next Meeting Agenda 
-1. Naveen - PLDM transport layer wrapper design walkthrough
-2. Jermey - NVMe-MI support in libnvme
+TBD
+
+## Minutes 27 June 2022
+
+Attendees:
+Intel (Arun, Rajasekhar, Vikash, Iwona, Sai, Nidhin, Prithvi, Vasu)
+NVDIA (Tom)
+HCL (Naveen Mosesss)
+Jeremy (Code Construct)
+```
+Agenda:
+1. Naveen - PLDM transport layer wrapper design walkthrough - https://gerrit.openbmc.org/c/openbmc/docs/+/47519/13/designs/pldm-transport-layer-wrapper.md
+Discussed PLDM wrapper design and need to address some final comments from Tom & Arun such as
+* Define additional requirements for NCSI transport
+* Capture PLDM FWUP related code/design changes required
+* Capture how PLDMD will get to know the readiness of the NIC
+* Naveen to check on Gilbert's PLDM sensor related changes and resolve conflicting designs
+
+2. Jermey - NVMe-MI support in libnvme and demo
+More info can be found at
+https://github.com/linux-nvme/libnvme/
+https://libnvme.readthedocs.io/
+https://codeconstruct.com.au/docs/nvme-mi-with-libnvme/
+```
 
 ## Minutes 13 June 2022
 
