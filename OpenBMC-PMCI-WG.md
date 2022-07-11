@@ -3,11 +3,32 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 11 July 2022
+Next Meeting on: 25 July 2022
 
 ## Next Meeting Agenda 
 TBD
 
+## Minutes 11 July 2022
+
+Attendees:
+* Intel - Arun, Sumanth, Rajasekhar, Vikash, Ananth, Anjali, Gokul
+* NVDIA - Tom
+* HCL - Naveen Mosesss
+* Kumar
+```
+Opens:
+Discuss about NCSI device readiness - https://gerrit.openbmc.org/c/openbmc/docs/+/47519
+Tom: Propose a D-Bus interface with needed socket info. pldmd can monitor the same for device readiness. With this pldmd doesn't need to wait for NCSI device to come up and also avoid having JSON configuration in pldmd.
+Arun: Also, D-Bus interface can be removed or property can be updated when the device goes offline due to some reason like FWUP
+Naveen: In agreement with the comments and will be proposing new D-Bus interfaces in phosphor-dbus-interfaces.
+
+Tom: Let's not modify existing SendRecive APIs in shared library, it may go invalid when MCTP moves to kernel implementation. Let's have a seperate library or file which handles NCSI specific SendReceive. The selection of library APIs can be done in pldmd based on the transport.
+sumanth: From PMCI protocol perspective(SPDM,NCSI,NVMe-MI, PLDM) we may have multiple transport and multiple applications which may need this wrapper, thus having a seperate shared library might be good.
+Tom: Our major transport today is MCTP and we dont have other usecase today. Let's seperate it out when the requirement comes
+Sumanth: In agreement to write the code in a generic way and seperate it out later when required.
+sumanth: How will be the tx and rx for the NCSI device?
+Naveen: Will be creating a utility code using netlink socket library which can be used for sending and receiving pldm packets 
+```
 ## Minutes 27 June 2022
 
 Attendees:
