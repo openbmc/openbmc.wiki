@@ -1,6 +1,203 @@
+This page tracks the existing OpenBMC infrastructure. All infrastructure is donated by companies supporting OpenBMC.
+
+## Debugging Infrastructure Issues
+
+The best way to get attention on an infrastructure issue is to post in the #infrastructure channel of OpenBMC Discord.
+
+There are ~4 people with access to the main infrastructure server, gerrit.openbmc.org.
+
+To access this server, you will need someone who already has access to add your public ssh key to ~/.ssh/authorized_keys
+Once in, you access via the following command: ssh root@gerrit.openbmc.org
+You will be logged in as root, so be **careful**!
+
+The server runs jenkins, gerrit, opengrok, and the autobump jobs. Each have their own user (`ls /home/`)
+
+### Debugging and Restarting Gerrit
+
+To access the docker container running gerrit, do the following:
+- `docker ps`
+  - Find "CONTAINER ID" for openbmc/gerrit-master-x86_64
+- `docker exec -e COLUMNS="`tput cols`" -e LINES="`tput lines`" -ti <CONTAINER ID> bash`  # Enter into running docker container
+- su gerrit && cd  # switch to gerrit id and go to home dir
+- Debug:
+  - Look at ./logs/error_log
+  - ./bin/gerrit.sh restart  # restart server
+
+### Debugging and Restarting Jenkins
+- Most debug should be possible in the jenkins web UI. If not, see next step.
+- In general, probably best to just do a "docker restart <jenkins container id>" if it's totally broken.
+- If jenkins has crashed, `su jenkins-master && ~/scripts/start-jenkins.sh`
+
+## Current Infrastructure
+**IBM:** 1 Compute Node, Used to run gerrit, jenkins, opengrok and per-repository CI
+
+builder_ibm_c0
+```
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Byte Order:                      Little Endian
+Address sizes:                   46 bits physical, 48 bits virtual
+CPU(s):                          96
+On-line CPU(s) list:             0-95
+Thread(s) per core:              2
+Core(s) per socket:              24
+Socket(s):                       2
+NUMA node(s):                    2
+Vendor ID:                       GenuineIntel
+CPU family:                      6
+Model:                           85
+Model name:                      Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz
+Stepping:                        7
+CPU MHz:                         1001.001
+CPU max MHz:                     3900.0000
+CPU min MHz:                     1000.0000
+BogoMIPS:                        4800.00
+Virtualization:                  VT-x
+L1d cache:                       1.5 MiB
+L1i cache:                       1.5 MiB
+L2 cache:                        48 MiB
+L3 cache:                        71.5 MiB
+NUMA node0 CPU(s):               0-23,48-71
+NUMA node1 CPU(s):               24-47,72-95
+
+MemToal: 96GB
+
+Hard Drive: 4TB
+
+```
+
+**Google:** 2 Compute Nodes, Used for bitbake and per-repository CI
+
+builder1
+```
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                16
+On-line CPU(s) list:   0-15
+Thread(s) per core:    2
+Core(s) per socket:    8
+Socket(s):             1
+NUMA node(s):          1
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 79
+Model name:            Intel(R) Xeon(R) CPU @ 2.20GHz
+Stepping:              0
+CPU MHz:               2200.000
+BogoMIPS:              4400.00
+Hypervisor vendor:     KVM
+Virtualization type:   full
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              56320K
+NUMA node0 CPU(s):     0-15
+
+MemTotal:       61847228 kB
+
+Hard Drive: 1TB
+```
+
+builder2
+```
+Architecture:          x86_64
+CPU op-mode(s):        32-bit, 64-bit
+Byte Order:            Little Endian
+CPU(s):                16
+On-line CPU(s) list:   0-15
+Thread(s) per core:    2
+Core(s) per socket:    8
+Socket(s):             1
+NUMA node(s):          1
+Vendor ID:             GenuineIntel
+CPU family:            6
+Model:                 63
+Model name:            Intel(R) Xeon(R) CPU @ 2.30GHz
+Stepping:              0
+CPU MHz:               2300.000
+BogoMIPS:              4600.00
+Hypervisor vendor:     KVM
+Virtualization type:   full
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              46080K
+NUMA node0 CPU(s):     0-15
+Flags:                 fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm invpcid_single pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat arch_capabilities
+
+Hard Drive: 1TB
+
+```
+
+
+**Equinix:** 1 Compute Node,  Used for bitbake and per-repository CI
+builder_equinix_c0
+```
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Byte Order:                      Little Endian
+Address sizes:                   43 bits physical, 48 bits virtual
+CPU(s):                          48
+On-line CPU(s) list:             0-47
+Thread(s) per core:              2
+Core(s) per socket:              24
+Socket(s):                       1
+NUMA node(s):                    1
+Vendor ID:                       AuthenticAMD
+CPU family:                      23
+Model:                           49
+Model name:                      AMD EPYC 7402P 24-Core Processor
+Stepping:                        0
+CPU MHz:                         3213.979
+BogoMIPS:                        5589.74
+Virtualization:                  AMD-V
+L1d cache:                       768 KiB
+L1i cache:                       768 KiB
+L2 cache:                        12 MiB
+L3 cache:                        128 MiB
+NUMA node0 CPU(s):               0-47
+
+Total online memory:    63.8G
+```
+
+**Facebook:** 4 Compute Node,  Used for bitbake and per-repository CI
+builder_fb_c0, builder_fb_c1, builder_fb_c2, builder_fb_c3
+
+### Infrastructure Scripts and Jenkins Jobs
+
+#### [Build](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-setup.sh)
+
+Build the required docker image and then build the requested bitbake image. This is the main script utilized by jenkins to do full image builds of all supported CI systems.
+
+#### [QEMU CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-qemu-robot-test.sh)
+
+This script calls [build-qemu-robot-docker.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-qemu-robot-docker.sh) to build the required docker container.
+
+run-qemu-robot-test.sh then calls [boot-qemu-test.exp](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/boot-qemu-test.exp) which will start up a QEMU session with the input bitbake image and wait for it to get to the login prompt.
+
+run-qemu-robot-test.sh waits for the QEMU docker container to indicate it has reached the login prompt and then calls [run-robot.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/run-robot.sh) which runs the QEMU CI robot tests against the QEMU docker container.
+
+#### [Unit Test CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-unit-test-docker.sh)
+
+This script calls [build-unit-test-docker](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-unit-test-docker) to build the required docker container.
+
+run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/dbus-unit-test.py). This script launches a dbus session, which is required for some unit tests.
+
+dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
+
+### [Jenkins Jobs](https://jenkins.openbmc.org/)
+
+[ci-openbmc](https://jenkins.openbmc.org/job/ci-openbmc/) is the main job that triggers when a new gerrit commit is uploaded to a openbmc/openbmc layer.
+
+[run-ci-in-qemu](https://jenkins.openbmc.org/job/CI-MISC/job/run-ci-in-qemu/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
+
+[ci-repository](https://jenkins.openbmc.org/job/ci-repository/) is the job which runs unit tests on all sub-repo openbmc projects
+
+The bash scripts run by these jenkins jobs can be found up in the [jenkins](https://github.com/openbmc/openbmc-build-scripts/tree/master/jenkins) subdirectory.
 ## Access Information
 
-Workgroup has been disbanded 
+Workgroup has been disbanded, below are the meeting minutes
 
 **Next meeting None**
 
@@ -264,186 +461,3 @@ Testing:
 Additional Action Items:
 - Capture sstate from master builds, but not shared sstate, just the one for that build
 - Etherpad service for team
-
-
-## Current Infrastructure
-**Google:** 2 Compute Nodes, Used for bitbake and per-repository CI
-
-builder1
-```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                16
-On-line CPU(s) list:   0-15
-Thread(s) per core:    2
-Core(s) per socket:    8
-Socket(s):             1
-NUMA node(s):          1
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 79
-Model name:            Intel(R) Xeon(R) CPU @ 2.20GHz
-Stepping:              0
-CPU MHz:               2200.000
-BogoMIPS:              4400.00
-Hypervisor vendor:     KVM
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              56320K
-NUMA node0 CPU(s):     0-15
-
-MemTotal:       61847228 kB
-
-Hard Drive: 1TB
-```
-
-builder2
-```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                16
-On-line CPU(s) list:   0-15
-Thread(s) per core:    2
-Core(s) per socket:    8
-Socket(s):             1
-NUMA node(s):          1
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 63
-Model name:            Intel(R) Xeon(R) CPU @ 2.30GHz
-Stepping:              0
-CPU MHz:               2300.000
-BogoMIPS:              4600.00
-Hypervisor vendor:     KVM
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              46080K
-NUMA node0 CPU(s):     0-15
-Flags:                 fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm invpcid_single pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat arch_capabilities
-
-Hard Drive: 1TB
-
-```
-**ITRenew:** 2 Compute Nodes, Used for bitbake and per-repository CI
-builder3 and builder5
-```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                40
-On-line CPU(s) list:   0-39
-Thread(s) per core:    2
-Core(s) per socket:    10
-Socket(s):             2
-NUMA node(s):          2
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 62
-Model name:            Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
-Stepping:              4
-CPU MHz:               1296.531
-CPU max MHz:           3600.0000
-CPU min MHz:           1200.0000
-BogoMIPS:              5601.46
-Virtualization:        VT-x
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              25600K
-NUMA node0 CPU(s):     0-9,20-29
-NUMA node1 CPU(s):     10-19,30-39
-
-MemTotal:       65941832 kB
-```
-
-**IBM:** 2 Compute Nodes, Used for bitbake, per-repository CI, and hosts gerrit.openbmc-project.xyz
-builder4, ci1
-```
-Architecture:          ppc64le
-Byte Order:            Little Endian
-CPU(s):                80
-On-line CPU(s) list:   0-79
-Thread(s) per core:    8
-Core(s) per socket:    10
-Socket(s):             1
-NUMA node(s):          1
-Model:                 TN71-BP012
-L1d cache:             64K
-L1i cache:             32K
-L2 cache:              512K
-L3 cache:              8192K
-NUMA node0 CPU(s):     0-79
-
-MemTotal:       267683904 kB
-```
-
-**Equinix:** 1 Compute Node,  Used for bitbake and per-repository CI
-builder_equinix_c0
-```
-Architecture:                    x86_64
-CPU op-mode(s):                  32-bit, 64-bit
-Byte Order:                      Little Endian
-Address sizes:                   43 bits physical, 48 bits virtual
-CPU(s):                          48
-On-line CPU(s) list:             0-47
-Thread(s) per core:              2
-Core(s) per socket:              24
-Socket(s):                       1
-NUMA node(s):                    1
-Vendor ID:                       AuthenticAMD
-CPU family:                      23
-Model:                           49
-Model name:                      AMD EPYC 7402P 24-Core Processor
-Stepping:                        0
-CPU MHz:                         3213.979
-BogoMIPS:                        5589.74
-Virtualization:                  AMD-V
-L1d cache:                       768 KiB
-L1i cache:                       768 KiB
-L2 cache:                        12 MiB
-L3 cache:                        128 MiB
-NUMA node0 CPU(s):               0-47
-
-Total online memory:    63.8G
-```
-
-**Facebook:** 4 Compute Node,  Used for bitbake and per-repository CI
-builder_fb_c0, builder_fb_c1, builder_fb_c2, builder_fb_c3
-
-### Infrastructure Scripts and Jenkins Jobs
-
-#### [Build](https://github.com/openbmc/openbmc-build-scripts/blob/master/build-setup.sh)
-
-Build the required docker image and then build the requested bitbake image. This is the main script utilized by jenkins to do full image builds of all supported CI systems.
-
-#### [QEMU CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-qemu-robot-test.sh)
-
-This script calls [build-qemu-robot-docker.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-qemu-robot-docker.sh) to build the required docker container.
-
-run-qemu-robot-test.sh then calls [boot-qemu-test.exp](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/boot-qemu-test.exp) which will start up a QEMU session with the input bitbake image and wait for it to get to the login prompt.
-
-run-qemu-robot-test.sh waits for the QEMU docker container to indicate it has reached the login prompt and then calls [run-robot.sh](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/run-robot.sh) which runs the QEMU CI robot tests against the QEMU docker container.
-
-#### [Unit Test CI](https://github.com/openbmc/openbmc-build-scripts/blob/master/run-unit-test-docker.sh)
-
-This script calls [build-unit-test-docker](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/build-unit-test-docker) to build the required docker container.
-
-run-unit-test-docker.sh then then calls [dbus-unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/dbus-unit-test.py). This script launches a dbus session, which is required for some unit tests.
-
-dbus-unit-test.py then calls [unit-test.py](https://github.com/openbmc/openbmc-build-scripts/blob/master/scripts/unit-test.py) which will build any remaining dependencies into the docker container and run the unit test, code formatting, and cpp check tools.
-
-### [Jenkins Jobs](https://jenkins.openbmc.org/)
-
-[ci-openbmc](https://jenkins.openbmc.org/job/ci-openbmc/) is the main job that triggers when a new gerrit commit is uploaded to a openbmc/openbmc layer.
-
-[run-ci-in-qemu](https://jenkins.openbmc.org/job/CI-MISC/job/run-ci-in-qemu/) executes provided image in QEMU and runs basic robot test suite to ensure image gets to BMC Ready and basic external interfaces (REST,IPMI,ssh) work as expected.
-
-[ci-repository](https://jenkins.openbmc.org/job/ci-repository/) is the job which runs unit tests on all sub-repo openbmc projects
-
-The bash scripts run by these jenkins jobs can be found up in the [jenkins](https://github.com/openbmc/openbmc-build-scripts/tree/master/jenkins) subdirectory.
