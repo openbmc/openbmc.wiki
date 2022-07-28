@@ -17,7 +17,7 @@ The server runs jenkins, gerrit, opengrok, and the autobump jobs. Each have thei
 To access the docker container running gerrit, do the following:
 - `docker ps`
   - Find "CONTAINER ID" for openbmc/gerrit-master-x86_64
-- `docker exec -e COLUMNS="\`tput cols\`" -e LINES="\`tput lines\`" -ti <CONTAINER ID> bash`  # Enter into running docker container
+```docker exec -e COLUMNS="`tput cols`" -e LINES="`tput lines`" -ti <CONTAINER ID> bash  # Enter into running docker container```
 - su gerrit && cd  # switch to gerrit id and go to home dir
 - Debug:
   - Look at ./logs/error_log
