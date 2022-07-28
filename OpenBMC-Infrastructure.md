@@ -10,14 +10,14 @@ To access this server, you will need someone who already has access to add your 
 Once in, you access via the following command: ssh root@gerrit.openbmc.org
 You will be logged in as root, so be **careful**!
 
-The server runs jenkins, gerrit, opengrok, and the autobump jobs. Each have their own user (`ls /home/`)
+The server runs jenkins, gerrit, opengrok, and the autobump jobs. Each have their own user (`ls /home/`). All services are set to start upon a server reboot.
 
 ### Debugging and Restarting Gerrit
 
 To access the docker container running gerrit, do the following:
 - `docker ps`
   - Find "CONTAINER ID" for openbmc/gerrit-master-x86_64
-- `docker exec -e COLUMNS="`tput cols`" -e LINES="`tput lines`" -ti <CONTAINER ID> bash`  # Enter into running docker container
+- `docker exec -e COLUMNS="\`tput cols\`" -e LINES="\`tput lines\`" -ti <CONTAINER ID> bash`  # Enter into running docker container
 - su gerrit && cd  # switch to gerrit id and go to home dir
 - Debug:
   - Look at ./logs/error_log
