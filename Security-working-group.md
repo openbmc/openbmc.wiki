@@ -188,6 +188,7 @@ Which discusses the BMC's role in platform security.
  - https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
  - The Common Criteria (CC) standard: https://www.commoncriteriaportal.org/cc/
  - CA Law SB327 - https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB327 as it related to authentication to the BMC via its network connection.
+ - NIST FIPS compliance.
 
 
 [OWASP]: https://www.owasp.org/
