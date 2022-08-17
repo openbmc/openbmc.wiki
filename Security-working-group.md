@@ -14,10 +14,7 @@ The group does not produce definitive work, and is not an authority.  Instead, r
 ## Access information (meetings)
 Meetings are held every other Wednesday at 10:00am PDT (noon CDT).
 
-The video and phone access: 
-* Join via Web: https://ibm.webex.com/meet/joseph.reynolds1
-* Join via Phone: Use access code: 927 034 486 -- United States Toll Free: 1-844-531-0958.  [Click here for other phone numbers](https://ibm.webex.com/cmp3300/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ibm&serviceType=MC&ED=756982637&tollFree=1)
-* Visit the Webex web site for more ways to join or for an updated access code.
+Meeting access is via the Discord OpenBMC Security Voice channel (Discord > OpenBMC > Voice channels > Security ~ https://discord.com/channels/775381525260664832/1002376534377635860).  (Access before 2022-08-17 was via Webex.)
 
 **Agenda items and notes from previous meetings** are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
 
