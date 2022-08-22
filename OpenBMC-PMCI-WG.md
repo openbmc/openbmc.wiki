@@ -6,7 +6,10 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Next Meeting on: 22nd August 2022
 
 ## Next Meeting Agenda 
-TBD
+1. libpldm refactoring from Manoj
+2. MCTP network ID - Plans to map index based network ID to NetworkID specified in specification(UUID format)
+	a. Reference: [Kernel - Networks referenced by index rather than UUID](https://github.com/openbmc/docs/blob/master/designs/mctp/mctp-kernel.md#networks-referenced-by-index-rather-than-uuid)
+3. Plans for handling multiple MCTP networks in PLDM
 
 ## Minutes 08 August 2022 - Cancelled due to long weekend(Bangalore) 
 
