@@ -3,14 +3,72 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 22nd August 2022
+Next Meeting on: 5th September 2022
 
 ## Next Meeting Agenda 
-1. libpldm refactoring from Manoj
-2. MCTP network ID - Plans to map index based network ID to NetworkID specified in specification(UUID format)
-	a. Reference: [Kernel - Networks referenced by index rather than UUID](https://github.com/openbmc/docs/blob/master/designs/mctp/mctp-kernel.md#networks-referenced-by-index-rather-than-uuid)
-3. Plans for handling multiple MCTP networks in PLDM
+TBD
 
+## Minutes  22 August  2022
+
+Attendees:
+* Intel - Arun, Sumanth, Ananth, Anjali, Nidhin, Prithvi 
+* NVDIA - Tom
+* HCL - Naveen Mosesss
+* IBM - ManojKiran
+* Code construct -Jermy
+* Jayashankar, Kumar, Pavithra, Sagar.Srinivas
+```
+Agenda:
+1. libpldm refactoring
+Manoj: Currently libpldm is tightly coupled with pldmd. Hence creating a shared lib would be difficult. Applications cannot use libpldm directly and would need pldmd also to be complied in order to use libpldm. Hence we are splitting libpldm into new repo. We will have its own recipe which makes it easy for lib consumption. Our final goal is to push it to DMTF.
+Sumanth: Do you plans to add additional features or only encode/decode APIs?
+Manoj: Currently the plan is to separate out existing code so that it is modular.
+Tom: Eventually the plan would be shape libpldm as libspdm. With generic implementation so that any platforms can make use of. Add tests/ version support. So we will have quite big scope.
+Arun: Will the new repo be under OpenBMC or DMTF ?
+Manoj: Currently it will be under OpenBMC. However, discussion with DMTF will continue on making this go in DMTF repos.
+Tom: Any PLDM commits pending on this topic?
+Manoj: We have 4-5 commits which are in review. Some have dependencies on meson 0.63 due to which CI builds are failing. We can push other patches which dont have dependencies on Meson
+
+2. MCTP network ID - Plans to map index based network ID to NetworkID specified in specification(UUID format)
+Reference: [Kernel - Networks referenced by index rather than UUID](https://github.com/openbmc/docs/blob/master/designs/mctp/mctp-kernel.md#networks-referenced-by-index-rather-than-uuid)
+
+Arun: Currently Network ID implementation is different in kernel compared to the one provided by spec which is based on UUID. what is the plan to map both ?
+Jermy: Not sure on the requirements though
+Arun: example: when BMC acts as an endpoint or a bridge, and say pldmd works on multiple networks and needs to know on which network this eid corresponds to. In current kernel implementation I dont think we are handling this part.
+Jermy: mctpd needs to know whether to generate or query network ID. We can integrate this into our requirement.
+Arun: Current implementation assumes we are the top most bus owner?
+Jermy: yes
+Arun: Current implementation doesnt handle bmc as endPoint, correct?
+Jermy: Yes that is correct. We can work on this if we have the requirements. Do we have any need for that ?
+Arun: yes we were looking for this part
+Jermy: It will be handy if we get some document/mail as reference
+Sumanth: On PCIe network we are endpoint. So we are not generating the NetworkID. And say we need to act as bridge and bridge packets with smbus network which is considered under the same network.
+Jermy: yes. We need some additional work when we are the endpoints
+Tom: In multinetwork case do we need to have 1 control daemon or more ?
+Jermy: 1 dameon. But it needs to know whether to assign eids or get eids.
+
+3. Plans for handling multiple MCTP networks in PLDM
+ Reference: 
+     https://gerrit.openbmc.org/c/openbmc/pldm/+/51443/30/platform-mc/manager.hpp#55 
+     https://gerrit.openbmc.org/c/openbmc/pldm/+/51184/23/requester/mctp_endpoint_discovery.cpp#74 
+
+Arun: Currently in Gilbert's changes, EIDs are used as an identifier. With multiple MCTP networks, EIDs can be duplicate. We can have UUID along with EID as a identifier. But, some devices may not support UUID. Hence having Network ID along with EID and TID could be a solution. But as per PLDM specification TIDs should be unique 
+Tom: TID can act as a identifier where Naveen is coming up with D-Bus objects for the same. When we move to kernel sockets we can go with Net ID approach.
+Jermy: TIDs are unique across busses/networks ?
+Tom: I dont think so
+Arun: As per the spec it TID needs to be unique across busses
+Tom: BMC can set the TID but it's an optional command. There can be devices which reports TIDs but doesn’t support setTID. 
+Sumanth: Virtual TID can be used. The use case for this comes in pldm eventing.
+Tom: Yes, having TID is a plus. We need virtual TID for NCSI.
+
+In agreement to use unique TIDs in pldmd. Virtual TIDs will be used for devices which doesn't support SetTID.
+
+4. nvme-mi daemon in upstream
+Arun: Do we have any plans for having NVMe daemon on Upstream?
+Jermy: Google engineers pushed a design on this and the discussions are happening.
+Arun: Can you please share the link ?
+Jermy: https://gerrit.openbmc.org/c/openbmc/docs/+/53809
+```
 ## Minutes 08 August 2022 - Cancelled due to long weekend(Bangalore) 
 
 ## Minutes 25 July 2022 - Cancelled 
