@@ -6,7 +6,7 @@
 
 ## When
 **Monthly, every last Wednesday of the month @ 10:00 AM CT**<br>
-**Next Meeting**: May 25, 2022
+**Next Meeting**: August 31, 2022
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
