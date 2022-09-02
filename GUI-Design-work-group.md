@@ -12,14 +12,18 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
 
 
-## Date
+## Date 08/31/22
 ### Agenda
--
 
 ### Attendees
--
+- Jason Bills
+- Maciej Magdziarz
+- Damian Celico
 
 ### Notes
+- Following up on status of Gerrit commits and reviews board
+- Joined code debugging and discovering new bug
+- Talking about how to encourage more people to join:)
 
 ## 01/19/22
 ### Agenda
