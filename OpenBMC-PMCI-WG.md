@@ -3,10 +3,24 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 19th September 2022
+Next Meeting on: 3rd October 2022
 
 ## Next Meeting Agenda 
 TBD
+
+## Minutes  19th September 2022
+Attendees:
+* Intel - Arun, krzysztof, Nidhin, Prithvi
+* Nvidia - Toms
+
+```
+Opens:
+Arun: I see in this patch(https://gerrit.openbmc.org/c/openbmc/pldm/+/51489) the association dbus path related to sensors is hardcoded. It is not clear how the inventory is created and association is done with PLDM sensor. Can you share your thoughts ?
+Tom:  Inventory is NOT coming from FRU I believe. There must be a look up table
+Arun: PLDM sensors are associated with all_sensors. The inventory might be created based on PLDM FRU or IPMI FRU.
+Tom:  In this patch the association is done with chassis and the same is passed as object path to D-bus. Hope this is a first patch and there will be subsequent patches describing the association. It would be good to comment observations and ask for clarification with Gilbert.
+Arun: Agree, will update the comments and we will have another discussion on this on next meet.
+```
 
 ## Minutes  5 September 2022 - Canceled due to other conflicts and local festival
 
@@ -14,7 +28,7 @@ TBD
 
 Attendees:
 * Intel - Arun, Sumanth, Ananth, Anjali, Nidhin, Prithvi 
-* NVDIA - Tom
+* NVIDIA - Tom
 * HCL - Naveen Mosesss
 * IBM - ManojKiran
 * Code construct -Jermy
@@ -79,7 +93,7 @@ Jermy: https://gerrit.openbmc.org/c/openbmc/docs/+/53809
 
 Attendees:
 * Intel - Arun, Sumanth, Rajasekhar, Vikash, Ananth, Anjali, Gokul
-* NVDIA - Tom
+* NVIDIA - Tom
 * HCL - Naveen Mosesss
 * Kumar
 ```
@@ -100,7 +114,7 @@ Naveen: Will be creating a utility code using netlink socket library which can b
 
 Attendees:
 Intel (Arun, Rajasekhar, Vikash, Iwona, Sai, Nidhin, Prithvi, Vasu)
-NVDIA (Tom)
+NVIDIA (Tom)
 HCL (Naveen Mosesss)
 Jeremy (Code Construct)
 ```
@@ -123,7 +137,7 @@ https://codeconstruct.com.au/docs/nvme-mi-with-libnvme/
 
 Attendees:
 Intel (Arun, Rajasekhar, Vikash, Iwona, Sai, Nidhin, Prithvi)
-NVDIA (Tom)
+NVIDIA (Tom)
 Jeremy (Code Construct)
 
 ```
@@ -141,7 +155,7 @@ Arun: Not yet. It is in our future plan.
 Tom: which are the bindings Intel is interested in?
 Arun: Intel is intrested in I2c/SMBus and PCIe. What about NVIDIA?
 Tom: Same. I2C/SMBus and PCIe.
-Arun: Did NVDIA tried using it?
+Arun: Did NVIDIA tried using it?
 Tom: Not yet. But we are interested to use the same.
 Arun: Please update if there is some progress.
 
@@ -159,7 +173,7 @@ Jeremy: Will prepare and present in next meeting.
 Attendees:
 Intel (Arun, Rajasekhar, Sumanth, Vikash, Iwona, Sai)
 HCL (Naveen Mosesss)
-NVDIA (Tom)
+NVIDIA (Tom)
 Jeremy (Code Construct)
 
 ```
@@ -441,7 +455,7 @@ Sumanth, Arun, Iwona, Nidhin, Richard (Intel)
 Jeremy (Code Construct)
 Naveen, Velu (HCL)
 Deepak, Andrew(IBM)
-Tom(NVDIA)
+Tom(NVIDIA)
 Gilbert, Jayashankar, Logananth, Pavithra
 ```
 Jeremy - mctp infrastructure discussion(https://github.com/CodeConstruct/openbmc-docs/blob/mctp/mctp-infrastructure.md)
@@ -459,7 +473,7 @@ Sumanth, Arun, Iwona, Gokul, Mansi, Nidhin, Rajasekhar, Richard (Intel)
 Jeremy (Code Construct)
 Naveen, Velu (HCL)
 Manojkiran (IBM)
-Tom(NVDIA)
+Tom(NVIDIA)
 Gilbert, Jayashankar, Logananth, Pavithra
 ```
 Sumanth: Intel PMCI code overview
