@@ -3,10 +3,14 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 3rd October 2022
+Next Meeting on: 17th October 2022
 
 ## Next Meeting Agenda 
-TBD
+1. Issue with assert in libpldm (fru.c , pdr.c)
+2. PLDM inventory creation and sensor association - https://gerrit.openbmc.org/c/openbmc/pldm/+/51489/1..35/platform-mc/numeric_sensor.cpp#b61
+3. Opinion about having PDR parsing APIs in libpldm - https://gerrit.openbmc.org/c/openbmc/pldm/+/53961/28/platform-mc/terminus.cpp#95
+
+## Minutes 3rd October 2022 - Canceled as people are out on Dasara vacation 
 
 ## Minutes  19th September 2022
 Attendees:
