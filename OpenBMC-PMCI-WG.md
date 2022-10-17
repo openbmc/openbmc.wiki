@@ -3,12 +3,38 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 17th October 2022
+Next Meeting on: 31st October 2022
 
 ## Next Meeting Agenda 
+TBD
+
+## Minutes  17th October 2022
+Attendees:
+* Intel - Arun, krzysztof
+* ARM - Gilbert
+* IBM - Manoj, Archana
+
+```
 1. Issue with assert in libpldm (fru.c , pdr.c)
+Arun: Asserts in the library is causing PLDM demon to exit due to incorrect data from the terminus(eg: incorrect PDR). Can we define return codes to report error back to daemon instead of using asserts?
+Manoj: In IBM usecase also we hit similar issue once. In agreement with Arun but need to explore if there is any industry wide standard present to handle this kind of errors other than defining new return codes.
+Arun: Agree. Will check for other options and propose the change.
+
 2. PLDM inventory creation and sensor association - https://gerrit.openbmc.org/c/openbmc/pldm/+/51489/1..35/platform-mc/numeric_sensor.cpp#b61
+Gilbert: Plan is to use entity-manager for inventory creation. Will be pushing another set of patch set for the same.
+Arun: How the sensors will be represented in redfish?
+Gilbert: Sensors will be represented under the baseboard URI itself
+Arun: Will wait for the review and discuss further.
+
 3. Opinion about having PDR parsing APIs in libpldm - https://gerrit.openbmc.org/c/openbmc/pldm/+/53961/28/platform-mc/terminus.cpp#95
+Arun, Gilbert and Manoj in agreement to having PDR parsing APIs in libpldm. Will wait for Tom to confirm.
+
+Opens:
+Manoj: FYI: libpldm is moved to new repo. The pending reviews needs to be moved to new repo.
+Manoj: IBM is having usecase for PLDMStateSensor and PLDMNumericEffecter. What about others, any plans to add support for the same?
+Gilbert: Yes, ARM is also having the usecase.
+Arun: Intel also has the usecase and have an OEM implementation in downstream Intel-BMC.
+```
 
 ## Minutes 3rd October 2022 - Canceled as people are out on Dasara vacation 
 
