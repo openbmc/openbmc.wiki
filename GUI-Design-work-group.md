@@ -6,11 +6,14 @@
 
 ## When
 **Monthly, every last Wednesday of the month @ 10:00 AM CT**<br>
-**Next Meeting**: August 31, 2022
+**Next Meeting**: Nov 28, 2022
 
 ## Meeting Info
-**Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <br>
+**Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+
+## Date 10/26/22
+### Agenda
 
 ## Date 08/31/22
 ### Agenda
