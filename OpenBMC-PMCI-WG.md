@@ -3,11 +3,49 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 14th November 2022
+Next Meeting on: 28th November 2022
 
 ## Next Meeting Agenda 
-1. A tour of libpldm codebase - Manoj
-2. Abstraction layer to support NCSI over RBT
+TBD
+
+## Minutes 14th November 2022
+Attendees:
+* NVIDIA: Tom
+* HCL: Naveen
+* Intel: Sumanth, Krzysztof, Nidhin, Vikash, Prithvi, Anjali, Daiyaan
+* IBM: Andrew, Manoj, Archana
+* Other: Kamal, Karthikeyan, Lola Johnson, Jayashankar, Archana, Pavitra, Kumar, Sagar, Fengling, Troy Lee
+
+```
+Agenda 1 - A tour of libpldm codebase - Manoj
+
+Arun: Are we planning to add other pldm transport support like NCSI over RBT to libpldm?
+Andrew: At present we dont have such use case. But we can use libpldm to add the same.
+Arun: And BIOS related files(bios.c and bios_table.c) in libpldm are they specific to IBM?
+Manoj: No, it's a DMTF standard.
+Arun: Is the PDR related implementation concentrating on PLDM responder?
+Manoj: Not really, Can you please give some examples?
+Arun: When a device acts as endpoint/terminus it will build PDR from scratch. However, for the busowner it is just collecting the PDR and storing it.
+Manoj: Currently the implementation has the capability to build PDR and store it in form tree data structure. Even though we have the capability to both generate and store. I believe we have scope to enhance.
+Arun: The reason for asking is that we have some patches in review which is NOT using libpldm provided PDR storage mechanism. So in my opinion if we have the support, we can leverage it. 
+Arun: Also, can we have PDR parsing APIs in libpldm or is it only for pldm encode/decode APIs?
+Tom: Yes. We can add PDR parsing APIs also to libpldm.
+Sumanth: What is the migration plan to move towards MCTP Kernel implementation for pldm, Do we have a plan to support both kernel based implementation and existing socket based implementation at the time of migration?
+Andrew: Yes, that is how we are planning
+Sumanth: So if tomorrow we get to implement to other transport. Hope that can be incorporated with ease
+Andrew: Yes that is possible
+Naveen: Can we have multiple sockets for each transport?
+Manoj: Currently we have a function pldm_open which created the sockets and does the transaction
+Naveen: But for other transport like NCSI over RBT how is the plan?
+Andrew: today we dont have a common structure to do it. But by using the context it must be possible to solve this issue
+Naveen: what is the need to pass socket information. Can we have tid passed to the API and have socket to transport decoding done in libpldm?
+Andrew: Yes, we need to pass the context and get rid of backend specific information. then it can map the context to the EID or NCSI.
+Arun: Something like, TID is mapped to MctpInfo. In similar way TID can be mapped to NCSI specific info
+
+Agenda 2 - Abstraction layer to support NCSI over RBT - Neveen
+Naveen - Discussed about existing pldm_send() APIs, which is using eid as an input param. It should get changed to support multiple transport.
+Will be pushing a new set of APIs which will be able to send pldm messages over NCSI over RBT. Also, this should handle the usecase of having identical TID across multiple transport medium.
+```
 
 ## Minutes 31st October 2022 - Cancelled 
 
