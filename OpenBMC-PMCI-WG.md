@@ -6,7 +6,7 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Next Meeting on: 14th November 2022
 
 ## Next Meeting Agenda 
-TBD
+1. A tour of libpldm codebase - Manoj
 
 ## Minutes 31st October 2022 - Cancelled 
 
