@@ -7,6 +7,7 @@ Next Meeting on: 14th November 2022
 
 ## Next Meeting Agenda 
 1. A tour of libpldm codebase - Manoj
+2. Abstraction layer to support NCSI over RBT
 
 ## Minutes 31st October 2022 - Cancelled 
 
