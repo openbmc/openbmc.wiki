@@ -13,6 +13,8 @@ Ideally OpenBMC would incorporate configuration guidance from its upstream proje
 - See [Yocto's proposed configuration guide](https://bugzilla.yoctoproject.org/show_bug.cgi?id=14509)
 - TODO: Configuration guides from BMC manufacturers
 
+Consider only deploying the BMC to physically protected areas.  For example, to prevent users from accessing the BMC's serial console and other more sensitive physical interfaces.
+
 ## Build Configuration
 
 This shows configuration items for a [system integrator](https://en.wikipedia.org/wiki/Systems_integrator) to consider when building a BMC firmware image.
