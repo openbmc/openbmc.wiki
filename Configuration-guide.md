@@ -5,15 +5,14 @@ Purpose: This lists BMC configuration items, provides guidance, and shows how to
 
 This relates directly to https://github.com/openbmc/docs/blob/master/architecture/user-management.md#deployment---out-of-factory and to what the BMC admin does with a newly-deployed system.  The reader is assumed to be familiar with concepts and terminology in https://github.com/openbmc/docs/blob/master/architecture/user-management.md, and specifically, privilege roles and group roles.
 
-There are two sections:
+There are three sections:
 1. The Build Configuration section lists items that are configured at build time.
 2. The Admin Configuration section lists items that are configured by a BMC administrator.
+3. The Installation and Operation section lists items for the physical installation. 
 
 Ideally OpenBMC would incorporate configuration guidance from its upstream projects:
 - See [Yocto's proposed configuration guide](https://bugzilla.yoctoproject.org/show_bug.cgi?id=14509)
 - TODO: Configuration guides from BMC manufacturers
-
-Consider only deploying the BMC to physically protected areas.  For example, to prevent users from accessing the BMC's serial console and other more sensitive physical interfaces.
 
 ## Build Configuration
 
@@ -170,6 +169,12 @@ For general advice: https://cheatsheetseries.owasp.org/cheatsheets/Key_Managemen
 Install certificates for Transport Layer Security (TLS) authentication.
 https://github.com/openbmc/docs/blob/master/security/TLS-configuration.md
 
+### Disable U-Boot's interaction capability
+
+Consider if you want to disable U-Boot's "Press any key to stop autoboot" so a user present at the console has no way to stop U-Boot.
+Disabling this make it harder for an attacker to modify U-Boot settings, but also may limit the ability to service the BMC.
+See U-Boot docs, for example, set the U-Boot environment variable bootdelay to -2.
+
 ### Additional admin tasks
  - Ongoing operations:
     + Viewing Audit and log files.
@@ -179,6 +184,8 @@ https://github.com/openbmc/docs/blob/master/security/TLS-configuration.md
  - Decommissioning
     + Remove accounts (HTTPS: DELETE /redfish/v1/AccountService/{someaccount}).
     + Remove secrets.  Sanitize or destroy media.
+
+Ensure only intended BMC users have access to the “SSH” group privilege.
 
 ### Privacy considerations
 The BMC admin must understand privacy considerations.
@@ -213,3 +220,9 @@ Additional privacy-related BMC functions:
 - The username and password are deleted when the account is removed, but information about them may remain in the BMCs logs.
 - The BMC factory reset function clears all personal data from the BMC. However, it may not do it in a cryptographically secure way as in as in [NIST Guidelines for Media Sanitization](https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final).
 - Note that various dumps (including kdump and host dumps) and logs provided by, streamed through, or otherwise handled by the BMC may contain sensitive information (such as unencrypted personal identifiable, medical, financial, clear text passwords, etc.).
+
+## Installation and Operation
+
+Consider deploying the BMC only to physically protected areas.  Doing so prevent users from accessing the BMC's serial console and other more sensitive physical interfaces.
+
+Continue to perform administrative tasks identified above, for example, checking audit logs.
