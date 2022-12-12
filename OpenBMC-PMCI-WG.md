@@ -6,7 +6,7 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Next Meeting on: 19th December 2022
 
 ## Next Meeting Agenda 
-TBD
+* libpldm support for AF_MCTP
 
 ## Minutes 12th December 2022 - Rescheduled to 19th December 
 
