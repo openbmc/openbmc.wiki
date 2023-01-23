@@ -3,10 +3,30 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 23rd January 2023
+Next Meeting on: 6th Feb 2023
 
 ## Next Meeting Agenda 
-* AF_MCTP support in libpldm
+* TBD
+
+## Minutes 23rd January 2023
+Attendees:
+* Jeremy (Code Construct)
+* Arun, Prithvi (Intel)
+* Tom (NVDIA)
+* Andrew, Rashmica (IBM)
+```
+Agenda: AF_MCTP support in libpldm - https://gerrit.openbmc.org/c/openbmc/libpldm/+/59576
+Rashmica: Did a walk through of the APIs introduced
+
+Queries:
+Arun: Are the APIs implemented under the assumptions that EIDs & TIDs(Static EID and TID) are known? Or does it support PLDM discovery phase where TID is not known?
+Rashmica: At preset the APIs needs preconfigured EID - TID map to work.
+Andrew: Current plan is to add minimal support to use AF_MCTP. Existing PLDM implementation expects TIDs to be known. PLDM discovery supports needs to be added separately.
+Tom: How does this work if we need to listern for incoming events?
+Andrew & Rashmica: There is an implementation of polling on fd, using which the listener can listern to incoming events.
+Arun: I see in current implementation, MCTP messages of non PLDM types are discarded. Is it possible to add another daemon which can listen to non PLDM messages(say NVMe-MI) from the same device(same EID)? For a device with multiple MCTP message type supports, would we need more than one socket ? 
+Andrew & Jeremy: yes it is possible. Each daemon registers a socket and can get the messages as per registration.
+```
 
 ## Minutes 9th January 2023
 Attendees:
