@@ -3,10 +3,14 @@ OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications 
 ## Meeting Information:
 Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: 6th Feb 2023
+Next Meeting on: 6th March 2023
 
 ## Next Meeting Agenda 
 * TBD
+
+## Minutes 20th February 2022 - Cancelled  
+
+## Minutes 6th February 2022 - Cancelled  
 
 ## Minutes 23rd January 2023
 Attendees:
@@ -16,7 +20,7 @@ Attendees:
 * Andrew, Rashmica (IBM)
 ```
 Agenda: AF_MCTP support in libpldm - https://gerrit.openbmc.org/c/openbmc/libpldm/+/59576
-Rashmica: Did a walk through of the APIs introduced
+Rashmica: Did a walk through of the APIs introduced.
 
 Queries:
 Arun: Are the APIs implemented under the assumptions that EIDs & TIDs(Static EID and TID) are known? Or does it support PLDM discovery phase where TID is not known?
