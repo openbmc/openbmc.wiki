@@ -1,12 +1,19 @@
 OpenBMC - PMCI - workgroup - To collaborate & implement the PMCI specifications in OpenBMC
 
 ## Meeting Information:
-Bi-weekly Sync-up Monday 3 PM to 4 PM IST (GMT +5:30) - Alternate Mondays meeting
 Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (Note: Manually join to PMCI Voice channel).
-Next Meeting on: TBD
 
-## Next Meeting Agenda 
-* TBD
+###  How to request for a meeting?
+Meeting will be scheduled based on need. If you are interested to discuss about a topic, feel free to request via Discord(https://discord.com/channels/775381525260664832/778790638563885086) channel 'mctp-and-pldm'.
+
+### Next Meeting 
+* Date - TBD
+* Agenda - TBD
+
+## Notes from Discord discussion (4th April 2023)
+Cancelling recurring bi-weekly meetings due to less topics and reduced attendance. Special sessions will be scheduled based on need. 
+
+Reference: https://discord.com/channels/775381525260664832/778790638563885086/1092663913084092496
 
 ## Minutes 3rd April 2023 - Cancelled due to low attendance
 
