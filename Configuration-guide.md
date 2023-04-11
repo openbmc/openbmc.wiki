@@ -121,6 +121,12 @@ Or in your machine's conf/machine/include configuration:
 
 And disabling BMCWeb's kvm feature.
 
+### ICMP message type 13
+Years ago when systems didn't have modern hardware to collect entropy, the system timestamp was an input to the random number generator.  So if an attacker knew the system's approximate time, they could have an easier time breaking any ciphers which were based on "random" numbers.  Accordingly, systems were told not to give out their timestamp, such as by blocking ICMP message type 13.
+
+Modern BMCs (such as the AST2500 and follow on) do not use the timestamp to generate random numbers, so this vulnerability does not apply, and the Linux kernel is not configured to block ICMP message type 13.
+Reference: https://lore.kernel.org/all/20190513.090733.1731394770012592569.davem@davemloft.net/
+
 ## Admin Configuration
 This shows topics for a BMC administrator to perform.
 The BMC defaults to DHCP and can be discovered via Avahi mDNS.
