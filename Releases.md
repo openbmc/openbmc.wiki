@@ -2,6 +2,8 @@
 
 **This information is outdated and deprecated.**
 
+See [tags](https://github.com/openbmc/openbmc/tags) for current release status.
+
 ***
 
 For more information, see [openbmc/docs/release_notes.md](https://github.com/openbmc/docs/blob/master/release/release-notes.md).
