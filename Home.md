@@ -7,7 +7,7 @@ Jump in Discord and say hello! Tons of good info and links to mail/chat channels
 
 Also, feel free to use #openbmc-meeting for side discussions, but check that a working group in not already using it for a weekly meeting for a specific time.
 
-[HOWTO - Build using SDK](How-to-Build-using-the-SDK)
+[HOWTO - OpenBMC Development Starter](https://github.com/openbmc/docs/tree/master/development)
 
 [[Continuous-Integration]]
 
