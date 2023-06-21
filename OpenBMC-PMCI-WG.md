@@ -7,8 +7,8 @@ Please connect to Discord(https://discord.gg/TMNFSSpE84) Voice channel - PMCI (N
 Meeting will be scheduled based on need. If you are interested to discuss about a topic, feel free to request via Discord(https://discord.com/channels/775381525260664832/778790638563885086) channel 'mctp-and-pldm'.
 
 ### Next Meeting 
-* Date - TBD
-* Agenda - TBD
+* Date - 27th June 8AM to 9AM PM IST (GMT +5:30)
+* Agenda - OpenBMC RDE design. https://gerrit.openbmc.org/c/openbmc/docs/+/61256
 
 ## Notes from Discord discussion (4th April 2023)
 Cancelling recurring bi-weekly meetings due to less topics and reduced attendance. Special sessions will be scheduled based on need. 
