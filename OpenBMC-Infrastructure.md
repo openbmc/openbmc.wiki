@@ -70,65 +70,48 @@ Hard Drive: 4TB
 
 **Google:** 2 Compute Nodes, Used for bitbake and per-repository CI
 
-builder1
+builder_google_c0
 ```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                16
-On-line CPU(s) list:   0-15
-Thread(s) per core:    2
-Core(s) per socket:    8
-Socket(s):             1
-NUMA node(s):          1
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 79
-Model name:            Intel(R) Xeon(R) CPU @ 2.20GHz
-Stepping:              0
-CPU MHz:               2200.000
-BogoMIPS:              4400.00
-Hypervisor vendor:     KVM
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              56320K
-NUMA node0 CPU(s):     0-15
+Architecture:            x86_64
+  CPU op-mode(s):        32-bit, 64-bit
+  Address sizes:         46 bits physical, 48 bits virtual
+  Byte Order:            Little Endian
+CPU(s):                  72
+  On-line CPU(s) list:   0-71
+Vendor ID:               GenuineIntel
+  Model name:            Intel(R) Xeon(R) CPU @ 2.00GHz
+    CPU family:          6
+    Model:               85
+    Thread(s) per core:  2
+    Core(s) per socket:  18
+    Socket(s):           2
+    Stepping:            3
 
-MemTotal:       61847228 kB
+MemTotal:       260GB
 
-Hard Drive: 1TB
+Hard Drive: 1TB SSD
 ```
 
-builder2
+builder_google_c1
 ```
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                16
-On-line CPU(s) list:   0-15
-Thread(s) per core:    2
-Core(s) per socket:    8
-Socket(s):             1
-NUMA node(s):          1
-Vendor ID:             GenuineIntel
-CPU family:            6
-Model:                 63
-Model name:            Intel(R) Xeon(R) CPU @ 2.30GHz
-Stepping:              0
-CPU MHz:               2300.000
-BogoMIPS:              4600.00
-Hypervisor vendor:     KVM
-Virtualization type:   full
-L1d cache:             32K
-L1i cache:             32K
-L2 cache:              256K
-L3 cache:              46080K
-NUMA node0 CPU(s):     0-15
-Flags:                 fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm invpcid_single pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat arch_capabilities
+Architecture:            x86_64
+  CPU op-mode(s):        32-bit, 64-bit
+  Address sizes:         46 bits physical, 48 bits virtual
+  Byte Order:            Little Endian
+CPU(s):                  72
+  On-line CPU(s) list:   0-71
+Vendor ID:               GenuineIntel
+  Model name:            Intel(R) Xeon(R) CPU @ 2.00GHz
+    CPU family:          6
+    Model:               85
+    Thread(s) per core:  2
+    Core(s) per socket:  18
+    Socket(s):           2
+    Stepping:            3
 
-Hard Drive: 1TB
+MemTotal:       260GB
+
+Hard Drive: 1TB SSD
 
 ```
 
