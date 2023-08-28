@@ -11,21 +11,20 @@ The security working group helps move toward security ideals.  This group seeks 
 
 The group does not produce definitive work, and is not an authority.  Instead, results from this group should motivate follow-up contributions in community communication channels (such as email and code reviews).
 
-## Access information (meetings)
-Meetings are held every other Wednesday at 10:00am PDT (noon CDT).
-
-Meeting access is via the Discord OpenBMC Security Voice channel (Discord > OpenBMC > Voice channels > Security ~ https://discord.com/channels/775381525260664832/1002376534377635860).  (Access before 2022-08-17 was via Webex.)
+## Meetings are discontinued
+Meetings are discontinued as of August 28, 2023.  Previously, meeting access was via the Discord OpenBMC Security Voice channel (Discord > OpenBMC > Voice channels > Security ~ https://discord.com/channels/775381525260664832/1002376534377635860).  (Access before 2022-08-17 was via Webex.)
 
 **Agenda items and notes from previous meetings** are in [Google Docs](https://docs.google.com/document/d/1b7x9BaxsfcukQDqbvZsU2ehMq4xoJRQvLxxsDUWmAOI).
-
-Meetings are informal.  If you have a topic, add it to the agenda, send an email to the list, or simply attend a meeting and introduce your topic there.
 
 ## Where to find more information
 
 Most OpenBMC security work happens in the following places:
  - The project's email and IRC venues: https://github.com/openbmc/openbmc#contact
  - Gerrit reviews (anchored by https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md) and currently: https://gerrit.openbmc-project.xyz/)
- - The security working group meetings
+ - The Discord OpenBMC server #security channel:
+   - first join Discord via https://discord.gg/69Km47zH98
+   - then go to the Discord OpenBMC server: https://discord.com/channels/775381525260664832
+   - and browse to the #security channel - or any other appropriate channel. 
 
 Threat models are available here:
  - Network security considerations - https://github.com/openbmc/docs/blob/master/security/network-security-considerations.md
