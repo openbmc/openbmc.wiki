@@ -31,7 +31,7 @@
 - No objections to moving to Vue 3
 - Nikhil and Renuka have looked at the Vue 3 migration build
 - Many errors though, probably will have to do 1 page at a time 
-
+- Going to try this, at least initially, to do this in the master branch. If that doesn't work can create a separate Vue 3 branch
 
 ## Date 10/26/22
 ### Agenda
