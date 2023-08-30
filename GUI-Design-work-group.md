@@ -32,7 +32,8 @@
 - Nikhil and Renuka have looked at the Vue 3 migration build
 - Many errors though, probably will have to do 1 page at a time 
 - Going to try this, at least initially, to do this in the master branch. If that doesn't work can create a separate Vue 3 branch
-- Move to 2.7 first because it might help to move to Vue 3
+- Move to 2.7 first because it might help to move to Vue 3. Kiran to open a story to move to 2.7.
+- https://github.com/openbmc/webui-vue/issues/95 is the issue to move to Vue 3 
 
 ## Date 10/26/22
 ### Agenda
