@@ -15,16 +15,29 @@
 ### Agenda
 - Vue3 Migration Plan
 
+### Attendees
+- aravinth
+- dan.warzecha 
+- GunnarM
+- kalaivanan 
+- Kiran Kumar Ballapalli
+- NikhilAshoka
+- Renuka Sharanya
+- sivaprabug
+- Suryav
+
+### Notes
+- Vue 2 goes end of life at the end of 2023
+- No objections to moving to Vue 3
+- Nikhil and Renuka have looked at the Vue 3 migration build
+- Many errors though, probably will have to do 1 page at a time 
+
+
 ## Date 10/26/22
 ### Agenda
 
 ## Date 08/31/22
 ### Agenda
-
-### Attendees
-- Jason Bills
-- Maciej Magdziarz
-- Damian Celico
 
 ### Notes
 - Following up on status of Gerrit commits and reviews board
