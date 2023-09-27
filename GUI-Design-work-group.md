@@ -5,13 +5,13 @@
 - [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
-**As needed, last Wednesday of the month @ 10:00 AM CT**<br>
-**Next Meeting**: Oct 25, 2023
+**As needed, first Wednesday of the month @ 10:00 AM CT**<br>
+**Next Meeting**: Nov 1, 2023
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 10/25/23
+## Date 11/01/23
 ### Agenda
 - Vue3 Migration Plan
 
