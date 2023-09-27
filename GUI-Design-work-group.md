@@ -36,7 +36,7 @@
 - Login page works for them but other pages aren't working
 - Both teams will push their code, will try to do this in the next few days
 - https://github.com/openbmc/webui-vue/issues/108 is the issue for 2.7 
-- backporting features 
+- backporting features of 2.7    
 
 ## Date 08/30/23
 ### Agenda
