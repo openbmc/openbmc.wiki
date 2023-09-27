@@ -25,8 +25,10 @@
 - Suryav
 
 ### Notes
-- Renuka gave up date on attempting to move to 2.7 
-
+- Renuka gave an update on attempting to move to 2.7
+- Faving route problems 
+- Kiran and team also attempted move to 2.7  
+- Login page works for them but other pages aren't working 
 
 ## Date 08/30/23
 ### Agenda
