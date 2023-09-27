@@ -28,7 +28,8 @@
 - Renuka gave an update on attempting to move to 2.7
 - Facing route problems and store problems 
 - Kiran and team also attempted move to 2.7  
-- Login page works for them but other pages aren't working 
+- Login page works for them but other pages aren't working
+- Both teams will push their code  
 
 ## Date 08/30/23
 ### Agenda
