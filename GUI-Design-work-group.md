@@ -17,6 +17,7 @@
 
 ### Attendees
 - aravinth
+- Ayushi
 - GunnarM
 - Kiran Kumar Ballapalli
 - NikhilAshoka
