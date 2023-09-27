@@ -5,7 +5,7 @@
 - [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
-**As needed, first Wednesday of the month @ 10:00 AM CT**<br>
+**As needed, first Wednesday of the month @ 10:00 AM CT** (used to be the last Wednesday) <br>
 **Next Meeting**: Nov 1, 2023
 
 ## Meeting Info
