@@ -24,6 +24,10 @@
 - sivaprabug
 - Suryav
 
+### Notes
+- Renuka gave up date on attempting to move to 2.7 
+
+
 ## Date 08/30/23
 ### Agenda
 - Vue3 Migration Plan
