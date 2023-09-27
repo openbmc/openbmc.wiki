@@ -6,10 +6,14 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**<br>
-**Next Meeting**: Sept 27, 2023
+**Next Meeting**: Oct 25, 2023
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 10/25/23
+### Agenda
+- Vue3 Migration Plan
 
 ## Date 09/27/23
 ### Agenda
