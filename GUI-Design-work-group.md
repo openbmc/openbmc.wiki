@@ -25,6 +25,10 @@
 - sivaprabug
 - Suryav
 
+### Notes 
+- Issues in upgrading to 2.7 https://github.com/openbmc/webui-vue/issues/108
+- See console errors, store importing are some, https://gerrit.openbmc.org/c/openbmc/webui-vue/+/66867 
+
 ## Date 09/27/23
 ### Agenda
 - Vue3 Migration Plan
