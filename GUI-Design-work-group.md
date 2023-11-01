@@ -5,11 +5,15 @@
 - [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
-**As needed, first Wednesday of the month @ 10:00 AM CT** (used to be the last Wednesday) <br>
-**Next Meeting**: Nov 1, 2023
+**As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
+**Next Meeting**: Nov 29, 2023
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 11/29/23
+### Agenda
+- Vue3 Migration Plan
 
 ## Date 11/01/23
 ### Agenda
@@ -31,6 +35,7 @@
 - Might try with Vue 3 directly - Let's try this 
 - Let's be sure to continue to communicate in Gerrit and the issues 
 - Vue 3 issue is https://github.com/openbmc/webui-vue/issues/95 
+- Next call is Nov 29th 
 
 ## Date 09/27/23
 ### Agenda
