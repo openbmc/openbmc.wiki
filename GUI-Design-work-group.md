@@ -28,7 +28,8 @@
 ### Notes 
 - Issues in upgrading to 2.7 https://github.com/openbmc/webui-vue/issues/108
 - See console errors, store importing are some, https://gerrit.openbmc.org/c/openbmc/webui-vue/+/66867 
-- Might try with Vue 3 directly 
+- Might try with Vue 3 directly - Let's try this 
+- Let's be sure to continue to communicate in Gerrit and the issues 
 
 ## Date 09/27/23
 ### Agenda
