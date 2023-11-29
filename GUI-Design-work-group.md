@@ -15,6 +15,19 @@
 ### Agenda
 - Vue3 Migration Plan
 
+### Attendees
+- aravinth 
+- GunnarM
+- Kiran Kumar Ballapalli
+- Milton
+- NikhilAshoka
+- Renuka Sharanya
+- rsnair
+- Sivaprabu Ganesan
+- Suryav
+- Thrinadh Kumar vemula
+
+
 ## Date 11/01/23
 ### Agenda
 - Vue3 Migration Plan
