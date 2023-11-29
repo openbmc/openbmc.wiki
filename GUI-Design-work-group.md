@@ -14,6 +14,8 @@
 ## Date 11/29/23
 ### Agenda
 - Vue3 Migration Plan
+- Could use this chance to move from master to main. Let's do this later. 
+- Will push Gerrit change 
 
 ### Attendees
 - aravinth 
