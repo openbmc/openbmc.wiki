@@ -11,6 +11,10 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 01/03/24
+### Agenda
+Vue3 Migration Plan
+
 ## Date 11/29/23
 ### Agenda
 - Vue3 Migration Plan
