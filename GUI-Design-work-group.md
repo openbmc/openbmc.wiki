@@ -5,8 +5,8 @@
 - [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
-**As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Nov 29, 2023
+**As needed, last (special Jan 3rd call to avoid holidays) Wednesday of the month @ 10:00 AM CT**  <br>
+**Next Meeting**: Jan 3rd, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
@@ -15,7 +15,8 @@
 ### Agenda
 - Vue3 Migration Plan
 - Could use this chance to move from master to main. Let's do this later. 
-- Will push Gerrit change 
+- Will push Gerrit change
+- Will meet next Jan 3rd 
 
 ### Attendees
 - aravinth 
