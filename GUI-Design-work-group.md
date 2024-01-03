@@ -13,7 +13,11 @@
 
 ## Date 01/03/24
 ### Agenda
-Vue3 Migration Plan
+- Vue3 Migration Plan
+
+### Attendees
+- GunnarM
+- Kiran Kumar Ballapalli
 
 ## Date 11/29/23
 ### Agenda
