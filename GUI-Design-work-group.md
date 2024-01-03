@@ -18,6 +18,11 @@
 ### Attendees
 - GunnarM
 - Kiran Kumar Ballapalli
+- Nabil Ananthamangalath
+- NikhilAshoka
+- Renuka Sharanya
+- Sivaprabu Ganesan
+- Suryav
 
 ## Date 11/29/23
 ### Agenda
