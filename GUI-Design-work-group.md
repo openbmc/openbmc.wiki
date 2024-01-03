@@ -21,6 +21,8 @@
 - Working on commit https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
 - Have made progress, will continue to work 
 - Will meet next Jan 31st 
+- Need to prioritise to integrate WebSocketPlugin.js,  NBDServer.js plugins.
+- Primary focus on to make it workable on major functionalities pages like KVM, Virtual Media etc.. pages.
 
 ### Attendees
 - aravinth4215
