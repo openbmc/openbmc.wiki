@@ -24,7 +24,9 @@
 - NikhilAshoka
 - Renuka Sharanya
 - Sivaprabu Ganesan
+- Steffi Antony
 - Suryav
+- Vedangi Mittal 
 
 ## Date 11/29/23
 ### Agenda
