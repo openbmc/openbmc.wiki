@@ -14,6 +14,7 @@
 ## Date 01/03/24
 ### Agenda
 - Vue3 Migration Plan
+- Working on commit https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
 
 ### Attendees
 - aravinth4215
