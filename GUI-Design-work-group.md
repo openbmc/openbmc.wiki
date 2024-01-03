@@ -16,6 +16,7 @@
 - Vue3 Migration Plan
 
 ### Attendees
+- aravinth4215
 - GunnarM
 - Kiran Kumar Ballapalli
 - Nabil Ananthamangalath
