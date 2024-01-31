@@ -23,6 +23,7 @@
 - Faced Websocket issues in KVM/Virtual Media pages.
 - Addressed the review comments and pushed the needed changes.
 - Pushed the initial code changes of KVM/Virutal Media pages.
+https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959/8..9
 
 ### Attendees
 - Aravinth S
