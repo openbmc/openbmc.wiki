@@ -19,6 +19,7 @@
 ## Date 01/31/24
 ### Meeting Mins
 - Vue3 Migration Plan
+- Working on commit https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
 - Websocket issues 
 
 ### Attendees
