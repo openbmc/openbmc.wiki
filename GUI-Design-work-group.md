@@ -11,12 +11,29 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 01/31/24
+
+## Date 02/28/24
 ### Agenda
 - Vue3 Migration Plan
 
+## Date 01/31/24
+### Meeting Mins
+- Vue3 Migration Plan
+- Websocket issues 
+
+### Attendees
+- Aravinth S
+- GunnarM
+- Kiran Kumar Ballapalli
+- Nabil Ananthamangalath
+- NikhilAshoka
+- Renuka Sharanya
+- Sivaprabu Ganesan
+- Steffi Antony
+- vedangimittal
+
 ## Date 01/03/24
-### Agenda
+### Meeting Mins 
 - Vue3 Migration Plan
 - Working on commit https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
 - Have made progress, will continue to work 
@@ -37,7 +54,7 @@
 - Vedangi Mittal 
 
 ## Date 11/29/23
-### Agenda
+### Meeting Mins
 - Vue3 Migration Plan
 - Could use this chance to move from master to main. Let's do this later. 
 - Will push Gerrit change
