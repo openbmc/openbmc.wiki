@@ -13,8 +13,21 @@
 
 
 ## Date 02/28/24
-### Agenda
+### Meeting Mins
 - Vue3 Migration Plan
+- Issue still with Websockets
+- Next steps:
+  Header enhancements
+  Toast implementation
+  Jest
+  Babel configurations - Need to check.
+ 
+### Attendees
+ Renuka
+ Nikhil
+ Nabil
+ Vedangi
+ Jason
 
 ## Date 01/31/24
 ### Meeting Mins
