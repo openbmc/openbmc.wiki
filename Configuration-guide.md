@@ -104,6 +104,9 @@ A per-session inactivity timeout is set via compile-time constant [timeoutInSeco
 ### Web application.
 Customize the web application: https://gerrit.openbmc-project.xyz/c/openbmc/webui-vue/+/29079
 
+### Certificate manager
+Customize the Certificate Manager service.  For example, determine if you want to allow the BMC to accept expired certificates (`allow-expired` in https://github.com/openbmc/phosphor-certificate-manager/blob/master/meson.options) which may be needed when the BMC does not have a reliable time source.
+
 ### Image signature.
 This specifies the keys used to create and validate the digital signature over the BMC firmware image.
 See https://github.com/openbmc/openbmc/blob/master/meta-phosphor/classes/image_types_phosphor.bbclass.
