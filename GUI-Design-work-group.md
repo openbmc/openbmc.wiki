@@ -12,6 +12,11 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 
+## Date 04/24/24
+### Meetings Mins 
+- Vue3 
+- https://gerrit.openbmc.org/c/openbmc/webui-vue/+/55438 vs https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
+
 ## Date 02/28/24
 ### Meeting Mins
 - Vue3 Migration Plan
