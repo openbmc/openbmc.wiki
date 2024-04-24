@@ -16,6 +16,7 @@
 ### Meetings Mins 
 - Vue3 
 - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/55438 vs https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 
+- Moving to Typescript one day? 
 
 ## Date 02/28/24
 ### Meeting Mins
