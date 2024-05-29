@@ -15,7 +15,7 @@
 ### Meetings Mins 
 -  Discussed about the ongoing https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 PR changes and issues as per GIT task.(https://github.com/openbmc/webui-vue/issues/95)
 -  Discussed about creating new branch for vue3 upgradation.
--  Exploring on vue compact https://github.com/vuejs/core/tree/main/packages/vue-compat#readme for PR#67959
+-  Exploring on vue-compat https://github.com/vuejs/core/tree/main/packages/vue-compat#readme for PR#67959
 -  Exploring  on SASS styles for PR#67959
 -  Need to work on document for PR#67959
 -  Need to work on Vue3 Firmware update page.
