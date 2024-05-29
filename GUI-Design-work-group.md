@@ -6,11 +6,34 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: May 29th, 2024
+**Next Meeting**: June 26th, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 05/29/24
+### Meetings Mins 
+-  Discussed about the ongoing https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 PR changes and issues as per GIT task.(https://github.com/openbmc/webui-vue/issues/95)
+-  Discussed about creating new branch for vue3 upgradation.
+-  Exploring on vue compact https://github.com/vuejs/core/tree/main/packages/vue-compat#readme for PR#67959
+-  Exploring  on SASS styles for PR#67959
+-  Need to work on document for PR#67959
+-  Need to work on Vue3 Firmware update page.
+
+### Attendees
+ - Aravinth S
+ - edtanous
+ - Jason Westover 
+ - Kiran Kumar B
+ - Lakshmanan Kumar V
+ - Renuka
+ - Nikhil
+ - Nabil
+ - Vedangi
+ - rsnair
+ - Steffi Antony 
+ - Surya 
+ - Vemula 
 
 ## Date 04/24/24
 ### Meetings Mins 
