@@ -10,6 +10,12 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 07/31/24
+### Agenda
+ - TypeScript
+   - Can we enable typescript but not enforce it
+
+
 ## Date 06/26/24
 ### Meetings Mins
 - Gunnar to send an email about a new branch "vue3"
@@ -17,6 +23,7 @@
 - Kiran and his team will own syncing at least bi-weekly any commits merged to master 
   - Going to suggest to developers to consider applying to the new branch
 - Can we go straight to bootstrap 5? Drop bootstrap-vue-next..
+- Talk about TypeScript next time
 
 
 ### Attendees
