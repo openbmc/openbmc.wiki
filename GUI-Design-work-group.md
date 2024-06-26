@@ -14,7 +14,10 @@
 ### Agenda
  - TypeScript
    - Can we enable typescript but not enforce it
-
+ - vue3 branch
+   - Discuss current effort
+   - Establish a drop dead date.  i.e. If no progress is made within 3 months, the branch is deleted
+   - Establish complete milestone.  i.e. Functional parity with master, lint/build error threshold, unit test parity with master
 
 ## Date 06/26/24
 ### Meetings Mins
