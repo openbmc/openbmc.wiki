@@ -29,6 +29,7 @@
  - Renuka
  - Sivaprabu Ganesan
  - Surya Venkatesan 
+ - Vedangi Mittal
 
 ## Date 05/29/24
 ### Meetings Mins 
