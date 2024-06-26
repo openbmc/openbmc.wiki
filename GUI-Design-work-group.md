@@ -1,12 +1,11 @@
 ## OpenBMC Web UI related work
 
-- AngularJS: phosphor-webui repo: https://github.com/openbmc/phosphor-webui
-- Vue.js: webui-vue repo: https://github.com/openbmc/webui-vue
+- webui-vue repo: https://github.com/openbmc/webui-vue
 - [Discord OpenBMC](https://discord.gg/69Km47zH98)
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: June 26th, 2024
+**Next Meeting**: July 31st, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
