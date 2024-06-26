@@ -16,6 +16,7 @@
 - Gunnar to send an email about a new branch "vue3"
   - We know we will break somethings when updating 
 - Kiran and his team will own syncing at least bi-weekly any commits merged to master 
+  - Going to suggest to developers to consider applying to the new branch
 - Can we go straight to bootstrap 5? Drop bootstrap-vue-next..
 
 
