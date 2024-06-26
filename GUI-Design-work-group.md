@@ -11,6 +11,25 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 06/26/24
+### Meetings Mins
+- Gunnar to send an email about a new branch "vue3"
+  - We know we will break somethings when updating 
+- Kiran and his team will own syncing at least bi-weekly any commits merged to master 
+- Can we go straight to bootstrap 5? Drop bootstrap-vue-next..
+
+
+### Attendees
+ - Aravinth S
+ - GunnarM
+ - Jason Westover 
+ - Kiran Kumar B
+ - Nabil
+ - Nikhil
+ - Renuka
+ - Sivaprabu Ganesan
+ - Surya Venkatesan 
+
 ## Date 05/29/24
 ### Meetings Mins 
 -  Discussed about the ongoing https://gerrit.openbmc.org/c/openbmc/webui-vue/+/67959 PR changes and issues as per GIT task.(https://github.com/openbmc/webui-vue/issues/95)
