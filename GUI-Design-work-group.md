@@ -45,7 +45,6 @@
 
  - TypeScript
    - Can we enable typescript but not enforce it
- - vue3 branch
 
 
 ## Date 06/26/24
