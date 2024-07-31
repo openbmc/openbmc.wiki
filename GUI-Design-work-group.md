@@ -27,25 +27,26 @@
  - Surya Venkatesan 
 
 ### Agenda
- - vue3 branch is created 
+ - vue3 branch is created. Discuss current efforts.  
    - AMI team is looking at user management, etc.
 
  - compat mode must be turned off to complete moving to vue3
    - Need to use a new bootstrap library. bootstrap-vue-next is least 
 
- -  Establish complete milestone.  i.e. Functional parity with master, lint/build error threshold, unit test parity with master. Then can merge back to master.
-   - Turn off compat mode 
-   - Build without errors
-   - CI pass
-   - All master commits are merged into vue3
-   - Make sure all pages function as intended
+ -  Establish complete milestone. i.e. Functional parity with master, lint/build error threshold, unit test parity with master. Then can merge back to master.
+    - Turn off compat mode 
+    - Build without errors
+    - CI pass
+    - All master commits are merged into vue3
+    - Make sure all pages function as intended
+
+ - Establish a drop dead date.  i.e. If no progress is made within 3 months, the branch is deleted
+    - As long as progress is made in the last 3 months, we will continue on the branch. 
 
  - TypeScript
    - Can we enable typescript but not enforce it
  - vue3 branch
-   - Discuss current effort
-   - Establish a drop dead date.  i.e. If no progress is made within 3 months, the branch is deleted
-   - Establish complete milestone.  i.e. Functional parity with master, lint/build error threshold, unit test parity with master
+
 
 ## Date 06/26/24
 ### Meetings Mins
