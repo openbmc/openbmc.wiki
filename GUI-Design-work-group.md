@@ -27,7 +27,8 @@
  - Surya Venkatesan 
 
 ### Agenda
- - AMI team is looking at user management, etc.
+ - vue3 branch is created 
+   - AMI team is looking at user management, etc.
 
  - TypeScript
    - Can we enable typescript but not enforce it
