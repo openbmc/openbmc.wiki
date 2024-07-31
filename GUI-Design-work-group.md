@@ -47,6 +47,10 @@
    - Can we enable typescript but not enforce it?
    - Would be vue3 branch. Jason continueing to look. 
 
+ - Firmware update 
+   - Nvidia is working on the firmware update page 
+   - 
+
 
 ## Date 06/26/24
 ### Meetings Mins
