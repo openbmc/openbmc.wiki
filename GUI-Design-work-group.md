@@ -49,7 +49,7 @@
 
  - Firmware update 
    - Nvidia is working on the firmware update page 
-   - 
+   - ~10 commits coming 
 
 
 ## Date 06/26/24
