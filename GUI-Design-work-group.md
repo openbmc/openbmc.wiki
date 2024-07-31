@@ -51,6 +51,9 @@
    - Nvidia is working on the firmware update page 
    - ~10 commits coming 
 
+ - Get vue3 on the README
+   - Gunnar to own 
+
 
 ## Date 06/26/24
 ### Meetings Mins
