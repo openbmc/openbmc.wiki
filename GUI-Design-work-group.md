@@ -30,6 +30,16 @@
  - vue3 branch is created 
    - AMI team is looking at user management, etc.
 
+ - compat mode must be turned off to complete moving to vue3
+   - Need to use a new bootstrap library. bootstrap-vue-next is least 
+
+ -  Establish complete milestone.  i.e. Functional parity with master, lint/build error threshold, unit test parity with master. Then can merge back to master.
+   - Turn off compat mode 
+   - Build without errors
+   - CI pass
+   - All master commits are merged into vue3
+   - Make sure all pages function as intended
+
  - TypeScript
    - Can we enable typescript but not enforce it
  - vue3 branch
