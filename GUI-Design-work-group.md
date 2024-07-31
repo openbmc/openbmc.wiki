@@ -11,6 +11,16 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 07/31/24
+
+### Attendees
+ - Aravinth S
+ - GunnarM
+ - Jason Westover 
+ - Kiran Kumar B
+ - Nabil Ananthamangalath
+ - NikhilAshoka
+ - Surya Venkatesan 
+
 ### Agenda
  - TypeScript
    - Can we enable typescript but not enforce it
