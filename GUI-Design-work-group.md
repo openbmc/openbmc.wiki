@@ -44,7 +44,8 @@
     - As long as progress is made in the last 3 months, we will continue on the branch. 
 
  - TypeScript
-   - Can we enable typescript but not enforce it
+   - Can we enable typescript but not enforce it?
+   - Would be vue3 branch. Jason continueing to look. 
 
 
 ## Date 06/26/24
