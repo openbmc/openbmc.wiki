@@ -26,7 +26,7 @@
  - NikhilAshoka
  - Surya Venkatesan 
 
-### Agenda
+### Meetings Mins
  - vue3 branch is created. Discuss current efforts.  
    - AMI team is looking at user management, etc.
 
