@@ -33,6 +33,7 @@
  - Could merge over vue3 multiple times 
  - First time -> after vue3 complete even in compact mode. Soon. 
  - Need to test each page and ensure all master commits are in vue3
+ - Second time -> after bootstrap changes are made
 
 ## Date 07/31/24
 
