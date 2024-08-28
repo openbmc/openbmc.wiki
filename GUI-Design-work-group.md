@@ -10,10 +10,29 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 08/28/24
+## Date 09/25/24
 
 ### Agenda
 
+
+
+## Date 08/28/24
+
+### Attendees
+ - Aravinth S
+ - GunnarM
+ - Jason Westover 
+ - Kiran Kumar Ballapalli
+ - Nabil Ananthamangalath
+ - NikhilAshoka
+ - Sivaprabu Ganesan
+ - Surya Venkatesan 
+
+### Meetings Mins
+ - Testing each page on the vue3 page 
+ - Could merge over vue3 multiple times 
+ - First time -> after vue3 complete even in compact mode. Soon. 
+ - Need to test each page and ensure all master commits are in vue3
 
 ## Date 07/31/24
 
@@ -25,6 +44,7 @@
  - Nabil Ananthamangalath
  - NikhilAshoka
  - Surya Venkatesan 
+ - Vedangi Mittal
 
 ### Meetings Mins
  - vue3 branch is created. Discuss current efforts.  
