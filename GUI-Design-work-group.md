@@ -14,8 +14,6 @@
 
 ### Agenda
 
-
-
 ## Date 08/28/24
 
 ### Attendees
@@ -32,7 +30,7 @@
  - Testing each page on the vue3 page 
  - Could merge over vue3 multiple times 
  - First time -> after vue3 complete even in compact mode. Soon. 
- - Need to test each page and ensure all master commits are in vue3
+ - To merge over the first time: Need to test each page and ensure all master commits are in vue3
  - Second time -> after bootstrap changes are made
 
 ## Date 07/31/24
