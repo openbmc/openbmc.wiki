@@ -5,7 +5,7 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Aug 28th, 2024
+**Next Meeting**: Sept 25th, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
@@ -13,6 +13,7 @@
 ## Date 09/25/24
 
 ### Agenda
+ - Vue3 progress 
 
 ## Date 08/28/24
 
