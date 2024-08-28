@@ -32,6 +32,7 @@
  - First time -> after vue3 complete even in compact mode. Soon. 
  - To merge over the first time: Need to test each page and ensure all master commits are in vue3
  - Second time -> after bootstrap changes are made
+ - Will continue to use vue3 branch for bootstrap changes
 
 ## Date 07/31/24
 
