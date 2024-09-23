@@ -13,8 +13,12 @@
 ## Date 09/25/24
 
 ### Agenda
- - Vue3 progress 
-
+ - Vue3 progress
+   - clarify/update branch strategy 
+ - Thoughts on switching to VeeValidate[https://vee-validate.logaretm.com/v4/] (Vue3)
+   - TypeScript and optional zod support 
+ - Translation process for language files
+ - Firmware update design process for Vue3
 ## Date 08/28/24
 
 ### Attendees
