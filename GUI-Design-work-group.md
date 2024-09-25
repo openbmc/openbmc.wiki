@@ -5,12 +5,27 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Sept 25th, 2024
+**Next Meeting**: Oct 30th, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 09/25/24
+### Attendees
+ - Aravinth S
+ - Jason Westover 
+ - Kiran Kumar Ballapalli
+ - Nabil Ananthamangalath
+ - NikhilAshoka
+ - Surya Venkatesan 
+
+### Meetings Mins
+ - Fixed functionality related issues in vue3 branch and raised corresponding PR's.(https://gerrit.openbmc.org/q/branch:vue3)
+ - As on today, vue3 branch ready for Master copy and discussed about process or plan to make it as Master.  
+ - Suggesting for creating Tag version to keep existing Master(vue2 version) copy before merging vue3 branch and deleting vue3 branch. ?
+ - Jason approach to implement the veevalidate it will support for typescript.
+ - For Translations, language reviewer should be verify for correcting language strings. 
+ - Once Master copy ready like mentioned above, need to check the feasibility of integrating bootstrap5 or bootstrap-vue-next.
 
 ### Agenda
  - Vue3 progress
@@ -19,6 +34,7 @@
    - TypeScript and optional zod support 
  - Translation process for language files
  - Firmware update design process for Vue3
+
 ## Date 08/28/24
 
 ### Attendees
