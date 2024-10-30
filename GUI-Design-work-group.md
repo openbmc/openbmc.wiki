@@ -5,10 +5,22 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Oct 30th, 2024
+**Next Meeting**: Nov 27th, 2024
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 10/30/24
+### Attendees
+ - Jason Westover 
+ - Kiran Kumar Ballapalli
+ ### Meetings Mins
+ - Need to hear community members feedback on going with the latest frameworks bootstrap5 or bootstrap-vue-next 
+   for next phase of implementation towards the goal of vue3 version upgrade. 
+ - Discussed about customized Overview header banner for displaying enhanced Power Status icons like ON,OFF,Blinking Status etc..and will be upstream 
+   to community by Jason.
+ - Discussed about customization of extending or creating OEM component views based on requirements.  
+ - Discussed about SSE - ServerSentEvents  vs WebSockets  
 
 ## Date 09/25/24
 ### Attendees
