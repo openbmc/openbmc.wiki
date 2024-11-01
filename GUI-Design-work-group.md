@@ -5,7 +5,7 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Nov 20th, 2024
+**Next Meeting**: Nov 20th, 2024 (Moved up a week to avoid the us holiday thanksgiving)
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
