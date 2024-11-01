@@ -12,7 +12,7 @@
 
 ## Date 11/20/24
 ### Agenda 
-  - going with the latest frameworks bootstrap5 or bootstrap-vue-next
+  - Frameworks bootstrap5 or bootstrap-vue-next
 
 ## Date 10/30/24
 ### Attendees
