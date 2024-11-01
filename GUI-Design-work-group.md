@@ -10,6 +10,10 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 11/20/24
+### Agenda 
+  - going with the latest frameworks bootstrap5 or bootstrap-vue-next
+
 ## Date 10/30/24
 ### Attendees
  - Jason Westover 
