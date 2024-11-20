@@ -10,6 +10,8 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 1/29/25
+
 ## Date 11/20/24 (Moved up a week to avoid the US holiday thanksgiving)
 ### Agenda 
   - Frameworks bootstrap5 or bootstrap-vue-next
@@ -33,6 +35,7 @@
  - will do bootstrap-vue-next page by page 
  - No one is volunteering to go to bootstrap5. Share concerns about bootstrap-vue-next but group feels bootstrap-vue-next is more realistic at this time 
  - Unit test fail, need to fix - Nikhil, Surya, and Kiran to look
+ - next meeting in Jan, no Dec meeting due to holidays
 
 ## Date 10/30/24
 ### Attendees
