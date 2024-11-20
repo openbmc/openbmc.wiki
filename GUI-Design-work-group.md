@@ -5,7 +5,7 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: 01/29/25
+**Next Meeting**: 01/29/25 (No December meeting) 
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
@@ -32,7 +32,7 @@
  - bootstrap-vue-next is the preference 
  - will do bootstrap-vue-next page by page 
  - No one is volunteering to go to bootstrap5. Share concerns about bootstrap-vue-next but group feels bootstrap-vue-next is more realistic at this time 
- - Unit test fail, need to fix 
+ - Unit test fail, need to fix - Nikhil, Surya, and Kiran to look
 
 ## Date 10/30/24
 ### Attendees
