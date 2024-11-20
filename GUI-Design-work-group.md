@@ -14,6 +14,21 @@
 ### Agenda 
   - Frameworks bootstrap5 or bootstrap-vue-next
 
+### Attendees
+ - Aravinth S
+ - GunnarM
+ - Jason Westover 
+ - Kiran Kumar Ballapalli
+ - Nabil Ananthamangalath
+ - NikhilAshoka
+ - Nishant Tiwari
+ - Surya Venkatesan 
+ - Vedangi Mittal
+
+ ### Meetings Mins
+ - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/75883 fixes kvm issue 
+ - bootstrap-vue-next is easier 
+
 ## Date 10/30/24
 ### Attendees
  - Jason Westover 
@@ -30,6 +45,7 @@
 ### Attendees
  - Aravinth S
  - Jason Westover 
+ - GunnarM
  - Kiran Kumar Ballapalli
  - Nabil Ananthamangalath
  - NikhilAshoka
