@@ -31,7 +31,7 @@
  - concern is we could fall behind again with bootstrap-vue-next but bootstrap-vue-next is easier. bootstrap5 would cause a lot of rework 
  - bootstrap-vue-next is the preference 
  - will do bootstrap-vue-next page by page 
- - No one is volunteering to go to bootstrap5.. 
+ - No one is volunteering to go to bootstrap5. Share concerns about bootstrap-vue-next but group feels bootstrap-vue-next is more realistic at this time 
 
 ## Date 10/30/24
 ### Attendees
