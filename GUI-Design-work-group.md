@@ -29,6 +29,8 @@
  - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/75883 fixes kvm issue 
  - bootstrap-vue-next is easier 
  - concern is we could fall behind again with bootstrap-vue-next but bootstrap-vue-next is easier. bootstrap5 would cause a lot of rework 
+ - bootstrap-vue-next is the prefer 
+ - will do bootstrap-vue-next page by page 
 
 ## Date 10/30/24
 ### Attendees
