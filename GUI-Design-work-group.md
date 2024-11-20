@@ -32,6 +32,7 @@
  - bootstrap-vue-next is the preference 
  - will do bootstrap-vue-next page by page 
  - No one is volunteering to go to bootstrap5. Share concerns about bootstrap-vue-next but group feels bootstrap-vue-next is more realistic at this time 
+ - Unit test fail, need to fix 
 
 ## Date 10/30/24
 ### Attendees
