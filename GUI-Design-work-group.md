@@ -5,12 +5,12 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Nov 20th, 2024 (Moved up a week to avoid the us holiday thanksgiving)
+**Next Meeting**: 01/29/25
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 11/20/24
+## Date 11/20/24 (Moved up a week to avoid the US holiday thanksgiving)
 ### Agenda 
   - Frameworks bootstrap5 or bootstrap-vue-next
 
@@ -31,6 +31,7 @@
  - concern is we could fall behind again with bootstrap-vue-next but bootstrap-vue-next is easier. bootstrap5 would cause a lot of rework 
  - bootstrap-vue-next is the preference 
  - will do bootstrap-vue-next page by page 
+ - No one is volunteering to go to bootstrap5.. 
 
 ## Date 10/30/24
 ### Attendees
