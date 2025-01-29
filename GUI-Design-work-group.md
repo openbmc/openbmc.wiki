@@ -5,12 +5,23 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: 01/29/25 (No December meeting) 
+**Next Meeting**: 02/26/25 
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 1/29/25
+### Attendees
+ - Jason Westover 
+ - Kiran Kumar Ballapalli 
+ - NikhilAshoka
+ - Surya Venkatesan 
+ - Vedangi Mittal
+
+ ### Meetings Mins
+ Discussed about progressing vue3 upgradation activities and existing PR's.
+ Discussed about PR#69566
+ 
 
 ## Date 11/20/24 (Moved up a week to avoid the US holiday thanksgiving)
 ### Agenda 
