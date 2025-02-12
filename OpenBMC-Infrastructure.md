@@ -127,8 +127,8 @@ CPU(s):                   64
   On-line CPU(s) list:    0-63
 Vendor ID:                AuthenticAMD
   BIOS Vendor ID:         Advanced Micro Devices, Inc.
-  Model name:             AMD Eng Sample: 100-000001538-04
-    BIOS Model name:      AMD Eng Sample: 100-000001538-04                Unknown CPU @ 3.1GHz
+  Model name:             AMD
+    BIOS Model name:      ACPU @ 3.1GHz
     BIOS CPU family:      107
     CPU family:           26
     Model:                2
