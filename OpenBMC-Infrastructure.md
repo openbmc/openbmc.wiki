@@ -116,34 +116,45 @@ Hard Drive: 1TB SSD
 ```
 
 
-**Equinix:** 1 Compute Node,  Used for bitbake and per-repository CI
-builder_equinix_c0
+**AMD:** 1 Compute Node,  Used for bitbake and per-repository CI
+builder_amd_c0
 ```
-Architecture:                    x86_64
-CPU op-mode(s):                  32-bit, 64-bit
-Byte Order:                      Little Endian
-Address sizes:                   43 bits physical, 48 bits virtual
-CPU(s):                          48
-On-line CPU(s) list:             0-47
-Thread(s) per core:              2
-Core(s) per socket:              24
-Socket(s):                       1
-NUMA node(s):                    1
-Vendor ID:                       AuthenticAMD
-CPU family:                      23
-Model:                           49
-Model name:                      AMD EPYC 7402P 24-Core Processor
-Stepping:                        0
-CPU MHz:                         3213.979
-BogoMIPS:                        5589.74
-Virtualization:                  AMD-V
-L1d cache:                       768 KiB
-L1i cache:                       768 KiB
-L2 cache:                        12 MiB
-L3 cache:                        128 MiB
-NUMA node0 CPU(s):               0-47
+Architecture:             x86_64
+  CPU op-mode(s):         32-bit, 64-bit
+  Address sizes:          52 bits physical, 57 bits virtual
+  Byte Order:             Little Endian
+CPU(s):                   64
+  On-line CPU(s) list:    0-63
+Vendor ID:                AuthenticAMD
+  BIOS Vendor ID:         Advanced Micro Devices, Inc.
+  Model name:             AMD Eng Sample: 100-000001538-04
+    BIOS Model name:      AMD Eng Sample: 100-000001538-04                Unknown CPU @ 3.1GHz
+    BIOS CPU family:      107
+    CPU family:           26
+    Model:                2
+    Thread(s) per core:   2
+    Core(s) per socket:   32
+    Socket(s):            1
+    Stepping:             0
+    Frequency boost:      enabled
+    CPU(s) scaling MHz:   38%
+    CPU max MHz:          4205.1260
+    CPU min MHz:          1500.0000
+    BogoMIPS:             6290.90
+Virtualization features:
+  Virtualization:         AMD-V
+Caches (sum of all):
+  L1d:                    1.5 MiB (32 instances)
+  L1i:                    1 MiB (32 instances)
+  L2:                     32 MiB (32 instances)
+  L3:                     128 MiB (4 instances)
+NUMA:
+  NUMA node(s):           1
+  NUMA node0 CPU(s):      0-63
 
-Total online memory:    63.8G
+Total online memory:    258 G
+
+Hard Drive: 1.8 TB NVMe SSD
 ```
 
 **Facebook:** 4 Compute Node,  Used for bitbake and per-repository CI
