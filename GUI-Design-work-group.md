@@ -5,10 +5,21 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: 02/26/25 
+**Next Meeting**: 03/26/25 
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 2/26/25
+### Attendees
+ - Jason Westover 
+ - Kiran Kumar Ballapalli   
+ - Vedangi Mittal
+ - Milton
+
+ ### Meetings Mins
+ Discussed about https://gerrit.openbmc.org/c/openbmc/webui-vue/+/77464 and progress of vue3 upgradation.
+ Discussed about SOL window resize issue with row and column 
 
 ## Date 1/29/25
 ### Attendees
