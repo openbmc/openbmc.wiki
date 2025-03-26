@@ -10,6 +10,15 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 3/26/25
+### Attendees
+ - GunnarM
+ - Jason Westover 
+ - NikhilAshoka
+ - Milton
+ - Nabil Ananthamangalath
+ - Vedangi Mittal
+
 ## Date 2/26/25
 ### Attendees
  - Jason Westover 
