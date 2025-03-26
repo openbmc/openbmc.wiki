@@ -21,6 +21,7 @@
 
  ### Meetings Mins
 Vue 3: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/77464 merged 
+Discussed SOL window resize issue with row and column: Open an issue 
 
 
 
