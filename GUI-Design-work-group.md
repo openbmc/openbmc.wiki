@@ -19,6 +19,11 @@
  - Nabil Ananthamangalath
  - Vedangi Mittal
 
+ ### Meetings Mins
+Vue 3: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/77464 merged 
+
+
+
 ## Date 2/26/25
 ### Attendees
  - Jason Westover 
