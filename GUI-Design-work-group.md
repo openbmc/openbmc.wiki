@@ -5,10 +5,20 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: July 30 2025 
+**Next Meeting**: July 30th 2025 
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 3/26/25
+### Attendees
+ - Jason Westover 
+ - NikhilAshoka
+ - Vedangi Mittal
+
+ ### Meetings Mins
+ - Discussed about https://gerrit.openbmc.org/c/openbmc/webui-vue/+/80968 
+ - We will leave a message maybe a day prior to the community call in the webui channel so that it can be a reminder. 
 
 ## Date 3/26/25
 ### Attendees
