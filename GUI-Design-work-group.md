@@ -10,7 +10,7 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 3/26/25
+## Date 6/25/25
 ### Attendees
  - Jason Westover 
  - NikhilAshoka
