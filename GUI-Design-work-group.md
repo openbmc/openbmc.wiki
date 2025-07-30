@@ -5,10 +5,38 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: July 30th 2025 
+**Next Meeting**: August 27th 2025 
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 7/30/25
+### Attendees
+ - edtanous
+ - GunnarM
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - NikhilAshoka
+ - Nishant Tiwari
+
+ ### Meetings Mins
+ Key Notes
+   * Upstream continuing with BootstrapVue in compat mode. No progress on migration in last several months
+   * AMI team indicated busy with downstream priorities till next month
+   * AMI team mentioned inability to contribute for the Vue3 migration
+   * NVIDIA indicated going ahead with the recommended packages for Vue3 migration downstream (IBM direction)
+
+IBM’s Position on Vue3 Migration
+   * As discussed in previous Discord calls (June last year), IBM advocated to upgrade directly to the recommended packages (BootstrapVueNext, Vite, Pinia) instead of the migration build. This was proposed and discussed upstream. Community opted for a faster migration path via migration build which prompted IBM to go downstream
+   * IBM continued supporting upstream migration code reviews
+   * IBM's downstream VUE3 migration is 95% complete and should wrap up in another 2/2.5 months. No issues seen despite the IBM downstream scope being significantly larger
+   * IBM plans to contribute back to upstream using the recommended implementations soon
+
+Action Items
+   * Maintainers to review Joseph’s email
+   * Code reviews requested: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/71290
+   * Nikhil(IBM) to discuss internally and revert on IBM plans for upstreaming given the activity is near completion
+   * Nikhil(IBM) to notify the webui channel at least 2 days before upcoming community calls
 
 ## Date 6/25/25
 ### Attendees
