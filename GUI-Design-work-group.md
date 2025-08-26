@@ -10,7 +10,17 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
-## Date 8/28/25
+## Date 8/28/25 (moved due to festival in India)
+### Agenda 
+  - Package-lock.json - Guidelines for updating
+  - Bootstrap 5 migration (including bootstrap-vue-next)
+    - Next steps for https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82993
+       - package.json & lock file
+       - Bootstrap migration
+       - Docs
+       - Various enhancements (dialogs, connection loss timeout, session cookie opt-in, Login wait for connection & logout message, dev server websocket proxies, etc)
+  - Vite
+  - Pinia store (alternate being investigated: Tanstack Query, Tanstack DB (+Tanstack Store))
 
 ## Date 7/30/25
 ### Attendees
