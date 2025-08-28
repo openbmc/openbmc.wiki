@@ -11,6 +11,39 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 8/28/25 (moved due to festival in India)
+### Attendees
+ - GunnarM
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - NikhilAshoka
+ - Nishant Tiwari
+ - Shane Lin
+ - Vedangi Mittal
+
+### Meetings Mins
+  - Gunnar pushed package-lock based on Yocto version. Continue to use Node version: 22.16.0
+  - Gunnar to add steps to build package-lock.json using Yocto (Updates Approximately, every 6 months)
+  - Agenda discussion:
+    - Package-lock.json - Guidelines for updating 
+        - Match the Node version with Yocto version(Reference link 1)
+    - Bootstrap 5 migration (including bootstrap-vue-next)
+        - Next steps for https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82993
+            - package.json & lock file - Gunnar has PRs: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/83176 and https://gerrit.openbmc.org/c/openbmc/webui-vue/+/83175 
+            - Bootstrap migration - Jason to update
+            - Docs - Jason to update
+            - Various enhancements (dialogs, connection loss timeout, session cookie opt-in, Login wait for connection & logout message, dev server websocket proxies, etc) - Easy to use the JS dialog - Jason’s opinion
+    - Vite - Downside of Vite is in development mode, size was 40MB. But will migrate out of Vue CLI as it is not maintained anymore.
+    - Pinia store (alternate being investigated: Tanstack Query, Tanstack DB (+Tanstack Store)) - Jason exploring Tanstack Query. Finds it better than legacy stores(Vuex). But we will move to Pinia for now as Vuex is not maintained anymore.
+  - Vue3 Migration: further steps after https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82993 is merged:
+    - Implement Pinia and composition API - Nikhil(IBM)
+    - Implement Vite - Nikhil(IBM)
+  - Nishant(IBM) to take a look at Tam’s message in webui channel and reply in the thread regarding the Dumps creation issue
+  - Kiran(AMI) to continue to look into https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82965 
+
+### Reference links
+  1. To look at Node version: https://github.com/openbmc/openbmc/tree/master/meta-openembedded/meta-oe/recipes-devtools/nodejs
+  2. Privilege registries: https://redfish.dmtf.org/registries/Redfish_1.7.0_PrivilegeRegistry.json
+
 ### Agenda 
   - Package-lock.json - Guidelines for updating
   - Bootstrap 5 migration (including bootstrap-vue-next)
