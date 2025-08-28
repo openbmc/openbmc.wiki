@@ -5,7 +5,7 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: Thursday, August 28th 2025 (special time, moved to Thursday)
+**Next Meeting**: October 29th 2025
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
