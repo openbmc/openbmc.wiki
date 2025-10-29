@@ -5,10 +5,37 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: October 29th 2025
+**Next Meeting**: December 3rd 2025 (Moved due to Thanksgiving holiday week in November)
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 10/29/25
+### Attendees
+ - Hariharan Rangasamy
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - Milton
+ - NikhilAshoka
+ - Nishant Tiwari
+ - Shane Lin
+ - Vedangi Mittal
+
+### Meetings Mins
+  - Moving out of compat mode: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82993 - Jason working.
+  - IBM will look after https://gerrit.openbmc.org/c/openbmc/webui-vue/+/82993 is merged:
+    - Implement Pinia and composition API
+    - Implement Vite
+  - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/83738 - 
+    - Discussed the comments.
+    - Maybe we need a design folder in the doc for Webui. - https://github.com/openbmc/docs/tree/master/designs/webui - Jason to discuss in development discord and update.
+    - How to identify the privilege for each end-point? - We need to set the privilege for a page. Eg: Firmware page: Look into all the URL endpoint and set privilege for each URL temporarily. - Jason to create a PR.
+  - AMI to push some defect fixes to Upstream (Eg: Virtual media, etc)
+
+### Topics to explore
+  - TanStack: Shane and Jason(NVIDIA) are exploring TanStack downstream: https://tanstack.com/store/latest
+  - Usage of AI for WebUI: NVIDIA is using Cursor AI for Development especially for WebUI. Helps in Unit test the code. Others can look into using AI - Maybe a topic to discuss in Future
+  - Cypress: An all-in-one test automation tool for modern web applications, used for end-to-end and component testing in realistic user scenarios. 
 
 ## Date 8/28/25 (moved due to festival in India)
 ### Attendees
