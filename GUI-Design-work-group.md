@@ -28,7 +28,7 @@
   - AMI to contribute by providing the fixes
     - Hariharan to look at Web sockets issues in Remote KVM and virtual media.
     - Hariharan to look at Enhancements in Remote KVM and virtual media.
-- Milton expressed concern about 3pm worm: https://securitylabs.datadoghq.com/articles/shai-hulud-2.0-npm-worm/ - Security check for packages is needed in Master - Nikhil/Kiran to look.
+- Milton expressed concern about npm worm: https://securitylabs.datadoghq.com/articles/shai-hulud-2.0-npm-worm/ - Security check for packages is needed in Master - Nikhil/Kiran to look.
 - We need a design folder in the doc for Webui. - https://github.com/openbmc/docs/tree/master/designs/webui - Jason to update.
 - To review: Cypress - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Reviewers
 
