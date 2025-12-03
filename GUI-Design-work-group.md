@@ -5,10 +5,32 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: December 3rd 2025 (Moved due to Thanksgiving holiday week in November)
+**Next Meeting**: January 28th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 12/03/25
+### Attendees
+ - Hariharan Rangasamy
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - Milton
+ - Nikhil Ashoka
+ - Nishant Tiwari
+ - Vedangi Mittal
+
+### Meetings Mins
+- Moved out of Compat mode. Need to follow next steps:
+  - IBM to contribute
+    - Nikhil to work on Vite configuration. (Vue CLI -> Vite)
+    - Vedangi to work on fixing the styling issues in current Master
+  - AMI to contribute by providing the fixes
+    - Hariharan to look at Web sockets issues in Remote KVM and virtual media.
+    - Hariharan to look at Enhancements in Remote KVM and virtual media.
+- Milton expressed concern about 3pm worm: https://securitylabs.datadoghq.com/articles/shai-hulud-2.0-npm-worm/ - Security check for packages is needed in Master - Nikhil/Kiran to look.
+- We need a design folder in the doc for Webui. - https://github.com/openbmc/docs/tree/master/designs/webui - Jason to update.
+- To review: Cypress - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Reviewers
 
 ## Date 10/29/25
 ### Attendees
