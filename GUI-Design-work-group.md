@@ -10,6 +10,16 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 01/28/26
+### Agenda 
+- [Migrate build system from Vue-CLI to Vite](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86508)
+- [Migrate unit tests from Jest to Vitest](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86511?usp=search)
+- [Redfish API generation + Vue Query](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86518)
+- Sensors page: 2 options
+  - [Implemented Pinia Store and Composition API](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86842)
+  - [Sensors: Vue Query approach replaces Vuex store](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86959)
+- Docs: VuePress -> VitePress
+
 ## Date 12/03/25
 ### Attendees
  - Hariharan Rangasamy
