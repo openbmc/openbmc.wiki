@@ -5,20 +5,31 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: January 28th 2026
+**Next Meeting**: February 25th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 01/28/26
-### Agenda 
-- [Migrate build system from Vue-CLI to Vite](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86508)
-- [Migrate unit tests from Jest to Vitest](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86511?usp=search)
-- [Redfish API generation + Vue Query](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86518)
-- Sensors page: 2 options
+### Attendees
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - Milton
+ - Nikhil Ashoka
+ - Nishant Tiwari
+ - rsnair 
+ - Vedangi Mittal
+
+### Meetings Mins
+- [Migrate build system from Vue-CLI to Vite](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86508) - Jason is waiting on the required bmcweb changes to be merged before proceeding.
+- [Migrate unit tests from Jest to Vitest](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86511?usp=search) - Follow-up change to the Vite migration. Code is currently under review.
+- [Redfish API generation + Vue Query](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86518) - Code is under review.
+- Privileges check implementation - Jason is working on adding privilege checks to prevent calls to unauthorized endpoints, improving overall user experience.
+- Sensors page: 2 options - Using Vue Query along with Pinia store and Composition API. Nishant has updated with the changes - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86842 - Code is under review.
   - [Implemented Pinia Store and Composition API](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86842)
   - [Sensors: Vue Query approach replaces Vuex store](https://gerrit.openbmc.org/c/openbmc/webui-vue/+/86959)
-- Docs: VuePress -> VitePress
+- Docs: VuePress -> VitePress - Document updation after merging Vite and Vitest for the changes till date. Going forward, while implementing the Features in the UI, Parallely updating the Docs is expected.
+- Fix styling issues - Vedangi working on fixes.
 
 ## Date 12/03/25
 ### Attendees
