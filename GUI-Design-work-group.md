@@ -5,10 +5,30 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: February 25th 2026
+**Next Meeting**: March 25th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 02/25/26
+### Attendees
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - Nikhil Ashoka
+ - Vedangi Mittal
+
+### Meetings Mins
+ - (Jason) exploring Redfish API generation - orval.dev -> heyapi.dev (openapi-ts) vs orval
+ - Sessions page with Vue query - (Vedangi)
+ - Inventory page - (Jason) to implement
+ - To review the MRs, Using AI agents to integrate with gerrit- Ref: https://thamizhelango.medium.com/setting-up-gerrit-and-automating-code-review-with-ai-agents-in-kubernetes-985d13e81b55 - To explore 
+ - SSE vs Websocket for Post codes - To explore
+ - Auto-logout after the Session expires - SSE implementation
+ - Do we need logout/re-direct to login on Hard reload? - To explore
+ - Reference links:
+    * https://github.com/hey-api/openapi-ts/issues?q=is%3Aissue%20author%3Aj-westover
+    * https://github.com/DMTF/Redfish-Tools/issues?q=is%3Aissue%20state%3Aopen%20author%3Aj-westover
+    * https://github.com/hey-api/openapi-ts/tree/main/examples/openapi-ts-tanstack-vue-query
 
 ## Date 01/28/26
 ### Attendees
