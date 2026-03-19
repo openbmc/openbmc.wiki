@@ -1,3 +1,5 @@
+Archived March 2026. To be deleted.
+
 # Release Content for current development cycle
 ## Release 2.10
 * Yocto refresh to "Hardknott" 3.3
