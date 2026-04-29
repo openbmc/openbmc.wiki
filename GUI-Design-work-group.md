@@ -17,6 +17,8 @@
  - Nikhil Ashoka
  - Nishant Tiwari
  - Vedangi Mittal
+ - Kiran Kumar Ballapalli
+ - Aravindh S 
 
 ### Meetings Mins
  - Need to revert Xterm: Jason to update
@@ -25,6 +27,8 @@
  - Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: Needs review
  - Open MRs for review from Aravinth: Needs review
  - Vulnerability scanning in webui-vue - (Socket) Nishant to look
+ - Discussed about PR, PR review and Feature enhancement like introducing language dropdown in Overview page header bar.
+ - Discussed about WEBUI_VUE_ONLY_COPILOT_ANALYSIS where Copilot PR reviews and their use cases. 
 
 ## Date 03/25/26
 ### Attendees
