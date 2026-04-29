@@ -5,10 +5,26 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: April 29th 2026
+**Next Meeting**: May 27th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 04/29/26
+### Attendees
+ - Jason Westover
+ - Milton
+ - Nikhil Ashoka
+ - Nishant Tiwari
+ - Vedangi Mittal
+
+### Meetings Mins
+ - Need to revert Xterm: Jason to update
+ - Basic Auth: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/89544 : Needs review
+ - Jason exploring OpenAPI to implement Inventory and LEDs
+ - Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: Needs review
+ - Open MRs for review from Aravinth: Needs review
+ - Vulnerability scanning in webui-vue - (Socket) Nishant to look
 
 ## Date 03/25/26
 ### Attendees
