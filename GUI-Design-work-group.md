@@ -5,10 +5,31 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: May 27th 2026
+**Next Meeting**: June 24th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 05/27/26
+### Attendees
+ - Aravinth S
+ - Hariharan Rangasamy
+ - Jason Westover
+ - Milton
+ - Kiran Kumar Ballapalli
+ - Nikhil Ashoka
+ - Nishant Tiwari
+
+### Meetings Mins
+ - Aravinth to Update the PRs based on comments
+ - Xterm revert - People to review
+ - Power and Basic Auth PRs comments to be addressed - Nikhil
+ - Nishant to update about Vulnerability scanning in webui channel - (Socket)
+ - Code Rabbit in NVIDIA - AI agent to do code review, Same referenced by Kiran for Co-pilot (Limited for free version) - Kiran to discuss with TOF, First to discuss in webui channel with example.
+ - Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - Hariharan to add an example in webui channel
+ - SOL console getting 404 - Page not found, Handle better - Aravinth
+ - Jason exploring OpenAPI
+ - Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
 
 ## Date 04/29/26
 ### Attendees
