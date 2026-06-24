@@ -5,10 +5,29 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: June 24th 2026
+**Next Meeting**: July 29th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 06/24/26
+### Attendees
+ - Aravinth S
+ - GunnarM
+ - Jason Westover
+ - Kiran Kumar Ballapalli
+ - Nikhil Ashoka
+
+### Meetings Mins
+ - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/90453 - To review
+ - Should we logout in bmcweb? - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/87572 - Aravinth to check with their bmcweb team to check if they agree?
+ - Review the MRs in the webui-vue - To all
+ - Open-api implementation: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91407 - Needs review
+ - Nishant to update about Vulnerability scanning in webui channel - (Socket)
+ - Code Rabbit in NVIDIA - AI agent to do code review, Same referenced by Kiran for Co-pilot (Limited for free version) - Kiran to discuss with TOF, First to discuss in webui channel with example.
+ - Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - Hariharan to add an example in webui channel
+ - Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
+ - Follow-up MRs for Power and Basic Auth - Nikhil
 
 ## Date 05/27/26
 ### Attendees
