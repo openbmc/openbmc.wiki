@@ -11,13 +11,14 @@
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
 ## Date 07/29/26
-###Attendees
+### Attendees
 * Aravinth S
 * Kiran Kumar Ballapalli
 * Nikhil Ashoka
 * Nishant Tiwari
 * Vedangi Mittal
-Meetings Mins
+
+### Meetings Mins
 * Should we logout in bmcweb? - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/87572 - Aravinth to check with their bmcweb team to check if they agree?
 * Review the MRs in the webui-vue - To all
 * https://gerrit.openbmc.org/c/openbmc/webui-vue/+/92831 - Needs review - We need to have our own tokens for vulnerability. (Nishant to discuss in webui channel)
