@@ -10,6 +10,24 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 07/29/26
+###Attendees
+* Aravinth S
+* Kiran Kumar Ballapalli
+* Nikhil Ashoka
+* Nishant Tiwari
+* Vedangi Mittal
+Meetings Mins
+* Should we logout in bmcweb? - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/87572 - Aravinth to check with their bmcweb team to check if they agree?
+* Review the MRs in the webui-vue - To all
+* https://gerrit.openbmc.org/c/openbmc/webui-vue/+/92831 - Needs review - We need to have our own tokens for vulnerability. (Nishant to discuss in webui channel)
+* https://gerrit.openbmc.org/c/openbmc/webui-vue/+/92370 - Needs review (Aravinth)
+* Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - Aravinth to add an example in webui channel
+* Webui unit tests - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Needs review
+* Follow-up MRs for Power - Nikhil
+* Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
+* Linting not working properly in master - Aravinth to look
+
 ## Date 06/24/26
 ### Attendees
  - Aravinth S
