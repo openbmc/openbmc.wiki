@@ -5,10 +5,33 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: September 30th 2026
+**Next Meeting**: October 28th 2026
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 09/30/26
+### Attendees
+* Aravinth S
+* GunnarM
+* Jason Westover
+* Kiran Kumar Ballapalli
+* Nikhil Ashoka
+* Nishant Tiwari
+* Vedangi Mittal
+
+### Meetings Mins
+- Should we logout in bmcweb? - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/87572 - Aravinth/Kiran to check with their bmcweb team to check if they agree?
+- https://gerrit.openbmc.org/c/openbmc/webui-vue/+/92370 - Aravinth to address comments
+- Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - New PR: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/93394 - Needs review - Aravinth working on design doc
+- Update the existing docs
+- Nishant to look into how to add AI review automatic comments to Gerrit.
+- Webui unit tests - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Needs review
+- Follow-up MRs for Power - Nikhil
+- Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
+- Linting not working properly in master - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/94886 - Needs review
+- Jason to raise a SBOM PR - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91790
+- Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267 
 
 ## Date 08/26/26
 ### Attendees
