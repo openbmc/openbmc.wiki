@@ -31,7 +31,7 @@
 - Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
 - Linting not working properly in master - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/94886 - Needs review
 - Jason to raise a SBOM PR - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91790
-- Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267 
+- Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267, Vedangi's Sessions PR is depending on it (https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91253)
 
 ## Date 08/26/26
 ### Attendees
