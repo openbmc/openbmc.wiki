@@ -5,10 +5,33 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: October 28th 2026
+**Next Meeting**: December 9th 2026 (For both Nov and Dec, Last Wednesday of Dec - No call)
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
+
+## Date 10/28/26
+
+### Attendees
+* Jason Westover
+* Kiran Kumar Ballapalli
+* Milton
+* Nikhil Ashoka
+* Nishant Tiwari
+
+
+### Meetings Mins
+* Should we logout in bmcweb? - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/87572 - Aravinth to Revert the change or stick to confirmation only.
+* https://gerrit.openbmc.org/c/openbmc/webui-vue/+/92370 - Aravinth to address comments
+* Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - New PR: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/93394 - Needs review - Design doc: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/96315 - Needs Review
+* Update the existing docs
+    * https://gerrit.openbmc.org/c/openbmc/webui-vue/+/95595 - Needs review
+* Nishant to look into how to add AI review automatic comments to Gerrit - Waiting for 93394 and 96315 to be merged
+* Webui unit tests - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Jason to address
+* Follow-up MRs for Power - Nikhil - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/96400 - Needs review
+* Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
+* Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267, Vedangi's Sessions PR is depending on it (https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91253) - Needs review
+* Network adapter assumes to be have at least 1 entry, Do we want to consider that assumption (NetworkStore.js - L98) - Nishant
 
 ## Date 09/30/26
 ### Attendees
