@@ -29,7 +29,7 @@
 * Webui unit tests - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Jason to address
 * Follow-up MRs for Power - Nikhil - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/96400 - Needs review
 * Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
-* Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267, Vedangi's Sessions PR is depending on it (https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91253) - Needs review
+* People to review - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267, Vedangi's Sessions PR is depending on it (https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91253) - Vedangi to address comments
 * https://gerrit.openbmc.org/c/openbmc/webui-vue/+/95078 - Jason to rebase
 * Nvidia’s Redfish API logger - People can have a look at this feature.
 
