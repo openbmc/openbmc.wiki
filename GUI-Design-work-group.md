@@ -10,6 +10,29 @@
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
 
+## Date 12/09/26
+
+## Attendees
+* Aravinth S
+* Jason Westover
+* Kiran Kumar Ballapalli
+* Milton
+* Nikhil Ashoka
+* Nishant Tiwari
+* Vedangi Mittal
+
+## Meetings Mins
+* Explore adding co-pilot Skill or a custom MCP server instruction for any AI agent - New PR: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/93394 - Needs review - Design doc: https://gerrit.openbmc.org/c/openbmc/webui-vue/+/96315 - Needs Review
+* Update the existing docs
+    * https://gerrit.openbmc.org/c/openbmc/webui-vue/+/95595 - Needs review
+* Nishant to look into how to add AI review automatic comments to Gerrit - Waiting for 93394 and 96315 to be merged
+* Webui unit tests - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/85727 - Jason to address
+* Follow-up MRs for Power - Nikhil - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/96400 - Needs review
+* Old MRs to be reviewed: Action needs to be taken. Maybe review the existing MRs and comment if needed or not: People to review
+* Jason to address comments - https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91267, Vedangi's Sessions PR is depending on it (https://gerrit.openbmc.org/c/openbmc/webui-vue/+/91253) - Needs review
+* https://gerrit.openbmc.org/c/openbmc/webui-vue/+/95078 - Jason to rebase
+* Nvidia’s Redfish API logger - People can have a look at this feature.
+
 ## Date 10/28/26
 
 ### Attendees
