@@ -5,7 +5,7 @@
 
 ## When
 **As needed, last Wednesday of the month @ 10:00 AM CT**  <br>
-**Next Meeting**: December 9th 2026 (For both Nov and Dec, Last Wednesday of Dec - No call)
+**Next Meeting**: January 27th 2027 (Last Wednesday of Dec - No call)
 
 ## Meeting Info
 **Meeting Link**: https://discord.gg/69Km47zH98 in the WebUI Voice Channel <be>
